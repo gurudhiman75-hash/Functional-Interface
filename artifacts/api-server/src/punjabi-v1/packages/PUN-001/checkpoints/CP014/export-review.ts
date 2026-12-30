@@ -1,6 +1,6 @@
 import { writeFileSync } from "node:fs";
 import type { PunjabiDifficulty } from "../../../../core/types";
-import { CP014_FAMILIES } from "./engine";
+import { CP014_FAMILIES, getCP014BreadthReport } from "./engine";
 import { CP014_ALL_PASSAGES } from "./CP014-passages";
 
 const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
@@ -8,13 +8,13 @@ const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
  Medium:[["F02",8],["F03",8],["F05",4],["F06",4],["F09",8],["F10",4],["F12",4],["F16",8],["F17",10]],
  Hard:[["F07",16],["F08",8],["F13",16]],
 };
-const strides:Record<string,number>={F01:1,F02:3,F03:5,F04:17,F05:19,F06:23,F07:13,F08:29,F09:7,F10:11,F11:5,F12:7,F13:13,F15:19,F16:23,F17:3};
+const strides:Record<string,number>={F01:1,F02:3,F03:5,F04:17,F05:19,F06:23,F07:13,F08:29,F09:7,F10:11,F11:5,F12:7,F13:13,F15:17,F16:23,F17:3};
 const out:string[]=[
  "# PUN-001 CP014 Review — ਪਾਠ-ਬੋਧ ਅਤੇ ਨਿਯੰਤਰਿਤ ਅਨੁਵਾਦ",
  "",
  "Status: AWAITING HUMAN REVIEW (single-word translation added)",
  "",
- "Authority inventory: 190 passage questions + 215 administrative terms + 30 contextual vocabulary + 30 supported-statement + 36 controlled sentence translations + 108 words = 609 atomic authorities.",
+ `Core inventory: ${getCP014BreadthReport().totalAtomicAuthorities} entries, including ${getCP014BreadthReport().wordAuthorities} words and lookalikes. Studio also includes the shared F14 translations.`,
  "",
  "Easy tests factual retrieval, administrative terminology and direct English-to-Punjabi sentence translation. Medium tests inference, title/summary, vocabulary in context, passage support, reverse controlled translation and terminology. Hard tests dual passage resolution, terminology verification and meaning-changing translation errors.",
  ""

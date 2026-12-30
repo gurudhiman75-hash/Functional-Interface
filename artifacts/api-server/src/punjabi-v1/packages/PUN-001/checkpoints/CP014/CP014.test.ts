@@ -1,4 +1,6 @@
-import { CP014_WORDS } from "./CP014-word-authorities";
+import { authoredSets } from "../expansion/practice";
+import { CP014_WORDS, CP014_LOOKALIKES } from "./CP014-word-authorities";
+import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { CP014_ADMIN_TERMS } from "./CP014-authorities";
 import { CP014_ALL_PASSAGES } from "./CP014-passages";
@@ -96,10 +98,35 @@ for(const w of CP014_WORDS){
  assert(!/[A-Za-z]/.test(w.punjabi)&&w.punjabi===w.punjabi.normalize("NFC"),w.id);
  assert(CP014_WORDS.filter(x=>x.group===w.group).length>=8,w.group+": group too small");
 }
+for(const item of CP014_LOOKALIKES){
+ assert(!wordsPa.has(item.punjabi),item.id+": reverse translation overlaps an existing prompt");
+ assert(!item.wrong.includes(item.english));
+}
+assert.equal(new Set([...CP014_WORDS,...CP014_LOOKALIKES].map(x=>x.punjabi.normalize("NFC"))).size,191);
+// The CI bundle runs from api-server/dist. Source runs use adjacent files.
+const evidenceRoot=existsSync(new URL("./CP014-SOURCES.md",import.meta.url))
+ ? new URL("./",import.meta.url)
+ : new URL("../src/punjabi-v1/packages/PUN-001/checkpoints/CP014/",import.meta.url);
+const ledger=readFileSync(new URL("CP014-SOURCES.md",evidenceRoot),"utf8");
+const additions=CP014_WORDS.slice(88);
+assert.equal(additions.length,83);
+assert.equal(new Set(additions.map(w=>w.example)).size,83);
+for(const [i,w] of additions.entries()){
+ assert.equal(w.id,"CP014-WRD-"+String(i+89).padStart(3,"0"));
+ assert.equal(w.fromPaper,false);
+ assert(!punjabiTerms.has(w.punjabi),w.id+": duplicate administrative cue");
+ assert(w.example && /[।?]$/u.test(w.example),w.id+": example required");
+ assert(ledger.includes(`| ${w.id} | ${w.english} | ${w.punjabi} |`),w.id+": reference mismatch");
+}
 const term=(en:string)=>CP014_ADMIN_TERMS.find(x=>x.englishTerm===en)?.punjabiTerm;
 assert.equal(term("Plaintiff"),"ਮੁੱਦਈ".normalize("NFC"));
 assert.equal(term("Defendant"),"ਮੁੱਦਾਅਲਾ".normalize("NFC"));
 
+for(const [en,pa] of Object.entries({
+ "Explanation":"ਵਿਆਖਿਆ", "Increment":"ਤਨਖ਼ਾਹ ਵਿੱਚ ਵਾਧਾ", "Priority":"ਤਰਜੀਹ",
+ "Unanimous":"ਇਕਮਤ", "Adjournment":"ਮੁਲਤਵੀਕਰਨ", "Backlog":"ਪਿਛਲਾ ਬਕਾਇਆ"
+}))assert.equal(term(en),pa.normalize("NFC"));
+assert(!CP014_ADMIN_TERMS.find(x=>x.englishTerm==="Sanction")!.distractors.includes("ਸਜ਼ਾ".normalize("NFC")));
 const breadth=getCP014BreadthReport();
 assert.equal(breadth.passageCount,50);
 assert.equal(breadth.passageQuestionAuthorities,190);
@@ -107,8 +134,41 @@ assert.equal(breadth.administrativeAuthorities,215);
 assert.equal(breadth.vocabularyAuthorities,30);
 assert.equal(breadth.supportedStatementAuthorities,30);
 assert.equal(breadth.sentenceTranslationAuthorities,36);
-assert.equal(breadth.totalAtomicAuthorities,609);
-assert.equal(breadth.totalSemanticCapacity,2671);
+assert.equal(breadth.totalAtomicAuthorities,692);
+assert.equal(breadth.totalSemanticCapacity,2837);
+
+const audit=readFileSync(new URL("CP014-AUDIT.tsv",evidenceRoot),"utf8").trimEnd().split("\n").slice(1);
+const reviewed=audit.map(line=>line.split("\t")).filter(cols=>
+ ["Bilingual","Glossary sense","Meaning"].includes(cols[4]!));
+assert.equal(reviewed.length,243);
+for(const [id,,prompt,,category,url,note] of reviewed){
+ assert.equal(new URL(url!).protocol,"https:",id);
+ assert(note?.trim(),id);
+ assert.equal([...CP014_ADMIN_TERMS,...CP014_WORDS,...CP014_LOOKALIKES]
+  .some(x=>x.id===id && ("englishTerm" in x ? x.englishTerm : x.english)===prompt),true,id+" "+category);
+}
+const explanationTerm=CP014_ADMIN_TERMS.find(a=>a.id==="ADM-A200")!;
+assert.equal(explanationTerm.englishTerm,"Explanation");
+assert.equal(explanationTerm.punjabiTerm,"ਵਿਆਖਿਆ");
+assert(!explanationTerm.distractors.some(x=>x.normalize("NFC").replace(/ੱ/gu,"")==="ਸਪਸ਼ਟੀਕਰਨ".normalize("NFC")));
+assert(explanationTerm.explanationPa.includes("ਵਿਆਖਿਆ"));
+const readings=new Map(audit.map(line=>{
+ const columns=line.split("\t");
+ assert.equal(columns.length,7);
+ return [columns[0]!,columns[3]!] as const;
+}));
+assert.equal(audit.length,700);
+assert.equal(readings.size,700);
+for(const passage of CP014_ALL_PASSAGES)
+ for(const q of passage.questions)assert.equal(readings.get(q.qId),q.correctAnswer);
+for(const x of CP014_ADMIN_TERMS)assert.equal(readings.get(x.id),x.punjabiTerm);
+for(const x of [...CP014_WORDS,...CP014_LOOKALIKES,...CP014_TRANSLATION_AUTHORITIES])
+ assert.equal(readings.get(x.id),x.punjabi);
+for(const x of CP014_VOCABULARY_AUTHORITIES)assert.equal(readings.get(x.id),x.meaningPa);
+for(const x of CP014_SUPPORT_AUTHORITIES)assert.equal(readings.get(x.id),x.supportedStatement);
+const everyday=authoredSets.find(set=>set.cp==="CP014"&&set.familyId==="F14")!;
+assert.equal(everyday.rows.length,8);
+for(const [id,,answer] of everyday.rows)assert.equal(readings.get(id),answer);
 
 const global=new Set<string>();
 const f08Outcomes=new Set<string>();
@@ -119,6 +179,11 @@ for(const family of CP014_FAMILIES){
  for(const difficulty of family.targetDifficulties){
   for(let seed=1;seed<=family.semanticCapacity;seed++){
    const q=family.generate(seed,difficulty);
+   if(family.familyId==="F15"||family.familyId==="F16"){
+    const word=CP014_WORDS[seed-1]!;
+    assert.equal(q.options[q.correctIndex],family.familyId==="F15"?word.punjabi:word.english);
+    if(word.example)assert(q.explanation.includes(word.example));
+   }
    assert.equal(q.options.length,4,q.id+": four options required");
    assert.equal(new Set(q.options).size,4,q.id+": duplicate options");
    assert(q.correctIndex>=0&&q.correctIndex<4,q.id+": invalid correct index");
@@ -150,15 +215,58 @@ for(const family of CP014_FAMILIES){
   :family.familyId==="F07"?190
   :(family.familyId==="F04"||family.familyId==="F05"||family.familyId==="F06"||family.familyId==="F08")?215
   :(family.familyId==="F09"||family.familyId==="F10")?30
-  :(family.familyId==="F15"||family.familyId==="F16")?88
+  :(family.familyId==="F15"||family.familyId==="F16")?171
   :family.familyId==="F17"?20
   :36;
  assert.equal(primaryCoverage.size,expected,family.familyId+": exhaustive primary authority coverage required");
  if(family.familyId==="F07")assert.equal(secondaryCoverage.size,190,"F07 must exercise all passage questions in second position");
  if(family.familyId==="F08")assert.equal(secondaryCoverage.size,215,"F08 must exercise all admin authorities in second position");
 }
-assert.equal(global.size,2671);
+assert.equal(global.size,2837);
 assert.equal(f08Outcomes.size,4,"F08 must expose all four truth outcomes");
+
+// Reconstruct the key from the source record independently of option order.
+const questionsById=new Map(CP014_ALL_PASSAGES.flatMap(p=>p.questions.map(q=>[q.qId,q] as const)));
+const adminById=new Map(CP014_ADMIN_TERMS.map(a=>[a.id,a] as const));
+const outcomes=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"];
+for(const family of CP014_FAMILIES){
+ for(let i=0;i<family.semanticCapacity;i++){
+  const q=family.generate(i+1,family.targetDifficulties[0]!);
+  const [first,second,third]=q.metadata.authorityIds;
+  const answer=q.options[q.correctIndex]!;
+  const admin=adminById.get(first!);
+  let expected:string;
+  switch(family.familyId){
+   case "F01":case "F02":case "F03":expected=questionsById.get(second!)!.correctAnswer;break;
+   case "F04":expected=admin!.punjabiTerm;break;
+   case "F05":expected=admin!.englishTerm;break;
+   case "F06":expected=admin!.englishTerm+" — "+admin!.punjabiTerm;break;
+   case "F07":expected=questionsById.get(second!)!.correctAnswer+" — "+questionsById.get(third!)!.correctAnswer;break;
+   case "F08":{
+    const claims=q.stem.split("\n");
+    const wrong=[admin!,adminById.get(second!)!].map((source,j)=>{
+     assert(claims[j]!.includes("‘"+source.englishTerm+"’"));
+     return !claims[j]!.includes("‘"+source.punjabiTerm+"’");
+    });
+    expected=outcomes[Number(wrong[0])*2+Number(wrong[1])]!;
+    break;
+   }
+   case "F09":expected=CP014_VOCABULARY_AUTHORITIES[i]!.meaningPa;break;
+   case "F10":expected=CP014_SUPPORT_AUTHORITIES[i]!.supportedStatement;break;
+   case "F11":expected=CP014_TRANSLATION_AUTHORITIES[i]!.punjabi;break;
+   case "F12":expected=CP014_TRANSLATION_AUTHORITIES[i]!.english;break;
+   case "F13":{
+    const source=CP014_TRANSLATION_AUTHORITIES[Math.floor(i/3)]!;
+    expected=source.english+" — "+source.wrongPunjabi[i%3];
+    break;
+   }
+   case "F15":case "F16":continue; // Both directions checked above.
+   case "F17":expected=CP014_LOOKALIKES[i]!.english;break;
+   default:throw new Error("Unmapped CP014 family");
+  }
+  assert.equal(answer,expected.normalize("NFC"),q.id+": incorrect answer key");
+ }
+}
 
 const easy=CP014_FAMILIES.find(x=>x.familyId==="F01")!.generate(1,"Easy");
 const medium=CP014_FAMILIES.find(x=>x.familyId==="F02")!.generate(1,"Medium");

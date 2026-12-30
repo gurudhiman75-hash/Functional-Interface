@@ -32,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_025_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 12786);
+assert.equal(metadata.atomicAuthorityCount, 12869);
 assert.equal(metadata.questionFamilyCount, 502);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108497807);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108497973);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -258,4 +258,42 @@ await assert.rejects(
   /Unknown PUN-001 selector/,
 );
 
-console.log("PUN-001 Question Studio manual approval integration V1 passed");
+
+const readingRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP014", seed: "reading-coverage", count: 50 };
+const readingKeys = new Set<string>();
+const mixedReading = await languageV1QuestionStudioAdapter.generate(readingRequest);
+assert.equal(new Set(mixedReading.questions.map(q => q.familyId)).size, 17);
+for (const [index, capacity] of [52,48,90,215,215,215,540,860,30,30,36,36,108,8,171,171,20].entries()) {
+  const id = "F" + String(index + 1).padStart(2, "0");
+  const request = { ...readingRequest, canonicalProblemId: "PUN-001-CP014-" + id,
+    count: Math.min(capacity, 50) };
+  const direct = await languageV1Pun001QuestionStudioAdapterV1.generate(request);
+  const keys: string[] = [];
+  while (keys.length < capacity) {
+    const count = Math.min(50, capacity - keys.length);
+    const batch = await languageV1QuestionStudioAdapter.generate({ ...request, count, punExcludedKeys: [...keys] });
+    assert.equal(batch.questions.length, count);
+    if (!keys.length) assert.deepEqual(batch.questions, direct.questions);
+    for (const q of batch.questions) {
+      assert.equal(q.familyId, id);
+      assert.equal(q.testEligible, false);
+      assert.equal(q.publiclyPublishable, false);
+      assert.equal(q.humanReviewApproved, false);
+      const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+      assert(!readingKeys.has(key), id + " duplicate Studio key");
+      readingKeys.add(key);
+      keys.push(key);
+    }
+  }
+  const last = await languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys.slice(0, -1),
+  });
+  const q = last.questions[0]!;
+  assert.equal(punKey(q.stem, q.options, q.questionId, q.correctIndex), keys.at(-1));
+  await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys,
+  }), { statusCode: 409, message: /No unused CP014/ });
+}
+assert.equal(readingKeys.size, 2845);
+assert.deepEqual((await languageV1QuestionStudioAdapter.generate(readingRequest)).questions, mixedReading.questions);
+console.log("PUN-001 Studio integration passed, including all 2,845 CP014 combinations");

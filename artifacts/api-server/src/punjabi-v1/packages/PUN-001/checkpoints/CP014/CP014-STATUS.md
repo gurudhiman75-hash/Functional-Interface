@@ -1,22 +1,19 @@
-# CP014 Status
+# CP014 · ਪਾਠ-ਬੋਧ ਅਤੇ ਨਿਯੰਤਰਿਤ ਅਨੁਵਾਦ
 
-- Topic: ਪਾਠ-ਬੋਧ ਅਤੇ ਨਿਯੰਤਰਿਤ ਅਨੁਵਾਦ
-- Lifecycle: `REVIEW_ONLY / AWAITING_HUMAN_REVIEW`
-- Passages: 50
-- Passage-question authorities: 190
-- Administrative terminology authorities: 215
-- Vocabulary-in-context authorities: 30
-- Passage supported-statement authorities: 30
-- Controlled sentence-translation authorities: 36
-- Total atomic authorities: 609
-- Families: 16
-- Governed semantic combinations: 2,671
-- Generated review target: 152 questions = 54 Easy + 58 Medium + 40 Hard
-- Full passage appendix: all 50 passages and all 190 passage-question authorities
-- All 16 families must be represented
-- All 4 F08 truth outcomes must be represented
-- Forward and reverse sentence translation plus meaning-change detection must be represented
-- Owner approval recorded for reviewed SHA `20e78288f6e4e5ee8a5488a05ed3780ea6b79cc2` on 2026-09-24
-- Runtime/publication promotion remains blocked pending a separate lifecycle-promotion decision
+Review only. Human review of this revision is pending.
 
-The previously approved 50-passage / 215-term surface is preserved, and the new context and sentence-translation layer is covered by the approval recorded above.
+| Exercise source | Entries |
+| --- | ---: |
+| Questions from 50 passages | 190 |
+| Administrative terms | 215 |
+| Vocabulary in context | 30 |
+| Passage-supported statements | 30 |
+| Sentence translations | 36 |
+| Individual words | 171 |
+| Lookalikes | 20 |
+| Everyday translations in expansion F14 | 8 |
+| Total | 700 |
+
+The core generator covers 692 entries across 16 families and 2,837 combinations. Studio adds F14 for 17 families and 2,845 combinations. Forward and reverse questions use the same source entry.
+
+See [reference checks](./CP014-SOURCES.md) for the 83 added terms and the 243 follow-up decisions. Historical approval of commit `20e78288f6e4e5ee8a5488a05ed3780ea6b79cc2` on 2026-09-24 applies only to that revision. The historical 152-question sample covered 54 Easy, 58 Medium and 40 Hard questions, all four F08 outcomes, both translation directions and meaning changes. Its appendix covered 50 passages and 190 questions. Publication requires a separate promotion decision.

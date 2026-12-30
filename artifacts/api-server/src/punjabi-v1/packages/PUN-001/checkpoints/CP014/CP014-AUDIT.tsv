@@ -1,0 +1,701 @@
+ID	Kind	Prompt	Key	Evidence	Reference	Review note
+ADM-A001	admin	Gazetted Officer	ਗਜ਼ਟਿਡ ਅਫ਼ਸਰ	Bilingual	https://www.punjabishorthand.com/2020/05/1000-steno-words-.html?showComment=1626874085683	Government officer whose appointment appears in the gazette
+ADM-A002	admin	Quorum	ਗਣਪੂਰਤੀ	Bilingual	https://static.pseb.ac.in/media/1670582077_Lazmi%20Punjabi-11.pdf#page=106	Minimum attendance needed to transact business
+ADM-A003	admin	Autonomous	ਖ਼ੁਦਮੁਖ਼ਤਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Autonomous
+ADM-A004	admin	Affidavit	ਹਲਫ਼ਨਾਮਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Affidavit
+ADM-A005	admin	Adjournment	ਮੁਲਤਵੀਕਰਨ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Adjournment
+ADM-A006	admin	Notification	ਅਧਿਸੂਚਨਾ	Bilingual	https://static.pseb.ac.in/media/1670582077_Lazmi%20Punjabi-11.pdf#page=97	Formal notification of a decision
+ADM-A007	admin	Jurisdiction	ਅਧਿਕਾਰ-ਖੇਤਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Jurisdiction
+ADM-A008	admin	Memorandum	ਯਾਦ-ਪੱਤਰ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=83	Written office memo, also in transfer correspondence
+ADM-A009	admin	Corrigendum	ਸੋਧ-ਪੱਤਰ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Correction to an already issued document
+ADM-A010	admin	Superannuation	ਨਿਰਧਾਰਤ ਉਮਰ ’ਤੇ ਸੇਵਾ-ਮੁਕਤੀ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Retirement on reaching the prescribed age
+ADM-A011	admin	Interim Relief	ਅੰਤਰਿਮ ਰਾਹਤ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Temporary relief pending a final decision
+ADM-A012	admin	Unanimous	ਇਕਮਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Unanimous
+ADM-A013	admin	Discrepancy	ਫ਼ਰਕ	Meaning	https://www.collinsdictionary.com/dictionary/english/discrepancy	Difference between records that should agree (previous key: ਵਖਰੇਵਾਂ)
+ADM-A014	admin	Precedent	ਮਿਸਾਲ	Bilingual	https://www.translate.com/dictionary/hindi-english/precedent-23314665	Earlier example guiding a later decision
+ADM-A015	admin	Ordinance	ਅਧਿਆਦੇਸ਼	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Ordinance
+ADM-A016	admin	Resolution	ਮਤਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Resolution
+ADM-A017	admin	Disciplinary Action	ਅਨੁਸ਼ਾਸਨੀ ਕਾਰਵਾਈ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=50	Proceedings concerning staff discipline
+ADM-A018	admin	Gazette	ਰਾਜਪੱਤਰ	Bilingual	https://careerpath360.online/guides/punjabi-paper-a-qualifying-exam-syllabus-guide/	Official publication of government notices
+ADM-A019	admin	Charge Sheet	ਦੋਸ਼-ਪੱਤਰ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Written statement of charges
+ADM-A020	admin	Show Cause Notice	ਕਾਰਨ ਦੱਸੋ ਨੋਟਿਸ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Show Cause Notice
+ADM-A021	admin	Seniority	ਸੀਨੀਆਰਤਾ	Bilingual	https://uptoword.com/en/seniority-meaning-in-punjabi	Relative order of staff by service
+ADM-A022	admin	Deputation	ਪ੍ਰਤਿਨਿਯੁਕਤੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Deputation
+ADM-A023	admin	Probation	ਪਰਖ-ਕਾਲ	Bilingual	https://naaticclprep.com.au/languages/pa/vocabulary/employment/	Trial period before confirmation
+ADM-A024	admin	Treasury	ਖ਼ਜ਼ਾਨਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Treasury
+ADM-A025	admin	Audit	ਲੇਖਾ-ਪੜਤਾਲ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Audit
+ADM-A026	admin	Embezzlement	ਗ਼ਬਨ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Embezzlement
+ADM-A027	admin	Sanction	ਪ੍ਰਵਾਨਗੀ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=9	Official approval in the expenditure sense
+ADM-A028	admin	Vetting	ਜਾਂਚ-ਪੜਤਾਲ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Careful examination of a document
+ADM-A029	admin	Increment	ਤਨਖ਼ਾਹ ਵਿੱਚ ਵਾਧਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Increase in pay within a scale
+ADM-A030	admin	Gratuity	ਉਪਦਾਨ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Gratuity
+ADM-A031	admin	Ex-officio	ਅਹੁਦੇ ਕਰਕੇ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Membership by virtue of an office
+ADM-A032	admin	Demurrage	ਦੇਰੀ ਦਾ ਹਰਜਾਨਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Cost arising from delay in handling freight (previous key: ਵਿਲੰਬ ਸ਼ੁਲਕ)
+ADM-A033	admin	Cabinet	ਮੰਤਰੀ ਮੰਡਲ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Cabinet
+ADM-A034	admin	Portfolio	ਵਿਭਾਗ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=60	Department assigned to a minister
+ADM-A035	admin	Consolidated Fund	ਸੰਚਿਤ ਫ਼ੰਡ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Consolidated Fund
+ADM-A036	admin	Contingency Fund	ਆਕਸਮਿਕ ਫ਼ੰਡ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Reserve for unforeseen expenditure
+ADM-A037	admin	Censure	ਨਿੰਦਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Censure
+ADM-A038	admin	Appointing Authority	ਨਿਯੁਕਤੀ ਅਧਿਕਾਰੀ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=2	Authority empowered to appoint
+ADM-A039	admin	Vigilance	ਚੌਕਸੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Vigilance
+ADM-A040	admin	Undersigned	ਹੇਠ ਦਸਤਖ਼ਤ ਕਰਨ ਵਾਲਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Person signing beneath the text
+ADM-A041	admin	Remittance	ਭੇਜੀ ਗਈ ਰਕਮ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Money sent to another recipient (previous key: ਭੇਜੀ ਰਕਮ)
+ADM-A042	admin	Procurement	ਖ਼ਰੀਦ	Bilingual	https://www.translate.com/dictionary/hindi-english/procurement-23682285	Acquiring goods or services by purchase
+ADM-A043	admin	Disbursement	ਰਕਮ ਦੀ ਵੰਡ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Paying out funds
+ADM-A044	admin	Officiating	ਕਾਰਜਕਾਰੀ	Bilingual	https://www.translate.com/dictionary/english-hindi/officiating-20389095	Serving in a position in an acting capacity
+ADM-A045	admin	De jure	ਕਾਨੂੰਨੀ ਤੌਰ 'ਤੇ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Position recognized by law
+ADM-A046	admin	De facto	ਅਸਲ ਵਿੱਚ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=31	Position in actual practice
+ADM-A047	admin	Ad hoc	ਤਦ-ਅਰਥੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Ad hoc
+ADM-A048	admin	Ex-gratia	ਬਖ਼ਸ਼ਸ਼ ਵਜੋਂ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Ex-gratia
+ADM-A049	admin	Arrears	ਬਕਾਇਆ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=76	Amounts outstanding from earlier periods
+ADM-A050	admin	Appropriation	ਵਿਨਿਯੋਜਨ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Appropriation
+ADM-A051	admin	Subsidy	ਸਬਸਿਡੀ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/subsidy/subsidy-meaning-in-punjabi	Financial assistance, including a subsidy rate
+ADM-A052	admin	Revenue	ਮਾਲੀਆ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Revenue
+ADM-A053	admin	Depletion	ਕਮੀ	Meaning	https://www.collinsdictionary.com/dictionary/english/depletion	Reduction of a stock or resource
+ADM-A054	admin	Indemnity	ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ	Meaning	https://ibbi.gov.in/webadmin/pdf/whatsnew/2019/Feb/CVSRTA%20-%20%20L%20%26%20B%20-%20To%20IBBI%2026%20FEB%202019-1_2019-02-26%2021%3A13%3A13.pdf#page=661	Making good a loss (previous key: ਹਰਜਾਨਾ ਪੂਰਤੀ)
+ADM-A055	admin	Sub judice	ਅਦਾਲਤ ਦੇ ਵਿਚਾਰ ਅਧੀਨ	Bilingual	https://m.dailyhunt.in/news/india/punjabi/daily%2Bhamdard-epaper-dhamdard/pune%2Bketan%2Bagarwal%2Bmurder%2Bcase%2Bmangetar%2Bsiaa%2Bgoil%2Bda%2Bchetan%2Bnal%2Bnikaliaa%2Bgupat%2Bviaah-newsid-n718748888	Matter under judicial consideration
+ADM-A056	admin	Ultra vires	ਅਧਿਕਾਰ ਖੇਤਰ ਤੋਂ ਬਾਹਰ	Bilingual	https://www.sammaancapital.com/downloads/Model-Loan-Agreement-Punjabi#page=19	Beyond the powers granted
+ADM-A057	admin	Pro rata	ਅਨੁਪਾਤ ਅਨੁਸਾਰ	Bilingual	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=62	In proportion to the share
+ADM-A058	admin	Prima facie	ਪਹਿਲੀ ਨਜ਼ਰੇ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=63	At first sight
+ADM-A059	admin	Liaison	ਤਾਲਮੇਲ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Coordination through contact
+ADM-A060	admin	Bilateral	ਦੁਵੱਲਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Involving two sides
+ADM-A061	admin	Protocol	ਸ਼ਿਸ਼ਟਾਚਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Protocol
+ADM-A062	admin	Gazetteer	ਜ਼ਿਲ੍ਹੇ ਦਾ ਵੇਰਵਾ-ਗ੍ਰੰਥ	Meaning	https://tamilnaduarchives.tn.gov.in/WEB/EN/PAGE/GAZETTEERS	District reference work on geography and history (previous key: ਜ਼ਿਲ੍ਹਾ ਵੇਰਵਾ-ਕੋਸ਼)
+ADM-A063	admin	Sine die	ਅਣਮਿੱਥੇ ਸਮੇਂ ਲਈ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=65	Adjournment without a date for resumption
+ADM-A064	admin	Status quo	ਯਥਾਸਥਿਤੀ	Bilingual	https://ebooks.lpude.in/arts/ma_political_science/year_1/DPOL402_POLITICAL_THEORY_PUNJABI.pdf#page=104	Existing state of affairs
+ADM-A065	admin	Caveat	ਕੈਵੀਏਟ	Meaning	https://cgda.nic.in/pdf/Handbook%20on%20Legal%20System%20%26%20Procedure.pdf#page=118	Advance request for notice in judicial proceedings
+ADM-A066	admin	Emoluments	ਪਰਿਲਬਧੀਆਂ	Meaning	https://www.collinsdictionary.com/dictionary/english/emolument	Financial remuneration from employment
+ADM-A067	admin	Attestation	ਤਸਦੀਕ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Attestation
+ADM-A068	admin	Endorsement	ਪਿੱਠ-ਅੰਕਣ	Bilingual	https://naac.matagujricollege.org/Syllabus/2017-18/Commerce/2017-18/B.Com-I%202017-18.pdf#page=14	Written endorsement on a document
+ADM-A069	admin	Lapse	ਮਿਆਦ ਪੁੱਗਣਾ	Meaning	https://www.oxfordlearnersdictionaries.com/definition/english/lapse_2	Expiry through passage of time
+ADM-A070	admin	In Lieu of	ਦੇ ਬਦਲੇ	Meaning	https://cag.gov.in/uploads/media/OADMAIN-20201127161751.pdf#page=181	Instead of something else
+ADM-A071	admin	Reimbursement	ਪ੍ਰਤੀਪੂਰਤੀ	Bilingual	https://download.ssapunjab.org/sub/instructions/2016/November/SchemesandBenefitsforStudentsbyGovt25_11_2016.pdf#page=30	Repayment of expenses already incurred
+ADM-A072	admin	Lien	ਅਹੁਦੇ ਉੱਤੇ ਹੱਕ	Meaning	https://api.sci.gov.in/supremecourt/2010/4556/4556_2010_9_1501_46701_Judgement_04-Sep-2023.pdf#page=13	Service right to hold a substantive post (previous key: ਸੇਵਾ-ਹੱਕ)
+ADM-A073	admin	Commutation	ਰੂਪਾਂਤਰਨ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Conversion, including conversion of a pension amount
+ADM-A074	admin	Exemption	ਛੋਟ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Release from a requirement
+ADM-A075	admin	Concurrence	ਸਹਿਮਤੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Concurrence
+ADM-A076	admin	Demotion	ਤਨਜ਼ਲੀ	Meaning	https://www.oxfordlearnersdictionaries.com/definition/english/demotion	Reduction to a lower rank (previous key: ਪਦ-ਘਟੌਤੀ)
+ADM-A077	admin	Suspension	ਮੁਅੱਤਲੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Suspension
+ADM-A078	admin	Dismissal	ਬਰਖ਼ਾਸਤਗੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Dismissal
+ADM-A079	admin	Inquiry Officer	ਜਾਂਚ ਅਧਿਕਾਰੀ	Bilingual	https://www.lokeshbhardwajlawoffices.com/pa/article-service-law	Person conducting a formal inquiry
+ADM-A080	admin	Summons	ਸੰਮਨ	Bilingual	https://apnaorg.com/books/gurmukhi/2025-June/book-15/15-General-Punjabi%20Vich%20Vedeshi%20Shabad-Unknown.pdf#page=27	Formal order to appear
+ADM-A081	admin	Warrant	ਵਾਰੰਟ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Warrant
+ADM-A082	admin	Notary Public	ਨੋਟਰੀ ਪਬਲਿਕ	Bilingual	https://punjabguardian.com/wp-content/uploads/2025/01/Seattle-Section-Jan-03-2025-1-4-9-12-37-40-45-48.pdf#page=14	Officer authorized to perform notarial acts
+ADM-A083	admin	Power of Attorney	ਮੁਖ਼ਤਿਆਰਨਾਮਾ	Bilingual	https://bc-cpc.ca/wp-content/uploads/2020/03/Glossary-Punjabi.pdf#page=4	Instrument authorizing another to act
+ADM-A084	admin	Custody	ਹਿਰਾਸਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Custody
+ADM-A085	admin	Bail	ਜ਼ਮਾਨਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Bail
+ADM-A086	admin	Exemplary	ਮਿਸਾਲੀ	Bilingual	https://www.translate.com/dictionary/english-punjabi/exemplary-10736364	Serving as an example
+ADM-A087	admin	Discretionary Powers	ਅਖ਼ਤਿਆਰੀ ਸ਼ਕਤੀਆਂ	Meaning	https://www.collinsdictionary.com/dictionary/english/discretionary	Authority to exercise judgment within rules (previous key: ਵਿਵੇਕੀ ਅਧਿਕਾਰ)
+ADM-A088	admin	Overrule	ਫ਼ੈਸਲਾ ਉਲਟਾਉਣਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Set aside an earlier decision
+ADM-A089	admin	Recruitment	ਭਰਤੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Recruitment
+ADM-A090	admin	Roster	ਰੋਸਟਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Roster
+ADM-A091	admin	Confidential Report	ਗੁਪਤ ਰਿਪੋਰਟ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=48	Report restricted to authorized readers
+ADM-A092	admin	Honorarium	ਮਾਣ-ਭੱਤਾ	Bilingual	https://www.translate.com/dictionary/english-punjabi/honorarium-14116971	Payment recognizing a service
+ADM-A093	admin	Gazette Notification	ਗਜ਼ਟ ਨੋਟੀਫਿਕੇਸ਼ਨ	Meaning	https://dpdp-compliance.in/dpdp-dictionary/gazette-notification	Notice published in the official gazette
+ADM-A094	admin	Perjury	ਝੂਠੀ ਗਵਾਹੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Perjury
+ADM-A095	admin	Quash	ਮਨਸੂਖ਼ ਕਰਨਾ	Bilingual	https://www.saccourt.ca.gov/general/legal-glossaries/docs/punjabi-legal-glossary.pdf#page=155	Annul an order
+ADM-A096	admin	Stay Order	ਰੋਕ ਦਾ ਹੁਕਮ	Meaning	https://www.law.cornell.edu/wex/stay	Judicial suspension of proceedings or enforcement (previous key: ਰੋਕ ਹੁਕਮ)
+ADM-A097	admin	Acquittal	ਬਰੀ ਹੋਣਾ	Meaning	https://www.migrationpolicy.org/sites/default/files/language_portal/English-Punjabi%20Legal%20Glossary.pdf#page=5	Finding that the accused is not guilty
+ADM-A098	admin	Conviction	ਦੋਸ਼-ਸਿੱਧੀ	Bilingual	https://yourchoice.to/guides/punjabi.pdf#page=19	Finding of guilt
+ADM-A099	admin	Sanctioned Strength	ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਅਸਾਮੀਆਂ ਦੀ ਗਿਣਤੀ	Meaning	https://www.mcrhrdi.gov.in/asocss2016/presentations/30/Machinery%20of%20Govt.pdf#page=28	Approved number of posts including vacancies (previous key: ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਗਿਣਤੀ)
+ADM-A100	admin	Vacant Post	ਖ਼ਾਲੀ ਅਸਾਮੀ	Bilingual	https://cdn.s3waas.gov.in/s30c74b7f78409a4022a2c4c5a5ca3ee19/uploads/2024/10/20241011100.pdf#page=35	Unfilled position
+ADM-A101	admin	Tenure	ਕਾਰਜਕਾਲ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/tenure/tenure-meaning-in-punjabi	Period holding office
+ADM-A102	admin	Vesting	ਨਿਹਿਤ ਹੋਣਾ	Meaning	https://www.law.cornell.edu/wex/vested	Right or title becoming vested
+ADM-A103	admin	Statutory	ਕਾਨੂੰਨ ਅਧੀਨ ਨਿਰਧਾਰਤ	Meaning	https://www.oxfordlearnersdictionaries.com/definition/english/statutory	Specified by statute (previous key: ਵਿਧਾਨਕ)
+ADM-A104	admin	Jurisprudence	ਨਿਆਂ-ਸ਼ਾਸਤਰ	Bilingual	https://www.translate.com/dictionary/english-punjabi/jurisprudence-16394568	Study of the principles of law
+ADM-A105	admin	Malpractice	ਗ਼ਲਤ ਆਚਰਨ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Improper professional conduct (previous key: ਬੇਨਿਯਮੀ)
+ADM-A106	admin	Annuity	ਸਾਲਾਨਾ ਰਾਸ਼ੀ	Glossary sense	https://www.cstt.education.gov.in/sites/default/files/fundamental-glossary-economics-english-hindi-punjabi.pdf#page=15	Regular payment, with annual amount as the selected sense
+ADM-A107	admin	Cess	ਉਪਕਰ	Bilingual	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=21	Levy for a specified purpose
+ADM-A108	admin	Surcharge	ਸਰਚਾਰਜ	Meaning	https://fincomindia.nic.in/asset/doc/commission-reports/15th-FC/reports/studies/Cesses%20and%20Surcharges.pdf#page=17	Additional levy on a base charge
+ADM-A109	admin	Debarment	ਹਿੱਸਾ ਲੈਣ ਉੱਤੇ ਪਾਬੰਦੀ	Meaning	https://dictionary.cambridge.org/thesaurus/debarment	Exclusion from participation (previous key: ਪਾਬੰਦੀ)
+ADM-A110	admin	Grievance Redressal	ਸ਼ਿਕਾਇਤ ਨਿਵਾਰਣ	Bilingual	https://punjab.gov.in/wp-content/uploads/2020/05/Grievance-redressal.pdf#page=1	Resolving complaints
+ADM-A111	admin	Minutes of Meeting	ਮੀਟਿੰਗ ਦੀ ਲਿਖਤੀ ਕਾਰਵਾਈ	Meaning	https://miet.ac.in/media_image/resourses/2024_01_16_01_45_28_3641.pdf#page=42	Written record of meeting decisions (previous key: ਮੀਟਿੰਗ ਦੀ ਕਾਰਵਾਈ)
+ADM-A112	admin	Tender	ਟੈਂਡਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Tender
+ADM-A113	admin	Earnest Money	ਬਿਆਨਾ	Bilingual	https://garahpravesh.com/guides/glossary/	Deposit showing commitment to a deal
+ADM-A114	admin	Subsistence Allowance	ਗੁਜ਼ਾਰਾ ਭੱਤਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Subsistence Allowance
+ADM-A115	admin	Locus Standi	ਅਦਾਲਤ ਵਿੱਚ ਮਾਮਲਾ ਉਠਾਉਣ ਦਾ ਹੱਕ	Meaning	https://dictionary.cambridge.org/dictionary/english/locus-standi	Standing to bring a matter before a court (previous key: ਸੁਣਵਾਈ ਦਾ ਹੱਕ)
+ADM-A116	admin	Moratorium	ਆਰਜ਼ੀ ਰੋਕ	Meaning	https://www.dictionary.com/browse/moratorium	Temporary suspension, including deferred payment
+ADM-A117	admin	Encashment	ਨਕਦੀਕਰਨ	Bilingual	https://www.dpepathshala.in/2026/07/viii.html	Conversion into cash
+ADM-A118	admin	Insubordination	ਨਾਫ਼ਰਮਾਨੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Insubordination
+ADM-A119	admin	Misappropriation	ਖ਼ੁਰਦ-ਬੁਰਦ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Improper use of entrusted money
+ADM-A120	admin	Remand	ਰਿਮਾਂਡ	Bilingual	https://www.translate.com/dictionary/english-punjabi/remand-25139517	Court direction returning someone to custody
+ADM-A121	admin	Subpoena	ਗਵਾਹੀ ਦੇਣ ਜਾਂ ਦਸਤਾਵੇਜ਼ ਪੇਸ਼ ਕਰਨ ਦਾ ਸੰਮਨ	Meaning	https://www.law.cornell.edu/wex/subpoena	Order compelling testimony or production of documents (previous key: ਗਵਾਹੀ ਸੰਮਨ)
+ADM-A122	admin	Defamation	ਮਾਣਹਾਨੀ	Bilingual	https://www.translate.com/dictionary/english-punjabi/defamation-7529349	Damage to reputation
+ADM-A123	admin	Ombudsman	ਲੋਕਪਾਲ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Ombudsman
+ADM-A124	admin	Public Undertaking	ਸਰਕਾਰੀ ਖੇਤਰ ਦਾ ਅਦਾਰਾ	Meaning	https://ies.gov.in/arthapedia/concept/public-sector-undertakingsenterprises	Enterprise owned or controlled by government (previous key: ਜਨਤਕ ਅਦਾਰਾ)
+ADM-A125	admin	White Paper	ਸ਼ਵੇਤ ਪੱਤਰ	Bilingual	https://www.arthparkashpunjabnews.com/hp-cm-sukhu-slams-bjp-land-lease-himcare-scam	Formal government report
+ADM-A126	admin	Zero Hour	ਸਿਫ਼ਰ ਕਾਲ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Zero Hour
+ADM-A127	admin	Prorogation	ਇਜਲਾਸ ਦੀ ਸਮਾਪਤੀ	Meaning	https://eparlib.sansad.in/bitstream/123456789/762633/1/Practice_and_Procedure_of_Parliament_7th_ed_2016_English.pdf#page=252	Formal end of a legislative session (previous key: ਸੈਸ਼ਨ ਸਮਾਪਤੀ)
+ADM-A128	admin	Dissolution	ਭੰਗ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Dissolution
+ADM-A129	admin	Backlog	ਪਿਛਲਾ ਬਕਾਇਆ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Backlog
+ADM-A130	admin	Reservation	ਰਾਖਵਾਂਕਰਨ	Bilingual	https://shabdkosh.com/dictionary/punjabi-english/%E0%A8%B0%E0%A8%BE%E0%A8%96%E0%A8%B5%E0%A8%BE%E0%A8%82/%E0%A8%B0%E0%A8%BE%E0%A8%96%E0%A8%B5%E0%A8%BE%E0%A8%82-meaning-in-english	Seats or posts set aside
+ADM-A131	admin	Supersession	ਪੁਰਾਣੇ ਦੀ ਥਾਂ ਨਵਾਂ ਲਾਗੂ ਹੋਣਾ	Meaning	https://dictionary.cambridge.org/dictionary/english/supersession	New order replacing a prior order (previous key: ਅੱਗੇ ਲੰਘਣਾ)
+ADM-A132	admin	Repatriation	ਸਵਦੇਸ਼ ਵਾਪਸੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/repatriation	Return to the home country
+ADM-A133	admin	Dearness Allowance	ਮਹਿੰਗਾਈ ਭੱਤਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Dearness Allowance
+ADM-A134	admin	Travelling Allowance	ਸਫ਼ਰ ਭੱਤਾ	Bilingual	https://www.punjabishorthand.com/2020/05/1000-steno-words-.html?showComment=1626874085683	Allowance for travel expenses
+ADM-A135	admin	Overtime	ਓਵਰਟਾਈਮ	Meaning	https://dictionary.cambridge.org/dictionary/english/overtime	Work beyond regular hours
+ADM-A136	admin	Ledger	ਵਹੀ-ਖਾਤਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Account book organized by account (previous key: ਖਾਤਾ-ਵਹੀ)
+ADM-A137	admin	Balance Sheet	ਸੰਤੁਲਨ ਪੱਤਰ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Statement of financial position
+ADM-A138	admin	Voucher	ਵਾਊਚਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Voucher
+ADM-A139	admin	Deficit	ਘਾਟਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Deficit
+ADM-A140	admin	Surplus	ਵਾਧੂ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=78	Amount or staff beyond requirements
+ADM-A141	admin	Inflation	ਮੁਦਰਾਸਫੀਤੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Inflation
+ADM-A142	admin	Recession	ਆਰਥਿਕ ਮੰਦੀ	Bilingual	https://www.ssdgc.com/AdminPanel/Uploads/Pdf/20220608114236.pdf#page=38	Downturn in economic activity
+ADM-A143	admin	Monopoly	ਅਜਾਰੇਦਾਰੀ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/mon/mon-meaning-in-punjabi	Exclusive control of a market
+ADM-A144	admin	Demarcation	ਨਿਸ਼ਾਨਦੇਹੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/demarcation?topic=territorial-boundaries	Marking boundaries
+ADM-A145	admin	Eviction	ਬੇਦਖ਼ਲੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Eviction
+ADM-A146	admin	Lease	ਪੱਟਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Lease
+ADM-A147	admin	Mutation	ਇੰਤਕਾਲ	Bilingual	https://www.lawsahay.com/legal-dictionary/mutation/	Recording a change in land rights
+ADM-A148	admin	Jamabandi	ਜਮ੍ਹਾਂਬੰਦੀ	Bilingual	https://www.mocksutra.com/courses/punjab-police-asi/notes/punjabi-translation/anuvad-daftari-shabdavali	Land record of ownership and cultivation
+ADM-A149	admin	Mortgage	ਰਹਿਣ	Meaning	https://nyaaya.org/glossary/	Property offered as security
+ADM-A150	admin	Will	ਵਸੀਅਤਨਾਮਾ	Meaning	https://www.cancer.gov/publications/dictionaries/cancer-terms/def/will	Document directing disposal after death
+ADM-A151	admin	Succession	ਉੱਤਰਾਧਿਕਾਰ	Meaning	https://dictbridge.com/pa/succession	Inheritance of rights
+ADM-A152	admin	Compensation	ਮੁਆਵਜ਼ਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Compensation
+ADM-A153	admin	Forfeiture	ਜ਼ਬਤੀ	Meaning	https://www.cachennai.gov.in/about-forfeiture	Loss of property as a consequence of default
+ADM-A154	admin	Sequestration	ਕੁਰਕੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/sequestration	Property placed under court control
+ADM-A155	admin	Injunction	ਕੋਈ ਕੰਮ ਕਰਨ ਜਾਂ ਰੋਕਣ ਦਾ ਅਦਾਲਤੀ ਹੁਕਮ	Meaning	https://cdnbbsr.s3waas.gov.in/s3ec01ca1d3153a1cf0ed998d4879fbb50/uploads/2024/05/2024050996.pdf#page=19	Judicial direction to act or refrain (previous key: ਮਨਾਹੀ ਹੁਕਮ)
+ADM-A156	admin	Ex-parte	ਇਕਤਰਫ਼ਾ	Bilingual	https://www.lokeshbhardwajlawoffices.com/pa/glossary	Proceeding involving one side
+ADM-A157	admin	Legislation	ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀ ਪ੍ਰਕਿਰਿਆ	Meaning	https://dictionary.findlaw.com/definition/legislation.html	Process of making laws (previous key: ਵਿਧਾਨਕਾਰੀ)
+ADM-A158	admin	Tribunal	ਟ੍ਰਿਬਿਊਨਲ	Bilingual	https://naaticcl.com/naati-ccl/punjabi/naati-ccl-punjabi-word-list.pdf#page=4	Body deciding disputes
+ADM-A159	admin	Sale Deed	ਬੈਅਨਾਮਾ	Bilingual	https://www.mocksutra.com/courses/punjab-patwari/notes/punjabi-translation/anuvad-daftari-shabdavali	Document recording a sale
+ADM-A160	admin	Petitioner	ਪਟੀਸ਼ਨਰ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/petitioner/petitioner-meaning-in-punjabi	Party making a petition
+ADM-A161	admin	Respondent	ਉੱਤਰਦਾਤਾ	Bilingual	https://www2.census.gov/programs-surveys/decennial/2020/resources/language-materials/glossaries/Punjabi-Glossary.pdf#page=15	Party responding to proceedings
+ADM-A162	admin	Reinstatement	ਬਹਾਲੀ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=9	Restoration to an earlier position
+ADM-A163	admin	Earned Leave	ਕਮਾਈ ਛੁੱਟੀ	Bilingual	https://naac.matagujricollege.org/Syllabus/2017-18/Commerce/2017-18/B.Com-I%202017-18.pdf#page=14	Leave accumulated through service
+ADM-A164	admin	Casual Leave	ਇਤਫ਼ਾਕੀਆ ਛੁੱਟੀ	Bilingual	https://naac.matagujricollege.org/Syllabus/2019-20/Commerce/2019-20/B.COM-I%20%282019-20%29.pdf#page=11	Short leave for occasional needs
+ADM-A165	admin	Maternity Leave	ਜਣੇਪਾ ਛੁੱਟੀ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Leave associated with childbirth
+ADM-A166	admin	Pay Scale	ਵੇਤਨਮਾਨ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Pay Scale
+ADM-A167	admin	Red Tapism	ਲਾਲ ਫ਼ੀਤਾਸ਼ਾਹੀ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Bureaucratic delay from excess procedure (previous key: ਦਫ਼ਤਰਸ਼ਾਹੀ ਦੀ ਢਿੱਲ)
+ADM-A168	admin	Agenda	ਕਾਰਜ-ਸੂਚੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Agenda
+ADM-A169	admin	Circular	ਗਸ਼ਤੀ ਪੱਤਰ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=22	Letter circulated to several recipients
+ADM-A170	admin	Annexure	ਅਨੁਲੱਗ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=47	Material attached as an appendix
+ADM-A171	admin	Confidential	ਗੁਪਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Confidential
+ADM-A172	admin	Priority	ਤਰਜੀਹ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/priority/priority-meaning-in-punjabi	Preference in order of attention
+ADM-A173	admin	Bribery	ਰਿਸ਼ਵਤਖ਼ੋਰੀ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=161	Giving or taking bribes
+ADM-A174	admin	Cadre	ਕੇਡਰ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=23	Organized service group
+ADM-A175	admin	Resignation	ਅਸਤੀਫ਼ਾ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/resignation/resignation-meaning-in-punjabi	Voluntary relinquishment of office
+ADM-A176	admin	Deed	ਦਸਤਾਵੇਜ਼	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Deed
+ADM-A177	admin	Prosecution	ਇਸਤਗਾਸਾ	Bilingual	https://www.translate.com/dictionary/hindi-english/prosecution-23857455	Conducting a case against an accused
+ADM-A178	admin	Defendant	ਮੁੱਦਾਅਲਾ	Meaning	https://www.cbseacademic.nic.in/web_material/publication/Legal_Studies_Book_v8_XI.pdf#page=127	Civil party against whom a claim is filed
+ADM-A179	admin	Plaintiff	ਮੁੱਦਈ	Meaning	https://dictionary.cambridge.org/dictionary/english/plaintiff	Civil party bringing a claim
+ADM-A180	admin	Contempt of Court	ਅਦਾਲਤ ਦੀ ਤੌਹੀਨ	Bilingual	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%8B%E0%A8%B0%E0%A8%9F	Disrespect for the authority of a court
+ADM-A181	admin	Bailable Offence	ਜ਼ਮਾਨਤੀ ਜੁਰਮ	Meaning	https://training.delhipolice.gov.in/PDF/PublicData/NOTICE_20240614145643825.pdf#page=15	Offence classified as bailable
+ADM-A182	admin	Non-Bailable	ਗ਼ੈਰ-ਜ਼ਮਾਨਤੀ	Meaning	https://dhsfw.assam.gov.in/sites/default/files/swf_utility_folder/departments/dirfw_lipl_in_oid_5/menu/document/Handbook%20on%20PC-PNDT%20Act%201994%20and%20Rules%20with%20Amendments_0.pdf#page=139	Outside the bailable classification
+ADM-A183	admin	Cognizable Offence	ਪੁਲਿਸ ਦੇ ਦਖ਼ਲ ਯੋਗ ਜੁਰਮ	Meaning	https://www.indiacode.nic.in/bitstream/123456789/21544/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf#page=17	Offence permitting arrest without warrant under the law (previous key: ਦਸਤਅੰਦਾਜ਼ੀ ਯੋਗ ਜੁਰਮ)
+ADM-A184	admin	Investigation	ਤਫ਼ਤੀਸ਼	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Investigation
+ADM-A185	admin	Hearing	ਸੁਣਵਾਈ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Hearing
+ADM-A186	admin	Verdict	ਫ਼ੈਸਲਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Verdict
+ADM-A187	admin	Probationer	ਪਰਖ-ਅਧੀਨ ਮੁਲਾਜ਼ਮ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Employee serving a trial period
+ADM-A188	admin	Confirmation	ਨੌਕਰੀ ਵਿੱਚ ਪੱਕਾ ਹੋਣਾ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Regular status following probation (previous key: ਪੱਕਾ ਹੋਣਾ)
+ADM-A189	admin	Seniority List	ਸੀਨੀਆਰਤਾ ਸੂਚੀ	Bilingual	https://www.lokeshbhardwajlawoffices.com/pa/practice-service-matters	Ordered list of relative service rank
+ADM-A190	admin	Termination	ਸੇਵਾ ਦੀ ਸਮਾਪਤੀ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	End of employment (previous key: ਸੇਵਾ ਖ਼ਾਤਮਾ)
+ADM-A191	admin	Leave Encashment	ਛੁੱਟੀਆਂ ਦਾ ਨਕਦ ਭੁਗਤਾਨ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Payment in lieu of eligible unused leave (previous key: ਛੁੱਟੀ ਬਦਲੇ ਨਕਦੀ)
+ADM-A192	admin	Station Leave	ਮੁੱਖ ਦਫ਼ਤਰ ਵਾਲਾ ਸਥਾਨ ਛੱਡਣ ਦੀ ਆਗਿਆ	Meaning	https://mmtclimited.gov.in/files/2018-Pers-IR-MMTC-Leave%20Rules.pdf#page=17	Permission to leave headquarters (previous key: ਸਟੇਸ਼ਨ ਛੁੱਟੀ)
+ADM-A193	admin	Daily Allowance	ਰੋਜ਼ਾਨਾ ਭੱਤਾ	Bilingual	https://files.pspcl.in/travelling_allowance_regulation.pdf#page=21	Allowance calculated per day
+ADM-A194	admin	House Rent Allowance	ਮਕਾਨ ਕਿਰਾਇਆ ਭੱਤਾ	Bilingual	https://www.lokeshbhardwajlawoffices.com/pa/article-new-tax-regime	Allowance towards rented accommodation
+ADM-A195	admin	Basic Pay	ਮੂਲ ਤਨਖ਼ਾਹ	Bilingual	https://naac.matagujricollege.org/Syllabus/2019-20/Commerce/2019-20/B.COM-I%20%282019-20%29.pdf#page=11	Base component of salary
+ADM-A196	admin	Gross Salary	ਕੁੱਲ ਤਨਖ਼ਾਹ	Meaning	https://tallysolutions.com/glossary/gross-salary/	Salary before deductions
+ADM-A197	admin	Net Salary	ਕਟੌਤੀਆਂ ਤੋਂ ਬਾਅਦ ਮਿਲਣ ਵਾਲੀ ਤਨਖ਼ਾਹ	Meaning	https://tallysolutions.com/glossary/net-salary/	Amount remaining after deductions (previous key: ਸ਼ੁੱਧ ਪ੍ਰਾਪਤ ਤਨਖ਼ਾਹ)
+ADM-A198	admin	Grade Pay	ਗ੍ਰੇਡ ਪੇਅ	Meaning	https://thc.nic.in/Central%20Governmental%20Rules/Indian%20Administrative%20Service%20%28Pay%29%20Rules%2C%202007.pdf#page=1	Pay component associated with a grade
+ADM-A199	admin	Pay Commission	ਵੇਤਨ ਕਮਿਸ਼ਨ	Bilingual	https://punjabi.abplive.com/business/8th-pay-commission-delay-how-much-arrears-will-you-get-calculate-on-50-000-basic-salary-880580	Commission reviewing pay structures
+ADM-A200	admin	Explanation	ਵਿਆਖਿਆ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=38	Selected the standalone rendering. The glossary also accepts ਸਪਸ਼ਟੀਕਰਨ.
+ADM-A201	admin	Warning	ਚੇਤਾਵਨੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Warning
+ADM-A202	admin	Withholding of Increment	ਤਨਖ਼ਾਹ ਦਾ ਵਾਧਾ ਰੋਕਣਾ	Meaning	https://saiindia.gov.in/uploads/media/Manual-of-Establishment-2020-062a040404a4a85-83824842.pdf#page=247	Holding back a pay increase (previous key: ਸਾਲਾਨਾ ਵਾਧਾ ਰੋਕਣਾ)
+ADM-A203	admin	Corruption	ਭ੍ਰਿਸ਼ਟਾਚਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Corruption
+ADM-A204	admin	Addendum	ਵਾਧਾ-ਪੱਤਰ	Meaning	https://www.informea.org/en/negotiators-toolkit/glossary/addendum	Addition to an existing document
+ADM-A205	admin	Enclosure	ਨੱਥੀ	Bilingual	https://www.kuk.ac.in/wp-content/uploads/2023/05/B-A-Punjabi-NEP-FINAL.pdf#page=15	Item accompanying a letter
+ADM-A206	admin	Top Secret	ਅਤਿ ਗੁਪਤ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=9	Highest secrecy label in this exercise
+ADM-A207	admin	Urgent	ਜ਼ਰੂਰੀ	Bilingual	https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf#page=88	Requiring prompt attention
+ADM-A208	admin	Immediate	ਤੁਰੰਤ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Without delay
+ADM-A209	admin	Indemnity Bond	ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਦਾ ਮੁਚੱਲਕਾ	Meaning	https://lawwatch.in/what-an-indemnity-bond-is-its-format/	Undertaking to compensate for specified losses (previous key: ਹਰਜਾਨਾ ਮੁਚੱਲਕਾ)
+ADM-A210	admin	Surety	ਜ਼ਾਮਨ	Meaning	https://wm.incometaxindia.gov.in/w/section-126-83	Person giving a guarantee (previous key: ਜ਼ਾਮਨੀ)
+ADM-A211	admin	Pledge	ਗਿਰਵੀ	Bilingual	https://apnaorg.com/books/gurmukhi/a-dictionary-of-the-punjabi/a-dictionary-of-the-punjabi.pdf#page=137	Asset given as security
+ADM-A212	admin	Gift Deed	ਹਿਬਾਨਾਮਾ	Bilingual	https://www.mocksutra.com/courses/punjab-patwari/notes/punjabi-translation/anuvad-daftari-shabdavali	Document recording a gift
+ADM-A213	admin	Witness	ਗਵਾਹ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/witness/witness-meaning-in-punjabi	Person providing evidence
+ADM-A214	admin	Medical Leave	ਮੈਡੀਕਲ ਛੁੱਟੀ	Bilingual	https://www.punjabishorthand.com/2020/05/1000-steno-words-.html?showComment=1731886849215	Leave due to illness
+ADM-A215	admin	Promotion	ਤਰੱਕੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Promotion
+CP014-WRD-001	word	Estate Officer	ਮਿਲਖ ਅਫ਼ਸਰ	Bilingual	https://www.punjabishorthand.com/2020/05/1000-steno-words-.html?showComment=1626874085683	Official administering property
+CP014-WRD-002	word	Petition Writer	ਅਰਜ਼ੀ ਨਵੀਸ	Meaning	https://www.allahabadhighcourt.in/rules/general_rules_civil_1957_volII_rule.pdf#page=315	Writer preparing petitions
+CP014-WRD-003	word	Goods Clerk	ਮਾਲ ਕਲਰਕ	Meaning	https://ner.indianrailways.gov.in/uploads/files/1670045481163-COMMERCIAL%20MANUAL%20VOLUME%20II.pdf#page=165	Clerk handling railway freight
+CP014-WRD-004	word	Mutation Clerk	ਦਾਖ਼ਲ-ਖ਼ਾਰਜ ਕਲਰਕ	Meaning	https://revenue.odisha.gov.in/sites/default/files/2020-05/20771_28_06_17.pdf#page=4	Clerk entering transfers in land records
+CP014-WRD-005	word	Superior Officer	ਆਲ੍ਹਾ ਅਫ਼ਸਰ	Meaning	https://dictionary.cambridge.org/dictionary/english/superior?topic=important-people-and-describing-important-people+	Officer of higher rank
+CP014-WRD-006	word	Translator	ਅਨੁਵਾਦਕ	Bilingual	https://cstt.education.gov.in/sites/default/files/library-and-information-scienceenglish-hindi-punjabi_1.pdf#page=265	Person rendering text in another language
+CP014-WRD-007	word	Treasurer	ਖ਼ਜ਼ਾਨਚੀ	Bilingual	https://en.wiktionary.org/wiki/%E0%A8%9A%E0%A9%80	Person responsible for funds
+CP014-WRD-008	word	Accountant	ਲੇਖਾਕਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Accountant
+CP014-WRD-009	word	Editor	ਸੰਪਾਦਕ	Bilingual	https://jugsandhi.com/wp-content/uploads/2020/02/colloquial_panjabi_2.pdf#page=96	Person preparing material for publication
+CP014-WRD-010	word	Secretary	ਸਕੱਤਰ	Bilingual	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B8%E0%A9%88%E0%A8%95%E0%A8%9F%E0%A8%B0%E0%A9%80	Office bearer handling correspondence
+CP014-WRD-011	word	Representative	ਨੁਮਾਇੰਦਾ	Bilingual	https://www.jagatgururampalji.org/bhaktibodh_punjabi.pdf#page=100	Person acting on behalf of others
+CP014-WRD-012	word	Inspector	ਨਿਰੀਖਕ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Inspector
+CP014-WRD-013	word	Incidental Charges	ਵਾਧੂ ਸਬੰਧਤ ਖ਼ਰਚੇ	Meaning	https://www.collinsdictionary.com/dictionary/english/incidental-charges	Related costs outside the main bill (previous key: ਪ੍ਰਸੰਗਿਕ ਖ਼ਰਚੇ)
+CP014-WRD-014	word	Efficiency Bar	ਨਿਪੁੰਨਤਾ ਰੋਕ	Meaning	https://cdnbbsr.s3waas.gov.in/s3ec019f8684e630c4c30cad7b1f0935cd/uploads/2023/07/2023071913.pdf#page=333	Pay scale point requiring clearance for a further rise
+CP014-WRD-015	word	Review	ਨਜ਼ਰਸਾਨੀ	Bilingual	https://static.pseb.ac.in/media/1670582077_Lazmi%20Punjabi-11.pdf#page=106	Re-examination of a matter
+CP014-WRD-016	word	Receipt	ਰਸੀਦ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Receipt
+CP014-WRD-017	word	Signature	ਦਸਤਖ਼ਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Signature
+CP014-WRD-018	word	Attendance	ਹਾਜ਼ਰੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Attendance
+CP014-WRD-019	word	Transfer	ਤਬਾਦਲਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Transfer
+CP014-WRD-020	word	Application	ਅਰਜ਼ੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Application
+CP014-WRD-021	word	Census	ਮਰਦਮਸ਼ੁਮਾਰੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Census
+CP014-WRD-022	word	Instalment	ਕਿਸ਼ਤ	Bilingual	https://cstt.education.gov.in/sites/default/files/fundamental-glossary-economics-english-hindi-punjabi.pdf#page=59	One payment in a series
+CP014-WRD-023	word	Proposal	ਤਜਵੀਜ਼	Bilingual	https://docs.steinhardt.nyu.edu/pdfs/metrocenter/atn293/biology/hs_living_environment_punjabi.pdf#page=60	Suggestion put forward for consideration
+CP014-WRD-024	word	Calendar	ਜੰਤਰੀ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=185	Arrangement of dates
+CP014-WRD-025	word	Meeting	ਬੈਠਕ	Bilingual	https://shabdkosh.com/dictionary/english-punjabi/group%2Bmeeting/group%2Bmeeting-meaning-in-punjabi	Gathering for discussion
+CP014-WRD-026	word	Loan	ਕਰਜ਼ਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Loan
+CP014-WRD-027	word	Lexicographer	ਕੋਸ਼ਕਾਰ	Meaning	https://www.collinsdictionary.com/dictionary/english/lexicographer	Compiler of a dictionary
+CP014-WRD-028	word	Physiologist	ਸਰੀਰ-ਕਿਰਿਆ ਵਿਗਿਆਨੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/physiologist	Scientist studying functions of living bodies (previous key: ਸਰੀਰਿਕ-ਕਿਰਿਆ-ਵਿਗਿਆਨੀ)
+CP014-WRD-029	word	Testator	ਵਸੀਅਤਕਾਰ	Bilingual	https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=66	Person making a will
+CP014-WRD-030	word	Historian	ਇਤਿਹਾਸਕਾਰ	Bilingual	https://dictbridge.com/pa/historian	Scholar of history
+CP014-WRD-031	word	Linguist	ਭਾਸ਼ਾ-ਵਿਗਿਆਨੀ	Bilingual	https://www.pefsinstitute.com/sarkari/practice/english/one-word-substitution/	Scholar of language
+CP014-WRD-032	word	Philosopher	ਦਾਰਸ਼ਨਿਕ	Bilingual	https://www.translate.com/dictionary/english-punjabi/philosopher-22270158	Scholar of philosophy
+CP014-WRD-033	word	Economist	ਅਰਥ-ਸ਼ਾਸਤਰੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/economist	Specialist in economics
+CP014-WRD-034	word	Astrologer	ਜੋਤਸ਼ੀ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=83	Person interpreting supposed influence of stars
+CP014-WRD-035	word	Astronomer	ਖਗੋਲ-ਵਿਗਿਆਨੀ	Bilingual	https://resources.finalsite.net/images/v1722934230/baldwink12nyus/ytxauuiisqu2ubhhmjo8/ms_science_punjabi.pdf#page=4	Scientist who studies celestial objects
+CP014-WRD-036	word	Novelist	ਨਾਵਲਕਾਰ	Bilingual	https://www.kuk.ac.in/wp-content/uploads/2023/05/B-A-Punjabi-NEP-FINAL.pdf#page=35	Writer of novels
+CP014-WRD-037	word	Dramatist	ਨਾਟਕਕਾਰ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=13	Writer of plays
+CP014-WRD-038	word	Critic	ਆਲੋਚਕ	Bilingual	https://www.cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/BA%20Punjabi%20Scheme.pdf#page=13	Person evaluating creative work
+CP014-WRD-039	word	Sculptor	ਬੁੱਤ-ਤਰਾਸ਼	Meaning	https://www.collinsdictionary.com/dictionary/english/sculptor	Artist who makes sculptures
+CP014-WRD-040	word	Legend	ਦੰਦ ਕਥਾ	Bilingual	https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/4194/hs_physics_punjabi-54p.pdf#page=28	Traditional narrative sense
+CP014-WRD-041	word	Dictionary	ਸ਼ਬਦ-ਕੋਸ਼	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/dictionary/english-punjabi/transubstantiate/transubstantiate-meaning-in-punjabi	Reference work of words and meanings
+CP014-WRD-042	word	Encyclopaedia	ਵਿਸ਼ਵ-ਕੋਸ਼	Bilingual	https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Historical%2C%20Political%2C%20Philosophical%20and%20Informational/Encyclopedia_of_Punjabi_Language_and_Culture_02_-_Harjeet_Singh_Gill.pdf#page=16	Reference work covering subjects
+CP014-WRD-043	word	Autobiography	ਸਵੈ-ਜੀਵਨੀ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/autobiography/autobiography-meaning-in-punjabi	Account of one's own life
+CP014-WRD-044	word	Biography	ਜੀਵਨੀ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=133	Account of another person's life
+CP014-WRD-045	word	Travelogue	ਸਫ਼ਰਨਾਮਾ	Bilingual	https://kaikki.org/dictionary/All%20languages%20combined/categories-other/g6/Punjabi%20terms%20with%20non-redundant%20manual%20transliterations/%E0%A8%B8%E0%A8%A5%E0%A8%BE%E0%A8%A8--%E0%A8%B8%E0%A8%BF%E0%A8%B0.html	Narrative of travels
+CP014-WRD-046	word	Essay	ਨਿਬੰਧ	Bilingual	https://docs.steinhardt.nyu.edu/pdfs/metrocenter/xr1/glossaries/ELA/ELAGlossaryPunjabi.pdf#page=7	Short prose composition
+CP014-WRD-047	word	Folk Song	ਲੋਕ-ਗੀਤ	Bilingual	https://jugti.com/kosh/words/lok-geet/	Traditional song
+CP014-WRD-048	word	Fairy Tale	ਪਰੀ ਕਥਾ	Bilingual	https://cstt.education.gov.in/sites/default/files/library-and-information-scienceenglish-hindi-punjabi_1.pdf#page=122	Story involving magic
+CP014-WRD-049	word	Preface	ਮੁਖਬੰਧ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Preface
+CP014-WRD-050	word	Epic	ਮਹਾਂਕਾਵਿ	Bilingual	https://www.kuk.ac.in/wp-content/uploads/2023/05/B-A-Punjabi-NEP-FINAL.pdf#page=28	Long heroic poem
+CP014-WRD-051	word	Newspaper	ਅਖ਼ਬਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Newspaper
+CP014-WRD-052	word	Unsubmissive	ਆਕੀ	Bilingual	https://en.wikibooks.org/wiki/Punjabi/Dictionary/%E0%A8%85	Resisting submission
+CP014-WRD-053	word	Wonderful	ਸ਼ਾਨਦਾਰ	Bilingual	https://www.1000englishwords.com/wp-content/uploads/1000englishwords_PDF_Punjabi.pdf#page=17	Remarkably good
+CP014-WRD-054	word	Generous	ਦਰਿਆਦਿਲ	Meaning	https://www.collinsdictionary.com/dictionary/english/generous	Willing to give freely
+CP014-WRD-055	word	Miserly	ਕੰਜੂਸ	Bilingual	https://gurmentor.com/wp-content/uploads/2020/05/ENGLISH-PUNJABI-Gurmentor-compress.pdf#page=92	Reluctant to spend
+CP014-WRD-056	word	Honest	ਇਮਾਨਦਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Honest
+CP014-WRD-057	word	Brave	ਬਹਾਦਰ	Meaning	https://dictionary.cambridge.org/dictionary/english/brave	Showing courage
+CP014-WRD-058	word	Obedient	ਆਗਿਆਕਾਰੀ	Bilingual	https://srigranth.org/servlet/gurbani.dictionary?Param=%E0%A8%86%E0%A8%97%E0%A8%BF%E0%A8%86%E0%A8%95%E0%A8%BE%E0%A8%B0%E0%A9%80	Following instructions
+CP014-WRD-059	word	Humble	ਨਿਮਰ	Bilingual	https://dic.learnpunjabi.org/default.aspx?look=%E0%A8%A8%E0%A8%BF%E0%A8%AE%E0%A8%B0	Modest in manner
+CP014-WRD-060	word	Arrogant	ਹੰਕਾਰੀ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=76	Showing excessive pride
+CP014-WRD-061	word	Hardworking	ਮਿਹਨਤੀ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Hardworking
+CP014-WRD-062	word	Ungrateful	ਨਾਸ਼ੁਕਰਾ	Bilingual	https://www.punjabizm.com/forums-kiratghan-101548-1-2.html	Failing to show gratitude
+CP014-WRD-063	word	Doubtful	ਸ਼ੱਕੀ	Bilingual	https://en.wiktionary.org/wiki/%E0%A8%B8%E0%A8%BC%E0%A9%B1%E0%A8%95	Uncertain or open to doubt
+CP014-WRD-064	word	Crimson	ਕਿਰਮਚੀ	Bilingual	https://shabdkosh.com/dictionary/english-punjabi/crimson/dictionary/english-punjabi/crimson/crimson-meaning-in-punjabi	Deep red colour
+CP014-WRD-065	word	Atmosphere	ਵਾਯੂ-ਮੰਡਲ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=84	Layer of gases around Earth
+CP014-WRD-066	word	Earthquake	ਭੂਚਾਲ	Bilingual	https://cdn1.byjus.com/wp-content/uploads/2021/09/PSEB-Class-11-Bhugol-textbook-2021-22.pdf#page=79	Shaking of the ground
+CP014-WRD-067	word	Eclipse	ਗ੍ਰਹਿਣ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=61	Obscuring one celestial body by another
+CP014-WRD-068	word	Drought	ਸੋਕਾ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/drought/drought-meaning-in-punjabi	Prolonged lack of rain
+CP014-WRD-069	word	Flood	ਹੜ੍ਹ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/flood/flood-meaning-in-punjabi	Overflow of water
+CP014-WRD-070	word	Climate	ਜਲਵਾਯੂ	Bilingual	https://shabdkosh.com/dictionary/english-punjabi/climate/climate-meaning-in-punjabi	Long-term pattern of weather
+CP014-WRD-071	word	Horizon	ਦਿਸਹੱਦਾ	Meaning	https://www.collinsdictionary.com/dictionary/english/horizon	Apparent meeting line of earth and sky
+CP014-WRD-072	word	Desert	ਮਾਰੂਥਲ	Bilingual	https://d1.multilinguis.com/%21data/pdf/fr_pd_Indic%20Languages%20%28Small%20Dictionaries%2C%20Set%202%20of%203%29.pdf#page=21	Arid region
+CP014-WRD-073	word	Island	ਟਾਪੂ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/island/island-meaning-in-punjabi	Land surrounded by water
+CP014-WRD-074	word	Peninsula	ਪ੍ਰਾਇਦੀਪ	Bilingual	https://www.translate.com/dictionary/english-hindi/peninsula-21843426	Land surrounded by water on most sides
+CP014-WRD-075	word	Volcano	ਜਵਾਲਾਮੁਖੀ	Bilingual	https://admin.opentran.net/pdf/upload/pa-en.pdf#page=71	Opening or mountain associated with eruption
+CP014-WRD-076	word	Valley	ਘਾਟੀ	Bilingual	https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-punjabi.pdf#page=81	Low land between hills
+CP014-WRD-077	word	Agonise	ਬਹੁਤ ਚਿੰਤਾ ਕਰਨੀ	Meaning	https://dictionary.cambridge.org/dictionary/english/agonize	Worry intensely over a choice, intransitive sense (previous key: ਤੜਫਾਉਣਾ)
+CP014-WRD-078	word	Postpone	ਮੁਲਤਵੀ ਕਰਨਾ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Postpone
+CP014-WRD-079	word	Persuade	ਮਨਾਉਣਾ	Bilingual	https://gurmentor.com/wp-content/uploads/2020/05/ENGLISH-PUNJABI-Gurmentor-compress.pdf#page=65	Win someone over
+CP014-WRD-080	word	Abolish	ਖ਼ਤਮ ਕਰਨਾ	Bilingual	https://padhopunjab.com/study/Dictionary.pdf#page=17	Put an end to a system
+CP014-WRD-081	word	Translate	ਅਨੁਵਾਦ ਕਰਨਾ	Bilingual	https://www.mylorganics.com/assets/uploads/files/education/books/67250-common-punjabi-new-file.pdf#page=200	Render in a different language
+CP014-WRD-082	word	Encourage	ਹੌਸਲਾ ਦੇਣਾ	Bilingual	https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-punjabi.pdf#page=27	Give confidence
+CP014-WRD-083	word	Investigate	ਪੜਤਾਲ ਕਰਨਾ	Bilingual	https://docs.steinhardt.nyu.edu/pdfs/metrocenter/atn293/hsintegratedalgebra/hs_integrated_algebra_punjabi.pdf#page=10	Examine to establish facts
+CP014-WRD-084	word	Apologise	ਮੁਆਫ਼ੀ ਮੰਗਣਾ	Meaning	https://www.collinsdictionary.com/dictionary/english/apologize	Express regret for a fault
+CP014-WRD-085	word	Donate	ਦਾਨ ਕਰਨਾ	Bilingual	https://filestore.aqa.org.uk/resources/panjabi/specifications/AQA-8683-SP-2017.PDF#page=70	Give as a donation
+CP014-WRD-086	word	Oppose	ਵਿਰੋਧ ਕਰਨਾ	Bilingual	https://gurmentor.com/wp-content/uploads/2020/05/ENGLISH-PUNJABI-Gurmentor-compress.pdf#page=70	Act against something
+CP014-WRD-087	word	Imitate	ਨਕਲ ਕਰਨਾ	Bilingual	https://dictionary.tuteehub.com/meaning/imitate-meaning-in-punjabi-4029987	Copy someone's actions
+CP014-WRD-088	word	Rescue	ਬਚਾਉਣਾ	Bilingual	https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-punjabi.pdf#page=63	Save from danger
+CP014-WRD-089	word	Achievement	ਪ੍ਰਾਪਤੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Achievement
+CP014-WRD-090	word	Address	ਪਤਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Address
+CP014-WRD-091	word	Agreement	ਕਰਾਰਨਾਮਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Agreement
+CP014-WRD-092	word	Appointment	ਨਿਯੁਕਤੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Appointment
+CP014-WRD-093	word	Assessment	ਨਿਰਧਾਰਣ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Assessment
+CP014-WRD-094	word	Assistance	ਸਹਾਇਤਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Assistance
+CP014-WRD-095	word	Certificate	ਪ੍ਰਮਾਣ ਪੱਤਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Certificate
+CP014-WRD-096	word	Complaint	ਸ਼ਿਕਾਇਤ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Complaint
+CP014-WRD-097	word	Exchange	ਵਟਾਂਦਰਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Exchange
+CP014-WRD-098	word	Department	ਮਹਿਕਮਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Department
+CP014-WRD-099	word	File	ਮਿਸਲ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	File
+CP014-WRD-100	word	Office	ਦਫ਼ਤਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Office
+CP014-WRD-101	word	Permission	ਆਗਿਆ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Permission
+CP014-WRD-102	word	Qualification	ਯੋਗਤਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Qualification
+CP014-WRD-103	word	Report	ਰਿਪੋਰਟ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Report
+CP014-WRD-104	word	Rule	ਨਿਯਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Rule
+CP014-WRD-105	word	Candidate	ਉਮੀਦਵਾਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Candidate
+CP014-WRD-106	word	Citizenship	ਨਾਗਰਿਕਤਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Citizenship
+CP014-WRD-107	word	Development	ਵਿਕਾਸ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Development
+CP014-WRD-108	word	Duty	ਫ਼ਰਜ਼	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Duty
+CP014-WRD-109	word	Education	ਸਿੱਖਿਆ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Education
+CP014-WRD-110	word	Election	ਚੋਣ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Election
+CP014-WRD-111	word	Employee	ਮੁਲਾਜ਼ਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Employee
+CP014-WRD-112	word	Employer	ਨਿਯੋਜਕ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Employer
+CP014-WRD-113	word	Employment	ਰੁਜ਼ਗਾਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Employment
+CP014-WRD-114	word	Enquiry	ਪੁੱਛ-ਗਿੱਛ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Enquiry
+CP014-WRD-115	word	Constitution	ਸੰਵਿਧਾਨ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Constitution
+CP014-WRD-116	word	Government	ਸਰਕਾਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Government
+CP014-WRD-117	word	Law	ਕਾਨੂੰਨ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Law
+CP014-WRD-118	word	Manager	ਪ੍ਰਬੰਧਕ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Manager
+CP014-WRD-119	word	Service	ਸੇਵਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Service
+CP014-WRD-120	word	Allowance	ਭੱਤਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Allowance
+CP014-WRD-121	word	Amount	ਰਕਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Amount
+CP014-WRD-122	word	Award	ਇਨਾਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Award
+CP014-WRD-123	word	Benefit	ਲਾਭ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Benefit
+CP014-WRD-124	word	Contract	ਠੇਕਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Contract
+CP014-WRD-125	word	Credit	ਉਧਾਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Credit
+CP014-WRD-126	word	Damage	ਨੁਕਸਾਨ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Damage
+CP014-WRD-127	word	Fee	ਫੀਸ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Fee
+CP014-WRD-128	word	Fine	ਜੁਰਮਾਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Fine
+CP014-WRD-129	word	Finance	ਵਿੱਤ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Finance
+CP014-WRD-130	word	Grant	ਅਨੁਦਾਨ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Grant
+CP014-WRD-131	word	Property	ਜਾਇਦਾਦ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Property
+CP014-WRD-132	word	Rent	ਕਿਰਾਇਆ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Rent
+CP014-WRD-133	word	Salary	ਤਨਖ਼ਾਹ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Salary
+CP014-WRD-134	word	Tax	ਕਰ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Tax
+CP014-WRD-135	word	Value	ਮੁੱਲ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Value
+CP014-WRD-136	word	Attach	ਨੱਥੀ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Attach
+CP014-WRD-137	word	Avoid	ਟਾਲਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Avoid
+CP014-WRD-138	word	Cancel	ਰੱਦ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Cancel
+CP014-WRD-139	word	Complete	ਪੂਰਾ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Complete
+CP014-WRD-140	word	Deliver	ਸੌਂਪਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Deliver
+CP014-WRD-141	word	Demand	ਮੰਗ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Demand
+CP014-WRD-142	word	Govern	ਸ਼ਾਸਨ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Govern
+CP014-WRD-143	word	Maintain	ਕਾਇਮ ਰੱਖਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Maintain
+CP014-WRD-144	word	Permit	ਅਨੁਮਤੀ ਦੇਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Permit
+CP014-WRD-145	word	Publish	ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Publish
+CP014-WRD-146	word	Purchase	ਖ਼ਰੀਦਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Purchase
+CP014-WRD-147	word	Reject	ਅਸਵੀਕਾਰ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Reject
+CP014-WRD-148	word	Return	ਵਾਪਸ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Return
+CP014-WRD-149	word	Revise	ਸੋਧਣਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Revise
+CP014-WRD-150	word	Supply	ਪੂਰਤੀ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Supply
+CP014-WRD-151	word	Suspend	ਮੁਅੱਤਲ ਕਰਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Suspend
+CP014-WRD-152	word	Active	ਸਰਗਰਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Active
+CP014-WRD-153	word	Available	ਉਪਲਬਧ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Available
+CP014-WRD-154	word	Common	ਆਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Common
+CP014-WRD-155	word	Compulsory	ਲਾਜ਼ਮੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Compulsory
+CP014-WRD-156	word	Daily	ਰੋਜ਼ਾਨਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Daily
+CP014-WRD-157	word	Direct	ਸਿੱਧਾ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Direct
+CP014-WRD-158	word	Final	ਅੰਤਿਮ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Final
+CP014-WRD-159	word	Financial	ਵਿੱਤੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Financial
+CP014-WRD-160	word	Foreign	ਵਿਦੇਸ਼ੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Foreign
+CP014-WRD-161	word	Formal	ਰਸਮੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Formal
+CP014-WRD-162	word	Legal	ਕਾਨੂੰਨੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Legal
+CP014-WRD-163	word	National	ਰਾਸ਼ਟਰੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	National
+CP014-WRD-164	word	Official	ਸਰਕਾਰੀ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Official
+CP014-WRD-165	word	Permanent	ਸਥਾਈ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Permanent
+CP014-WRD-166	word	Political	ਰਾਜਨੀਤਿਕ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Political
+CP014-WRD-167	word	Regular	ਨਿਯਮਿਤ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Regular
+CP014-WRD-168	word	Special	ਵਿਸ਼ੇਸ਼	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Special
+CP014-WRD-169	word	Total	ਕੁੱਲ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Total
+CP014-WRD-170	word	Valid	ਜਾਇਜ਼	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Valid
+CP014-WRD-171	word	Voluntary	ਸਵੈਇੱਛਤ	CSTT addition	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Voluntary
+CP014-LKA-01	lookalike	Colonel	ਕਰਨਲ	Bilingual	https://testbook.com/question-answer/ques--69ea197232026946419ba16a	Military rank
+CP014-LKA-02	lookalike	Captain	ਕਪਤਾਨ	Bilingual	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=196	Rank or team leader
+CP014-LKA-03	lookalike	Principle	ਸਿਧਾਂਤ	Bilingual	https://cstt.education.gov.in/sites/default/files/fundamental-glossary-economics-english-hindi-punjabi.pdf#page=74	Basic rule or guiding idea
+CP014-LKA-04	lookalike	Weather	ਮੌਸਮ	Bilingual	https://www.shabdkosh.com/dictionary/english-punjabi/weather/weather-meaning-in-punjabi	Atmospheric conditions at a given time
+CP014-LKA-05	lookalike	Stationery	ਲਿਖਣ-ਸਮੱਗਰੀ	Glossary sense	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Writing materials
+CP014-LKA-06	lookalike	Advice	ਸਲਾਹ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Advice
+CP014-LKA-07	lookalike	Loyal	ਵਫ਼ਾਦਾਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Loyal
+CP014-LKA-08	lookalike	Complement	ਪੂਰਕ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Complement
+CP014-LKA-09	lookalike	Epidemic	ਮਹਾਂਮਾਰੀ	Bilingual	https://www.translate.com/dictionary/english-punjabi/epidemic-10218651	Widespread outbreak of disease
+CP014-LKA-10	lookalike	Moral	ਨੈਤਿਕ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Moral
+CP014-LKA-11	lookalike	Personal	ਨਿੱਜੀ	Bilingual	https://admin.opentran.net/pdf/upload/pa-en.pdf#page=112	Relating to an individual
+CP014-LKA-12	lookalike	Effect	ਪ੍ਰਭਾਵ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Effect
+CP014-LKA-13	lookalike	Diet	ਖ਼ੁਰਾਕ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Diet
+CP014-LKA-14	lookalike	Current	ਮੌਜੂਦਾ	Bilingual	https://filestore.aqa.org.uk/resources/panjabi/specifications/AQA-8683-SP-2017.PDF#page=39	Present time adjective
+CP014-LKA-15	lookalike	Idol	ਮੂਰਤੀ	Bilingual	https://wikilanguages.net/Punjabi/Idol.html	Image used for worship
+CP014-LKA-16	lookalike	Root	ਜੜ੍ਹ	Bilingual	https://docs.steinhardt.nyu.edu/pdfs/metrocenter/atn293/biology/hs_living_environment_punjabi.pdf#page=65	Underground plant part
+CP014-LKA-17	lookalike	Victory	ਜਿੱਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Victory
+CP014-LKA-18	lookalike	Peace	ਸ਼ਾਂਤੀ	Bilingual	https://jugsandhi.com/wp-content/uploads/2020/02/colloquial_panjabi_2.pdf#page=79	State of calm or absence of conflict
+CP014-LKA-19	lookalike	Proof	ਸਬੂਤ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Proof
+CP014-LKA-20	lookalike	Museum	ਅਜਾਇਬ-ਘਰ	CSTT match	https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf	Museum
+PSG-001-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਭਾਈ ਵੀਰ ਸਿੰਘ ਜੀ ਦਾ ਕਿਹੜਾ ਨਾਵਲ 1898 ਵਿੱਚ ਛਪਿਆ ਸੀ?	ਸੁੰਦਰੀ	Answer in passage	PSG-001	ਪੈਰੇ ਵਿੱਚ ‘ਸੁੰਦਰੀ’ ਨੂੰ ਭਾਈ ਵੀਰ ਸਿੰਘ ਜੀ ਦਾ ਪਹਿਲਾ ਨਾਵਲ ਦੱਸਿਆ ਗਿਆ ਹੈ। ਇਹ 1898 ਵਿੱਚ ਛਪਿਆ ਸੀ।
+PSG-001-Q2	factual	ਭਾਈ ਵੀਰ ਸਿੰਘ ਜੀ ਨੂੰ ਕਿਸ ਰਚਨਾ ਲਈ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ ਸੀ?	ਮੇਰੇ ਸਾਈਆਂ ਜੀਓ	Answer in passage	PSG-001	ਪੈਰੇ ਵਿੱਚ ਸਪਸ਼ਟ ਦਰਜ ਹੈ ਕਿ 1955 ਵਿੱਚ 'ਮੇਰੇ ਸਾਈਆਂ ਜੀਓ' ਲਈ ਉਹਨਾਂ ਨੂੰ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।
+PSG-001-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?	ਆਧੁਨਿਕ ਪੰਜਾਬੀ ਸਾਹਿਤ ਅਤੇ ਭਾਈ ਵੀਰ ਸਿੰਘ	Passage review	PSG-001	ਇਹ ਪੂਰਾ ਪੈਰਾ ਭਾਈ ਵੀਰ ਸਿੰਘ ਜੀ ਦੇ ਸਾਹਿਤਕ ਜੀਵਨ ਅਤੇ ਆਧੁਨਿਕ ਪੰਜਾਬੀ ਸਾਹਿਤ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਯੋਗਦਾਨ 'ਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-002-Q1	factual	'ਪੰਜਾਬ' ਸ਼ਬਦ ਮੂਲ ਰੂਪ ਵਿੱਚ ਕਿਸ ਭਾਸ਼ਾ ਦੇ ਸ਼ਬਦਾਂ ਦੇ ਸੁਮੇਲ ਤੋਂ ਬਣਿਆ ਹੈ?	ਫ਼ਾਰਸੀ ਭਾਸ਼ਾ	Answer in passage	PSG-002	ਪੈਰੇ ਅਨੁਸਾਰ 'ਪੰਜਾਬ' ਸ਼ਬਦ ਫ਼ਾਰਸੀ ਭਾਸ਼ਾ ਦੇ ਦੋ ਸ਼ਬਦਾਂ 'ਪੰਜ' ਅਤੇ 'ਆਬ' ਤੋਂ ਬਣਿਆ ਹੈ।
+PSG-002-Q2	inferential	ਪੈਰੇ ਅਨੁਸਾਰ ਪੰਜਾਬ ਨੂੰ ਭਾਰਤ ਦਾ 'ਅੰਨ-ਭੰਡਾਰ' ਅਖਵਾਉਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?	ਦਰਿਆਵਾਂ ਦੁਆਰਾ ਮਿੱਟੀ ਨੂੰ ਉਪਜਾਊ ਬਣਾਉਣਾ ਅਤੇ ਨਹਿਰੀ ਸਿੰਚਾਈ	Passage review	PSG-002	ਦਰਿਆਵਾਂ ਦੇ ਪਾਣੀ ਨੇ ਜ਼ਮੀਨ ਨੂੰ ਜ਼ਰਖ਼ੇਜ਼ (ਉਪਜਾਊ) ਬਣਾਇਆ ਜਿਸ ਸਦਕਾ ਭਰਪੂਰ ਅਨਾਜ ਪੈਦਾ ਹੁੰਦਾ ਹੈ।
+PSG-002-Q3	title	ਇਸ ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।	ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਆਰਥਿਕ ਜੀਵਨ	Passage review	PSG-002	ਇਸ ਪੈਰੇ ਦਾ ਕੇਂਦਰੀ ਧੁਰਾ ਪੰਜਾਬ ਦੇ ਦਰਿਆਵਾਂ ਦੀ ਮਹੱਤਤਾ ਅਤੇ ਸੂਬੇ ਦੇ ਆਰਥਿਕ-ਖੇਤੀਬਾੜੀ ਵਿਕਾਸ ਵਿੱਚ ਉਹਨਾਂ ਦੀ ਭੂਮਿਕਾ ਹੈ।
+PSG-003-Q1	factual	ਭੰਗੜੇ ਵਿੱਚ ਤਾਲ ਪੈਦਾ ਕਰਨ ਲਈ ਸਭ ਤੋਂ ਪ੍ਰਮੁੱਖ ਸਾਜ਼ ਕਿਹੜਾ ਹੈ?	ਢੋਲ	Answer in passage	PSG-003	ਪੈਰੇ ਅਨੁਸਾਰ ਭੰਗੜੇ ਵਿੱਚ ਢੋਲ ਦਾ ਤਾਲ ਸਭ ਤੋਂ ਅਹਿਮ ਹੁੰਦਾ ਹੈ।
+PSG-003-Q2	factual	ਗਿੱਧੇ ਵਿੱਚ ਤਾਲ ਕਿਸ ਤਰੀਕੇ ਨਾਲ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ?	ਤਾੜੀ ਦੀ ਤਾਲ ਰਾਹੀਂ	Passage review	PSG-003	ਪੈਰੇ ਅਨੁਸਾਰ ਮੁਟਿਆਰਾਂ ਗਿੱਧੇ ਵਿੱਚ ਤਾੜੀ ਦੀ ਤਾਲ ਅਤੇ ਬੋਲੀਆਂ ਨਾਲ ਤਾਲ ਪੈਦਾ ਕਰਦੀਆਂ ਹਨ।
+PSG-003-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੋਵੇਗਾ?	ਪੰਜਾਬ ਦੇ ਪ੍ਰਸਿੱਧ ਲੋਕ-ਨਾਚ ਅਤੇ ਵਿਰਸਾ	Passage review	PSG-003	ਪੈਰਾ ਪੰਜਾਬ ਦੇ ਦੋ ਪ੍ਰਮੁੱਖ ਲੋਕ-ਨਾਚਾਂ (ਭੰਗੜਾ ਅਤੇ ਗਿੱਧਾ) ਅਤੇ ਉਹਨਾਂ ਦੇ ਸੱਭਿਆਚਾਰਕ ਮਹੱਤਵ ਨੂੰ ਬਿਆਨ ਕਰਦਾ ਹੈ।
+PSG-004-Q1	factual	ਪੰਜਾਬ ਰਾਜ ਦਾ ਸਰਕਾਰੀ (ਰਾਜ) ਰੁੱਖ ਕਿਹੜਾ ਹੈ?	ਟਾਹਲੀ (ਸ਼ੀਸ਼ਮ)	Passage review	PSG-004	ਪੈਰੇ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦਾ ਰਾਜ ਰੁੱਖ ਟਾਹਲੀ (ਸ਼ੀਸ਼ਮ) ਹੈ।
+PSG-004-Q2	inferential	ਪੈਰੇ ਅਨੁਸਾਰ ਮੌਜੂਦਾ ਸਮੇਂ ਪੰਜਾਬ ਸਾਹਮਣੇ ਕਿਹੜੀ ਗੰਭੀਰ ਵਾਤਾਵਰਣ ਸੰਬੰਧੀ ਚੁਣੌਤੀ ਹੈ?	ਜੰਗਲਾਤ ਰਕਬੇ ਦੀ ਕਮੀ ਅਤੇ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਡਿੱਗਦਾ ਪੱਧਰ	Passage review	PSG-004	ਪੈਰੇ ਦੀ ਪਹਿਲੀ ਸਤਰ ਵਿੱਚ ਹੀ ਜੰਗਲਾਂ ਦੀ ਘਾਟ ਅਤੇ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੇ ਡਿੱਗ ਰਹੇ ਪੱਧਰ ਨੂੰ ਗੰਭੀਰ ਚਿੰਤਾ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-004-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਮੁੱਖ ਸੰਦੇਸ਼ ਅਤੇ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਵਾਤਾਵਰਨ ਸੰਕਟ ਅਤੇ ਰੁੱਖਾਂ ਦੀ ਸੰਭਾਲ	Passage review	PSG-004	ਇਹ ਪੈਰਾ ਵਾਤਾਵਰਣ ਸੰਬੰਧੀ ਚੁਣੌਤੀਆਂ ਅਤੇ ਰੁੱਖ ਲਗਾਉਣ ਦੀ ਲੋੜ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-005-Q1	factual	ਗ਼ਦਰ ਪਾਰਟੀ ਦੇ ਪਹਿਲੇ ਪ੍ਰਧਾਨ ਕੌਣ ਬਣੇ ਸਨ?	ਬਾਬਾ ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ	Answer in passage	PSG-005	ਪੈਰੇ ਅਨੁਸਾਰ 1913 ਵਿੱਚ ਬਣੀ ਗ਼ਦਰ ਪਾਰਟੀ ਦੇ ਪਹਿਲੇ ਪ੍ਰਧਾਨ ਬਾਬਾ ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ ਸਨ।
+PSG-005-Q2	inferential	ਗ਼ਦਰ ਲਹਿਰ ਦਾ ਮੁੱਖ ਉਦੇਸ਼ ਅਤੇ ਕਾਰਜ-ਪ੍ਰਣਾਲੀ ਕੀ ਸੀ?	ਹਥਿਆਰਬੰਦ ਸੰਘਰਸ਼ ਰਾਹੀਂ ਦੇਸ਼ ਨੂੰ ਵਿਦੇਸ਼ੀ ਗ਼ੁਲਾਮੀ ਤੋਂ ਮੁਕਤ ਕਰਵਾਉਣਾ	Passage review	PSG-005	ਪੈਰੇ ਵਿੱਚ ਸਪੱਸ਼ਟ ਦਰਜ ਹੈ ਕਿ ਇਸ ਲਹਿਰ ਦਾ ਮੁੱਖ ਮਕਸਦ ਹਥਿਆਰਬੰਦ ਇਨਕਲਾਬ ਰਾਹੀਂ ਭਾਰਤ ਨੂੰ ਆਜ਼ਾਦ ਕਰਵਾਉਣਾ ਸੀ।
+PSG-005-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੋਵੇਗਾ?	ਗ਼ਦਰ ਲਹਿਰ: ਇਤਿਹਾਸ ਅਤੇ ਕੁਰਬਾਨੀ	Passage review	PSG-005	ਪੈਰਾ ਗ਼ਦਰ ਲਹਿਰ ਦੇ ਆਰੰਭ, ਆਗੂਆਂ, ਮਕਸਦ ਅਤੇ ਇਸ ਦੀ ਇਨਕਲਾਬੀ ਕੁਰਬਾਨੀ ਨੂੰ ਰੂਪਮਾਨ ਕਰਦਾ ਹੈ।
+PSG-006-Q1	factual	ਵਾਰਿਸ ਸ਼ਾਹ ਨੇ 'ਹੀਰ' ਦੀ ਰਚਨਾ ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਛੰਦ ਵਿੱਚ ਕੀਤੀ ਹੈ?	ਬੈਂਤ ਛੰਦ ਵਿੱਚ	Answer in passage	PSG-006	ਪੈਰੇ ਵਿੱਚ ਦਰਜ ਹੈ ਕਿ ਵਾਰਿਸ ਸ਼ਾਹ ਨੇ 'ਹੀਰ' ਦੀ ਰਚਨਾ ਬੈਂਤ ਛੰਦ ਵਿੱਚ ਕੀਤੀ ਸੀ।
+PSG-006-Q2	inferential	ਵਾਰਿਸ ਸ਼ਾਹ ਦੀ 'ਹੀਰ' ਨੂੰ 'ਪੰਜਾਬੀ ਸੱਭਿਆਚਾਰ ਦਾ ਵਿਸ਼ਵ-ਕੋਸ਼' ਕਿਉਂ ਆਖਿਆ ਗਿਆ ਹੈ?	ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਸਮਕਾਲੀ ਪੰਜਾਬੀ ਸਮਾਜ, ਰੀਤੀ-ਰਿਵਾਜਾਂ ਅਤੇ ਜੀਵਨ-ਜਾਚ ਦਾ ਭਰਪੂਰ ਵਿਸਥਾਰ ਮਿਲਦਾ ਹੈ	Passage review	PSG-006	ਪੈਰੇ ਅਨੁਸਾਰ ਤਤਕਾਲੀ ਸਮਾਜਿਕ ਰਹਿਣ-ਸਹਿਣ, ਰੀਤੀ-ਰਿਵਾਜਾਂ ਅਤੇ ਬਨਸਪਤੀ ਦੇ ਬਰੀਕ ਵੇਰਵਿਆਂ ਕਾਰਨ ਇਸ ਨੂੰ ਸੱਭਿਆਚਾਰ ਦਾ ਵਿਸ਼ਵ-ਕੋਸ਼ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।
+PSG-006-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?	ਵਾਰਿਸ ਸ਼ਾਹ ਅਤੇ ਪੰਜਾਬੀ ਸੱਭਿਆਚਾਰ ਦਾ ਪ੍ਰਤੀਕ 'ਹੀਰ'	Passage review	PSG-006	ਪੈਰੇ ਦਾ ਕੇਂਦਰੀ ਧੁਰਾ ਵਾਰਿਸ ਸ਼ਾਹ ਅਤੇ ਉਸ ਦੀ ਸ਼ਾਹਕਾਰ ਰਚਨਾ 'ਹੀਰ' ਦੀ ਸੱਭਿਆਚਾਰਕ ਮਹੱਤਤਾ ਹੈ।
+PSG-007-Q1	factual	1947 ਦੀ ਵੰਡ ਮਗਰੋਂ ਭਾਰਤੀ ਪੰਜਾਬ ਦੇ ਹਿੱਸੇ ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਹੜੇ ਦਰਿਆ ਆਏ?	ਸਤਲੁਜ, ਬਿਆਸ ਅਤੇ ਰਾਵੀ	Passage review	PSG-007	ਵੰਡ ਮਗਰੋਂ ਭਾਰਤੀ ਪੰਜਾਬ ਵਿੱਚ ਸਤਲੁਜ, ਬਿਆਸ ਅਤੇ ਰਾਵੀ ਦਰਿਆ ਆਏ, ਜਦੋਂ ਕਿ ਚਨਾਬ ਅਤੇ ਜਿਹਲਮ ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਚਲੇ ਗਏ।
+PSG-007-Q2	inferential	ਪੰਜਾਬ ਨੂੰ 'ਭਾਰਤ ਦਾ ਅੰਨ-ਭੰਡਾਰ' ਬਣਾਉਣ ਵਿੱਚ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਕਿਸ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਯੋਗਦਾਨ ਰਿਹਾ ਹੈ?	ਦਰਿਆਵਾਂ ਵੱਲੋਂ ਲਿਆਂਦੀ ਉਪਜਾਊ ਜਲੋਢੀ ਮਿੱਟੀ ਅਤੇ ਪਾਣੀ ਦਾ	Passage review	PSG-007	ਪੈਰੇ ਅਨੁਸਾਰ ਦਰਿਆਵਾਂ ਦੀ ਉਪਜਾਊ ਜਲੋਢੀ ਮਿੱਟੀ ਨੇ ਪੰਜਾਬ ਦੀ ਧਰਤੀ ਨੂੰ ਖੇਤੀਬਾੜੀ ਪੱਖੋਂ ਬੇਹੱਦ ਅਮੀਰ ਬਣਾਇਆ।
+PSG-007-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।	ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਖੇਤੀਬਾੜੀ ਦੀ ਖ਼ੁਸ਼ਹਾਲੀ	Passage review	PSG-007	ਸਾਰਾ ਪੈਰਾ ਪੰਜਾਬ ਦੇ ਦਰਿਆਵਾਂ, ਉਪਜਾਊ ਜ਼ਮੀਨ ਅਤੇ ਖੇਤੀਬਾੜੀ ਦੀ ਖ਼ੁਸ਼ਹਾਲੀ ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-008-Q1	factual	ਭੰਗੜਾ ਮੂਲ ਰੂਪ ਵਿੱਚ ਕਿਸ ਮੌਸਮੀ ਤਿਉਹਾਰ ਅਤੇ ਖੇਤੀਬਾੜੀ ਘਟਨਾ ਨਾਲ ਸੰਬੰਧਿਤ ਰਿਹਾ ਹੈ?	ਵਿਸਾਖੀ ਦੇ ਤਿਉਹਾਰ ਅਤੇ ਕਣਕ ਦੀ ਵਾਢੀ ਦੀ ਖ਼ੁਸ਼ੀ ਨਾਲ	Answer in passage	PSG-008	ਪੈਰੇ ਅਨੁਸਾਰ ਭੰਗੜਾ ਵਿਸਾਖੀ ਦੇ ਤਿਉਹਾਰ ਅਤੇ ਕਣਕ ਦੀ ਪੱਕੀ ਫ਼ਸਲ ਦੀ ਵਾਢੀ ਨਾਲ ਜੁੜਿਆ ਲੋਕ-ਨਾਚ ਹੈ।
+PSG-008-Q2	inferential	ਗਿੱਧੇ ਅਤੇ ਭੰਗੜੇ ਰਾਹੀਂ ਪੰਜਾਬੀਆਂ ਦੀ ਕਿਹੋ ਜਿਹੀ ਮਾਨਸਿਕਤਾ ਝਲਕਦੀ ਹੈ?	ਜ਼ਿੰਦਾਦਿਲੀ, ਖ਼ੁਸ਼ਮਿਜ਼ਾਜੀ ਅਤੇ ਜੀਵਨ ਦਾ ਉਤਸ਼ਾਹ	Passage review	PSG-008	ਪੈਰੇ ਵਿੱਚ ਸਪੱਸ਼ਟ ਹੈ ਕਿ ਇਹ ਲੋਕ-ਨਾਚ ਪੰਜਾਬੀਆਂ ਦੇ ਜਜ਼ਬਿਆਂ, ਜ਼ਿੰਦਾਦਿਲੀ ਅਤੇ ਅਣਖੀ ਤਬੀਅਤ ਦੇ ਪ੍ਰਤੀਕ ਹਨ।
+PSG-008-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਉੱਤਮ ਸਿਰਲੇਖ ਕੀ ਬਣਦਾ ਹੈ?	ਪੰਜਾਬੀ ਲੋਕ-ਨਾਚ: ਸੱਭਿਆਚਾਰਕ ਪਛਾਣ ਅਤੇ ਉਤਸ਼ਾਹ	Passage review	PSG-008	ਪੈਰਾ ਭੰਗੜੇ ਅਤੇ ਗਿੱਧੇ ਰਾਹੀਂ ਪੰਜਾਬੀ ਲੋਕ-ਸੱਭਿਆਚਾਰ ਦੀ ਜੀਵੰਤ ਪਛਾਣ ਉਲੀਕਦਾ ਹੈ।
+PSG-009-Q1	factual	ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਬੱਚਿਆਂ ਦੀ ਮੁਢਲੀ ਸਿੱਖਿਆ ਲਈ ਕੀ ਤਿਆਰ ਕਰਵਾਇਆ ਸੀ?	ਬਾਲ-ਬੋਧ (ਕਾਇਦੇ)	Passage review	PSG-009	ਪੈਰੇ ਅਨੁਸਾਰ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਬੱਚਿਆਂ ਦੀ ਸਿੱਖਿਆ ਹਿੱਤ 'ਬਾਲ-ਬੋਧ' (ਕਾਇਦੇ) ਤਿਆਰ ਕਰਵਾਏ।
+PSG-009-Q2	inferential	ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਵੱਲੋਂ ਮੱਲ-ਅਖਾੜੇ ਕਾਇਮ ਕਰਨ ਪਿੱਛੇ ਕੀ ਸੋਚ ਸੀ?	ਸਰੀਰਕ ਤੰਦਰੁਸਤੀ, ਖੇਡਾਂ ਅਤੇ ਨੌਜਵਾਨਾਂ ਵਿੱਚ ਅਨੁਸ਼ਾਸਨ ਦਾ ਵਿਕਾਸ	Passage review	PSG-009	ਪੈਰੇ ਅਨੁਸਾਰ ਮੱਲ-ਅਖਾੜਿਆਂ ਦਾ ਮਕਸਦ ਸਰੀਰਕ ਤੰਦਰੁਸਤੀ, ਖੇਡਾਂ ਅਤੇ ਅਨੁਸ਼ਾਸਿਤ ਜੀਵਨ-ਸ਼ੈਲੀ ਸੀ।
+PSG-009-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ: ਵਿੱਦਿਆ, ਲਿਪੀ ਅਤੇ ਸਿਹਤ ਦਾ ਸੁਮੇਲ	Passage review	PSG-009	ਪੈਰੇ ਵਿੱਚ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਵੱਲੋਂ ਵਿੱਦਿਆ (ਲਿਪੀ ਸੁਧਾਰ) ਅਤੇ ਸਰੀਰਕ ਸਿਹਤ (ਮੱਲ ਅਖਾੜੇ) ਦੇ ਯੋਗਦਾਨ ਦਾ ਜ਼ਿਕਰ ਹੈ।
+PSG-010-Q1	factual	ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਅਨੁਸਾਰ 'ਇਨਕਲਾਬ ਦੀ ਤਲਵਾਰ' ਕਿਸ ਉੱਤੇ ਤੇਜ਼ ਹੁੰਦੀ ਹੈ?	ਵਿਚਾਰਾਂ ਦੀ ਸਾਣ 'ਤੇ	Answer in passage	PSG-010	ਪੈਰੇ ਅਨੁਸਾਰ ਭਗਤ ਸਿੰਘ ਦਾ ਮੰਨਣਾ ਸੀ ਕਿ ਇਨਕਲਾਬ ਦੀ ਤਲਵਾਰ ਵਿਚਾਰਾਂ ਦੀ ਸਾਣ 'ਤੇ ਹੀ ਤੇਜ਼ ਹੁੰਦੀ ਹੈ।
+PSG-010-Q2	inferential	ਭਗਤ ਸਿੰਘ ਦੇ ਇਨਕਲਾਬ ਦਾ ਅੰਤਿਮ ਨਿਸ਼ਾਨਾ ਕੀ ਸੀ?	ਲੁੱਟ-ਖਸੁੱਟ ਰਹਿਤ, ਸਮਾਨਤਾਵਾਦੀ ਅਤੇ ਧਰਮ-ਨਿਰਪੱਖ ਸਮਾਜ ਦੀ ਸਿਰਜਣਾ	Passage review	PSG-010	ਭਗਤ ਸਿੰਘ ਸਿਰਫ਼ ਗ਼ੋਰਿਆਂ ਦੀ ਬਜਾਏ ਭਾਰਤੀ ਹਾਕਮਾਂ ਦੀ ਤਬਦੀਲੀ ਨਹੀਂ, ਸਗੋਂ ਲੁੱਟ-ਖਸੁੱਟ ਰਹਿਤ ਸਮਾਨਤਾਵਾਦੀ ਸਮਾਜ ਚਾਹੁੰਦੇ ਸਨ।
+PSG-010-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।	ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ: ਵਿਚਾਰਧਾਰਾ ਅਤੇ ਸਮਾਜਿਕ ਇਨਕਲਾਬ	Passage review	PSG-010	ਪੈਰੇ ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਦੇ ਵਿਚਾਰਧਾਰਕ ਚਿੰਤਨ ਅਤੇ ਸਮਾਜਿਕ ਇਨਕਲਾਬ ਦੀ ਵਿਆਖਿਆ ਹੈ।
+PSG-011-Q1	factual	ਪੁਰਾਤਨ ਸਮੇਂ ਵਿੱਚ ਭੰਗੜਾ ਮੁੱਖ ਤੌਰ 'ਤੇ ਕਿਸ ਮੌਕੇ ਪਾਇਆ ਜਾਂਦਾ ਸੀ?	ਕਣਕ ਦੀ ਵਾਢੀ ਅਤੇ ਵਿਸਾਖੀ ਸਮੇਂ	Passage review	PSG-011	ਪੈਰੇ ਅਨੁਸਾਰ ਭੰਗੜਾ ਵਿਸਾਖੀ ਦੇ ਤਿਉਹਾਰ ਸਮੇਂ ਕਣਕ ਦੀ ਵਾਢੀ ਦੀ ਖ਼ੁਸ਼ੀ ਵਿੱਚ ਪਾਇਆ ਜਾਂਦਾ ਸੀ।
+PSG-011-Q2	inferential	ਭੰਗੜੇ ਵਿੱਚ ਢੋਲ ਦੀ ਕੀ ਮਹੱਤਤਾ ਹੈ?	ਢੋਲ ਦੀ ਤਾਲ ਹੀ ਨਚਾਰਾਂ ਦੀ ਗਤੀ ਅਤੇ ਜੋਸ਼ ਨੂੰ ਨਿਰਧਾਰਿਤ ਕਰਦੀ ਹੈ	Passage review	PSG-011	ਢੋਲ ਦੀ ਤਾਲ ਭੰਗੜੇ ਦੀ ਜਿੰਦ-ਜਾਨ ਹੈ ਜੋ ਨਚਾਰਾਂ ਦੀ ਊਰਜਾ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੀ ਹੈ।
+PSG-011-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੋਵੇਗਾ?	ਭੰਗੜਾ: ਪੰਜਾਬ ਦਾ ਵਿਸ਼ਵ-ਪ੍ਰਸਿੱਧ ਲੋਕ-ਨਾਚ	Passage review	PSG-011	ਪੈਰੇ ਵਿੱਚ ਭੰਗੜੇ ਦੇ ਸਰੂਪ, ਇਤਿਹਾਸ ਅਤੇ ਵਿਸ਼ਵਵਿਆਪੀ ਪ੍ਰਸਿੱਧੀ ਦਾ ਵਰਣਨ ਹੈ।
+PSG-011-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰੰਸ਼ ਸਾਰ ਕਿਹੜਾ ਹੈ?	ਭੰਗੜਾ ਖੇਤੀ ਸੱਭਿਆਚਾਰ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਅੱਜ ਵਿਸ਼ਵ ਪੱਧਰ 'ਤੇ ਪ੍ਰਵਾਨਿਤ ਊਰਜਾਵਾਨ ਲੋਕ-ਨਾਚ ਬਣ ਚੁੱਕਾ ਹੈ	Passage review	PSG-011	ਪੈਰੇ ਦਾ ਸਮੁੱਚਾ ਸਾਰ ਭੰਗੜੇ ਦੀ ਲੋਕ-ਪਰੰਪਰਾ ਤੋਂ ਵਿਸ਼ਵ ਪੱਧਰੀ ਯਾਤਰਾ ਨੂੰ ਬਿਆਨ ਕਰਦਾ ਹੈ।
+PSG-012-Q1	factual	ਪੰਜਾਬ ਵਿੱਚ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੇ ਡਿੱਗਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਦੱਸਿਆ ਗਿਆ ਹੈ?	ਝੋਨੇ ਦੀ ਬੇਹਿਸਾਬ ਕਾਸ਼ਤ ਅਤੇ ਸਿੰਜਾਈ ਦੇ ਪੁਰਾਣੇ ਤਰੀਕੇ	Passage review	PSG-012	ਪੈਰੇ ਅਨੁਸਾਰ ਝੋਨੇ ਦੀ ਫ਼ਸਲ ਲਈ ਬੇਹਿਸਾਬ ਜ਼ਮੀਨੀ ਪਾਣੀ ਕੱਢਣ ਕਾਰਨ ਪਾਣੀ ਦਾ ਪੱਧਰ ਡਿੱਗ ਰਿਹਾ ਹੈ।
+PSG-012-Q2	inferential	ਜਲ-ਸੰਕਟ ਤੋਂ ਬਚਣ ਲਈ ਲੇਖਕ ਕੀ ਸੁਝਾਅ ਦਿੰਦਾ ਹੈ?	ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ ਅਤੇ ਤੁਪਕਾ ਸਿੰਜਾਈ ਤਕਨੀਕ ਅਪਣਾਉਣਾ	Passage review	PSG-012	ਪੈਰੇ ਦੇ ਅੰਤ ਵਿੱਚ ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ ਅਤੇ ਤੁਪਕਾ ਸਿੰਜਾਈ ਨੂੰ ਹੱਲ ਵਜੋਂ ਸੁਝਾਇਆ ਗਿਆ ਹੈ।
+PSG-012-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਉੱਤਮ ਸਿਰਲੇਖ ਚੁਣੋ।	ਪੰਜਾਬ ਦਾ ਜਲ-ਸੰਕਟ: ਚੁਣੌਤੀਆਂ ਅਤੇ ਹੱਲ	Passage review	PSG-012	ਸਮੁੱਚਾ ਪੈਰਾ ਪੰਜਾਬ ਦੇ ਪਾਣੀ ਦੇ ਗੰਭੀਰ ਸੰਕਟ ਅਤੇ ਇਸ ਦੇ ਬਚਾਅ 'ਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-012-Q4	summary	ਇਸ ਪੈਰੇ ਦਾ ਕੇਂਦਰੀ ਸਾਰ ਕੀ ਹੈ?	ਬੇਹਿਸਾਬ ਪਾਣੀ ਕੱਢਣ ਨਾਲ ਪੰਜਾਬ ਮਾਰੂਥਲ ਬਣਨ ਵੱਲ ਵਧ ਰਿਹਾ ਹੈ, ਜਿਸ ਲਈ ਫ਼ਸਲੀ ਚੱਕਰ ਬਦਲਣਾ ਲਾਜ਼ਮੀ ਹੈ	Passage review	PSG-012	ਪੈਰਾ ਪੰਜਾਬ ਦੇ ਡਾਰਕ ਜ਼ੋਨ ਬਣਨ ਦੇ ਖ਼ਤਰੇ ਅਤੇ ਫ਼ਸਲੀ ਬਦਲਾਅ ਦੀ ਲੋੜ ਨੂੰ ਮੁੱਖ ਸੰਦੇਸ਼ ਵਜੋਂ ਪੇਸ਼ ਕਰਦਾ ਹੈ।
+PSG-013-Q1	factual	ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਜੀ ਨੂੰ ਕਿਸ ਉਮਰ ਵਿੱਚ ਸ਼ਹੀਦੀ ਪ੍ਰਾਪਤ ਹੋਈ?	ਉੱਨੀ (19) ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ	Passage review	PSG-013	ਪੈਰੇ ਵਿੱਚ ਸਪਸ਼ਟ ਲਿਖਿਆ ਹੈ ਕਿ ਮਹਿਜ਼ 19 ਸਾਲਾਂ ਦੀ ਉਮਰ ਵਿੱਚ ਉਹਨਾਂ ਨੇ ਸ਼ਹਾਦਤ ਦਾ ਜਾਮ ਪੀਤਾ।
+PSG-013-Q2	inferential	ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਜੀ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਬਾਰੇ ਕੀ ਵਿਚਾਰ ਰੱਖਦੇ ਸਨ?	ਉਹ ਸਰਾਭਾ ਜੀ ਨੂੰ ਆਪਣਾ ਆਦਰਸ਼ ਅਤੇ ਪ੍ਰੇਰਨਾ-ਸਰੋਤ ਮੰਨਦੇ ਸਨ	Passage review	PSG-013	ਪੈਰੇ ਅਨੁਸਾਰ ਭਗਤ ਸਿੰਘ ਜੀ ਸਰਾਭਾ ਜੀ ਨੂੰ ਆਪਣਾ ਰਾਜਨੀਤਿਕ ਗੁਰੂ ਅਤੇ ਪ੍ਰੇਰਨਾ ਮੰਨਦੇ ਸਨ।
+PSG-013-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ: ਗ਼ਦਰ ਲਹਿਰ ਦਾ ਅਮਰ ਨਾਇਕ	Passage review	PSG-013	ਪੈਰਾ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਦੀ ਗ਼ਦਰ ਲਹਿਰ ਵਿੱਚ ਭੂਮਿਕਾ ਅਤੇ ਸ਼ਹਾਦਤ 'ਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-013-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰੰਸ਼ ਕੀ ਬਣਦਾ ਹੈ?	ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਨੇ ਛੋਟੀ ਉਮਰ ਵਿੱਚ ਗ਼ਦਰ ਅੰਦੋਲਨ ਰਾਹੀਂ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ ਵਿੱਚ ਅਮਰ ਯੋਗਦਾਨ ਪਾਇਆ	Passage review	PSG-013	ਪੈਰੇ ਦਾ ਸਮੁੱਚਾ ਨਿਚੋੜ ਸਰਾਭਾ ਜੀ ਦੀ ਛੋਟੀ ਉਮਰ ਦੀ ਮਹਾਨ ਕ੍ਰਾਂਤੀਕਾਰੀ ਦੇਣ ਹੈ।
+PSG-014-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਕੰਮ ਨੂੰ ਆਖ਼ਰੀ ਵੇਲੇ ਤੱਕ ਟਾਲਣ ਨਾਲ ਕੀ ਵਧ ਸਕਦਾ ਹੈ?	ਘਬਰਾਹਟ ਅਤੇ ਗ਼ਲਤੀਆਂ	Answer in passage	PSG-014	ਪੈਰੇ ਵਿੱਚ ਸਪਸ਼ਟ ਹੈ ਕਿ ਕੰਮ ਟਾਲਣ ਨਾਲ ਘਬਰਾਹਟ ਅਤੇ ਗ਼ਲਤੀਆਂ ਵਧ ਸਕਦੀਆਂ ਹਨ।
+PSG-014-Q2	inferential	ਲੇਖਕ ਦੀ ਸੋਚ ਅਨੁਸਾਰ ਸਮੇਂ ਦੀ ਚੰਗੀ ਯੋਜਨਾ ਦਾ ਮੂਲ ਕੀ ਹੈ?	ਤਰਜੀਹ ਅਨੁਸਾਰ ਕੰਮ ਵੰਡ ਕੇ ਸਮੇਂ ਸਿਰ ਕਰਨਾ	Passage review	PSG-014	ਪੈਰਾ ਤਰਜੀਹ, ਛੋਟੇ ਹਿੱਸਿਆਂ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮੇਂ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-014-Q3	title	ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।	ਸਮੇਂ ਦੀ ਸੁਚੱਜੀ ਵਰਤੋਂ	Passage review	PSG-014	ਪੈਰੇ ਦਾ ਕੇਂਦਰ ਸਮੇਂ ਨੂੰ ਤਰਜੀਹ ਅਤੇ ਯੋਜਨਾ ਨਾਲ ਵਰਤਣ ਉੱਤੇ ਹੈ।
+PSG-014-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸਮੇਂ ਦੀ ਕਦਰ ਸਹੀ ਕੰਮ ਨੂੰ ਯੋਜਨਾ ਨਾਲ ਸਹੀ ਵੇਲੇ ਕਰਨ ਵਿੱਚ ਹੈ	Passage review	PSG-014	ਲੇਖਕ ਰੁੱਝੇ ਰਹਿਣ ਦੀ ਬਜਾਏ ਸੁਚੱਜੀ ਅਤੇ ਸਮੇਂ-ਸਿਰ ਕਾਰਵਾਈ ਨੂੰ ਮਹੱਤਵ ਦਿੰਦਾ ਹੈ।
+PSG-015-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਨਿਯਮਿਤ ਪੜ੍ਹਨ ਨਾਲ ਕਿਹੜੀ ਸਮਰੱਥਾ ਵਧਦੀ ਹੈ?	ਸ਼ਬਦ-ਭੰਡਾਰ ਅਤੇ ਸਮਝ	Passage review	PSG-015	ਪੈਰੇ ਵਿੱਚ ਸ਼ਬਦ-ਭੰਡਾਰ, ਵਾਕ-ਰਚਨਾ ਅਤੇ ਵਿਸ਼ਿਆਂ ਦੀ ਸਮਝ ਵਧਣ ਦੀ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ।
+PSG-015-Q2	inferential	ਪਾਠ-ਪੁਸਤਕ ਤੋਂ ਬਾਹਰ ਦੀਆਂ ਰਚਨਾਵਾਂ ਪੜ੍ਹਨ ਦਾ ਮੁੱਖ ਲਾਭ ਕੀ ਨਿਕਲਦਾ ਹੈ?	ਇੱਕ ਮਸਲੇ ਨੂੰ ਕਈ ਨਜ਼ਰੀਆਂ ਨਾਲ ਦੇਖਣ ਦੀ ਸਮਰੱਥਾ	Passage review	PSG-015	ਵੱਖਰੀਆਂ ਰਚਨਾਵਾਂ ਨਵੇਂ ਵਿਚਾਰ ਅਤੇ ਨਜ਼ਰੀਏ ਦਿੰਦੀਆਂ ਹਨ।
+PSG-015-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਪੁਸਤਕਾਲਾ ਅਤੇ ਪੜ੍ਹਨ ਦੀ ਸੰਸਕ੍ਰਿਤੀ	Passage review	PSG-015	ਪੈਰਾ ਪੁਸਤਕਾਲੇ ਅਤੇ ਨਿਯਮਿਤ ਪੜ੍ਹਨ ਦੇ ਬੌਧਿਕ ਲਾਭਾਂ ਬਾਰੇ ਹੈ।
+PSG-015-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕਿਹੜਾ ਹੈ?	ਰੋਜ਼ਾਨਾ ਪੜ੍ਹਨ ਨਾਲ ਭਾਸ਼ਾ, ਸਮਝ ਅਤੇ ਸੋਚ ਦਾ ਵਿਕਾਸ ਹੁੰਦਾ ਹੈ	Passage review	PSG-015	ਪੈਰੇ ਵਿੱਚ ਨਿਯਮਿਤ ਪੜ੍ਹਨ ਨੂੰ ਭਾਸ਼ਾਈ ਅਤੇ ਬੌਧਿਕ ਵਿਕਾਸ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-016-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਖ਼ਬਰ ਅੱਗੇ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਜਾਂਚਣਾ ਚਾਹੀਦਾ ਹੈ?	ਤਾਰੀਖ਼, ਸਰੋਤ ਅਤੇ ਹੋਰ ਭਰੋਸੇਯੋਗ ਥਾਵਾਂ	Answer in passage	PSG-016	ਪੈਰਾ ਤਾਰੀਖ਼, ਸਰੋਤ ਅਤੇ ਹੋਰ ਭਰੋਸੇਯੋਗ ਸਰੋਤਾਂ ਨਾਲ ਮਿਲਾਣ ਦੀ ਸਲਾਹ ਦਿੰਦਾ ਹੈ।
+PSG-016-Q2	inferential	ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਦੀ ਸਭ ਤੋਂ ਵਿਆਪਕ ਸਮਝ ਕਿਹੜੀ ਹੈ?	ਤਕਨਾਲੋਜੀ ਨੂੰ ਸਮਝਦਾਰੀ, ਜਾਂਚ ਅਤੇ ਸੁਰੱਖਿਆ ਨਾਲ ਵਰਤਣਾ	Passage review	PSG-016	ਪੈਰਾ ਤਕਨੀਕੀ ਵਰਤੋਂ ਨਾਲ ਸਰੋਤ-ਜਾਂਚ ਅਤੇ ਨਿੱਜਤਾ ਦੀ ਸੁਰੱਖਿਆ ਜੋੜਦਾ ਹੈ।
+PSG-016-Q3	title	ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਜ਼ਿੰਮੇਵਾਰ ਡਿਜੀਟਲ ਵਰਤੋਂ	Passage review	PSG-016	ਪੈਰਾ ਸੁਰੱਖਿਅਤ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਡਿਜੀਟਲ ਵਿਹਾਰ ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-016-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸੰਦੇਸ਼ ਕੀ ਹੈ?	ਆਨਲਾਈਨ ਜਾਣਕਾਰੀ ਨੂੰ ਪਰਖ ਕੇ ਅਤੇ ਨਿੱਜਤਾ ਸੰਭਾਲ ਕੇ ਵਰਤਣਾ ਚਾਹੀਦਾ ਹੈ	Passage review	PSG-016	ਲੇਖਕ ਡਿਜੀਟਲ ਸਹੂਲਤ ਨਾਲ ਸਹੀਪਣ ਅਤੇ ਸੁਰੱਖਿਆ ਨੂੰ ਜੋੜਦਾ ਹੈ।
+PSG-017-Q1	factual	ਪੈਰੇ ਵਿੱਚ ਗੱਡੀ ਧੋਣ ਲਈ ਕਿਹੜਾ ਤਰੀਕਾ ਸੁਝਾਇਆ ਗਿਆ ਹੈ?	ਪਾਈਪ ਦੀ ਥਾਂ ਬਾਲਟੀ ਵਰਤਣਾ	Answer in passage	PSG-017	ਪੈਰੇ ਵਿੱਚ ਪਾਣੀ ਬਚਾਉਣ ਲਈ ਬਾਲਟੀ ਵਰਤਣ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਗਈ ਹੈ।
+PSG-017-Q2	inferential	ਲੇਖਕ ਛੋਟੀਆਂ ਆਦਤਾਂ ਨੂੰ ਮਹੱਤਵਪੂਰਨ ਕਿਉਂ ਮੰਨਦਾ ਹੈ?	ਕਈ ਲੋਕਾਂ ਵੱਲੋਂ ਲਗਾਤਾਰ ਅਪਣਾਉਣ ਨਾਲ ਕੁੱਲ ਬਚਤ ਵੱਡੀ ਹੋ ਸਕਦੀ ਹੈ	Passage review	PSG-017	ਪੈਰੇ ਦਾ ਭਾਵ ਹੈ ਕਿ ਛੋਟੇ ਕਦਮ ਸਾਂਝੇ ਤੌਰ ’ਤੇ ਵੱਡਾ ਪ੍ਰਭਾਵ ਪਾ ਸਕਦੇ ਹਨ।
+PSG-017-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕਿਹੜਾ ਹੈ?	ਪਾਣੀ ਦੀ ਬਚਤ: ਛੋਟੇ ਕਦਮ, ਵੱਡਾ ਅਸਰ	Passage review	PSG-017	ਪੈਰਾ ਰੋਜ਼ਾਨਾ ਦੇ ਛੋਟੇ ਕਦਮਾਂ ਰਾਹੀਂ ਪਾਣੀ ਬਚਾਉਣ ਬਾਰੇ ਹੈ।
+PSG-017-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਪਾਣੀ ਬਚਾਉਣ ਲਈ ਵਿਅਕਤੀਗਤ ਆਦਤ ਅਤੇ ਸਾਂਝੀ ਜਾਗਰੂਕਤਾ ਦੋਵੇਂ ਲੋੜੀਂਦੀਆਂ ਹਨ	Passage review	PSG-017	ਲੇਖਕ ਨਿੱਜੀ ਕਦਮਾਂ ਅਤੇ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦੋਹਾਂ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-018-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ ਕਰਦਿਆਂ ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਦੇਖਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ?	ਖੇਤ ਦੀ ਹਾਲਤ, ਪਾਣੀ ਅਤੇ ਮੰਡੀ ਦੀ ਮੰਗ	Passage review	PSG-018	ਪੈਰੇ ਵਿੱਚ ਇਹ ਤਿੰਨ ਗੱਲਾਂ ਸਪਸ਼ਟ ਤੌਰ ’ਤੇ ਦਿੱਤੀਆਂ ਗਈਆਂ ਹਨ।
+PSG-018-Q2	inferential	ਪੈਰੇ ਤੋਂ ਕਿਹੜਾ ਨਿਸ਼ਕਰਸ਼ ਨਿਕਲਦਾ ਹੈ?	ਵਿਭਿੰਨਤਾ ਲਈ ਖੇਤੀ ਅਤੇ ਮੰਡੀ ਦੋਹਾਂ ਦੀ ਯੋਜਨਾ ਲਾਜ਼ਮੀ ਹੈ	Passage review	PSG-018	ਲੇਖਕ ਫ਼ਸਲ ਚੋਣ ਦੇ ਨਾਲ ਖ਼ਰੀਦ, ਸਟੋਰੇਜ ਅਤੇ ਮੰਡੀ ਦੀ ਜਾਣਕਾਰੀ ਨੂੰ ਵੀ ਜ਼ਰੂਰੀ ਦੱਸਦਾ ਹੈ।
+PSG-018-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ ਅਤੇ ਸੁਚੱਜੀ ਖੇਤੀ ਯੋਜਨਾ	Passage review	PSG-018	ਪੈਰਾ ਫ਼ਸਲੀ ਵੱਖਰੇਪਣ ਨੂੰ ਯੋਜਨਾ ਅਤੇ ਮੰਡੀ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-018-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕਿਹੜਾ ਹੈ?	ਵੱਖ-ਵੱਖ ਫ਼ਸਲਾਂ ਨਾਲ ਜੋਖਮ ਘਟ ਸਕਦਾ ਹੈ, ਪਰ ਜਾਣਕਾਰੀ ਅਤੇ ਮੰਡੀ ਸਹਾਇਤਾ ਵੀ ਜ਼ਰੂਰੀ ਹੈ	Passage review	PSG-018	ਪੈਰਾ ਵਿਭਿੰਨਤਾ ਦੇ ਲਾਭਾਂ ਨਾਲ ਲੋੜੀਂਦੀ ਸਹਾਇਕ ਜਾਣਕਾਰੀ ਨੂੰ ਵੀ ਰੇਖਾਂਕਿਤ ਕਰਦਾ ਹੈ।
+PSG-019-Q1	factual	ਗਿੱਲੇ ਅਤੇ ਸੁੱਕੇ ਕੂੜੇ ਨੂੰ ਮਿਲਾਉਣ ਨਾਲ ਕੀ ਸਮੱਸਿਆ ਹੋ ਸਕਦੀ ਹੈ?	ਰੀਸਾਈਕਲ ਹੋ ਸਕਣ ਵਾਲੀ ਸਮੱਗਰੀ ਗੰਦੀ ਹੋ ਸਕਦੀ ਹੈ	Passage review	PSG-019	ਪੈਰੇ ਅਨੁਸਾਰ ਮਿਲਿਆ ਹੋਇਆ ਕੂੜਾ ਦੁਬਾਰਾ ਵਰਤੋਂਯੋਗ ਸਮੱਗਰੀ ਨੂੰ ਵੀ ਗੰਦਾ ਕਰ ਸਕਦਾ ਹੈ।
+PSG-019-Q2	inferential	ਕੂੜੇ ਦੀ ਛਾਂਟ ਘਰ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਵੱਡਾ ਲਾਭ ਕੀ ਹੈ?	ਕੂੜਾ ਇਕੱਠਾ ਕਰਨਾ ਤੇ ਸੰਭਾਲਣਾ ਸੌਖਾ ਹੋ ਜਾਂਦਾ ਹੈ	Passage review	PSG-019	ਸ਼ੁਰੂਆਤੀ ਛਾਂਟ ਨਾਲ ਅਗਲੇ ਪੜਾਅ ਵਿੱਚ ਸਮੱਗਰੀ ਨੂੰ ਸੰਭਾਲਣਾ ਆਸਾਨ ਹੁੰਦਾ ਹੈ।
+PSG-019-Q3	title	ਪੈਰੇ ਲਈ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਘਰ ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੀ ਕੂੜਾ-ਛਾਂਟ	Passage review	PSG-019	ਪੈਰਾ ਘਰੇਲੂ ਪੱਧਰ ਉੱਤੇ ਕੂੜੇ ਨੂੰ ਵੱਖ ਕਰਨ ਦੇ ਮਹੱਤਵ ਬਾਰੇ ਹੈ।
+PSG-019-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਸੁਚੱਜੀ ਸਫ਼ਾਈ ਲਈ ਕੂੜੇ ਨੂੰ ਕਿਸਮ ਅਨੁਸਾਰ ਵੱਖ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ	Passage review	PSG-019	ਲੇਖਕ ਸਫ਼ਾਈ ਨੂੰ ਢੰਗ ਨਾਲ ਛਾਂਟ ਅਤੇ ਪ੍ਰਬੰਧ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-020-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਲੋਕ ਜਨਤਕ ਆਵਾਜਾਈ ਕਦੋਂ ਵੱਧ ਚੁਣਦੇ ਹਨ?	ਜਦੋਂ ਸੇਵਾ ਸਮੇਂ-ਸਿਰ, ਸੁਰੱਖਿਅਤ ਅਤੇ ਆਸਾਨੀ ਨਾਲ ਉਪਲਬਧ ਹੋਵੇ	Answer in passage	PSG-020	ਪੈਰਾ ਸੇਵਾ ਦੀ ਸਮਾਂਬੱਧਤਾ, ਸੁਰੱਖਿਆ ਅਤੇ ਉਪਲਬਧਤਾ ਨੂੰ ਮੁੱਖ ਗੁਣ ਦੱਸਦਾ ਹੈ।
+PSG-020-Q2	inferential	ਸਿਰਫ਼ ਬੱਸਾਂ ਦੀ ਗਿਣਤੀ ਵਧਾਉਣਾ ਕਿਉਂ ਕਾਫ਼ੀ ਨਹੀਂ?	ਕਿਉਂਕਿ ਰੂਟ, ਸਟਾਪ, ਸਮਾਂ ਅਤੇ ਪਹੁੰਚ ਵੀ ਵਰਤੋਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ	Passage review	PSG-020	ਪੈਰਾ ਪੂਰੀ ਯਾਤਰਾ-ਸੇਵਾ ਦੀ ਗੁਣਵੱਤਾ ਨੂੰ ਜ਼ਰੂਰੀ ਮੰਨਦਾ ਹੈ।
+PSG-020-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੁਚੱਜੀ ਜਨਤਕ ਆਵਾਜਾਈ ਦੀ ਲੋੜ	Passage review	PSG-020	ਪੈਰਾ ਜਨਤਕ ਆਵਾਜਾਈ ਦੀ ਕੁਸ਼ਲਤਾ ਅਤੇ ਸੇਵਾ-ਗੁਣਵੱਤਾ ਬਾਰੇ ਹੈ।
+PSG-020-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਜਨਤਕ ਆਵਾਜਾਈ ਭੀੜ ਘਟਾਉਣ ਵਿੱਚ ਸਹਾਇਕ ਹੈ ਜੇ ਸੇਵਾ ਭਰੋਸੇਯੋਗ ਅਤੇ ਪਹੁੰਚਯੋਗ ਹੋਵੇ	Passage review	PSG-020	ਲੇਖਕ ਲਾਭ ਨੂੰ ਚੰਗੀ ਯੋਜਨਾ ਅਤੇ ਭਰੋਸੇਯੋਗ ਸੇਵਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-021-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਖੇਡ-ਸੰਸਕਾਰ ਦਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?	ਹਾਰ ਤੋਂ ਸਿੱਖਣਾ ਅਤੇ ਨਿਯਮਿਤ ਅਭਿਆਸ	Passage review	PSG-021	ਪੈਰੇ ਵਿੱਚ ਅਭਿਆਸ, ਸਮੇਂ ਦੀ ਪਾਬੰਦੀ, ਸਤਿਕਾਰ ਅਤੇ ਹਾਰ ਤੋਂ ਸਿੱਖਣ ਨੂੰ ਮਹੱਤਵ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+PSG-021-Q2	inferential	ਟੀਮ ਖੇਡਾਂ ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਕਾਬਲੀਅਤ ਕਦੋਂ ਵਧੇਰੇ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਹੁੰਦੀ ਹੈ?	ਜਦੋਂ ਉਹ ਸਾਂਝੀ ਯੋਜਨਾ ਅਤੇ ਸਹਿਯੋਗ ਨਾਲ ਜੁੜੇ	Passage review	PSG-021	ਪੈਰੇ ਅਨੁਸਾਰ ਵਿਅਕਤੀਗਤ ਯੋਗਤਾ ਨੂੰ ਟੀਮ ਦੀ ਸਾਂਝੀ ਯੋਜਨਾ ਨਾਲ ਜੋੜਨਾ ਜ਼ਰੂਰੀ ਹੈ।
+PSG-021-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਖੇਡਾਂ: ਜਿੱਤ ਤੋਂ ਪਰੇ ਸਿੱਖਿਆ	Passage review	PSG-021	ਪੈਰਾ ਖੇਡਾਂ ਰਾਹੀਂ ਅਨੁਸ਼ਾਸਨ, ਸਹਿਯੋਗ ਅਤੇ ਸਿੱਖਣ ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੈ।
+PSG-021-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕਿਹੜਾ ਹੈ?	ਖੇਡਾਂ ਸਰੀਰਕ ਯੋਗਤਾ ਦੇ ਨਾਲ ਅਨੁਸ਼ਾਸਨ, ਧੀਰਜ ਅਤੇ ਟੀਮ ਭਾਵਨਾ ਵੀ ਵਿਕਸਿਤ ਕਰਦੀਆਂ ਹਨ	Passage review	PSG-021	ਲੇਖਕ ਖੇਡਾਂ ਦੇ ਵਿਅਕਤੀਗਤ ਅਤੇ ਸਮਾਜਿਕ ਦੋਵੇਂ ਲਾਭ ਦਰਸਾਉਂਦਾ ਹੈ।
+PSG-022-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਸੰਤੁਲਿਤ ਭੋਜਨ ਦੀ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾ ਕੀ ਹੈ?	ਵੱਖ-ਵੱਖ ਭੋਜਨ ਸਮੂਹਾਂ ਨੂੰ ਲੋੜ ਅਨੁਸਾਰ ਸ਼ਾਮਲ ਕਰਨਾ	Answer in passage	PSG-022	ਪੈਰੇ ਵਿੱਚ ਵੱਖਰੇ ਭੋਜਨ ਸਮੂਹਾਂ ਦੇ ਸੰਤੁਲਨ ਨੂੰ ਮੁੱਖ ਗੱਲ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-022-Q2	inferential	ਚਮਕਦਾਰ ਪੈਕਿੰਗ ਬਾਰੇ ਲੇਖਕ ਦਾ ਕੀ ਭਾਵ ਹੈ?	ਸਿਰਫ਼ ਪੈਕਿੰਗ ਦੇਖ ਕੇ ਨਹੀਂ ਕਿਹਾ ਜਾ ਸਕਦਾ ਕਿ ਖਾਣਾ ਸਿਹਤ ਲਈ ਚੰਗਾ ਹੈ	Passage review	PSG-022	ਚਮਕਦਾਰ ਪੈਕਿੰਗ ਤੋਂ ਖਾਣੇ ਦੇ ਪੋਸ਼ਕ ਤੱਤਾਂ ਦਾ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ।
+PSG-022-Q3	title	ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੰਤੁਲਿਤ ਭੋਜਨ ਦੀ ਸਹੀ ਸਮਝ	Passage review	PSG-022	ਪੈਰਾ ਭੋਜਨ ਵਿੱਚ ਵੱਖਰਾਪਣ, ਮਾਤਰਾ ਅਤੇ ਨਿਯਮਿਤਤਾ ਬਾਰੇ ਹੈ।
+PSG-022-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਸਿਹਤਮੰਦ ਭੋਜਨ ਲਈ ਵੱਖਰਾਪਣ, ਢੁਕਵੀਂ ਮਾਤਰਾ ਅਤੇ ਨਿਯਮਿਤਤਾ ਜ਼ਰੂਰੀ ਹਨ	Passage review	PSG-022	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸੰਦੇਸ਼ ਭੋਜਨ ਵਿੱਚ ਸੰਤੁਲਨ ਅਤੇ ਵੱਖਰਾਪਣ ਹੈ।
+PSG-023-Q1	factual	ਪੈਰੇ ਵਿੱਚ ਸੌਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਆਦਤ ਲਾਭਕਾਰੀ ਦੱਸੀ ਗਈ ਹੈ?	ਕੰਮ ਸਮੇਟ ਕੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਬਣਾਉਣਾ	Passage review	PSG-023	ਪੈਰੇ ਵਿੱਚ ਕੰਮ ਸਮੇਟਣ ਅਤੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਦੀ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ।
+PSG-023-Q2	inferential	ਲੇਖਕ 'ਸਥਿਰ ਢਾਂਚੇ' ਨਾਲ ਕੀ ਭਾਵ ਲੈਂਦਾ ਹੈ?	ਆਰਾਮ ਅਤੇ ਕੰਮ ਲਈ ਲਗਭਗ ਨਿਯਮਿਤ ਰੁਟੀਨ	Passage review	PSG-023	ਪੈਰਾ ਨਿਯਮਿਤਤਾ ਨੂੰ ਲਚਕੀਲੇ ਪਰ ਸਥਿਰ ਰੁਟੀਨ ਵਜੋਂ ਪੇਸ਼ ਕਰਦਾ ਹੈ।
+PSG-023-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੁਚੱਜੀ ਦਿਨਚਰਿਆ ਅਤੇ ਆਰਾਮ	Passage review	PSG-023	ਪੈਰਾ ਨਿਯਮਿਤ ਆਰਾਮ ਅਤੇ ਦਿਨਚਰਿਆ ਦੇ ਸੰਬੰਧ ਬਾਰੇ ਹੈ।
+PSG-023-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਨਿਯਮਿਤ ਸੌਣ-ਜਾਗਣ ਦੀ ਰੁਟੀਨ ਅਗਲੇ ਦਿਨ ਦੇ ਕੰਮ ਲਈ ਸੁਚੱਜਾ ਢਾਂਚਾ ਦਿੰਦੀ ਹੈ	Passage review	PSG-023	ਲੇਖਕ ਸਥਿਰ ਰੁਟੀਨ ਅਤੇ ਆਰਾਮ ਨੂੰ ਸੁਚੱਜੇ ਦਿਨ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-024-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਰੁੱਖ ਸ਼ਹਿਰੀ ਗਰਮੀ ਘਟਾਉਣ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕਰਦੇ ਹਨ?	ਛਾਂ ਅਤੇ ਪੱਤਿਆਂ ਰਾਹੀਂ ਨਮੀ ਦੇ ਕੇ	Passage review	PSG-024	ਪੈਰੇ ਵਿੱਚ ਛਾਂ ਅਤੇ ਪੱਤਿਆਂ ਰਾਹੀਂ ਨਮੀ ਨੂੰ ਰੁੱਖਾਂ ਦਾ ਮੁੱਖ ਲਾਭ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-024-Q2	inferential	ਰੁੱਖ ਲਗਾਉਣ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਸਿਰਫ਼ ਗਿਣਤੀ ਕਿਉਂ ਕਾਫ਼ੀ ਨਹੀਂ?	ਕਿਉਂਕਿ ਥਾਂ, ਕਿਸਮ ਅਤੇ ਦੇਖਭਾਲ ਵੀ ਜੀਵਿਤ ਰਹਿਣ ਤੇ ਲਾਭ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ	Passage review	PSG-024	ਪੈਰਾ ਸਹੀ ਥਾਂ, ਢੁਕਵੀਂ ਕਿਸਮ ਅਤੇ ਦੇਖਭਾਲ ਨੂੰ ਲਾਜ਼ਮੀ ਦੱਸਦਾ ਹੈ।
+PSG-024-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਰੁੱਖ: ਛਾਂ ਤੋਂ ਅੱਗੇ	Passage review	PSG-024	ਪੈਰਾ ਸ਼ਹਿਰੀ ਰੁੱਖਾਂ ਦੇ ਵਾਤਾਵਰਣ ਸੰਬੰਧੀ ਲਾਭ ਅਤੇ ਯੋਜਨਾ ਦੋਹਾਂ ਬਾਰੇ ਹੈ।
+PSG-024-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸੋਚ-ਸਮਝ ਕੇ ਲਗਾਏ ਅਤੇ ਸੰਭਾਲੇ ਰੁੱਖ ਸ਼ਹਿਰੀ ਵਾਤਾਵਰਨ ਨੂੰ ਸੁਧਾਰ ਸਕਦੇ ਹਨ	Passage review	PSG-024	ਲੇਖਕ ਰੁੱਖ ਲਗਾਉਣ ਨੂੰ ਯੋਜਨਾ ਅਤੇ ਦੇਖਭਾਲ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-025-Q1	factual	ਛੱਤ ਦਾ ਮੀਂਹ-ਪਾਣੀ ਇਕੱਠਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?	ਪਹਿਲੀ ਗੰਧਲੀ ਧਾਰ ਵੱਖ ਕਰਕੇ ਪਾਣੀ ਛਾਣਨਾ	Passage review	PSG-025	ਪੈਰੇ ਵਿੱਚ ਪਹਿਲੀ ਧਾਰ ਵੱਖ ਕਰਨ ਅਤੇ ਛਾਣ-ਪ੍ਰਣਾਲੀ ਦੀ ਲੋੜ ਦੱਸੀ ਗਈ ਹੈ।
+PSG-025-Q2	inferential	ਇੱਕੋ ਵਰਖਾ-ਜਲ ਪ੍ਰਣਾਲੀ ਹਰ ਥਾਂ ਕਿਉਂ ਨਹੀਂ ਚੱਲ ਸਕਦੀ?	ਕਿਉਂਕਿ ਮਿੱਟੀ, ਇਮਾਰਤ, ਵਰਖਾ ਅਤੇ ਲੋੜ ਵੱਖ ਹੁੰਦੀ ਹੈ	Passage review	PSG-025	ਪੈਰਾ ਸਥਾਨਕ ਹਾਲਾਤਾਂ ਅਨੁਸਾਰ ਤਰੀਕਾ ਚੁਣਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+PSG-025-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਮੀਂਹ ਦੇ ਪਾਣੀ ਦੀ ਸੰਭਾਲ ਅਤੇ ਵਰਤੋਂ	Passage review	PSG-025	ਪੈਰਾ ਵਰਖਾ-ਜਲ ਨੂੰ ਇਕੱਠਾ ਜਾਂ ਧਰਤੀ ਵਿੱਚ ਸਮਾਉਣ ਦੇ ਤਰੀਕਿਆਂ ਬਾਰੇ ਹੈ।
+PSG-025-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਵਰਖਾ-ਜਲ ਸੰਭਾਲ ਸਥਾਨਕ ਹਾਲਾਤਾਂ ਅਨੁਸਾਰ ਪਾਣੀ ਇਕੱਠਾ ਕਰਨ ਜਾਂ ਰੀਚਾਰਜ ਕਰਨ ਦੀ ਯੋਜਨਾ ਹੈ	Passage review	PSG-025	ਲੇਖਕ ਵਰਖਾ-ਜਲ ਸੰਭਾਲ ਨੂੰ ਸਥਾਨਕ ਯੋਜਨਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-026-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਮਿੱਟੀ ਦੀ ਸਿਹਤ ਲਈ ਕਿਹੜਾ ਕਦਮ ਲਾਭਕਾਰੀ ਹੈ?	ਫ਼ਸਲ-ਚੱਕਰ ਅਤੇ ਜੈਵਿਕ ਪਦਾਰਥ ਦੀ ਸੰਭਾਲ	Passage review	PSG-026	ਪੈਰੇ ਵਿੱਚ ਫ਼ਸਲ-ਚੱਕਰ ਅਤੇ ਜੈਵਿਕ ਪਦਾਰਥ ਨੂੰ ਮਿੱਟੀ ਦੀ ਲੰਬੀ ਸਿਹਤ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-026-Q2	inferential	ਮਿੱਟੀ ਦੀ ਜਾਂਚ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ?	ਇਹ ਲੋੜ ਅਨੁਸਾਰ ਪੋਸ਼ਕ ਤੱਤ ਦੇਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ	Passage review	PSG-026	ਜਾਂਚ ਨਾਲ ਮਿੱਟੀ ਦੀ ਹਾਲਤ ਜਾਣ ਕੇ ਖਾਦ ਦੀ ਵਰਤੋਂ ਵਧੇਰੇ ਨਿਸ਼ਾਨੇਵੰਦ ਹੋ ਸਕਦੀ ਹੈ।
+PSG-026-Q3	title	ਸਭ ਤੋਂ ਉਚਿਤ ਸਿਰਲੇਖ ਕਿਹੜਾ ਹੈ?	ਮਿੱਟੀ ਦੀ ਸਿਹਤ: ਖਾਦ ਤੋਂ ਅੱਗੇ	Passage review	PSG-026	ਪੈਰਾ ਮਿੱਟੀ ਦੀ ਉਪਜਾਊ ਸ਼ਕਤੀ ਨੂੰ ਕਈ ਆਪਸੀ ਕਾਰਕਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-026-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਮਿੱਟੀ ਦੀ ਉਪਜਾਊ ਸ਼ਕਤੀ ਲਈ ਜਾਂਚ, ਜੈਵਿਕ ਪਦਾਰਥ ਅਤੇ ਸੁਚੱਜਾ ਫ਼ਸਲ-ਪ੍ਰਬੰਧ ਮਹੱਤਵਪੂਰਨ ਹਨ	Passage review	PSG-026	ਲੇਖਕ ਮਿੱਟੀ ਨੂੰ ਇਕ ਸੰਪੂਰਨ ਪ੍ਰਣਾਲੀ ਵਜੋਂ ਵੇਖਦਾ ਹੈ।
+PSG-027-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਵਿਗਿਆਨਕ ਸੋਚ ਕਿਸ ਆਧਾਰ ’ਤੇ ਦਾਅਵਾ ਪਰਖਦੀ ਹੈ?	ਸਬੂਤ, ਤਰਕ ਅਤੇ ਜਾਂਚ	Answer in passage	PSG-027	ਪੈਰੇ ਦੀ ਪਹਿਲੀ ਲਾਈਨ ਵਿੱਚ ਸਬੂਤ, ਤਰਕ ਅਤੇ ਜਾਂਚ ਦਾ ਸਪਸ਼ਟ ਜ਼ਿਕਰ ਹੈ।
+PSG-027-Q2	inferential	ਨਵਾਂ ਸਬੂਤ ਮਿਲਣ ਤੇ ਰਾਇ ਬਦਲਣਾ ਕਿਹੜੀ ਗੁਣਵੱਤਾ ਦਰਸਾਉਂਦਾ ਹੈ?	ਸਬੂਤ ਅਨੁਸਾਰ ਸੋਚ ਨੂੰ ਸੋਧਣ ਦੀ ਤਿਆਰੀ	Passage review	PSG-027	ਵਿਗਿਆਨਕ ਸੋਚ ਵਿੱਚ ਨਵੀਂ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਨਤੀਜੇ ਸੋਧੇ ਜਾ ਸਕਦੇ ਹਨ।
+PSG-027-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸਬੂਤ-ਆਧਾਰਿਤ ਸੋਚ	Passage review	PSG-027	ਪੈਰੇ ਦਾ ਕੇਂਦਰ ਦਾਅਵਿਆਂ ਨੂੰ ਸਬੂਤ ਨਾਲ ਪਰਖਣਾ ਹੈ।
+PSG-027-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਵਿਗਿਆਨਕ ਸੋਚ ਸਵਾਲ, ਜਾਂਚ ਅਤੇ ਨਵੇਂ ਸਬੂਤ ਅਨੁਸਾਰ ਰਾਇ ਸੋਧਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਹੈ	Passage review	PSG-027	ਲੇਖਕ ਵਿਗਿਆਨਕ ਸੋਚ ਨੂੰ ਖੁੱਲ੍ਹੀ ਪਰ ਸਬੂਤ-ਆਧਾਰਿਤ ਪ੍ਰਕਿਰਿਆ ਵਜੋਂ ਪੇਸ਼ ਕਰਦਾ ਹੈ।
+PSG-028-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਜਾਣਕਾਰੀ ਦੀ ਜਾਂਚ ਦਾ ਪਹਿਲਾ ਕਦਮ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?	ਮੂਲ ਸਰੋਤ ਅਤੇ ਤਾਰੀਖ਼ ਲੱਭਣਾ	Passage review	PSG-028	ਪੈਰੇ ਵਿੱਚ ਮੂਲ ਸਰੋਤ ਅਤੇ ਤਾਰੀਖ਼ ਦੀ ਜਾਂਚ ਨੂੰ ਮੁੱਢਲਾ ਕਦਮ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-028-Q2	inferential	ਕਈ ਵਾਰ ਅੱਗੇ ਭੇਜਿਆ ਸੁਨੇਹਾ ਸੱਚ ਦਾ ਸਬੂਤ ਕਿਉਂ ਨਹੀਂ?	ਫੈਲਾਅ ਦੀ ਗਿਣਤੀ ਸਰੋਤ ਦੀ ਭਰੋਸੇਯੋਗਤਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ	Passage review	PSG-028	ਲੋਕਪ੍ਰਿਯਤਾ ਜਾਂ ਵਾਰ-ਵਾਰ ਸਾਂਝਾ ਹੋਣਾ ਸੱਚਾਈ ਦਾ ਮਾਪਦੰਡ ਨਹੀਂ।
+PSG-028-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕਿਹੜਾ ਹੈ?	ਸਾਂਝਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ	Passage review	PSG-028	ਪੈਰਾ ਜਾਣਕਾਰੀ ਨੂੰ ਪਰਖਣ ਅਤੇ ਫਿਰ ਸਾਂਝਾ ਕਰਨ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-028-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸੰਦੇਸ਼ ਕੀ ਹੈ?	ਅਧੂਰੀ ਜਾਂ ਬਿਨਾਂ ਪੁਸ਼ਟੀ ਕੀਤੀ ਜਾਣਕਾਰੀ ਨੂੰ ਜਾਂਚੇ ਬਿਨਾਂ ਅੱਗੇ ਨਹੀਂ ਭੇਜਣਾ ਚਾਹੀਦਾ	Passage review	PSG-028	ਲੇਖਕ ਜ਼ਿੰਮੇਵਾਰ ਜਾਣਕਾਰੀ-ਵਿਹਾਰ ਲਈ ਤਸਦੀਕ ਨੂੰ ਲਾਜ਼ਮੀ ਮੰਨਦਾ ਹੈ।
+PSG-029-Q1	factual	ਚੰਗੀ ਟੀਮ ਵਿੱਚ ਭੂਮਿਕਾਵਾਂ ਕਿਹੋ ਜਿਹੀਆਂ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ?	ਸਪਸ਼ਟ, ਪਰ ਸਹਿਯੋਗ ਲਈ ਲਚਕੀਲੀਆਂ	Passage review	PSG-029	ਪੈਰੇ ਵਿੱਚ ਭੂਮਿਕਾਵਾਂ ਦੀ ਸਪਸ਼ਟਤਾ ਅਤੇ ਲੋੜ ਪੈਣ ਤੇ ਪਰਸਪਰ ਮਦਦ ਦੋਹਾਂ ਦੀ ਗੱਲ ਹੈ।
+PSG-029-Q2	inferential	ਅਸਹਿਮਤੀ ਨੂੰ ਕਿਵੇਂ ਸੰਭਾਲਣ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਗਈ ਹੈ?	ਵਿਚਾਰ ਦੀ ਚਰਚਾ ਕਰਕੇ, ਵਿਅਕਤੀਗਤ ਹਮਲੇ ਤੋਂ ਬਚ ਕੇ	Passage review	PSG-029	ਪੈਰਾ ਵਿਚਾਰ ਅਤੇ ਵਿਅਕਤੀ ਵਿੱਚ ਫ਼ਰਕ ਰੱਖਣ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+PSG-029-Q3	title	ਇਸ ਪੈਰੇ ਲਈ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸਹਿਯੋਗ ਨਾਲ ਮਜ਼ਬੂਤ ਟੀਮ	Passage review	PSG-029	ਪੈਰਾ ਸਾਂਝੇ ਮਕਸਦ, ਸੰਚਾਰ ਅਤੇ ਸਹਿਯੋਗ ਬਾਰੇ ਹੈ।
+PSG-029-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕਿਹੜਾ ਹੈ?	ਟੀਮ ਦੀ ਸਫਲਤਾ ਸਪਸ਼ਟ ਭੂਮਿਕਾਵਾਂ, ਸੰਚਾਰ ਅਤੇ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ	Passage review	PSG-029	ਲੇਖਕ ਟੀਮ ਵਰਕ ਨੂੰ ਸਿਰਫ਼ ਵੰਡ ਨਹੀਂ, ਸੰਚਾਰ ਅਤੇ ਸਹਿਯੋਗ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-030-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਕਾਰੀਗਰ ਲਈ ਉਤਪਾਦ ਤੋਂ ਇਲਾਵਾ ਕੀ ਸਮਝਣਾ ਜ਼ਰੂਰੀ ਹੈ?	ਕੀਮਤ, ਪੈਕਿੰਗ ਅਤੇ ਗਾਹਕ ਤੱਕ ਪਹੁੰਚ	Answer in passage	PSG-030	ਪੈਰੇ ਵਿੱਚ ਉਤਪਾਦ ਦੇ ਨਾਲ ਮੰਡੀ-ਸੰਬੰਧੀ ਹੁਨਰਾਂ ਦੀ ਲੋੜ ਦੱਸੀ ਗਈ ਹੈ।
+PSG-030-Q2	inferential	ਤਕਨਾਲੋਜੀ ਦੀ ਕੀ ਭੂਮਿਕਾ ਦੱਸੀ ਗਈ ਹੈ?	ਰਵਾਇਤੀ ਕਲਾ ਦੀ ਪਹੁੰਚ ਅਤੇ ਮੰਡੀ ਵਧਾਉਣ ਦਾ ਸਾਧਨ	Passage review	PSG-030	ਪੈਰਾ ਤਕਨਾਲੋਜੀ ਨੂੰ ਰਵਾਇਤੀ ਹੁਨਰ ਦੀ ਪਹੁੰਚ ਵਧਾਉਣ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-030-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਹਸਤ-ਕਲਾ: ਵਿਰਸਾ ਅਤੇ ਰੋਜ਼ਗਾਰ	Passage review	PSG-030	ਪੈਰਾ ਕਲਾ ਦੀ ਵਿਰਾਸਤੀ ਅਤੇ ਆਰਥਿਕ ਦੋਹਰੀ ਭੂਮਿਕਾ ਦਿਖਾਉਂਦਾ ਹੈ।
+PSG-030-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਚੁਣੋ।	ਰਵਾਇਤੀ ਹੁਨਰ ਨੂੰ ਡਿਜ਼ਾਈਨ, ਗੁਣਵੱਤਾ ਅਤੇ ਮੰਡੀ ਨਾਲ ਜੋੜ ਕੇ ਰੋਜ਼ਗਾਰ ਵਧਾਇਆ ਜਾ ਸਕਦਾ ਹੈ	Passage review	PSG-030	ਲੇਖਕ ਰਵਾਇਤੀ ਕਲਾ ਨੂੰ ਆਧੁਨਿਕ ਮੰਡੀ ਨਾਲ ਜੋੜਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+PSG-031-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਮਹਿਲਾ ਸਿੱਖਿਆ ਲਈ ਕਿਹੜਾ ਤੱਤ ਮਹੱਤਵਪੂਰਨ ਹੈ?	ਸਕੂਲ ਤੱਕ ਪਹੁੰਚ, ਸੁਰੱਖਿਅਤ ਆਵਾਜਾਈ ਅਤੇ ਪਰਿਵਾਰਕ ਸਹਿਯੋਗ	Passage review	PSG-031	ਪੈਰਾ ਸਿੱਖਿਆ ਦੀ ਲਗਾਤਾਰਤਾ ਲਈ ਕਈ ਸਹਾਇਕ ਹਾਲਾਤਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦਾ ਹੈ।
+PSG-031-Q2	inferential	'ਸਿਰਫ਼ ਦਾਖ਼ਲਾ ਕਾਫ਼ੀ ਨਹੀਂ' ਤੋਂ ਕੀ ਭਾਵ ਹੈ?	ਸਿੱਖਿਆ ਲਈ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ, ਸਿੱਖਣਾ ਅਤੇ ਅੱਗੇ ਦੇ ਮੌਕੇ ਵੀ ਲੋੜੀਂਦੇ ਹਨ	Passage review	PSG-031	ਲੇਖਕ ਦਾਖ਼ਲੇ ਨਾਲੋਂ ਸਿੱਖਣ ਦੀ ਲਗਾਤਾਰ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਵੱਧ ਮਹੱਤਵ ਦਿੰਦਾ ਹੈ।
+PSG-031-Q3	title	ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਮਹਿਲਾ ਸਿੱਖਿਆ: ਦਾਖ਼ਲੇ ਤੋਂ ਅੱਗੇ	Passage review	PSG-031	ਪੈਰਾ ਸਿੱਖਿਆ ਦੀ ਪਹੁੰਚ, ਲਗਾਤਾਰਤਾ ਅਤੇ ਮੌਕਿਆਂ ਬਾਰੇ ਹੈ।
+PSG-031-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਗੁਣਵੱਤਾ ਵਾਲੀ ਅਤੇ ਲਗਾਤਾਰ ਮਹਿਲਾ ਸਿੱਖਿਆ ਲਈ ਪਹੁੰਚ, ਸਹਿਯੋਗ ਅਤੇ ਅੱਗੇ ਵਧਣ ਦੇ ਮੌਕੇ ਜ਼ਰੂਰੀ ਹਨ	Passage review	PSG-031	ਪੈਰੇ ਵਿੱਚ ਸਿੱਖਿਆ ਨੂੰ ਲਗਾਤਾਰਤਾ ਅਤੇ ਜੀਵਨ ਦੇ ਮੌਕਿਆਂ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-032-Q1	factual	ਪੁਸਤਕਾਲੇ ਲਈ ਕਿਹੜੀ ਥਾਂ ਵਰਤੀ ਗਈ?	ਪੁਰਾਣੀ ਪੰਚਾਇਤ ਇਮਾਰਤ ਦਾ ਖ਼ਾਲੀ ਕਮਰਾ	Passage review	PSG-032	ਪੈਰੇ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਪੁਰਾਣੀ ਪੰਚਾਇਤ ਇਮਾਰਤ ਦੇ ਖ਼ਾਲੀ ਕਮਰੇ ਦਾ ਜ਼ਿਕਰ ਹੈ।
+PSG-032-Q2	inferential	ਇਹ ਪੁਸਤਕਾਲਾ 'ਸਿੱਖਣ ਦਾ ਕੇਂਦਰ' ਕਿਵੇਂ ਬਣਿਆ?	ਬੱਚਿਆਂ ਲਈ ਕਹਾਣੀ-ਪਾਠ ਅਤੇ ਵੱਡਿਆਂ ਲਈ ਅਖ਼ਬਾਰਾਂ ’ਤੇ ਚਰਚਾ ਸ਼ੁਰੂ ਹੋਈ	Passage review	PSG-032	ਕਹਾਣੀ-ਪਾਠ ਅਤੇ ਅਖ਼ਬਾਰ-ਚਰਚਾ ਨੇ ਇਸ ਨੂੰ ਸਰਗਰਮ ਸਾਂਝੀ ਥਾਂ ਬਣਾਇਆ।
+PSG-032-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਖ਼ਾਲੀ ਕਮਰੇ ਤੋਂ ਸਾਂਝੇ ਪੁਸਤਕਾਲੇ ਤੱਕ	Passage review	PSG-032	ਪੈਰਾ ਇੱਕ ਖ਼ਾਲੀ ਥਾਂ ਦੇ ਸਮੁਦਾਇਕ ਪੁਸਤਕਾਲੇ ਵਿੱਚ ਬਦਲਣ ਦੀ ਕਹਾਣੀ ਹੈ।
+PSG-032-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸਮੁਦਾਇਕ ਸਹਿਯੋਗ ਨਾਲ ਘੱਟ ਸਰੋਤਾਂ ਤੋਂ ਵੀ ਸਿੱਖਣ ਦੀ ਜੀਵੰਤ ਥਾਂ ਬਣ ਸਕਦੀ ਹੈ	Passage review	PSG-032	ਲੋਕਾਂ ਦੇ ਸਹਿਯੋਗ ਅਤੇ ਛੋਟੀਆਂ ਗਤੀਵਿਧੀਆਂ ਨਾਲ ਪੁਸਤਕਾਲਾ ਵਿਕਸਿਤ ਹੋਇਆ।
+PSG-033-Q1	factual	ਗਣਿਤ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਬਾਗ਼ ਵਿੱਚ ਕੀ ਕੀਤਾ?	ਕਿਆਰੀਆਂ ਦਾ ਖੇਤਰਫਲ ਮਾਪਿਆ ਅਤੇ ਪਾਣੀ ਦਾ ਰਿਕਾਰਡ ਬਣਾਇਆ	Passage review	PSG-033	ਪੈਰੇ ਵਿੱਚ ਗਣਿਤ ਨੂੰ ਮਾਪ ਅਤੇ ਰਿਕਾਰਡ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-033-Q2	inferential	ਬਾਗ਼ ਨੂੰ 'ਜੀਵੰਤ ਪ੍ਰਯੋਗਸ਼ਾਲਾ' ਕਿਉਂ ਕਿਹਾ ਗਿਆ ਹੈ?	ਕਿਉਂਕਿ ਵਿਦਿਆਰਥੀ ਕਿਤਾਬੀ ਧਾਰਣਾਵਾਂ ਨੂੰ ਅਸਲ ਅਨੁਭਵ ਨਾਲ ਜੋੜਦੇ ਹਨ	Passage review	PSG-033	ਬਾਗ਼ ਵਿੱਚ ਵਿਗਿਆਨ ਅਤੇ ਗਣਿਤ ਦੇ ਵਿਚਾਰ ਸਿੱਧੇ ਅਭਿਆਸ ਰਾਹੀਂ ਵੇਖੇ ਗਏ।
+PSG-033-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸਕੂਲ ਬਾਗ਼: ਅਨੁਭਵ ਰਾਹੀਂ ਸਿੱਖਿਆ	Passage review	PSG-033	ਪੈਰਾ ਬਾਗ਼ ਨੂੰ ਕਲਾਸੀ ਗਿਆਨ ਨਾਲ ਜੋੜੀ ਸਿੱਖਣ ਦੀ ਥਾਂ ਵਜੋਂ ਦਰਸਾਉਂਦਾ ਹੈ।
+PSG-033-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਸਿੱਖਿਅਕ ਬਾਗ਼ ਵਿਸ਼ਿਆਂ ਦੇ ਗਿਆਨ ਨੂੰ ਅਸਲ ਕੰਮ ਅਤੇ ਨਿਰੀਖਣ ਨਾਲ ਜੋੜ ਸਕਦਾ ਹੈ	Passage review	PSG-033	ਲੇਖਕ ਬਾਗ਼ ਨੂੰ ਬਹੁ-ਵਿਸ਼ਈ ਅਨੁਭਵੀ ਸਿੱਖਿਆ ਦਾ ਸਾਧਨ ਦੱਸਦਾ ਹੈ।
+PSG-034-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਸਾਈਕਲ ਦੀ ਵਰਤੋਂ ਵਧਾਉਣ ਲਈ ਕਿਹੜੀ ਸਹੂਲਤ ਲੋੜੀਂਦੀ ਹੈ?	ਸੁਰੱਖਿਅਤ ਰਸਤੇ ਅਤੇ ਢੁਕਵੀਂ ਪਾਰਕਿੰਗ	Passage review	PSG-034	ਪੈਰੇ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰਸਤੇ, ਟ੍ਰੈਫ਼ਿਕ ਨਿਯਮ ਅਤੇ ਪਾਰਕਿੰਗ ਦਾ ਜ਼ਿਕਰ ਹੈ।
+PSG-034-Q2	inferential	ਲੇਖਕ ਅਨੁਸਾਰ ਸਿਰਫ਼ ਪ੍ਰੇਰਣਾ ਕਿਉਂ ਕਾਫ਼ੀ ਨਹੀਂ?	ਕਿਉਂਕਿ ਲੋਕਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਅਤੇ ਸੁਵਿਧਾਜਨਕ ਢਾਂਚਾ ਵੀ ਚਾਹੀਦਾ ਹੈ	Passage review	PSG-034	ਆਦਤ ਬਦਲਣ ਲਈ ਸੁਵਿਧਾ ਅਤੇ ਸੁਰੱਖਿਆ ਦੋਹਾਂ ਦਾ ਹੋਣਾ ਲਾਜ਼ਮੀ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-034-Q3	title	ਇਸ ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਛੋਟੀ ਦੂਰੀ ਲਈ ਸੁਰੱਖਿਅਤ ਸਾਈਕਲ ਯਾਤਰਾ	Passage review	PSG-034	ਪੈਰਾ ਸਾਈਕਲ ਦੇ ਲਾਭਾਂ ਦੇ ਨਾਲ ਉਸ ਲਈ ਲੋੜੀਂਦੇ ਸੁਰੱਖਿਅਤ ਢਾਂਚੇ ਬਾਰੇ ਹੈ।
+PSG-034-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸਾਈਕਲ ਛੋਟੀ ਯਾਤਰਾ ਲਈ ਲਾਭਕਾਰੀ ਵਿਕਲਪ ਹੈ, ਪਰ ਉਸ ਲਈ ਸੁਰੱਖਿਅਤ ਢਾਂਚਾ ਲੋੜੀਂਦਾ ਹੈ	Passage review	PSG-034	ਲੇਖਕ ਲਾਭ ਅਤੇ ਬੁਨਿਆਦੀ ਸੁਰੱਖਿਆ ਦੋਹਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ।
+PSG-035-Q1	factual	ਪੈਰੇ ਵਿੱਚ ਸੜਕ ਪਾਰ ਕਰਨ ਲਈ ਕੀ ਸੁਝਾਅ ਦਿੱਤਾ ਗਿਆ ਹੈ?	ਨਿਰਧਾਰਤ ਥਾਂ ਤੋਂ ਸੜਕ ਪਾਰ ਕਰਨੀ	Passage review	PSG-035	ਪੈਰੇ ਵਿੱਚ ਨਿਰਧਾਰਤ ਥਾਂ ਅਤੇ ਸਿਗਨਲ ਦੀ ਪਾਲਣਾ ਉੱਤੇ ਜ਼ੋਰ ਹੈ।
+PSG-035-Q2	inferential	ਖ਼ਾਲੀ ਸੜਕ ਉੱਤੇ ਵੀ ਨਿਯਮਾਂ ਦੀ ਪਾਲਣਾ ਕਰਨੀ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹੈ?	ਕਿਉਂਕਿ ਕੋਈ ਵਾਹਨ ਜਾਂ ਪੈਦਲ ਯਾਤਰੀ ਅਚਾਨਕ ਆ ਸਕਦਾ ਹੈ	Passage review	PSG-035	ਪੈਰਾ ਅਚਾਨਕ ਆਉਣ ਵਾਲੇ ਵਾਹਨ ਜਾਂ ਪੈਦਲ ਯਾਤਰੀ ਦੀ ਸੰਭਾਵਨਾ ਦੱਸਦਾ ਹੈ।
+PSG-035-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੜਕ ਸੁਰੱਖਿਆ: ਹਰ ਵਰਤੋਂਕਾਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ	Passage review	PSG-035	ਪੈਰਾ ਸਾਰੇ ਸੜਕ ਵਰਤੋਂਕਾਰਾਂ ਦੀ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ ਬਾਰੇ ਹੈ।
+PSG-035-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਚੁਣੋ।	ਸੜਕ ਸੁਰੱਖਿਆ ਨਿਯਮਾਂ ਦੀ ਲਗਾਤਾਰ ਪਾਲਣਾ ਅਤੇ ਸਾਵਧਾਨ ਵਰਤੋਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ	Passage review	PSG-035	ਲੇਖਕ ਸੁਰੱਖਿਆ ਨੂੰ ਹਰ ਵੇਲੇ ਦੀ ਅਨੁਸ਼ਾਸਿਤ ਆਦਤ ਵਜੋਂ ਵੇਖਦਾ ਹੈ।
+PSG-036-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਸਟੈਂਡਬਾਈ ਮੋਡ ਵਿੱਚ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?	ਉਪਕਰਣ ਥੋੜ੍ਹੀ ਬਿਜਲੀ ਵਰਤਦਾ ਰਹਿ ਸਕਦਾ ਹੈ	Passage review	PSG-036	ਪੈਰੇ ਵਿੱਚ ਸਟੈਂਡਬਾਈ ਖਪਤ ਦਾ ਸਪਸ਼ਟ ਜ਼ਿਕਰ ਹੈ।
+PSG-036-Q2	inferential	ਉਪਕਰਣ ਖ਼ਰੀਦਦਿਆਂ ਸਿਰਫ਼ ਕੀਮਤ ਦੇਖਣਾ ਕਿਉਂ ਕਾਫ਼ੀ ਨਹੀਂ?	ਕਿਉਂਕਿ ਲੰਬੇ ਸਮੇਂ ਦੀ ਊਰਜਾ-ਖਪਤ ਵੀ ਕੁੱਲ ਖ਼ਰਚ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ	Passage review	PSG-036	ਪੈਰਾ ਖ਼ਰੀਦ ਕੀਮਤ ਦੇ ਨਾਲ ਵਰਤੋਂ ਦੌਰਾਨ ਦੀ ਖਪਤ ਨੂੰ ਵੀ ਦੇਖਣ ਲਈ ਕਹਿੰਦਾ ਹੈ।
+PSG-036-Q3	title	ਇਸ ਪੈਰੇ ਲਈ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਬੇਲੋੜੀ ਬਿਜਲੀ-ਖਪਤ ਕਿਵੇਂ ਘਟਾਈਏ	Passage review	PSG-036	ਪੈਰਾ ਰੋਜ਼ਾਨਾ ਦੀਆਂ ਆਦਤਾਂ ਅਤੇ ਉਪਕਰਣ ਚੋਣ ਰਾਹੀਂ ਬਚਤ ਬਾਰੇ ਹੈ।
+PSG-036-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਬਿਜਲੀ ਦੀ ਬਚਤ ਦਾ ਮਤਲਬ ਸੁਵਿਧਾ ਛੱਡਣਾ ਨਹੀਂ, ਬੇਲੋੜੀ ਖਪਤ ਘਟਾਉਣਾ ਹੈ	Passage review	PSG-036	ਲੇਖਕ ਸੁਚੱਜੀ ਵਰਤੋਂ ਨੂੰ ਬਚਤ ਦਾ ਕੇਂਦਰ ਮੰਨਦਾ ਹੈ।
+PSG-037-Q1	factual	ਸੂਰਜੀ ਪ੍ਰਣਾਲੀ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਦੇਖਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ?	ਧੁੱਪ, ਛਾਂ, ਬਿਜਲੀ ਦੀ ਲੋੜ ਅਤੇ ਜਗ੍ਹਾ	Passage review	PSG-037	ਪੈਰੇ ਵਿੱਚ ਇਹ ਸਾਰੇ ਤੱਤ ਯੋਜਨਾ ਲਈ ਲਾਜ਼ਮੀ ਦੱਸੇ ਗਏ ਹਨ।
+PSG-037-Q2	inferential	ਵੱਡੀ ਪ੍ਰਣਾਲੀ ਹਮੇਸ਼ਾ ਵਧੀਆ ਕਿਉਂ ਨਹੀਂ?	ਕਿਉਂਕਿ ਪ੍ਰਣਾਲੀ ਦਾ ਆਕਾਰ ਅਸਲ ਲੋੜ ਅਤੇ ਉਪਲਬਧ ਜਗ੍ਹਾ ਨਾਲ ਮਿਲਣਾ ਚਾਹੀਦਾ ਹੈ	Passage review	PSG-037	ਲੇਖਕ ਢੁਕਵੇਂ ਆਕਾਰ ਨੂੰ ਅਸਲ ਵਰਤੋਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-037-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੂਰਜੀ ਊਰਜਾ: ਸਹੀ ਯੋਜਨਾ ਅਤੇ ਸੰਭਾਲ	Passage review	PSG-037	ਪੈਰਾ ਸੂਰਜੀ ਪ੍ਰਣਾਲੀ ਦੀ ਚੋਣ ਅਤੇ ਦੇਖਭਾਲ ਦੋਹਾਂ ਉੱਤੇ ਹੈ।
+PSG-037-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸੂਰਜੀ ਊਰਜਾ ਦਾ ਲਾਭ ਲੈਣ ਲਈ ਲੋੜ ਅਨੁਸਾਰ ਪ੍ਰਣਾਲੀ ਅਤੇ ਨਿਯਮਿਤ ਸੰਭਾਲ ਜ਼ਰੂਰੀ ਹੈ	Passage review	PSG-037	ਲੇਖਕ ਤਕਨਾਲੋਜੀ ਦੇ ਨਾਲ ਯੋਜਨਾ ਅਤੇ ਸੰਭਾਲ ਨੂੰ ਵੀ ਲਾਜ਼ਮੀ ਮੰਨਦਾ ਹੈ।
+PSG-038-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਮੰਡੀ ਵਿੱਚ ਭਰੋਸੇ ਲਈ ਕਿਹੜੀ ਗੱਲ ਮਹੱਤਵਪੂਰਨ ਹੈ?	ਸਪਸ਼ਟ ਕੀਮਤ ਅਤੇ ਤੋਲ ਵਿੱਚ ਪਾਰਦਰਸ਼ਤਾ	Passage review	PSG-038	ਪੈਰੇ ਵਿੱਚ ਸਪਸ਼ਟ ਕੀਮਤ ਅਤੇ ਪਾਰਦਰਸ਼ੀ ਤੋਲ ਨੂੰ ਭਰੋਸੇ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-038-Q2	inferential	ਉਤਪਾਦਕ ਨੂੰ ਨੇੜੇ ਮੰਡੀ ਮਿਲਣ ਦਾ ਸੰਭਾਵੀ ਲਾਭ ਕੀ ਹੈ?	ਆਵਾਜਾਈ ਅਤੇ ਕੁਝ ਵਿਚੋਲਿਆਂ ਨਾਲ ਜੁੜੇ ਖ਼ਰਚ ਘਟ ਸਕਦੇ ਹਨ	Passage review	PSG-038	ਪੈਰੇ ਵਿੱਚ ਨੇੜੀ ਵਿਕਰੀ ਨੂੰ ਕੁਝ ਖ਼ਰਚ ਘਟਣ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-038-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕਿਹੜਾ ਹੈ?	ਸਥਾਨਕ ਮੰਡੀ: ਪਹੁੰਚ ਅਤੇ ਭਰੋਸਾ	Passage review	PSG-038	ਪੈਰਾ ਸਥਾਨਕ ਮੰਡੀ ਦੇ ਸਿੱਧੇ ਸੰਪਰਕ ਅਤੇ ਪਾਰਦਰਸ਼ਤਾ ਬਾਰੇ ਹੈ।
+PSG-038-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਸਥਾਨਕ ਮੰਡੀ ਤਦ ਲਾਭਕਾਰੀ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਉਤਪਾਦਕ ਨੂੰ ਪਹੁੰਚ ਅਤੇ ਖ਼ਰੀਦਦਾਰ ਨੂੰ ਪਾਰਦਰਸ਼ਤਾ ਮਿਲੇ	Passage review	PSG-038	ਲੇਖਕ ਦੋਹਾਂ ਪਾਸਿਆਂ ਦੇ ਭਰੋਸੇ ਅਤੇ ਪਹੁੰਚ ਨੂੰ ਮੰਡੀ ਦੀ ਸਫਲਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-039-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਬਜਟ ਬਣਾਉਂਦਿਆਂ ਪਹਿਲਾਂ ਕੀ ਦਰਜ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?	ਨਿਯਮਿਤ ਅਤੇ ਲਾਜ਼ਮੀ ਖ਼ਰਚ	Passage review	PSG-039	ਪੈਰਾ ਭੋਜਨ, ਬਿਜਲੀ, ਆਵਾਜਾਈ ਅਤੇ ਫ਼ੀਸ ਵਰਗੇ ਨਿਯਮਿਤ ਖ਼ਰਚ ਪਹਿਲਾਂ ਦਰਜ ਕਰਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+PSG-039-Q2	inferential	ਅਸਲ ਖ਼ਰਚ ਲਿਖਣਾ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹੈ?	ਤਾਂ ਜੋ ਬਜਟ ਅੰਦਾਜ਼ੇ ਦੀ ਬਜਾਏ ਅਸਲ ਵਰਤੋਂ ਨਾਲ ਮਿਲਾਇਆ ਜਾ ਸਕੇ	Passage review	PSG-039	ਖ਼ਰਚ ਦਾ ਰਿਕਾਰਡ ਬਜਟ ਅਤੇ ਹਕੀਕਤ ਦੀ ਤੁਲਨਾ ਸੰਭਵ ਬਣਾਉਂਦਾ ਹੈ।
+PSG-039-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਬਜਟ: ਖ਼ਰਚ ਅਤੇ ਬਚਤ ਦੀ ਯੋਜਨਾ	Passage review	PSG-039	ਪੈਰਾ ਆਮਦਨ ਦੀ ਯੋਜਿਤ ਵੰਡ ਅਤੇ ਨਿਯਮਿਤ ਬਚਤ ਬਾਰੇ ਹੈ।
+PSG-039-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਚੰਗਾ ਬਜਟ ਲੋੜੀਂਦੇ ਖ਼ਰਚ, ਬਚਤ ਅਤੇ ਅਸਲ ਖ਼ਰਚ ਦੀ ਸਮੀਖਿਆ ਨੂੰ ਜੋੜਦਾ ਹੈ	Passage review	PSG-039	ਲੇਖਕ ਯੋਜਨਾ ਦੇ ਨਾਲ ਰਿਕਾਰਡ ਅਤੇ ਸਮੀਖਿਆ ਨੂੰ ਵੀ ਜ਼ਰੂਰੀ ਮੰਨਦਾ ਹੈ।
+PSG-040-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਸ਼ੁਰੂ ਵਿੱਚ ਛੋਟੇ ਪੱਧਰ ਤੇ ਪਰਖ ਕਰਨ ਦਾ ਲਾਭ ਕੀ ਹੈ?	ਗਾਹਕ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਲੈ ਕੇ ਪਹਿਲਾਂ ਹੀ ਸੁਧਾਰ ਕਰਨਾ	Passage review	PSG-040	ਪੈਰਾ ਛੋਟੀ ਪਰਖ ਨੂੰ ਘੱਟ ਜੋਖਮ ਨਾਲ ਸਿੱਖਣ ਦਾ ਤਰੀਕਾ ਦੱਸਦਾ ਹੈ।
+PSG-040-Q2	inferential	ਵਾਰ-ਵਾਰ ਮਿਲਦੀ ਇੱਕੋ ਪ੍ਰਤੀਕਿਰਿਆ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੋ ਸਕਦੀ ਹੈ?	ਕਿਉਂਕਿ ਉਹ ਉਤਪਾਦ ਜਾਂ ਸੇਵਾ ਵਿੱਚ ਅਸਲ ਸੁਧਾਰ ਦੀ ਲੋੜ ਦਰਸਾ ਸਕਦੀ ਹੈ	Passage review	PSG-040	ਦੁਹਰਾਈ ਹੋਈ ਪ੍ਰਤੀਕਿਰਿਆ ਕਿਸੇ ਸਾਂਝੀ ਸਮੱਸਿਆ ਦਾ ਸੰਕੇਤ ਹੋ ਸਕਦੀ ਹੈ।
+PSG-040-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਛੋਟੇ ਉੱਦਮ ਵਿੱਚ ਪਰਖ ਅਤੇ ਗਾਹਕ-ਸਮਝ	Passage review	PSG-040	ਪੈਰਾ ਲੋੜ, ਖ਼ਰਚ ਅਤੇ ਗਾਹਕ ਪ੍ਰਤੀਕਿਰਿਆ ਦੀ ਜਾਂਚ ਬਾਰੇ ਹੈ।
+PSG-040-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਉੱਦਮ ਨੂੰ ਵਿਚਾਰ ਦੇ ਨਾਲ ਗਾਹਕ ਦੀ ਲੋੜ, ਖ਼ਰਚ ਅਤੇ ਛੋਟੀ ਪਰਖ ਰਾਹੀਂ ਵਿਕਸਿਤ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ	Passage review	PSG-040	ਲੇਖਕ ਉੱਦਮ ਨੂੰ ਪਰਖ ਅਤੇ ਫ਼ੀਡਬੈਕ ਨਾਲ ਵਿਕਸਿਤ ਕਰਨ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-041-Q1	factual	ਪੈਰੇ ਵਿੱਚ ਸੇਵਾ ਦਾ ਕਿਹੜਾ ਉਦਾਹਰਨ ਦਿੱਤਾ ਗਿਆ ਹੈ?	ਬਜ਼ੁਰਗ ਨੂੰ ਫ਼ਾਰਮ ਭਰਨ ਵਿੱਚ ਮਦਦ ਕਰਨਾ	Answer in passage	PSG-041	ਪੈਰੇ ਵਿੱਚ ਇਹ ਸਧਾਰਣ ਪਰ ਲਾਭਕਾਰੀ ਸੇਵਾ ਦਾ ਉਦਾਹਰਨ ਹੈ।
+PSG-041-Q2	inferential	ਸੇਵਾ ਤੋਂ ਪਹਿਲਾਂ ਅਸਲ ਲੋੜ ਸਮਝਣਾ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹੈ?	ਤਾਂ ਜੋ ਦਿੱਤੀ ਮਦਦ ਸਮੱਸਿਆ ਨਾਲ ਮੇਲ ਖਾਏ ਅਤੇ ਵਰਤੋਂਯੋਗ ਹੋਵੇ	Passage review	PSG-041	ਪੈਰਾ ਲੋਕਾਂ ਦੀ ਲੋੜ ਸੁਣ ਕੇ ਹੱਲ ਤੈਅ ਕਰਨ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-041-Q3	title	ਪੈਰੇ ਲਈ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸੇਵਾ: ਮਦਦ ਤੋਂ ਪਹਿਲਾਂ ਸਮਝ	Passage review	PSG-041	ਪੈਰਾ ਸੇਵਾ ਵਿੱਚ ਸਹਾਨੁਭੂਤੀ, ਸੁਣਨ ਅਤੇ ਸਾਂਝੇ ਕੰਮ ਬਾਰੇ ਹੈ।
+PSG-041-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਸੇਵਾ ਛੋਟੇ ਕੰਮਾਂ ਰਾਹੀਂ ਵੀ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਉਹ ਅਸਲ ਲੋੜ ਸਮਝ ਕੇ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ	Passage review	PSG-041	ਲੇਖਕ ਛੋਟੀ ਮਦਦ ਨੂੰ ਵੀ ਸੇਵਾ ਮੰਨਦਾ ਹੈ ਅਤੇ ਲੋੜ-ਆਧਾਰਿਤ ਸਹਿਯੋਗ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-042-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਜਾਣ-ਪਛਾਣ ਵਾਲੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਿੱਖਣ ਦਾ ਇੱਕ ਲਾਭ ਕੀ ਹੈ?	ਨਵੀਂ ਜਾਣਕਾਰੀ ਨੂੰ ਪੁਰਾਣੇ ਅਨੁਭਵ ਨਾਲ ਜੋੜਨਾ	Passage review	PSG-042	ਪੈਰਾ ਜਾਣੀ ਭਾਸ਼ਾ ਨੂੰ ਨਵੀਂ ਧਾਰਣਾ ਸਮਝਣ ਦਾ ਪੁਲ ਦੱਸਦਾ ਹੈ।
+PSG-042-Q2	inferential	ਲੇਖਕ ਬਹੁਭਾਸ਼ੀ ਸਿੱਖਿਆ ਨੂੰ ਕਿਵੇਂ ਵੇਖਦਾ ਹੈ?	ਭਾਸ਼ਾਵਾਂ ਦੀਆਂ ਤਾਕਤਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਸਿੱਖਣ ਦਾ ਸਾਧਨ	Passage review	PSG-042	ਪੈਰੇ ਵਿੱਚ ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਵਿਰੋਧੀ ਨਹੀਂ, ਸਹਾਇਕ ਮੰਨਿਆ ਗਿਆ ਹੈ।
+PSG-042-Q3	title	ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਮਾਤਭਾਸ਼ਾ: ਸਿੱਖਣ ਦਾ ਮਜ਼ਬੂਤ ਆਧਾਰ	Passage review	PSG-042	ਪੈਰਾ ਮਾਤਭਾਸ਼ਾ ਨੂੰ ਸਮਝ ਦਾ ਆਧਾਰ ਅਤੇ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਲਈ ਪੁਲ ਦੱਸਦਾ ਹੈ।
+PSG-042-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਮਾਤਭਾਸ਼ਾ ਵਿੱਚ ਮਜ਼ਬੂਤ ਸਮਝ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਨਵੀਆਂ ਧਾਰਣਾਵਾਂ ਸਿੱਖਣ ਵਿੱਚ ਸਹਾਇਕ ਹੋ ਸਕਦੀ ਹੈ	Passage review	PSG-042	ਲੇਖਕ ਭਾਸ਼ਾਈ ਆਧਾਰ ਨੂੰ ਵੱਡੇ ਸਿੱਖਣ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-043-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਲੋਕ ਕਲਾ ਦੀ ਜੀਵੰਤ ਪਰੰਪਰਾ ਕਦੋਂ ਕਮਜ਼ੋਰ ਹੋ ਸਕਦੀ ਹੈ?	ਜਦੋਂ ਨਵੀਂ ਪੀੜ੍ਹੀ ਉਸ ਦੀ ਤਕਨੀਕ ਨਾ ਸਿੱਖੇ	Passage review	PSG-043	ਪੈਰਾ ਸਿੱਖਣ ਦੀ ਲੜੀ ਟੁੱਟਣ ਨੂੰ ਜੀਵੰਤ ਪਰੰਪਰਾ ਲਈ ਖ਼ਤਰਾ ਦੱਸਦਾ ਹੈ।
+PSG-043-Q2	inferential	ਲੇਖਕ ਬਦਲਾਅ ਅਤੇ ਸੰਭਾਲ ਦੇ ਰਿਸ਼ਤੇ ਨੂੰ ਕਿਵੇਂ ਵੇਖਦਾ ਹੈ?	ਮੂਲ ਪਛਾਣ ਬਚਾ ਕੇ ਨਵੀਂ ਵਰਤੋਂ ਨਾਲ ਦੋਵੇਂ ਇਕੱਠੇ ਚੱਲ ਸਕਦੇ ਹਨ	Passage review	PSG-043	ਪੈਰਾ ਰਵਾਇਤੀ ਹੁਨਰ ਨੂੰ ਨਵੀਂ ਲੋੜ ਨਾਲ ਜੋੜਨ ਨੂੰ ਸੰਭਵ ਮੰਨਦਾ ਹੈ।
+PSG-043-Q3	title	ਸਭ ਤੋਂ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਲੋਕ ਕਲਾ: ਸੰਭਾਲ ਅਤੇ ਨਵੀਂ ਰਚਨਾ	Passage review	PSG-043	ਪੈਰਾ ਵਿਰਸੇ ਦੀ ਸੰਭਾਲ ਅਤੇ ਨਵੀਂ ਪੀੜ੍ਹੀ ਦੇ ਰਚਨਾਤਮਕ ਜੋੜ ਬਾਰੇ ਹੈ।
+PSG-043-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਚੁਣੋ।	ਲੋਕ ਕਲਾ ਤਦ ਜੀਵੰਤ ਰਹਿੰਦੀ ਹੈ ਜਦੋਂ ਮੂਲ ਹੁਨਰ ਅੱਗੇ ਸਿੱਖਾਏ ਜਾਣ ਅਤੇ ਸੋਚ-ਸਮਝ ਕੇ ਨਵੀਂ ਵਰਤੋਂ ਨਾਲ ਜੋੜੇ ਜਾਣ	Passage review	PSG-043	ਲੇਖਕ ਜੀਵੰਤ ਵਿਰਸੇ ਲਈ ਸਿੱਖਣ ਅਤੇ ਸੰਵੇਦਨਸ਼ੀਲ ਨਵੀਨੀਕਰਨ ਦੋਵੇਂ ਲਾਜ਼ਮੀ ਮੰਨਦਾ ਹੈ।
+PSG-044-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਤਿਉਹਾਰ ਵਿੱਚ ਕਿਹੜੀ ਗੱਲ ਮਹੱਤਵਪੂਰਨ ਹੈ?	ਮਿਲਾਪ, ਸਾਂਝ ਅਤੇ ਰਿਵਾਜਾਂ ਦੀ ਸਮਝ	Passage review	PSG-044	ਪੈਰਾ ਤਿਉਹਾਰ ਨੂੰ ਸਾਂਝੇ ਅਨੁਭਵ ਅਤੇ ਰਿਸ਼ਤਿਆਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-044-Q2	inferential	ਮਨਾਉਣ ਦੇ ਢੰਗ ਬਦਲਣ ਦੇ ਬਾਵਜੂਦ ਤਿਉਹਾਰ ਦੀ ਰੂਹ ਕਿਵੇਂ ਕਾਇਮ ਰਹਿ ਸਕਦੀ ਹੈ?	ਜੇ ਸਾਂਝ, ਸਤਿਕਾਰ ਅਤੇ ਰਿਵਾਜਾਂ ਦੀ ਸਮਝ ਬਣੀ ਰਹੇ	Passage review	PSG-044	ਲੇਖਕ ਰੂਪ ਨਾਲੋਂ ਸਾਂਝ ਅਤੇ ਅਰਥ ਨੂੰ ਵੱਧ ਮਹੱਤਵ ਦਿੰਦਾ ਹੈ।
+PSG-044-Q3	title	ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਤਿਉਹਾਰ: ਰਸਮ ਤੋਂ ਵੱਧ ਸਾਂਝ	Passage review	PSG-044	ਪੈਰਾ ਤਿਉਹਾਰਾਂ ਦੇ ਸਮਾਜਿਕ ਅਤੇ ਸਾਂਝੇ ਅਰਥ ਬਾਰੇ ਹੈ।
+PSG-044-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਤਿਉਹਾਰ ਦੀ ਅਸਲ ਮਹੱਤਤਾ ਸਾਂਝ, ਯਾਦ ਅਤੇ ਰਿਵਾਜਾਂ ਦੀ ਸਮਝ ਵਿੱਚ ਹੈ	Passage review	PSG-044	ਲੇਖਕ ਤਿਉਹਾਰ ਦੀ ਰੂਹ ਨੂੰ ਸਾਂਝ ਅਤੇ ਅਰਥ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-045-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਲੋਕ ਪਰਵਾਸ ਕਿਉਂ ਕਰ ਸਕਦੇ ਹਨ?	ਰੋਜ਼ਗਾਰ ਜਾਂ ਸਿੱਖਿਆ ਲਈ	Answer in passage	PSG-045	ਪੈਰੇ ਦੀ ਪਹਿਲੀ ਲਾਈਨ ਵਿੱਚ ਰੋਜ਼ਗਾਰ ਅਤੇ ਸਿੱਖਿਆ ਦਾ ਜ਼ਿਕਰ ਹੈ।
+PSG-045-Q2	inferential	ਲੇਖਕ ਪਰਵਾਸ ਨੂੰ ਕਿਵੇਂ ਵੇਖਦਾ ਹੈ?	ਨਵੀਂ ਥਾਂ ਦੇ ਮੌਕੇ ਅਤੇ ਪੁਰਾਣੇ ਸਮਾਜ ਨਾਲ ਨਾਤਾ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ	Passage review	PSG-045	ਪੈਰਾ ਨਵੀਂ ਥਾਂ ਅਤੇ ਪੁਰਾਣੀਆਂ ਜੜ੍ਹਾਂ ਵਿਚਕਾਰ ਸੰਬੰਧ ਬਣਾਈ ਰੱਖਣ ਦੀ ਸੰਭਾਵਨਾ ਦੱਸਦਾ ਹੈ।
+PSG-045-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਪਰਵਾਸ: ਨਵੇਂ ਮੌਕੇ, ਪੁਰਾਣੀਆਂ ਜੜ੍ਹਾਂ	Passage review	PSG-045	ਪੈਰਾ ਪਰਵਾਸ ਅਤੇ ਮੂਲ ਥਾਂ ਨਾਲ ਸੰਬੰਧ ਦੋਹਾਂ ਉੱਤੇ ਹੈ।
+PSG-045-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਚੁਣੋ।	ਥਾਂ ਬਦਲਣ ਦੇ ਬਾਵਜੂਦ ਵਿਅਕਤੀ ਆਪਣੇ ਮੂਲ ਸਮਾਜ ਨਾਲ ਰਿਸ਼ਤਾ ਅਤੇ ਯੋਗਦਾਨ ਜਾਰੀ ਰੱਖ ਸਕਦਾ ਹੈ	Passage review	PSG-045	ਲੇਖਕ ਪਰਵਾਸ ਨੂੰ ਸੰਬੰਧ ਖ਼ਤਮ ਹੋਣ ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਮੰਨਦਾ।
+PSG-046-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਪੜ੍ਹਿਆ ਹੋਇਆ ਪੱਕਾ ਕਰਨ ਦਾ ਇੱਕ ਤਰੀਕਾ ਕੀ ਹੈ?	ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਯਾਦ ਕਰਕੇ ਛੋਟੇ ਪ੍ਰਸ਼ਨ ਹੱਲ ਕਰਨਾ	Passage review	PSG-046	ਪੈਰੇ ਵਿੱਚ ਸਰਗਰਮ ਯਾਦ, ਪ੍ਰਸ਼ਨ ਅਤੇ ਗ਼ਲਤੀ-ਸਮੀਖਿਆ ਨੂੰ ਲਾਭਕਾਰੀ ਦੱਸਿਆ ਗਿਆ ਹੈ।
+PSG-046-Q2	inferential	ਸਿਰਫ਼ ਪੰਨਾ ਦੁਬਾਰਾ ਪੜ੍ਹਨਾ ਕਿਉਂ ਅਧੂਰਾ ਤਰੀਕਾ ਹੋ ਸਕਦਾ ਹੈ?	ਕਿਉਂਕਿ ਇਹ ਹਮੇਸ਼ਾ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਜਾਣਕਾਰੀ ਬਿਨਾਂ ਵੇਖੇ ਯਾਦ ਹੈ ਜਾਂ ਨਹੀਂ	Passage review	PSG-046	ਲੇਖਕ ਯਾਦ ਦੀ ਸਰਗਰਮ ਜਾਂਚ ਨੂੰ ਸਿਰਫ਼ ਮੁੜ ਪੜ੍ਹਨ ਨਾਲੋਂ ਵੱਧ ਜਾਣਕਾਰੀਦਾਇਕ ਮੰਨਦਾ ਹੈ।
+PSG-046-Q3	title	ਪੈਰੇ ਲਈ ਉਚਿਤ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸਰਗਰਮ ਦੁਹਰਾਈ ਨਾਲ ਪੱਕੀ ਸਿੱਖਿਆ	Passage review	PSG-046	ਪੈਰਾ ਨਿਯਮਿਤ ਅਤੇ ਸਰਗਰਮ ਦੁਹਰਾਈ ਉੱਤੇ ਹੈ।
+PSG-046-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਨਿਯਮਿਤ ਤੌਰ ’ਤੇ ਯਾਦ ਨੂੰ ਪਰਖਣਾ ਅਤੇ ਗ਼ਲਤੀਆਂ ਦੇਖਣਾ ਲੰਮੇ ਸਮੇਂ ਦੀ ਸਿੱਖਿਆ ਨੂੰ ਮਜ਼ਬੂਤ ਕਰਦਾ ਹੈ	Passage review	PSG-046	ਲੇਖਕ ਸਰਗਰਮ ਯਾਦ ਅਤੇ ਗ਼ਲਤੀ-ਸਮੀਖਿਆ ਨੂੰ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਪੜ੍ਹਾਈ ਦਾ ਹਿੱਸਾ ਮੰਨਦਾ ਹੈ।
+PSG-047-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਪਾਠ ਨੂੰ ਕਿਵੇਂ ਵੰਡਣਾ ਚਾਹੀਦਾ ਹੈ?	ਛੋਟੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡ ਕੇ ਦੁਹਰਾਈ ਦਾ ਸਮਾਂ ਬਣਾਉਣਾ	Passage review	PSG-047	ਪੈਰਾ ਛੋਟੇ ਹਿੱਸਿਆਂ ਅਤੇ ਯੋਜਿਤ ਦੁਹਰਾਈ ਦੀ ਸਲਾਹ ਦਿੰਦਾ ਹੈ।
+PSG-047-Q2	inferential	ਲੇਖਕ ਪ੍ਰੀਖਿਆ ਤਿਆਰੀ ਵਿੱਚ ਕਿਸ ਸੰਤੁਲਨ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ?	ਪੜ੍ਹਾਈ, ਛੋਟੇ ਵਿਰਾਮ ਅਤੇ ਆਰਾਮ ਵਿਚਕਾਰ ਸੰਤੁਲਨ	Passage review	PSG-047	ਪੈਰਾ ਲੰਬੇ ਬਿਨਾਂ ਵਿਰਾਮ ਅਧਿਐਨ ਦੀ ਬਜਾਏ ਯੋਜਨਾ ਅਤੇ ਆਰਾਮ ਨੂੰ ਜੋੜਦਾ ਹੈ।
+PSG-047-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਯੋਜਨਾ ਨਾਲ ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ	Passage review	PSG-047	ਪੈਰਾ ਤਿਆਰੀ ਨੂੰ ਸੁਚੱਜੀ ਯੋਜਨਾ ਅਤੇ ਸੰਤੁਲਨ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-047-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਸੁਚੱਜੀ ਯੋਜਨਾ, ਦੁਹਰਾਈ ਅਤੇ ਢੁਕਵੇਂ ਆਰਾਮ ਨਾਲ ਪ੍ਰੀਖਿਆ ਦੀ ਤਿਆਰੀ ਵਧੇਰੇ ਸੰਭਾਲਯੋਗ ਬਣਦੀ ਹੈ	Passage review	PSG-047	ਲੇਖਕ ਬੇਲੋੜੇ ਦਬਾਅ ਦੀ ਬਜਾਏ ਯੋਜਿਤ ਤਿਆਰੀ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+PSG-048-Q1	factual	ਪੈਰੇ ਵਿੱਚ ਸਪਸ਼ਟ ਲਕਸ਼ ਦਾ ਕਿਹੜਾ ਉਦਾਹਰਨ ਦਿੱਤਾ ਗਿਆ ਹੈ?	ਇਸ ਹਫ਼ਤੇ ਦੋ ਅਧਿਆਇ ਪੂਰੇ ਕਰਕੇ ਉਹਨਾਂ ਦੇ ਪ੍ਰਸ਼ਨ ਹੱਲ ਕਰਨਾ	Passage review	PSG-048	ਪੈਰੇ ਵਿੱਚ ਸਮਾਂ ਅਤੇ ਕੰਮ ਦੋਹਾਂ ਵਾਲਾ ਸਪਸ਼ਟ ਉਦਾਹਰਨ ਦਿੱਤਾ ਗਿਆ ਹੈ।
+PSG-048-Q2	inferential	ਯੋਜਨਾ ਅਨੁਸਾਰ ਨਤੀਜਾ ਨਾ ਮਿਲੇ ਤਾਂ ਲੇਖਕ ਕੀ ਸੁਝਾਉਂਦਾ ਹੈ?	ਲਕਸ਼ ਛੱਡਣ ਤੋਂ ਪਹਿਲਾਂ ਤਰੀਕੇ ਦੀ ਸਮੀਖਿਆ ਕਰਕੇ ਸੋਧ ਕਰਨੀ	Passage review	PSG-048	ਪੈਰਾ ਲਕਸ਼ ਨਾਲ ਲਚਕੀਲੀ ਰਣਨੀਤੀ ਜੋੜਦਾ ਹੈ।
+PSG-048-Q3	title	ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਸਪਸ਼ਟ ਲਕਸ਼, ਸਪਸ਼ਟ ਅਗਲਾ ਕਦਮ	Passage review	PSG-048	ਪੈਰਾ ਲਕਸ਼ ਨੂੰ ਮਾਪਯੋਗ ਪੜਾਅ ਅਤੇ ਅਗਲੇ ਕਦਮ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-048-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਕੀ ਹੈ?	ਵੱਡੇ ਲਕਸ਼ ਨੂੰ ਸਪਸ਼ਟ, ਮਾਪਯੋਗ ਛੋਟੇ ਪੜਾਅ ਵਿੱਚ ਵੰਡਣਾ ਤਰੱਕੀ ਨੂੰ ਆਸਾਨ ਬਣਾਉਂਦਾ ਹੈ	Passage review	PSG-048	ਲੇਖਕ ਲਕਸ਼ ਨੂੰ ਕਾਰਵਾਈਯੋਗ ਅਤੇ ਸਮੀਖਿਆਯੋਗ ਬਣਾਉਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।
+PSG-049-Q1	factual	ਪੈਰੇ ਅਨੁਸਾਰ ਕਿਹੜੀ ਆਦਤ ਡਿਜੀਟਲ ਜੋਖਮ ਵਧਾ ਸਕਦੀ ਹੈ?	ਇੱਕੋ ਪਾਸਵਰਡ ਹਰ ਥਾਂ ਵਰਤਣਾ	Passage review	PSG-049	ਪੈਰੇ ਵਿੱਚ ਇੱਕੋ ਪਾਸਵਰਡ ਹਰ ਥਾਂ ਵਰਤਣ ਨੂੰ ਜੋਖਮ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।
+PSG-049-Q2	inferential	ਲੇਖਕ ਡਿਜੀਟਲ ਆਦਤ ਨੂੰ ਸਿਰਫ਼ ਸੁਰੱਖਿਆ ਤੱਕ ਕਿਉਂ ਸੀਮਤ ਨਹੀਂ ਕਰਦਾ?	ਕਿਉਂਕਿ ਸਮੇਂ ਦੀ ਬੇਮਕਸਦ ਵਰਤੋਂ ਵੀ ਪੜ੍ਹਾਈ ਅਤੇ ਕੰਮ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰ ਸਕਦੀ ਹੈ	Passage review	PSG-049	ਪੈਰਾ ਨਿੱਜਤਾ ਦੇ ਨਾਲ ਸਮੇਂ ਦੇ ਸੁਚੱਜੇ ਪ੍ਰਬੰਧ ਨੂੰ ਵੀ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ।
+PSG-049-Q3	title	ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਇੰਟਰਨੈੱਟ ਦੀ ਸੁਰੱਖਿਅਤ ਅਤੇ ਸੁਚੱਜੀ ਵਰਤੋਂ	Passage review	PSG-049	ਪੈਰਾ ਸੁਰੱਖਿਆ, ਨਿੱਜਤਾ ਅਤੇ ਸਮੇਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰ ਵਰਤੋਂ ਬਾਰੇ ਹੈ।
+PSG-049-Q4	summary	ਪੈਰੇ ਦਾ ਮੁੱਖ ਸਾਰ ਚੁਣੋ।	ਚੰਗੀ ਇੰਟਰਨੈੱਟ ਵਰਤੋਂ ਲਈ ਨਿੱਜਤਾ, ਖਾਤਾ-ਸੁਰੱਖਿਆ ਅਤੇ ਸਮੇਂ ਦੀ ਸੂਝ ਤਿੰਨੇ ਜ਼ਰੂਰੀ ਹਨ	Passage review	PSG-049	ਲੇਖਕ ਡਿਜੀਟਲ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਕਈ ਪੱਖਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+PSG-050-Q1	factual	ਮੈਦਾਨ ਦੇ ਵੱਖਰੇ ਹਿੱਸੇ ਕਿਹੜੇ ਕੰਮਾਂ ਲਈ ਰੱਖੇ ਗਏ?	ਬੱਚਿਆਂ ਦੀਆਂ ਖੇਡਾਂ ਅਤੇ ਟਹਿਲਣ ਲਈ	Passage review	PSG-050	ਪੈਰੇ ਵਿੱਚ ਇੱਕ ਹਿੱਸਾ ਖੇਡਾਂ ਅਤੇ ਦੂਜਾ ਟਹਿਲਣ ਲਈ ਨਿਰਧਾਰਤ ਕੀਤਾ ਗਿਆ ਹੈ।
+PSG-050-Q2	inferential	ਮੈਦਾਨ ਦੇ ਬਦਲਾਅ ਵਿੱਚ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਤੱਤ ਕਿਹੜਾ ਸੀ?	ਵੱਖ-ਵੱਖ ਉਮਰ ਦੇ ਲੋਕਾਂ ਦੀ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ	Passage review	PSG-050	ਨੌਜਵਾਨਾਂ, ਬਜ਼ੁਰਗਾਂ ਅਤੇ ਹੋਰ ਲੋਕਾਂ ਨੇ ਵੱਖ-ਵੱਖ ਕੰਮ ਮਿਲ ਕੇ ਸੰਭਾਲੇ।
+PSG-050-Q3	title	ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਕੀ ਹੈ?	ਉਜੜੀ ਥਾਂ ਤੋਂ ਸਾਂਝੇ ਮੈਦਾਨ ਤੱਕ	Passage review	PSG-050	ਪੈਰਾ ਸਾਂਝੀ ਮਿਹਨਤ ਨਾਲ ਥਾਂ ਦੇ ਬਦਲਾਅ ਦੀ ਕਹਾਣੀ ਹੈ।
+PSG-050-Q4	summary	ਪੈਰੇ ਦਾ ਸਾਰ ਕੀ ਹੈ?	ਸਮੁਦਾਇਕ ਸਹਿਯੋਗ ਅਤੇ ਸਪਸ਼ਟ ਨਿਯਮਾਂ ਨਾਲ ਬੇਕਾਰ ਥਾਂ ਨੂੰ ਲਾਭਕਾਰੀ ਸਾਂਝੀ ਜਗ੍ਹਾ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ	Passage review	PSG-050	ਲੇਖਕ ਸਾਂਝੀ ਮਿਹਨਤ, ਭੂਮਿਕਾ ਅਤੇ ਨਿਯਮਾਂ ਨੂੰ ਬਦਲਾਅ ਦਾ ਆਧਾਰ ਦੱਸਦਾ ਹੈ।
+VOC-014	vocabulary	ਤਰਜੀਹ	ਮਹੱਤਤਾ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਪਹਿਲ	Token in passage	PSG-014	ਪੈਰੇ ਵਿੱਚ ‘ਤਰਜੀਹ’ ਦਾ ਭਾਵ ਕੰਮਾਂ ਨੂੰ ਮਹੱਤਤਾ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਪਹਿਲ ਦੇਣਾ ਹੈ।
+VOC-015	vocabulary	ਸ਼ਬਦ-ਭੰਡਾਰ	ਜਾਣੇ ਅਤੇ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਸ਼ਬਦਾਂ ਦਾ ਸੰਗ੍ਰਹਿ	Token in passage	PSG-015	‘ਸ਼ਬਦ-ਭੰਡਾਰ’ ਕਿਸੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਜਾਣੇ ਜਾਂ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਸ਼ਬਦਾਂ ਦੇ ਸੰਗ੍ਰਹਿ ਨੂੰ ਕਹਿੰਦੇ ਹਨ।
+VOC-016	vocabulary	ਸਾਖਰਤਾ	ਜਾਣਕਾਰੀ ਅਤੇ ਸਾਧਨਾਂ ਨੂੰ ਸਮਝ ਕੇ ਵਰਤਣ ਦੀ ਯੋਗਤਾ	Token in passage	PSG-016	ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਦਾ ਭਾਵ ਸਾਧਨ ਚਲਾਉਣ ਦੇ ਨਾਲ ਜਾਣਕਾਰੀ ਨੂੰ ਸਮਝਦਾਰੀ ਨਾਲ ਪਰਖਣਾ ਅਤੇ ਵਰਤਣਾ ਹੈ।
+VOC-017	vocabulary	ਵਿਅਰਥ	ਬਿਨਾਂ ਲਾਭ ਦੇ ਗੁਆ ਦੇਣਾ	Token in passage	PSG-017	ਪਾਣੀ ‘ਵਿਅਰਥ’ ਹੋਣ ਦਾ ਅਰਥ ਹੈ ਉਸ ਦਾ ਬਿਨਾਂ ਲਾਭ ਦੇ ਗੁਆ ਦਿੱਤਾ ਜਾਣਾ।
+VOC-018	vocabulary	ਵਿਭਿੰਨਤਾ	ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਦਾ ਹੋਣਾ	Token in passage	PSG-018	‘ਵਿਭਿੰਨਤਾ’ ਦਾ ਭਾਵ ਇੱਕੋ ਕਿਸਮ ਦੀ ਥਾਂ ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨਾ ਹੈ।
+VOC-019	vocabulary	ਜੈਵਿਕ	ਜੀਵਤ ਜਾਂ ਕੁਦਰਤੀ ਸਰੋਤ ਤੋਂ ਬਣਿਆ ਅਤੇ ਸੜ-ਗਲ ਸਕਣ ਵਾਲਾ	Token in passage	PSG-019	ਰਸੋਈ ਦੇ ‘ਜੈਵਿਕ ਕੂੜੇ’ ਤੋਂ ਭਾਵ ਉਹ ਸਮੱਗਰੀ ਹੈ ਜੋ ਕੁਦਰਤੀ ਸਰੋਤ ਤੋਂ ਆਉਂਦੀ ਅਤੇ ਸੜ-ਗਲ ਸਕਦੀ ਹੈ।
+VOC-020	vocabulary	ਕੁਸ਼ਲ	ਸਰੋਤਾਂ ਦੀ ਢੁਕਵੀਂ ਵਰਤੋਂ ਨਾਲ ਪ੍ਰਭਾਵੀ	Token in passage	PSG-020	ਪੈਰੇ ਵਿੱਚ ‘ਕੁਸ਼ਲ’ ਵਰਤੋਂ ਦਾ ਭਾਵ ਸੜਕ ਦੀ ਸੀਮਤ ਜਗ੍ਹਾ ਨੂੰ ਵਧੇਰੇ ਪ੍ਰਭਾਵੀ ਢੰਗ ਨਾਲ ਵਰਤਣਾ ਹੈ।
+VOC-021	vocabulary	ਅਨੁਸ਼ਾਸਨ	ਨਿਯਮ, ਸਮੇਂ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਦੀ ਪਾਲਣਾ	Token in passage	PSG-021	ਖੇਡਾਂ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ‘ਅਨੁਸ਼ਾਸਨ’ ਨਿਯਮਿਤ ਅਭਿਆਸ, ਸਮੇਂ ਦੀ ਪਾਬੰਦੀ ਅਤੇ ਨਿਯਮਾਂ ਦੀ ਪਾਲਣਾ ਨਾਲ ਜੁੜਿਆ ਹੈ।
+VOC-022	vocabulary	ਪੋਸ਼ਕ	ਸਰੀਰ ਨੂੰ ਪੋਸ਼ਣ ਦੇਣ ਵਾਲਾ	Token in passage	PSG-022	‘ਪੋਸ਼ਕ ਤੱਤ’ ਉਹ ਤੱਤ ਹਨ ਜੋ ਸਰੀਰ ਨੂੰ ਲੋੜੀਂਦਾ ਪੋਸ਼ਣ ਦਿੰਦੇ ਹਨ।
+VOC-023	vocabulary	ਅਨਿਯਮਿਤ	ਨਿਰਧਾਰਤ ਕ੍ਰਮ ਜਾਂ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ	Token in passage	PSG-023	‘ਅਨਿਯਮਿਤ ਸਮੇਂ’ ਦਾ ਭਾਵ ਹੈ ਬਿਨਾਂ ਨਿਰਧਾਰਤ ਰੁਟੀਨ ਦੇ ਵੱਖ-ਵੱਖ ਸਮਿਆਂ ਤੇ।
+VOC-024	vocabulary	ਸਥਾਨਕ	ਕਿਸੇ ਖ਼ਾਸ ਥਾਂ ਜਾਂ ਇਲਾਕੇ ਨਾਲ ਸੰਬੰਧਿਤ	Token in passage	PSG-024	‘ਸਥਾਨਕ ਪੱਧਰ’ ਦਾ ਭਾਵ ਕਿਸੇ ਖ਼ਾਸ ਥਾਂ ਜਾਂ ਇਲਾਕੇ ਦੇ ਪੱਧਰ ਤੇ ਹੈ।
+VOC-025	vocabulary	ਸੰਭਾਲ	ਇਕੱਠਾ ਕਰਕੇ ਸੁਰੱਖਿਅਤ ਜਾਂ ਲਾਭਕਾਰੀ ਢੰਗ ਨਾਲ ਰੱਖਣਾ	Token in passage	PSG-025	‘ਵਰਖਾ-ਜਲ ਸੰਭਾਲ’ ਵਿੱਚ ਮੀਂਹ ਦੇ ਪਾਣੀ ਨੂੰ ਇਕੱਠਾ ਜਾਂ ਧਰਤੀ ਵਿੱਚ ਸਮਾਉਣ ਯੋਗ ਬਣਾਉਣਾ ਸ਼ਾਮਲ ਹੈ।
+VOC-026	vocabulary	ਉਪਜਾਊ	ਫ਼ਸਲਾਂ ਦੇ ਚੰਗੇ ਵਾਧੇ ਲਈ ਯੋਗ	Token in passage	PSG-026	‘ਉਪਜਾਊ ਮਿੱਟੀ’ ਉਹ ਮਿੱਟੀ ਹੈ ਜੋ ਫ਼ਸਲਾਂ ਦੇ ਚੰਗੇ ਵਾਧੇ ਲਈ ਢੁਕਵੀਂ ਹੋਵੇ।
+VOC-027	vocabulary	ਦਾਅਵੇ	ਕਿਸੇ ਗੱਲ ਨੂੰ ਸੱਚ ਦੱਸਣ ਵਾਲੇ ਕਥਨ	Token in passage	PSG-027	ਵਿਗਿਆਨਕ ਸੋਚ ਵਿੱਚ ‘ਦਾਅਵੇ’ ਉਹ ਕਥਨ ਹਨ ਜਿਹਨਾਂ ਨੂੰ ਸਬੂਤ ਅਤੇ ਜਾਂਚ ਨਾਲ ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ।
+VOC-028	vocabulary	ਮੂਲ ਸਰੋਤ	ਜਾਣਕਾਰੀ ਦਾ ਅਸਲ ਜਾਂ ਪਹਿਲਾ ਸਰੋਤ	Token in passage	PSG-028	‘ਮੂਲ ਸਰੋਤ’ ਨਾਲ ਜਾਣਕਾਰੀ ਦੇ ਅਸਲ ਜਾਂ ਪਹਿਲੇ ਭਰੋਸੇਯੋਗ ਸਰੋਤ ਦਾ ਭਾਵ ਹੈ।
+VOC-029	vocabulary	ਸਾਂਝੇ ਮਕਸਦ	ਟੀਮ ਦੇ ਸਾਰੇ ਮੈਂਬਰਾਂ ਦਾ ਇਕੱਠਾ ਲਕਸ਼	Token in passage	PSG-029	‘ਸਾਂਝੇ ਮਕਸਦ’ ਦਾ ਭਾਵ ਉਹ ਲਕਸ਼ ਹੈ ਜਿਸ ਲਈ ਪੂਰੀ ਟੀਮ ਮਿਲ ਕੇ ਕੰਮ ਕਰਦੀ ਹੈ।
+VOC-030	vocabulary	ਹਸਤ-ਕਲਾ	ਹੱਥ ਦੇ ਹੁਨਰ ਨਾਲ ਬਣਾਈ ਜਾਣ ਵਾਲੀ ਕਲਾ ਜਾਂ ਵਸਤੂ	Token in passage	PSG-030	‘ਹਸਤ-ਕਲਾ’ ਵਿੱਚ ਹੱਥ ਦੇ ਹੁਨਰ, ਸਮੱਗਰੀ ਅਤੇ ਰਚਨਾਤਮਕਤਾ ਨਾਲ ਵਸਤੂ ਬਣਾਈ ਜਾਂਦੀ ਹੈ।
+VOC-031	vocabulary	ਗੁਣਵੱਤਾ	ਕਿਸੇ ਚੀਜ਼ ਜਾਂ ਸੇਵਾ ਦਾ ਮਿਆਰ	Token in passage	PSG-031	‘ਗੁਣਵੱਤਾ ਵਾਲੀ ਸਿੱਖਿਆ’ ਵਿੱਚ ‘ਗੁਣਵੱਤਾ’ ਸਿੱਖਿਆ ਦੇ ਮਿਆਰ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ।
+VOC-032	vocabulary	ਦਾਨ	ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਕਿਸੇ ਲਾਭਕਾਰੀ ਕੰਮ ਲਈ ਦੇਣਾ	Token in passage	PSG-032	ਪੈਰੇ ਵਿੱਚ ਲੋਕਾਂ ਨੇ ਆਪਣੀਆਂ ਕਿਤਾਬਾਂ ‘ਦਾਨ’ ਕੀਤੀਆਂ, ਅਰਥਾਤ ਬਿਨਾਂ ਮੁੱਲ ਲਏ ਪੁਸਤਕਾਲੇ ਨੂੰ ਦਿੱਤੀਆਂ।
+VOC-033	vocabulary	ਪਰਾਗਣ	ਫੁੱਲਾਂ ਵਿੱਚ ਪਰਾਗ ਦੇ ਸਥਾਨਾਂਤਰ ਦੀ ਪ੍ਰਕਿਰਿਆ	Token in passage	PSG-033	‘ਪਰਾਗਣ’ ਫੁੱਲਾਂ ਵਿੱਚ ਪਰਾਗ ਦੇ ਇੱਕ ਭਾਗ ਤੋਂ ਦੂਜੇ ਭਾਗ ਤੱਕ ਪਹੁੰਚਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਹੈ।
+VOC-034	vocabulary	ਵਿਕਲਪ	ਬਦਲ ਵਜੋਂ ਚੁਣੀ ਜਾ ਸਕਣ ਵਾਲੀ ਚੀਜ਼ ਜਾਂ ਢੰਗ	Token in passage	PSG-034	ਪੈਰੇ ਵਿੱਚ ਸਾਈਕਲ ਨੂੰ ਛੋਟੀ ਯਾਤਰਾ ਲਈ ਮੋਟਰ ਵਾਹਨ ਦੇ ‘ਵਿਕਲਪ’ ਵਜੋਂ ਦਰਸਾਇਆ ਗਿਆ ਹੈ।
+VOC-035	vocabulary	ਬੁਨਿਆਦੀ	ਮੂਲ ਅਤੇ ਸਭ ਤੋਂ ਜ਼ਰੂਰੀ	Token in passage	PSG-035	‘ਬੁਨਿਆਦੀ ਆਦਤਾਂ’ ਤੋਂ ਭਾਵ ਸੜਕ ਸੁਰੱਖਿਆ ਦੀਆਂ ਮੂਲ ਅਤੇ ਜ਼ਰੂਰੀ ਆਦਤਾਂ ਹਨ।
+VOC-036	vocabulary	ਕੁਦਰਤੀ	ਕੁਦਰਤ ਤੋਂ ਮਿਲਣ ਵਾਲਾ ਜਾਂ ਆਪਣੇ ਆਪ ਮੌਜੂਦ	Token in passage	PSG-036	‘ਕੁਦਰਤੀ ਰੌਸ਼ਨੀ’ ਦਾ ਭਾਵ ਧੁੱਪ ਵਰਗੀ ਕੁਦਰਤ ਤੋਂ ਮਿਲਣ ਵਾਲੀ ਰੌਸ਼ਨੀ ਹੈ।
+VOC-037	vocabulary	ਢੁਕਵਾਂ	ਲੋੜ ਅਤੇ ਹਾਲਾਤ ਅਨੁਸਾਰ ਸਹੀ	Token in passage	PSG-037	‘ਢੁਕਵਾਂ ਆਕਾਰ’ ਉਹ ਹੈ ਜੋ ਅਸਲ ਲੋੜ ਅਤੇ ਹਾਲਾਤ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੋਵੇ।
+VOC-038	vocabulary	ਵਿਚੋਲਿਆਂ	ਖ਼ਰੀਦਦਾਰ ਅਤੇ ਵਿਕਰੇਤਾ ਦੇ ਵਿਚਕਾਰ ਲੈਣ-ਦੇਣ ਕਰਨ ਵਾਲੇ ਲੋਕ	Token in passage	PSG-038	‘ਵਿਚੋਲੇ’ ਉਹ ਪੱਖ ਹੁੰਦੇ ਹਨ ਜੋ ਉਤਪਾਦਕ ਅਤੇ ਖ਼ਰੀਦਦਾਰ ਦੇ ਵਿਚਕਾਰ ਲੈਣ-ਦੇਣ ਕਰਦੇ ਹਨ।
+VOC-039	vocabulary	ਆਮਦਨ	ਕਮਾਈ ਜਾਂ ਮਿਲਣ ਵਾਲੀ ਰਕਮ	Token in passage	PSG-039	ਬਜਟ ਵਿੱਚ ‘ਆਮਦਨ’ ਤੋਂ ਭਾਵ ਘਰ ਜਾਂ ਵਿਅਕਤੀ ਨੂੰ ਮਿਲਣ ਵਾਲੀ ਕਮਾਈ ਹੈ।
+VOC-040	vocabulary	ਪ੍ਰਤੀਕਿਰਿਆ	ਕਿਸੇ ਚੀਜ਼ ਬਾਰੇ ਮਿਲਣ ਵਾਲਾ ਜਵਾਬ ਜਾਂ ਰਾਇ	Token in passage	PSG-040	ਗਾਹਕ ਦੀ ‘ਪ੍ਰਤੀਕਿਰਿਆ’ ਉਸ ਦੇ ਜਵਾਬ, ਰਾਇ ਜਾਂ ਅਨੁਭਵ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ।
+VOC-041	vocabulary	ਪ੍ਰਭਾਵਸ਼ਾਲੀ	ਚੰਗਾ ਅਤੇ ਸਪਸ਼ਟ ਅਸਰ ਪੈਦਾ ਕਰਨ ਵਾਲਾ	Token in passage	PSG-041	‘ਪ੍ਰਭਾਵਸ਼ਾਲੀ’ ਸੇਵਾ ਉਹ ਹੈ ਜੋ ਅਸਲ ਲੋੜ ਸਮਝ ਕੇ ਲਾਭਕਾਰੀ ਅਸਰ ਪੈਦਾ ਕਰੇ।
+VOC-042	vocabulary	ਧਾਰਣਾ	ਕਿਸੇ ਵਿਚਾਰ ਜਾਂ ਸੰਕਲਪ ਦੀ ਸਮਝ	Token in passage	PSG-042	ਪੈਰੇ ਵਿੱਚ ‘ਧਾਰਣਾ’ ਤੋਂ ਭਾਵ ਕਿਸੇ ਨਵੇਂ ਵਿਚਾਰ ਜਾਂ ਸੰਕਲਪ ਦੀ ਸਮਝ ਹੈ।
+VOC-043	vocabulary	ਪਰੰਪਰਾ	ਪੀੜ੍ਹੀ ਦਰ ਪੀੜ੍ਹੀ ਚੱਲੀ ਆ ਰਹੀ ਰੀਤ ਜਾਂ ਕਲਾ	Token in passage	PSG-043	‘ਜੀਵੰਤ ਪਰੰਪਰਾ’ ਉਹ ਰੀਤ ਜਾਂ ਕਲਾ ਹੈ ਜੋ ਲੋਕ ਸਿੱਖਦੇ, ਵਰਤਦੇ ਅਤੇ ਅੱਗੇ ਸਾਂਝੀ ਕਰਦੇ ਹਨ।
+SUP-014	support	ਸਮੇਂ ਦੀ ਕਦਰ	ਕੰਮਾਂ ਨੂੰ ਤਰਜੀਹ ਅਨੁਸਾਰ ਵੰਡਣ ਨਾਲ ਪੜ੍ਹਾਈ ਅਤੇ ਆਰਾਮ ਲਈ ਸਮਾਂ ਕੱਢਣਾ ਆਸਾਨ ਹੁੰਦਾ ਹੈ।	Passage review	PSG-014	ਪੈਰਾ ਤਰਜੀਹ ਅਨੁਸਾਰ ਕੰਮ ਵੰਡਣ ਨੂੰ ਸਮੇਂ ਦੀ ਚੰਗੀ ਵਰਤੋਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-015	support	ਪੁਸਤਕਾਲਾ ਅਤੇ ਪੜ੍ਹਨ ਦੀ ਆਦਤ	ਨਿਯਮਿਤ ਪੜ੍ਹਨ ਨਾਲ ਸ਼ਬਦ-ਭੰਡਾਰ ਅਤੇ ਵਾਕ-ਰਚਨਾ ਦੋਵੇਂ ਸੁਧਰ ਸਕਦੇ ਹਨ।	Passage review	PSG-015	ਪੈਰੇ ਵਿੱਚ ਨਿਯਮਿਤ ਪੜ੍ਹਨ ਦੇ ਲਾਭ ਵਜੋਂ ਸ਼ਬਦ-ਭੰਡਾਰ, ਵਾਕ-ਰਚਨਾ ਅਤੇ ਸਮਝ ਦਾ ਜ਼ਿਕਰ ਹੈ।
+SUP-016	support	ਡਿਜੀਟਲ ਸਾਖਰਤਾ	ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਵਿੱਚ ਜਾਣਕਾਰੀ ਦੇ ਸਰੋਤ ਦੀ ਜਾਂਚ ਅਤੇ ਨਿੱਜਤਾ ਦੀ ਸੰਭਾਲ ਸ਼ਾਮਲ ਹੈ।	Passage review	PSG-016	ਪੈਰਾ ਸਰੋਤ ਦੀ ਜਾਂਚ, ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਅਤੇ ਮਜ਼ਬੂਤ ਪਾਸਵਰਡ ਨੂੰ ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਦਾ ਹਿੱਸਾ ਦੱਸਦਾ ਹੈ।
+SUP-017	support	ਪਾਣੀ ਬਚਾਉਣ ਦੀ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ	ਰੋਜ਼ਾਨਾ ਦੀਆਂ ਛੋਟੀਆਂ ਆਦਤਾਂ ਵੀ ਪਾਣੀ ਦੀ ਬਚਤ ਵਿੱਚ ਯੋਗਦਾਨ ਪਾ ਸਕਦੀਆਂ ਹਨ।	Passage review	PSG-017	ਪੈਰਾ ਦੱਸਦਾ ਹੈ ਕਿ ਨਲ ਬੰਦ ਰੱਖਣ ਅਤੇ ਬਾਲਟੀ ਵਰਗੀਆਂ ਛੋਟੀਆਂ ਆਦਤਾਂ ਵੀ ਮਹੱਤਵ ਰੱਖਦੀਆਂ ਹਨ।
+SUP-018	support	ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ	ਫ਼ਸਲੀ ਵਿਭਿੰਨਤਾ ਮੰਡੀ ਅਤੇ ਮੌਸਮ ਨਾਲ ਜੁੜੇ ਜੋਖਮ ਨੂੰ ਵੰਡਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ।	Passage review	PSG-018	ਪੈਰਾ ਇੱਕੋ ਫ਼ਸਲ ਦੇ ਜੋਖਮ ਅਤੇ ਵੱਖ-ਵੱਖ ਫ਼ਸਲਾਂ ਨੂੰ ਯੋਜਨਾ ਨਾਲ ਸ਼ਾਮਲ ਕਰਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+SUP-019	support	ਕੂੜੇ ਦੀ ਛਾਂਟ ਅਤੇ ਸਫ਼ਾਈ	ਗਿੱਲੇ ਅਤੇ ਸੁੱਕੇ ਕੂੜੇ ਨੂੰ ਵੱਖ ਕਰਨ ਨਾਲ ਦੁਬਾਰਾ ਵਰਤੋਂ ਅਤੇ ਸੰਭਾਲ ਆਸਾਨ ਹੁੰਦੀ ਹੈ।	Passage review	PSG-019	ਪੈਰੇ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਦੇ ਕੂੜੇ ਨੂੰ ਵੱਖ ਰੱਖਣ ਦੇ ਲਾਭ ਦੱਸੇ ਗਏ ਹਨ।
+SUP-020	support	ਜਨਤਕ ਆਵਾਜਾਈ	ਜਨਤਕ ਆਵਾਜਾਈ ਇੱਕੋ ਵਾਹਨ ਵਿੱਚ ਕਈ ਲੋਕਾਂ ਨੂੰ ਲਿਜਾ ਕੇ ਸੜਕ ਦੀ ਜਗ੍ਹਾ ਦੀ ਕੁਸ਼ਲ ਵਰਤੋਂ ਕਰ ਸਕਦੀ ਹੈ।	Passage review	PSG-020	ਪੈਰਾ ਸੀਮਤ ਸੜਕ-ਜਗ੍ਹਾ ਅਤੇ ਕਈ ਯਾਤਰੀਆਂ ਨੂੰ ਇਕੱਠੇ ਲਿਜਾਣ ਦੇ ਲਾਭ ਨੂੰ ਜੋੜਦਾ ਹੈ।
+SUP-021	support	ਖੇਡਾਂ ਅਤੇ ਅਨੁਸ਼ਾਸਨ	ਚੰਗਾ ਖਿਡਾਰੀ ਆਪਣੀ ਕਮਜ਼ੋਰੀ ਮੰਨ ਕੇ ਉਸ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।	Passage review	PSG-021	ਪੈਰਾ ਜਿੱਤ ਤੋਂ ਇਲਾਵਾ ਅਭਿਆਸ, ਸਤਿਕਾਰ, ਹਾਰ ਤੋਂ ਸਿੱਖਣ ਅਤੇ ਕਮਜ਼ੋਰੀ ਸੁਧਾਰਨ ਨੂੰ ਮਹੱਤਤਾ ਦਿੰਦਾ ਹੈ।
+SUP-022	support	ਸੰਤੁਲਿਤ ਭੋਜਨ	ਸੰਤੁਲਿਤ ਭੋਜਨ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਭੋਜਨ ਸਮੂਹ ਲੋੜ ਅਨੁਸਾਰ ਸ਼ਾਮਲ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।	Passage review	PSG-022	ਪੈਰਾ ਵੱਖ-ਵੱਖ ਭੋਜਨ ਸਮੂਹਾਂ ਦੀ ਢੁਕਵੀਂ ਮਾਤਰਾ ਨੂੰ ਸੰਤੁਲਿਤ ਭੋਜਨ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-023	support	ਨੀਂਦ ਅਤੇ ਦਿਨਚਰਿਆ	ਨਿਯਮਿਤ ਸੌਣ-ਜਾਗਣ ਦਾ ਸਮਾਂ ਦਿਨਚਰਿਆ ਨੂੰ ਸੁਧਾਰਨ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ।	Passage review	PSG-023	ਪੈਰਾ ਨਿਯਮਿਤ ਨੀਂਦ, ਕੰਮ ਸਮੇਟਣ ਅਤੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਨੂੰ ਚੰਗੀ ਦਿਨਚਰਿਆ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-024	support	ਸ਼ਹਿਰੀ ਇਲਾਕਿਆਂ ਵਿੱਚ ਰੁੱਖਾਂ ਦੀ ਭੂਮਿਕਾ	ਸ਼ਹਿਰੀ ਰੁੱਖ ਛਾਂ ਅਤੇ ਨਮੀ ਰਾਹੀਂ ਸਥਾਨਕ ਗਰਮੀ ਦਾ ਅਸਰ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੇ ਹਨ।	Passage review	PSG-024	ਪੈਰਾ ਰੁੱਖਾਂ ਦੀ ਛਾਂ ਅਤੇ ਪੱਤਿਆਂ ਰਾਹੀਂ ਨਮੀ ਨੂੰ ਸਥਾਨਕ ਗਰਮੀ ਘਟਾਉਣ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-025	support	ਵਰਖਾ-ਜਲ ਸੰਭਾਲ	ਵਰਖਾ-ਜਲ ਸੰਭਾਲ ਵਿੱਚ ਮੀਂਹ ਦੇ ਪਾਣੀ ਨੂੰ ਇਕੱਠਾ ਕਰਨਾ ਜਾਂ ਧਰਤੀ ਵਿੱਚ ਸਮਾਉਣ ਦਾ ਮੌਕਾ ਦੇਣਾ ਸ਼ਾਮਲ ਹੈ।	Passage review	PSG-025	ਪੈਰਾ ਇਕੱਠਾ ਕਰਨ, ਧਰਤੀ ਵਿੱਚ ਸਮਾਉਣ ਅਤੇ ਪਹਿਲੀ ਗੰਧਲੀ ਧਾਰ ਵੱਖ ਕਰਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+SUP-026	support	ਮਿੱਟੀ ਦੀ ਉਪਜਾਊ ਸ਼ਕਤੀ	ਮਿੱਟੀ ਦੀ ਸਿਹਤ ਵਿੱਚ ਬਣਤਰ, ਜੈਵਿਕ ਪਦਾਰਥ, ਨਮੀ, ਸੂਖਮ ਜੀਵ ਅਤੇ ਪੋਸ਼ਕ ਤੱਤ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਹਨ।	Passage review	PSG-026	ਪੈਰਾ ਮਿੱਟੀ ਦੀ ਉਪਜਾਊ ਸ਼ਕਤੀ ਨੂੰ ਕਈ ਆਪਸੀ ਜੁੜੇ ਤੱਤਾਂ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ।
+SUP-027	support	ਵਿਗਿਆਨਕ ਸੋਚ	ਵਿਗਿਆਨਕ ਸੋਚ ਵਿੱਚ ਦਾਅਵੇ ਨੂੰ ਸਬੂਤ, ਤਰਕ ਅਤੇ ਜਾਂਚ ਨਾਲ ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ।	Passage review	PSG-027	ਪੈਰਾ ਦਾਅਵੇ ਦੀ ਜਾਂਚ ਲਈ ਸਬੂਤ, ਤਰਕ ਅਤੇ ਦੁਹਰਾਈਯੋਗ ਨਿਰੀਖਣ ਨੂੰ ਮਹੱਤਤਾ ਦਿੰਦਾ ਹੈ।
+SUP-028	support	ਅਫ਼ਵਾਹ ਅਤੇ ਜਾਣਕਾਰੀ ਦੀ ਜਾਂਚ	ਕਿਸੇ ਸੁਨੇਹੇ ਦਾ ਕਈ ਵਾਰ ਅੱਗੇ ਭੇਜਿਆ ਜਾਣਾ ਉਸ ਨੂੰ ਆਪਣੇ ਆਪ ਸੱਚਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।	Passage review	PSG-028	ਪੈਰਾ ਅਫ਼ਵਾਹ ਤੋਂ ਬਚਣ ਲਈ ਮੂਲ ਸਰੋਤ, ਤਾਰੀਖ਼ ਅਤੇ ਭਰੋਸੇਯੋਗ ਸੰਸਥਾਵਾਂ ਦੀ ਜਾਂਚ ਦੀ ਸਲਾਹ ਦਿੰਦਾ ਹੈ।
+SUP-029	support	ਟੀਮ ਵਰਕ	ਟੀਮ ਵਰਕ ਵਿੱਚ ਕੰਮ ਵੰਡਣ ਦੇ ਨਾਲ ਜਾਣਕਾਰੀ ਸਾਂਝੀ ਕਰਨੀ ਵੀ ਜ਼ਰੂਰੀ ਹੈ।	Passage review	PSG-029	ਪੈਰਾ ਦੱਸਦਾ ਹੈ ਕਿ ਸਿਰਫ਼ ਕੰਮ ਵੰਡਣਾ ਕਾਫ਼ੀ ਨਹੀਂ; ਜਾਣਕਾਰੀ ਅਤੇ ਸਾਂਝੇ ਮਕਸਦ ਦੀ ਸਮਝ ਵੀ ਲੋੜੀਂਦੀ ਹੈ।
+SUP-030	support	ਹਸਤ-ਕਲਾ ਅਤੇ ਰੋਜ਼ਗਾਰ	ਹਸਤ-ਕਲਾ ਸਹੀ ਡਿਜ਼ਾਈਨ, ਗੁਣਵੱਤਾ ਅਤੇ ਮੰਡੀ ਨਾਲ ਰੋਜ਼ਗਾਰ ਦਾ ਸਰੋਤ ਬਣ ਸਕਦੀ ਹੈ।	Passage review	PSG-030	ਪੈਰਾ ਹੁਨਰ ਅਤੇ ਵਿਰਸੇ ਦੇ ਨਾਲ ਡਿਜ਼ਾਈਨ, ਗੁਣਵੱਤਾ ਅਤੇ ਮੰਡੀ ਨੂੰ ਰੋਜ਼ਗਾਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-031	support	ਮਹਿਲਾ ਸਿੱਖਿਆ	ਕੁੜੀਆਂ ਨੂੰ ਗੁਣਵੱਤਾ ਵਾਲੀ ਸਿੱਖਿਆ ਮਿਲਣ ਨਾਲ ਉਹ ਜਾਣਕਾਰੀ-ਆਧਾਰਿਤ ਫ਼ੈਸਲੇ ਕਰਨ ਵਿੱਚ ਵਧੇਰੇ ਸਮਰੱਥ ਹੋ ਸਕਦੀਆਂ ਹਨ।	Passage review	PSG-031	ਪੈਰਾ ਮਹਿਲਾ ਸਿੱਖਿਆ ਨੂੰ ਫ਼ੈਸਲਾ-ਸਮਰੱਥਾ ਅਤੇ ਸਮਾਜਿਕ-ਆਰਥਿਕ ਭਾਗੀਦਾਰੀ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-032	support	ਪਿੰਡ ਦਾ ਪੁਸਤਕਾਲਾ	ਲੋਕਾਂ ਦੇ ਕਿਤਾਬਾਂ ਦਾਨ ਕਰਨ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਸਹਿਯੋਗ ਨਾਲ ਪਿੰਡ ਦਾ ਪੁਸਤਕਾਲਾ ਵਿਕਸਤ ਹੋਇਆ।	Passage review	PSG-032	ਪੈਰਾ ਖ਼ਾਲੀ ਕਮਰੇ, ਦਾਨ ਕੀਤੀਆਂ ਕਿਤਾਬਾਂ ਅਤੇ ਵਿਦਿਆਰਥੀ ਸਹਿਯੋਗ ਨੂੰ ਪੁਸਤਕਾਲੇ ਦੀ ਬਣਤਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-033	support	ਸਕੂਲ ਦਾ ਸਿੱਖਿਅਕ ਬਾਗ਼	ਸਿੱਖਿਅਕ ਬਾਗ਼ ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਕਲਾਸ ਵਿੱਚ ਪੜ੍ਹੇ ਵਿਗਿਆਨਕ ਵਿਚਾਰਾਂ ਨੂੰ ਅਮਲ ਵਿੱਚ ਵੇਖਿਆ।	Passage review	PSG-033	ਪੈਰਾ ਜੜ੍ਹਾਂ, ਪੱਤਿਆਂ ਅਤੇ ਪਰਾਗਣ ਵਰਗੇ ਪਾਠਕ ਵਿਚਾਰਾਂ ਨੂੰ ਬਾਗ਼ ਵਿੱਚ ਸਿੱਧੇ ਵੇਖਣ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+SUP-034	support	ਸਾਈਕਲ ਨਾਲ ਛੋਟੀ ਯਾਤਰਾ	ਸੁਰੱਖਿਅਤ ਹਾਲਾਤਾਂ ਵਿੱਚ ਸਾਈਕਲ ਛੋਟੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾ ਲਈ ਮੋਟਰ ਵਾਹਨ ਦਾ ਵਿਕਲਪ ਬਣ ਸਕਦੀ ਹੈ।	Passage review	PSG-034	ਪੈਰਾ ਸੁਰੱਖਿਅਤ ਸੜਕ ਹਾਲਾਤ, ਘੱਟ ਜਗ੍ਹਾ ਅਤੇ ਬਿਨਾਂ ਬਾਲਣ ਦੀ ਲੋੜ ਨੂੰ ਸਾਈਕਲ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-035	support	ਸੜਕ ਸੁਰੱਖਿਆ	ਸੜਕ ਸੁਰੱਖਿਆ ਵਿੱਚ ਚਾਲਕਾਂ ਦੇ ਨਾਲ ਪੈਦਲ ਯਾਤਰੀ ਅਤੇ ਸਾਈਕਲ ਸਵਾਰ ਵੀ ਜ਼ਿੰਮੇਵਾਰ ਹਨ।	Passage review	PSG-035	ਪੈਰਾ ਸੜਕ ਦੇ ਸਾਰੇ ਵਰਤੋਂਕਾਰਾਂ ਦੀ ਸਾਂਝੀ ਜ਼ਿੰਮੇਵਾਰੀ ਅਤੇ ਬੁਨਿਆਦੀ ਸੁਰੱਖਿਆ ਆਦਤਾਂ ਦੱਸਦਾ ਹੈ।
+SUP-036	support	ਬਿਜਲੀ ਦੀ ਬਚਤ	ਖ਼ਾਲੀ ਕਮਰੇ ਦੀ ਬੱਤੀ ਅਤੇ ਪੱਖਾ ਬੰਦ ਕਰਨਾ ਬਿਜਲੀ ਬਚਾਉਣ ਦਾ ਸਧਾਰਣ ਕਦਮ ਹੈ।	Passage review	PSG-036	ਪੈਰਾ ਰੋਜ਼ਾਨਾ ਦੇ ਸਧਾਰਣ ਕਦਮਾਂ ਰਾਹੀਂ ਬਿਜਲੀ ਬਚਾਉਣ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+SUP-037	support	ਸੂਰਜੀ ਊਰਜਾ ਦੀ ਵਰਤੋਂ	ਸੂਰਜੀ ਪ੍ਰਣਾਲੀ ਦਾ ਢੁਕਵਾਂ ਆਕਾਰ ਅਸਲ ਬਿਜਲੀ ਲੋੜ ਅਤੇ ਉਪਲਬਧ ਹਾਲਾਤਾਂ ਨਾਲ ਮੇਲ ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ।	Passage review	PSG-037	ਪੈਰਾ ਧੁੱਪ, ਛਾਂ, ਜਗ੍ਹਾ ਅਤੇ ਅਸਲ ਵਰਤੋਂ ਦੇ ਆਧਾਰ ’ਤੇ ਆਕਾਰ ਚੁਣਨ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ।
+SUP-038	support	ਸਥਾਨਕ ਮੰਡੀ	ਸਥਾਨਕ ਮੰਡੀ ਉਤਪਾਦਕ ਅਤੇ ਖ਼ਰੀਦਦਾਰ ਵਿਚਕਾਰ ਸਿੱਧਾ ਸੰਪਰਕ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰ ਸਕਦੀ ਹੈ।	Passage review	PSG-038	ਪੈਰਾ ਸਥਾਨਕ ਮੰਡੀ ਨੂੰ ਸਿੱਧੇ ਸੰਪਰਕ ਅਤੇ ਕੁਝ ਖ਼ਰਚ ਘਟਣ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-039	support	ਘਰੇਲੂ ਬਜਟ ਅਤੇ ਬਚਤ	ਬਜਟ ਆਮਦਨ ਨੂੰ ਲੋੜਾਂ ਅਤੇ ਤਰਜੀਹਾਂ ਅਨੁਸਾਰ ਵੰਡਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।	Passage review	PSG-039	ਪੈਰਾ ਬਜਟ ਨੂੰ ਖ਼ਰਚ ਰੋਕਣ ਦੀ ਥਾਂ ਆਮਦਨ ਦੀ ਯੋਜਿਤ ਵੰਡ ਵਜੋਂ ਸਮਝਾਉਂਦਾ ਹੈ।
+SUP-040	support	ਛੋਟਾ ਉੱਦਮ ਅਤੇ ਗਾਹਕ	ਛੋਟੇ ਪੱਧਰ ਤੇ ਪਰਖ ਕਰਨ ਨਾਲ ਗਾਹਕ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਮਿਲ ਸਕਦੀ ਹੈ ਅਤੇ ਵੱਡੇ ਖ਼ਰਚ ਤੋਂ ਪਹਿਲਾਂ ਸੁਧਾਰ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।	Passage review	PSG-040	ਪੈਰਾ ਵਿਚਾਰ ਦੇ ਨਾਲ ਗਾਹਕ, ਕੀਮਤ, ਖ਼ਰਚ ਅਤੇ ਛੋਟੀ ਪਰਖ ਨੂੰ ਮਹੱਤਤਾ ਦਿੰਦਾ ਹੈ।
+SUP-041	support	ਸੇਵਾ ਭਾਵਨਾ ਅਤੇ ਸਮੁਦਾਇ	ਸੇਵਾ ਭਾਵਨਾ ਵਿੱਚ ਛੋਟੀਆਂ ਪਰ ਅਸਲ ਲੋੜ ਨਾਲ ਜੁੜੀਆਂ ਮਦਦਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ।	Passage review	PSG-041	ਪੈਰਾ ਰੋਜ਼ਾਨਾ ਦੀ ਮਦਦ ਅਤੇ ਅਸਲ ਲੋੜ ਸਮਝਣ ਨੂੰ ਸੇਵਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+SUP-042	support	ਮਾਤਭਾਸ਼ਾ ਅਤੇ ਸਿੱਖਣ	ਜਾਣ-ਪਛਾਣ ਵਾਲੀ ਮਾਤਭਾਸ਼ਾ ਵਿੱਚ ਨਵੀਂ ਧਾਰਣਾ ਸਮਝਾਉਣ ਨਾਲ ਬੱਚਾ ਨਵੀਂ ਜਾਣਕਾਰੀ ਨੂੰ ਪੁਰਾਣੇ ਅਨੁਭਵ ਨਾਲ ਜੋੜ ਸਕਦਾ ਹੈ।	Passage review	PSG-042	ਪੈਰਾ ਮਾਤਭਾਸ਼ਾ ਨੂੰ ਨਵੀਂ ਸਮਝ ਲਈ ਆਧਾਰ ਮੰਨਦਾ ਹੈ, ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਤੋਂ ਦੂਰ ਰਹਿਣ ਦੀ ਗੱਲ ਨਹੀਂ ਕਰਦਾ।
+SUP-043	support	ਲੋਕ ਕਲਾ ਦੀ ਨਵੀਂ ਪੀੜ੍ਹੀ	ਲੋਕ ਕਲਾ ਦੀ ਜੀਵੰਤ ਪਰੰਪਰਾ ਲਈ ਨਵੀਂ ਪੀੜ੍ਹੀ ਦਾ ਉਸ ਦੀ ਤਕਨੀਕ ਸਿੱਖਣਾ ਮਹੱਤਵਪੂਰਨ ਹੈ।	Passage review	PSG-043	ਪੈਰਾ ਕਲਾ ਨੂੰ ਵਰਤਣ, ਸਿੱਖਣ ਅਤੇ ਅੱਗੇ ਸਾਂਝਾ ਕਰਨ ਨੂੰ ਜੀਵੰਤ ਪਰੰਪਰਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+TRN-001	sentence	Please submit the form before Friday.	ਕਿਰਪਾ ਕਰਕੇ ਫ਼ਾਰਮ ਸ਼ੁੱਕਰਵਾਰ ਤੋਂ ਪਹਿਲਾਂ ਜਮ੍ਹਾ ਕਰੋ।	Meaning compared	TRN-001	before Friday
+TRN-002	sentence	The deadline has been extended by three days.	ਆਖ਼ਰੀ ਮਿਤੀ ਤਿੰਨ ਦਿਨ ਵਧਾ ਦਿੱਤੀ ਗਈ ਹੈ।	Meaning compared	TRN-002	by three days
+TRN-003	sentence	The report must be sent by email.	ਰਿਪੋਰਟ ਈਮੇਲ ਰਾਹੀਂ ਭੇਜਣੀ ਲਾਜ਼ਮੀ ਹੈ।	Meaning compared	TRN-003	must and by email
+TRN-004	sentence	Please attach two photographs with the application.	ਕਿਰਪਾ ਕਰਕੇ ਅਰਜ਼ੀ ਨਾਲ ਦੋ ਤਸਵੀਰਾਂ ਲਗਾਓ।	Meaning compared	TRN-004	two photographs
+TRN-005	sentence	The meeting has been postponed until Monday.	ਮੀਟਿੰਗ ਸੋਮਵਾਰ ਤੱਕ ਮੁਲਤਵੀ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।	Meaning compared	TRN-005	until Monday
+TRN-006	sentence	The office will remain closed tomorrow.	ਦਫ਼ਤਰ ਕੱਲ੍ਹ ਬੰਦ ਰਹੇਗਾ।	Meaning compared	TRN-006	tomorrow and future tense
+TRN-007	sentence	The notice was displayed on the board.	ਸੂਚਨਾ ਬੋਰਡ ਉੱਤੇ ਲਗਾਈ ਗਈ ਸੀ।	Meaning compared	TRN-007	displayed on board
+TRN-008	sentence	The file is under review.	ਫ਼ਾਈਲ ਦੀ ਜਾਂਚ ਚੱਲ ਰਹੀ ਹੈ।	Meaning compared	TRN-008	review in progress
+TRN-009	sentence	Applicants must bring original documents for verification.	ਅਰਜ਼ੀਦਾਰਾਂ ਨੂੰ ਜਾਂਚ ਲਈ ਅਸਲ ਦਸਤਾਵੇਜ਼ ਲਿਆਉਣੇ ਲਾਜ਼ਮੀ ਹਨ।	Meaning compared	TRN-009	originals required
+TRN-010	sentence	The application was rejected because it was incomplete.	ਅਰਜ਼ੀ ਅਧੂਰੀ ਹੋਣ ਕਾਰਨ ਰੱਦ ਕਰ ਦਿੱਤੀ ਗਈ।	Meaning compared	TRN-010	incomplete causes rejection
+TRN-011	sentence	The form must be signed by the applicant.	ਫ਼ਾਰਮ ਉੱਤੇ ਅਰਜ਼ੀਦਾਰ ਦੇ ਦਸਤਖ਼ਤ ਹੋਣੇ ਲਾਜ਼ਮੀ ਹਨ।	Meaning compared	TRN-011	applicant must sign
+TRN-012	sentence	No fee is required for this service.	ਇਸ ਸੇਵਾ ਲਈ ਕੋਈ ਫ਼ੀਸ ਲੋੜੀਂਦੀ ਨਹੀਂ ਹੈ।	Meaning compared	TRN-012	no fee
+TRN-013	sentence	Students should read the instructions carefully.	ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਹਦਾਇਤਾਂ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹਨੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।	Meaning compared	TRN-013	carefully and should
+TRN-014	sentence	The library opens at nine in the morning.	ਪੁਸਤਕਾਲਾ ਸਵੇਰੇ ਨੌਂ ਵਜੇ ਖੁੱਲ੍ਹਦਾ ਹੈ।	Meaning compared	TRN-014	nine in the morning
+TRN-015	sentence	The school has changed the examination date.	ਸਕੂਲ ਨੇ ਪ੍ਰੀਖਿਆ ਦੀ ਮਿਤੀ ਬਦਲ ਦਿੱਤੀ ਹੈ।	Meaning compared	TRN-015	date changed
+TRN-016	sentence	Attendance is compulsory for all trainees.	ਸਾਰੇ ਸਿੱਖਿਆਰਥੀਆਂ ਲਈ ਹਾਜ਼ਰੀ ਲਾਜ਼ਮੀ ਹੈ।	Meaning compared	TRN-016	compulsory for everyone
+TRN-017	sentence	The bus arrived ten minutes late.	ਬੱਸ ਦਸ ਮਿੰਟ ਦੇਰ ਨਾਲ ਪਹੁੰਚੀ।	Meaning compared	TRN-017	ten minutes late
+TRN-018	sentence	The train leaves at six in the evening.	ਰੇਲਗੱਡੀ ਸ਼ਾਮ ਛੇ ਵਜੇ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।	Meaning compared	TRN-018	six in the evening
+TRN-019	sentence	The road is closed due to repair work.	ਮੁਰੰਮਤ ਦੇ ਕੰਮ ਕਾਰਨ ਸੜਕ ਬੰਦ ਹੈ।	Meaning compared	TRN-019	closed for repairs
+TRN-020	sentence	The parcel was delivered yesterday.	ਪਾਰਸਲ ਕੱਲ੍ਹ ਪਹੁੰਚਾ ਦਿੱਤਾ ਗਿਆ ਸੀ।	Meaning compared	TRN-020	yesterday and past tense
+TRN-021	sentence	Farmers were advised to save water.	ਕਿਸਾਨਾਂ ਨੂੰ ਪਾਣੀ ਬਚਾਉਣ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਗਈ।	Meaning compared	TRN-021	advice to save water
+TRN-022	sentence	The village committee planted fifty trees.	ਪਿੰਡ ਦੀ ਕਮੇਟੀ ਨੇ ਪੰਜਾਹ ਰੁੱਖ ਲਗਾਏ।	Meaning compared	TRN-022	fifty trees
+TRN-023	sentence	The team completed the work on time.	ਟੀਮ ਨੇ ਕੰਮ ਸਮੇਂ ਸਿਰ ਪੂਰਾ ਕੀਤਾ।	Meaning compared	TRN-023	completed on time
+TRN-024	sentence	The results will be announced next week.	ਨਤੀਜੇ ਅਗਲੇ ਹਫ਼ਤੇ ਐਲਾਨੇ ਜਾਣਗੇ।	Meaning compared	TRN-024	next week and future tense
+TRN-025	sentence	The payment has already been made.	ਭੁਗਤਾਨ ਪਹਿਲਾਂ ਹੀ ਕੀਤਾ ਜਾ ਚੁੱਕਾ ਹੈ।	Meaning compared	TRN-025	already paid
+TRN-026	sentence	The customer requested a refund.	ਗਾਹਕ ਨੇ ਰਕਮ ਵਾਪਸੀ ਦੀ ਬੇਨਤੀ ਕੀਤੀ।	Meaning compared	TRN-026	refund requested
+TRN-027	sentence	The bank account has been updated.	ਬੈਂਕ ਖਾਤਾ ਅਪਡੇਟ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।	Meaning compared	TRN-027	updated account
+TRN-028	sentence	The complaint was resolved within two days.	ਸ਼ਿਕਾਇਤ ਦਾ ਨਿਪਟਾਰਾ ਦੋ ਦਿਨਾਂ ਦੇ ਅੰਦਰ ਕਰ ਦਿੱਤਾ ਗਿਆ।	Meaning compared	TRN-028	within two days
+TRN-029	sentence	Please do not share your password with anyone.	ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਪਾਸਵਰਡ ਕਿਸੇ ਨਾਲ ਸਾਂਝਾ ਨਾ ਕਰੋ।	Meaning compared	TRN-029	negative instruction
+TRN-030	sentence	This information is only for registered users.	ਇਹ ਜਾਣਕਾਰੀ ਕੇਵਲ ਰਜਿਸਟਰਡ ਵਰਤੋਂਕਾਰਾਂ ਲਈ ਹੈ।	Meaning compared	TRN-030	registered users only
+TRN-031	sentence	The new rule comes into effect from next month.	ਨਵਾਂ ਨਿਯਮ ਅਗਲੇ ਮਹੀਨੇ ਤੋਂ ਲਾਗੂ ਹੋਵੇਗਾ।	Meaning compared	TRN-031	from next month
+TRN-032	sentence	The shop will open after lunch.	ਦੁਕਾਨ ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਤੋਂ ਬਾਅਦ ਖੁੱਲ੍ਹੇਗੀ।	Meaning compared	TRN-032	after lunch
+TRN-033	sentence	The doctor advised the patient to rest.	ਡਾਕਟਰ ਨੇ ਮਰੀਜ਼ ਨੂੰ ਆਰਾਮ ਕਰਨ ਦੀ ਸਲਾਹ ਦਿੱਤੀ।	Meaning compared	TRN-033	rest advised
+TRN-034	sentence	The machine should be switched off before cleaning.	ਸਫ਼ਾਈ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਮਸ਼ੀਨ ਬੰਦ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।	Meaning compared	TRN-034	off before cleaning
+TRN-035	sentence	Please keep a copy of the receipt.	ਕਿਰਪਾ ਕਰਕੇ ਰਸੀਦ ਦੀ ਇੱਕ ਨਕਲ ਆਪਣੇ ਕੋਲ ਰੱਖੋ।	Meaning compared	TRN-035	keep one copy
+TRN-036	sentence	The committee approved the proposal unanimously.	ਕਮੇਟੀ ਨੇ ਪ੍ਰਸਤਾਵ ਨੂੰ ਸਰਬਸੰਮਤੀ ਨਾਲ ਮਨਜ਼ੂਰ ਕੀਤਾ।	Meaning compared	TRN-036	unanimous approval
+CP014-EX-001	everyday	ਵਾਕ “I live in Patiala but work in Sangrur.” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।	ਮੈਂ ਪਟਿਆਲੇ ਰਹਿੰਦਾ ਹਾਂ ਪਰ ਕੰਮ ਸੰਗਰੂਰ ਵਿੱਚ ਕਰਦਾ ਹਾਂ।	Meaning compared	expansion/practice.ts	residence versus workplace
+CP014-EX-002	everyday	“Could you tell me the way to the bus stand?” ਦਾ ਭਾਵ ਚੁਣੋ।	ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਬੱਸ ਅੱਡੇ ਦਾ ਰਾਹ ਦੱਸ ਸਕਦੇ ਹੋ?	Meaning compared	expansion/practice.ts	directions to bus stand
+CP014-EX-003	everyday	‘ਮੈਂ ਅਜੇ ਖਾਣਾ ਨਹੀਂ ਖਾਧਾ।’ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਚੁਣੋ।	I haven't eaten yet.	Meaning compared	expansion/practice.ts	negative and yet
+CP014-EX-004	everyday	“Please call me when you reach home.” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।	ਕਿਰਪਾ ਕਰਕੇ ਘਰ ਪਹੁੰਚ ਕੇ ਮੈਨੂੰ ਫ਼ੋਨ ਕਰਨਾ।	Meaning compared	expansion/practice.ts	call upon arrival
+CP014-EX-005	everyday	‘ਕੀ ਮੈਂ ਤੁਹਾਡੀ ਕਲਮ ਕੁਝ ਦੇਰ ਲਈ ਲੈ ਸਕਦੀ ਹਾਂ?’ ਦਾ ਅਨੁਵਾਦ ਚੁਣੋ।	May I borrow your pen for a while?	Meaning compared	expansion/practice.ts	temporary borrowing
+CP014-EX-006	everyday	“Nice to meet you. Is this your first visit to Amritsar?” ਦਾ ਭਾਵ ਚੁਣੋ।	ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ। ਕੀ ਤੁਸੀਂ ਪਹਿਲੀ ਵਾਰ ਅੰਮ੍ਰਿਤਸਰ ਆਏ ਹੋ?	Meaning compared	expansion/practice.ts	first visit
+CP014-EX-007	everyday	‘ਮੇਰੀ ਭੈਣ ਮੇਰੇ ਨਾਲੋਂ ਦੋ ਸਾਲ ਛੋਟੀ ਹੈ।’ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਚੁਣੋ।	My sister is two years younger than I am.	Meaning compared	expansion/practice.ts	two years younger
+CP014-EX-008	everyday	“Let's meet outside the library at half past four.” ਦਾ ਅਨੁਵਾਦ ਚੁਣੋ।	ਆਓ, ਸਾਢੇ ਚਾਰ ਵਜੇ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਬਾਹਰ ਮਿਲੀਏ।	Meaning compared	expansion/practice.ts	outside at 4:30
