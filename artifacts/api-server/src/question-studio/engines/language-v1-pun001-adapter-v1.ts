@@ -100,6 +100,7 @@ const finitePools = new Map<string,{capacities: Record<string,number>}>([
   ["PUN-001-CP008", affixes], ["PUN-001-CP009", vocabulary],
   ["PUN-001-CP010", phrases], ["PUN-001-CP011", idioms],
   ["PUN-001-CP012", proverbs], ["PUN-001-CP013", syntax],
+  ["PUN-001-CP014", reading],
 ]);
 const FIXED_AUTHORITIES = syntax.totalAtomicAuthorities - 223 + phrases.totalAtomicAuthorities - 177 + vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
 const FIXED_CAPACITY = syntax.totalSemanticCapacity - 33696 + phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
@@ -452,7 +453,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           const level=candidate.targetDifficulties[0]!;
           let offset=rankCursors.get(slot)??0;
           while(offset<size){
-            // 1009 is prime and coprime to each CP009–CP013 capacity, including F09.
+            // 1009 is prime and coprime to each CP009–CP014 capacity, including F09.
             const rank=poolReport!==affixes ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
             rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);

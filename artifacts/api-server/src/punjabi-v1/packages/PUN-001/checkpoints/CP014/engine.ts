@@ -353,7 +353,7 @@ function wordPeers(i:number){
  const word=CP014_WORDS[i]!,group=CP014_WORDS.filter(x=>x.group===word.group),at=group.indexOf(word);
  return [1,3,5,7].map(k=>group[(at+k)%group.length]!);
 }
-const wordNote=(en:string,pa:string)=>`‘${en}’ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ‘${pa}’ ਕਹਿੰਦੇ ਹਨ।`;
+const wordNote=(en:string,pa:string,example?:string)=>`‘${en}’ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ‘${pa}’ ਕਹਿੰਦੇ ਹਨ।`+(example?" ਜਿਵੇਂ, "+example:"");
 export function generateCP014F15(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F15");
  const i=ord(seed,CP014_WORDS.length),a=CP014_WORDS[i]!;
@@ -364,7 +364,7 @@ export function generateCP014F15(seed:number,difficulty:PunjabiDifficulty){
    `‘${a.english}’ ਲਈ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`,
    `ਕਿਹੜਾ ਪੰਜਾਬੀ ਸ਼ਬਦ ‘${a.english}’ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ?`
   ],i),
-  correctAnswer:a.punjabi,distractors:wordPeers(i).map(x=>x.punjabi),explanation:wordNote(a.english,a.punjabi),authorityIds:[a.id]
+  correctAnswer:a.punjabi,distractors:wordPeers(i).map(x=>x.punjabi),explanation:wordNote(a.english,a.punjabi,a.example),authorityIds:[a.id]
  });
 }
 export function generateCP014F16(seed:number,difficulty:PunjabiDifficulty){
@@ -376,7 +376,7 @@ export function generateCP014F16(seed:number,difficulty:PunjabiDifficulty){
    `‘${a.punjabi}’ ਲਈ ਅੰਗਰੇਜ਼ੀ ਦਾ ਕਿਹੜਾ ਸ਼ਬਦ ਢੁਕਵਾਂ ਹੈ?`,
    `‘${a.punjabi}’ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?`
   ],i),
-  correctAnswer:a.english,distractors:wordPeers(i).map(x=>x.english),explanation:wordNote(a.english,a.punjabi),authorityIds:[a.id]
+  correctAnswer:a.english,distractors:wordPeers(i).map(x=>x.english),explanation:wordNote(a.english,a.punjabi,a.example),authorityIds:[a.id]
  });
 }
 export function generateCP014F17(seed:number,difficulty:PunjabiDifficulty){
