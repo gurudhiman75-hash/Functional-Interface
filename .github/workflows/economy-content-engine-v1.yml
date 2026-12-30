@@ -72,8 +72,8 @@ jobs:
           assert(pkg.cpIds.length === 28, `Expected 28 CPs, found ${pkg.cpIds.length}`);
           assert(new Set(pkg.cpIds).size === 28, 'ECO-001 CP ids must be unique');
           assert(JSON.stringify(pkg.supportedLanguages) === JSON.stringify(['en', 'hi', 'pa']), 'ECO-001 must expose EN/HI/PA');
-          assert(pkg.metadata.questionsPerLanguage === 1132, 'ECO-001 per-language corpus size mismatch');
-          assert(pkg.metadata.multilingualSurfaceCount === 3396, 'ECO-001 multilingual surface count mismatch');
+          assert(pkg.metadata.questionsPerLanguage === 1279, 'ECO-001 per-language corpus size mismatch');
+          assert(pkg.metadata.multilingualSurfaceCount === 3837, 'ECO-001 multilingual surface count mismatch');
           assert(pkg.lifecycleStage === 'REVIEW_ONLY', 'ECO-001 must remain REVIEW_ONLY');
           assert(pkg.questionBankWritable === false, 'Question Bank writes must remain disabled');
           assert(pkg.testEligible === false, 'Test eligibility must remain disabled');
