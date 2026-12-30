@@ -28,7 +28,7 @@ IDM-R171 to IDM-R204 come from PSSSB Punjabi Qualifying papers and the 2023–20
 
 ## CP011 context and ambiguity audit, 30 December 2026
 
-Base 606f04ee111272218f2f7e5b0a78bbff49ba0f8b, PUN-001, review only. All 204 headwords are retained. F03 now uses a complete situation for every ID (7 retained, 197 new). The source blanks remain for provenance except for the revised R105 example. F01, F02, F04 and F05 include a usage example. F06 explains both sides of a mismatch. The eight shared F09 questions are unchanged.
+Base 606f04ee111272218f2f7e5b0a78bbff49ba0f8b, PUN-001, review only. Each of the 204 active entries has a complete original F03 situation. F01, F02, F04 and F05 include a usage example. F06 explains both sides of a mismatch. The eight shared F09 questions are unchanged.
 
 ### Follow-up on the three unclear paper readings
 
@@ -42,14 +42,40 @@ These are secondary checks of meaning, not independent confirmation of the origi
 
 ### Meaning audit and regression results
 
-Checked all 204 rows against external material. 186 have support for the selected sense, including variants, contextual examples and the three follow-ups above. The 18 marked **Open** have incomplete or conflicting evidence. Links on open rows are leads only. None of these decisions authenticates an official key or changes REVIEW_PENDING.
+The second pass resolved the 18 flagged records. Eight retain their IDs, including narrowed senses and one plural variant. Ten older readings are held outside generation. Their replacements have fresh IDs R205–R214 and occupy the same slots for deterministic selection. Historical wording used for rank ordering never supplies a learner answer. All entries remain subject to human review.
 
 - R088 now illustrates getting by with scant resources. Exclude R019 in both directions because a family just making ends meet could fit either prompt.
 - R105 now illustrates accomplishing a seemingly impossible task. The old example only showed someone boasting. Keep the conservative R042 exclusion for the older reading.
 - F03 seed 194 retains ਲੱਤਾਂ ਵਿੱਚ ਸਿੱਕਾ ਭਰ ਜਾਣਾ. The new example describes legs growing heavy after a long walk.
-- Node 24, local copies with import paths resolved to .ts. CP011.test.ts passed all 244,080 F01–F08 ranks. F06 and F07 have 40,510 each. F08 has 162,040, evenly split across four verdicts. Eight shared F09 exercises bring the total to 244,088.
-- Compared against 606f04ee: 244,836 original ranks, 235,177 shared IDs with zero correct-index changes, 9,659 retired and 8,903 new. No history migration. Revised prompts may reappear.
-- The earlier adapter run predates the two corrections. Full typecheck and composite routing remain unverified.
+- Node 24, full checkout, real language router. CP011.test.ts covered 243,648 core ranks. F06 and F07 have 40,438 each. F08 has 161,752, split equally across four verdicts. The eight shared F09 exercises bring the total to 243,656.
+- Compared with the 244,836 original core ranks at 606f04ee, 182,524 IDs retained their correct index, 62,312 retired and 61,124 are new. No history migration. Revised prompts may reappear.
+- Studio integration uses the actual composite and package adapters. The separate exhaustion test enumerates every history key, asks for the sole remaining item in each family, then expects HTTP 409 at full exclusion. Review flags stay closed.
+- The CP011 TypeScript project passed in isolation. The language integration graph still has pre-existing diagnostics outside the changed files. The API-wide check reports the same 23 parser errors as 606f04ee in four unrelated tests or localization files.
+
+### Disposition of the 18 flagged readings
+
+The active table below gives the replacement evidence. A held reading was not substantiated in the required sense. This is not a finding that the phrase is invalid in all dialects. The full original rows and contexts remain available in [the pre-audit snapshot](https://github.com/gurudhiman75-hash/Functional-Interface/tree/0bd25b9f4a01b37d343fe2fdcaa0ad6324057ab1/artifacts/api-server/src/punjabi-v1/packages/PUN-001/checkpoints/CP011). Donor labels CP011-SOURCES-205 through CP011-SOURCES-214 refer to the corresponding active row in this file.
+
+| Former ID | Donor | Earlier wording | Decision | Active ID |
+|---|---|---|---|---|
+| R038 | IDM-243 | ਸਿਰ ਧੁਣਨਾ | Revise | R038 |
+| R048 | IDM-119 | ਹੱਥ ਪੈਰ ਫੁੱਲਣਾ | Hold original and replace | R205 |
+| R052 | IDM-244 | ਹੱਥ ਵੇਖਣਾ | Retain | R052 |
+| R064 | IDM-053 | ਖ਼ੂਨ ਸੜਨਾ | Hold original and replace | R206 |
+| R083 | IDM-036 | ਜ਼ਮੀਨ ਅਸਮਾਨ ਇੱਕ ਕਰਨਾ | Retain | R083 |
+| R096 | IDM-060 | ਡਕਾਰ ਨਾ ਲੈਣਾ | Retain | R096 |
+| R097 | IDM-134 | ਡੱਡੂਆਂ ਨੂੰ ਤੋਲਣਾ | Hold original and replace | R207 |
+| R101 | IDM-227 | ਢੋਲ ਦਾ ਪੋਲ ਖੋਲ੍ਹਣਾ | Hold original and replace | R208 |
+| R117 | IDM-142 | ਧੱਜੀਆਂ ਉਡਾਉਣਾ | Revise | R117 |
+| R118 | IDM-175 | ਧੰਨ-ਧੰਨ ਹੋ ਜਾਣਾ | Hold original and replace | R209 |
+| R128 | IDM-143 | ਨਾਕੋ-ਚਣੇ ਚਬਾਉਣਾ | Hold original and replace | R210 |
+| R129 | IDM-144 | ਪੱਗ ਨੂੰ ਦਾਗ਼ ਲੱਗਣਾ | Retain | R129 |
+| R141 | IDM-234 | ਫੂਕ ਛਕਣੀ | Retain | R141 |
+| R148 | IDM-149,IDM-204 | ਬੇੜੀ ਵਿੱਚ ਵੱਟੇ ਪਾਉਣਾ | Revise | R148 |
+| R149 | IDM-094 | ਭੰਗ ਦੇ ਭਾਣੇ ਰੁਲਣਾ | Hold original and replace | R211 |
+| R157 | IDM-238 | ਯਾਰੜੀ ਗੰਢਣਾ | Hold original and replace | R212 |
+| R167 | IDM-241 | ਵਹਿੜਕਾ ਹੋਣਾ | Hold original and replace | R213 |
+| R169 | IDM-156 | ਵਲੇਵੇਂ ਮਾਰਨਾ | Hold original and replace | R214 |
 
 ### Reference index
 
@@ -94,7 +120,7 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R035 | ਸੱਪ ਦੇ ਮੂੰਹ ਕੋਹੜ ਕਿਰਲੀ | [punjabilibrary.com](https://punjabilibrary.com/wp-content/uploads/2016/11/Dhukhde-Masle-Bhakdha-Punjab-_PunjabiLibrary.pdf#page=171) | Literary example of competing choices. |
 | IDM-R036 | ਸਿਰ ਅੱਖਾਂ 'ਤੇ ਬਿਠਾਉਣਾ | L | Shorter form without ਸਿਰ. |
 | IDM-R037 | ਸਿਰ ਧੜ ਦੀ ਬਾਜ਼ੀ ਲਾਉਣਾ | L |  |
-| IDM-R038 | ਸਿਰ ਧੁਣਨਾ | [punjabi-kavita.com](https://www.punjabi-kavita.com/Nath-Bani-Tara-Singh-Kamil.php) | **Open** Usage alone does not establish regret. |
+| IDM-R038 | ਸਿਰ ਧੁਣਨਾ | [Punjab Language Department, ਸੁਦਰਸ਼ਨ ਦੀਆਂ ਪ੍ਰਤੀਨਿਧ ਕਹਾਣੀਆਂ, PDF p. 156](https://bhashavibhagpunjab.org/ekosh/newbooks/%E0%A8%B8%E0%A9%81%E0%A8%A6%E0%A8%B0%E0%A8%B8%E0%A8%BC%E0%A8%A8%20%E0%A8%A6%E0%A9%80%E0%A8%86%E0%A8%82%20%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%A4%E0%A9%80%E0%A8%A8%E0%A8%BF%E0%A8%A7%20%E0%A8%95%E0%A8%B9%E0%A8%BE%E0%A8%A3%E0%A9%80%E0%A8%86%E0%A8%82.pdf#page=156) | ਡੂੰਘਾ ਅਫ਼ਸੋਸ ਪ੍ਰਗਟ ਕਰਨਾ — Literary usage. Jagat Singh reacts to distressing news. Restrict to expressing dismay, without requiring personal fault or repentance. |
 | IDM-R039 | ਸਿਰ ਫੇਰਨਾ | V | Refusal sense. |
 | IDM-R040 | ਸਿਰ ਮੱਥੇ ਮੰਨਣਾ | L |  |
 | IDM-R041 | ਸਿਰੋਂ ਪਾਣੀ ਲੰਘਣਾ | L |  |
@@ -104,11 +130,11 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R045 | ਹੱਕ ਮਾਰਨਾ | [mail.punjabipedia.org](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%BE%E0%A8%87%E0%A8%86+%E0%A8%B9%E0%A9%B1%E0%A8%95) | Usage includes taking another person’s property. |
 | IDM-R046 | ਹੱਥ ਜੋੜਨਾ | L |  |
 | IDM-R047 | ਹੱਥ ਧੋ ਕੇ ਪਿੱਛੇ ਪੈਣਾ | L | ਮਗਰ variant. |
-| IDM-R048 | ਹੱਥ ਪੈਰ ਫੁੱਲਣਾ | [ns2.punjabipedia.org](https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A9%B1%E0%A8%A5) | **Open** Physical exhaustion is attested. Need the panic sense for this form. |
+| IDM-R205 | ਹੱਥਾਂ-ਪੈਰਾਂ ਦੀ ਪੈ ਜਾਣੀ | V · ਹੱਥਾਂ ਪੈਰਾਂ ਦੀ ਪੈ ਜਾਣੀ | ਅਚਾਨਕ ਘਬਰਾ ਜਾਣਾ — Gloss. The donor could also suggest physical exhaustion. Use the attested panic expression with an editorial hyphen. |
 | IDM-R049 | ਹੱਥ ਪੈਰ ਮਾਰਨਾ | L |  |
 | IDM-R050 | ਹੱਥ ਮਲਣਾ | L |  |
 | IDM-R051 | ਹੱਥ ਵਟਾਉਣਾ | L |  |
-| IDM-R052 | ਹੱਥ ਵੇਖਣਾ | [haikupunjabi.wordpress.com](https://haikupunjabi.wordpress.com/2012/08/11/) | **Open** Astrologer usage, no explicit prediction gloss. |
+| IDM-R052 | ਹੱਥ ਵੇਖਣਾ | [ਹੌਸਲੇ ਬੁਲੰਦ ਰੱਖੋ, PDF p. 6](https://apnaorg.com/books/gurmukhi/hosle-buland-rakho/hosle-buland-rakho.pdf#page=6) | ਕਿਸਮਤ ਜਾਂ ਭਵਿੱਖ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣਾ — Contextual practice. The passage connects palm lines with prediction. The example attributes the claim to the reader. No endorsement of divination. |
 | IDM-R053 | ਹੱਥਾਂ ਦੇ ਤੋਤੇ ਉੱਡਣਾ | L |  |
 | IDM-R054 | ਹਵਾ ਨਾਲ ਗੱਲਾਂ ਕਰਨਾ | L |  |
 | IDM-R055 | ਕੱਛਾਂ ਵਜਾਉਣਾ | [House of Aspirants](https://houseofaspirants.in/material-punjabi-grammar-muhavre-idioms-notes) | Grouped under joy. |
@@ -120,7 +146,7 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R061 | ਕੁੱਜੇ ਵਿੱਚ ਸਮੁੰਦਰ ਬੰਦ ਕਰਨਾ | L |  |
 | IDM-R062 | ਖ਼ਿਆਲੀ ਪੁਲਾਓ ਪਕਾਉਣਾ | L |  |
 | IDM-R063 | ਖ਼ੂਨ ਸਫ਼ੈਦ ਹੋਣਾ | L |  |
-| IDM-R064 | ਖ਼ੂਨ ਸੜਨਾ | — | **Open** Need the anger or worry sense of ਸੜਨਾ specifically. |
+| IDM-R206 | ਆਂਦਰਾਂ ਸਾੜਨਾ | L · ਆਂਦਰਾਂ ਸਾੜਨਾ | ਕਿਸੇ ਗੱਲ ਦਾ ਲਗਾਤਾਰ ਫ਼ਿਕਰ ਕਰ ਕੇ ਦੁਖੀ ਹੋਣਾ — Gloss. The combined anger and worry reading lacked support. Use continuing worry and distress. |
 | IDM-R065 | ਖ਼ੂਨ ਖੌਲਣਾ | L |  |
 | IDM-R066 | ਖ਼ੂਨ ਦਾ ਘੁੱਟ ਪੀਣਾ | [punjabipedia.org](https://punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A9%82%E0%A8%A8) | Plural variant, enduring in silence. |
 | IDM-R067 | ਗਲ ਪਿਆ ਢੋਲ ਵਜਾਉਣਾ | L |  |
@@ -139,7 +165,7 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R080 | ਛੱਜ ਵਿੱਚ ਪਾ ਕੇ ਛੱਟਣਾ | L |  |
 | IDM-R081 | ਜ਼ਖ਼ਮਾਂ 'ਤੇ ਲੂਣ ਛਿੜਕਣਾ | L |  |
 | IDM-R082 | ਜ਼ਬਾਨ ਨੂੰ ਲਗਾਮ ਦੇਣਾ | L |  |
-| IDM-R083 | ਜ਼ਮੀਨ ਅਸਮਾਨ ਇੱਕ ਕਰਨਾ | [punjabtimesusa.com](https://punjabtimesusa.com/print/NY-2015-03.pdf#page=29) | **Open** Phrase listed without the effort gloss. |
+| IDM-R083 | ਜ਼ਮੀਨ ਅਸਮਾਨ ਇੱਕ ਕਰਨਾ | [Punjabi Library scan, PDF p. 44, search for the book](https://punjabilibrary.com/wp-content/uploads/2017/03/BhartiLok_Neec_KIve_Bane_Punjabi_Library.pdf#page=44) | ਹਰ ਸੰਭਵ ਯਤਨ ਕਰਨਾ — Literary usage. The writer tried every means to obtain a book. ਇੱਕ is the classroom spelling of ਇਕ. |
 | IDM-R084 | ਜ਼ਮੀਨ-ਅਸਮਾਨ ਦਾ ਫ਼ਰਕ ਹੋਣਾ | [punjabigrammar.com](https://www.punjabigrammar.com/2023/02/200-best-punjabi-idioms-appears-in-pervious-years-punjabi-examination-of-class-10-and-12.html) |  |
 | IDM-R085 | ਜਾਨ ਤਲੀ 'ਤੇ ਧਰਨਾ | L |  |
 | IDM-R086 | ਜਾਨ ਦੀ ਬਾਜ਼ੀ ਲਾਉਣਾ | L | ਜਿੰਦੜੀ variant. |
@@ -152,12 +178,12 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R093 | ਟੁੱਟ ਕੇ ਪੈਣਾ | [punjabi.com](https://www.punjabi.com/muhawara/read/tutt-ke-paina) | Also L for rushing at food. |
 | IDM-R094 | ਠੱਠਾ ਮਾਰਨਾ | [pa.wikisource.org](https://pa.wikisource.org/wiki/%E0%A8%B2%E0%A8%B9%E0%A8%BF%E0%A9%B0%E0%A8%A6%E0%A9%80_%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC%E0%A9%80_%E0%A8%A6%E0%A8%BE_%E0%A8%B8%E0%A8%BC%E0%A8%AC%E0%A8%A6_%E0%A8%95%E0%A9%8B%E0%A8%B8%E0%A8%BC/%28%E0%A8%A0%29) | Dictionary under ਠੱਠਾ. |
 | IDM-R095 | ਠੰਢੀਆਂ ਛਾਵਾਂ ਮਾਣਨਾ | L |  |
-| IDM-R096 | ਡਕਾਰ ਨਾ ਲੈਣਾ | [bathindahelper.com](https://www.bathindahelper.com/t/punjabi-idiomatic-phrases/4715) | **Open** ਡਕਾਰ ਜਾਣਾ covers appropriation, not the negative construction. |
-| IDM-R097 | ਡੱਡੂਆਂ ਨੂੰ ਤੋਲਣਾ | — | **Open** No reliable Punjabi gloss for weighing frogs located. |
+| IDM-R096 | ਡਕਾਰ ਨਾ ਲੈਣਾ | [Punjabi.com, ਡ page 3, ਡੱਡੀ ਮੱਛੀ ਸਭ ਹਜ਼ਮ ਕਰ ਜਾਣੀ](https://punjabi.com/muhawara?category=%E0%A8%A1&page=3) | ਦੂਸਰੇ ਦਾ ਹੱਕ ਖਾ ਕੇ ਚੁੱਪ ਰਹਿਣਾ — Contextual inference. The negative verb occurs after exploitation. The adjacent ਡਕਾਰ ਜਾਣਾ example describes appropriation and secrecy. Keep that context. |
+| IDM-R207 | ਖਾਲਾ ਜੀ ਦਾ ਵਾੜਾ ਨਾ ਹੋਣਾ | [ਲਹਿੰਦੀ ਪੰਜਾਬੀ ਦਾ ਸ਼ਬਦ ਕੋਸ਼, ਖ, ਖਾਲਾ ਜੀ ਦਾ ਵਾੜਾ](https://pa.wikisource.org/wiki/%E0%A8%B2%E0%A8%B9%E0%A8%BF%E0%A9%B0%E0%A8%A6%E0%A9%80_%E0%A8%AA%E0%A9%B0%E0%A8%9C%E0%A8%BE%E0%A8%AC%E0%A9%80_%E0%A8%A6%E0%A8%BE_%E0%A8%B8%E0%A8%BC%E0%A8%AC%E0%A8%A6_%E0%A8%95%E0%A9%8B%E0%A8%B8%E0%A8%BC/%28%E0%A8%96%29) | ਕੰਮ ਕਰਨਾ ਸੌਖਾ ਨਾ ਹੋਣਾ — Dictionary example. The frog comparison remains unconfirmed. The example negates ease when raising a large family. Test difficulty, without implying impossibility. |
 | IDM-R098 | ਡੰਡੇ ਵਜਾਉਣਾ | L |  |
 | IDM-R099 | ਢਿੱਡ ਵਿੱਚ ਚੂਹੇ ਦੌੜਨਾ | L | ਨੱਚਣੇ variant. |
 | IDM-R100 | ਢੇਰੀ ਢਾਹ ਕੇ ਬੈਠਣਾ | L |  |
-| IDM-R101 | ਢੋਲ ਦਾ ਪੋਲ ਖੋਲ੍ਹਣਾ | [scribd.com](https://www.scribd.com/document/781049314/Punjabi-Vyakaran-Te-Rachnawali-text) | **Open** OCR suggests an intransitive variant. Check the active wording. |
+| IDM-R208 | ਪੋਲ ਖੁੱਲ੍ਹ ਜਾਣਾ | L · ਪੋਲ ਖੁੱਲ੍ਹ ਜਾਣਾ | ਲੁਕੀ ਹੋਈ ਅਸਲੀਅਤ ਸਾਹਮਣੇ ਆ ਜਾਣੀ — Gloss. No reliance on the OCR reading of ਢੋਲ. The secret comes to light, so the prompt uses the intransitive form. |
 | IDM-R102 | ਤੱਤੀ ਵਾਅ ਨਾ ਲੱਗਣ ਦੇਣਾ | L | Intransitive variant. |
 | IDM-R103 | ਤਲੀਆਂ ਚੱਟਣਾ | [punjabigrammar.com](https://www.punjabigrammar.com/2021/10/80-best-punjabi-idioms-and-their-uses-for-class-8-9-10-12-students-and-kids.html) |  |
 | IDM-R104 | ਤਾਰੇ ਗਿਣਨਾ | L |  |
@@ -173,8 +199,8 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R114 | ਦਿਨ ਫਿਰਨਾ | V |  |
 | IDM-R115 | ਦਿਲ ਖੱਟਾ ਹੋਣਾ | L |  |
 | IDM-R116 | ਦੁੱਧ ਦਾ ਦੁੱਧ ਤੇ ਪਾਣੀ ਦਾ ਪਾਣੀ ਕਰਨਾ | L | Shorter form ਦੁੱਧ ਪਾਣੀ ਵੱਖ ਕਰਨਾ. |
-| IDM-R117 | ਧੱਜੀਆਂ ਉਡਾਉਣਾ | [punjabigrammar.com](https://www.punjabigrammar.com/2023/02/200-best-punjabi-idioms-appears-in-pervious-years-punjabi-examination-of-class-10-and-12.html) | **Open** G gives destruction and V gives public criticism. Check the argument-refutation sense. |
-| IDM-R118 | ਧੰਨ-ਧੰਨ ਹੋ ਜਾਣਾ | [jatharandhawa.com](https://jatharandhawa.com/wp-content/uploads/2024/04/6-No.-Pothi.pdf#page=96) | **Open** Praise is attested, but check the full construction. |
+| IDM-R117 | ਧੱਜੀਆਂ ਉਡਾਉਣਾ | V · ਧੱਜੀਆਂ ਉਡਾਉਣੀਆਂ | ਕਿਸੇ ਦੇ ਔਗੁਣ ਨਸ਼ਰ ਕਰ ਕੇ ਉਸ ਨੂੰ ਭੰਡਣਾ — Gloss. Publicly exposing faults and denouncing someone. Removed the unconfirmed logical-refutation sense. |
+| IDM-R209 | ਬੱਲੇ-ਬੱਲੇ ਹੋਣੀ | [Punjabi.com, Punjabi Dictionary, ਬੱਲੇ ਬੱਲੇ ਹੋਣੀ](https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AC%E0%A9%B1%E0%A8%B2%E0%A9%87+%E0%A8%AC%E0%A9%B1%E0%A8%B2%E0%A9%87+%E0%A8%B9%E0%A9%8B%E0%A8%A3%E0%A9%80) | ਹਰ ਪਾਸੇ ਬਹੁਤ ਵਡਿਆਈ ਅਤੇ ਸ਼ੋਭਾ ਹੋਣੀ — Indexed dictionary entry. Use the attested praise expression with an editorial hyphen. The earlier praise formula alone did not establish the full idiom. |
 | IDM-R119 | ਧੜਕੂ ਲੱਗਣਾ | L | ਧੁੜਕੂ variant. |
 | IDM-R120 | ਧੂੜ ਚੱਟਣੀ | M |  |
 | IDM-R121 | ਧੋਬੀ ਦਾ ਕੁੱਤਾ ਹੋਣਾ | [jugti.com](https://jugti.com/pa/kosh/words/dhobi-da-kutta/) | Expanded proverb. |
@@ -184,8 +210,8 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R125 | ਨੱਕ ਰੱਖਣਾ | L |  |
 | IDM-R126 | ਨੱਕ ਵਿੱਚ ਦਮ ਕਰਨਾ | V |  |
 | IDM-R127 | ਨਜ਼ਰ ਲੱਗਣਾ | [punjabwiki.com](https://punjabwiki.com/pa/culture/nazar/) | Folk belief only. |
-| IDM-R128 | ਨਾਕੋ-ਚਣੇ ਚਬਾਉਣਾ | [gurmatveechar.com](https://gurmatveechar.com/books/Steeks_and_Teekas/Sant_Hari_Singh_%28Randhawe_Wale%29/Gurvaak_Chanan/Pothi_01/Gurvaak.Chanan.-.Part.01.-.Page.135.to.146.-.Baramaha.-.by.Sant.Hari.Singh.%28Randhawae.Wale%29.%28GurmatVeechar.com%29.pdf#page=3) | **Open** Different expression with ਲੋਹੇ. Check ਨਾਕੋ versus ਨੱਕੋਂ and hyphenation. |
-| IDM-R129 | ਪੱਗ ਨੂੰ ਦਾਗ਼ ਲੱਗਣਾ | [gurparsad.com](https://gurparsad.com/turban/) | **Open** Causative R130 attested. Check the intransitive form separately. |
+| IDM-R210 | ਨੱਕ ਨਾਲ ਚਣੇ ਚਬਾਉਣੇ | [Punjabi for IAS compilation, PDF p. 92, ਨੱਕ ਨਾਲ ਚਣੇ ਚਬਾਉਣੇ](https://punjabiforias.com/wp-content/uploads/2019/01/book-compiled-by-satinder-sir.pdf#page=92) | ਕਿਸੇ ਨੂੰ ਬਹੁਤ ਤੰਗ ਕਰਨਾ — Secondary gloss. Prefer the attested ਨਾਲ construction over the uncertain ਨਾਕੋ- form. Also see [Punjabi.com, p. 219](https://punjabi.com/muhawara?page=219) for inflected usage. |
+| IDM-R129 | ਪੱਗ ਨੂੰ ਦਾਗ਼ ਲੱਗਣਾ | L · ਦਾਗ ਲੱਗਣਾ | ਇੱਜ਼ਤ ਉੱਤੇ ਕਲੰਕ ਲੱਗਣਾ — Derived application. The intransitive headword denotes disgrace. [Gurparsad on ਪੱਗ](https://gurparsad.com/turban/) supplies the honour association and the causative counterpart. Do not treat the two forms as interchangeable. |
 | IDM-R130 | ਪੱਗ ਨੂੰ ਦਾਗ਼ ਲਾਉਣਾ | [gurparsad.com](https://gurparsad.com/turban/) | Honour context, family is one application. |
 | IDM-R131 | ਪੱਲਾ ਛੁਡਾਉਣਾ | L |  |
 | IDM-R132 | ਪਾਣੀ ਪਾਣੀ ਹੋਣਾ | L |  |
@@ -197,15 +223,15 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R138 | ਫੁੱਟ ਪੈਣਾ | [mail.punjabipedia.org](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A8%B0) | See ਘਰ ਪਾਟਣਾ. |
 | IDM-R139 | ਫੁੱਟ-ਫੁੱਟ ਕੇ ਰੋਣਾ | [ebooks.lpude.in](https://ebooks.lpude.in/arts/ba/year_1/DPBI101_PUNJABI-I.pdf#page=153) |  |
 | IDM-R140 | ਫੁੱਲੇ ਨਾ ਸਮਾਉਣਾ | L |  |
-| IDM-R141 | ਫੂਕ ਛਕਣੀ | [transliteral.org](https://www.transliteral.org/dictionary/%E0%A8%9B%E0%A9%B1%E0%A8%95%E0%A8%A3%E0%A8%BE/word) | **Open** Showing off is related. Verify the role of flattery. |
+| IDM-R141 | ਫੂਕ ਛਕਣੀ | [Parvasi, Facebook compliments and boasting](https://parvasinewspaper.com/?p=19597) | ਝੂਠੀ ਪ੍ਰਸ਼ੰਸਾ ਸੁਣ ਕੇ ਅਭਿਮਾਨੀ ਹੋ ਜਾਣਾ — Published usage. The recipient boasts after insincere praise. Cross-check L under ਫੂਕ ਛਕਾਉਣਾ for the giver’s role. |
 | IDM-R142 | ਬਗਲਾ ਭਗਤ ਹੋਣਾ | [testbook.com](https://testbook.com/objective-questions/te/mcq-on-punjabi-grammar--6054987ebf30d4e19a7ecdc9) |  |
 | IDM-R143 | ਬਾਗ਼-ਬਾਗ਼ ਹੋਣਾ | L | With ਦਿਲ. |
 | IDM-R144 | ਬਾਜ਼ ਨਾ ਆਉਣਾ | L | Used in gloss for ਰਹਿ ਨਾ ਸਕਣਾ. |
 | IDM-R145 | ਬਾਜ਼ੀ ਮਾਰ ਜਾਣਾ | M | Resultative form of R146. |
 | IDM-R146 | ਬਾਜ਼ੀ ਮਾਰਨਾ | M |  |
 | IDM-R147 | ਬਿੱਲੀ ਦੇ ਭਾਗੀਂ ਛਿੱਕਾ ਟੁੱਟਣਾ | L |  |
-| IDM-R148 | ਬੇੜੀ ਵਿੱਚ ਵੱਟੇ ਪਾਉਣਾ | [punjabi.com](https://punjabi.com/muhawara/read/bedian-vich-vatte-pauna) | **Open** Harm is attested, but verify whether it must be to one's own group. |
-| IDM-R149 | ਭੰਗ ਦੇ ਭਾਣੇ ਰੁਲਣਾ | [veerpunjab.com](https://veerpunjab.com/viakaran/muhavre/) | **Open** Wastage sense in V. Check loss of esteem with ਰੁਲਣਾ. |
+| IDM-R148 | ਬੇੜੀਆਂ ਵਿੱਚ ਵੱਟੇ ਪਾਉਣਾ | [Punjabi.com p. 256, ਬੇੜੀਆਂ ਵਿੱਚ ਵੱਟੇ ਪਾਉਣਾ](https://punjabi.com/muhawara?page=256) | ਕਿਸੇ ਦਾ ਨੁਕਸਾਨ ਕਰਨਾ — Indexed gloss. Adopt the plural and remove the restriction to teammates. [G item 174](https://www.punjabigrammar.com/2023/02/200-best-punjabi-idioms-appears-in-pervious-years-punjabi-examination-of-class-10-and-12.html) illustrates harm to family. |
+| IDM-R211 | ਭੰਗ ਦੇ ਭਾ ਜਾਣਾ | [Punjabi.com, ਭੰਗ ਦੇ ਭਾ ਜਾਣਾ](https://punjabi.com/muhawara/read/bhang-de-bha-jana) | ਅਜਾਈਂ ਚਲੇ ਜਾਣਾ ਜਾਂ ਵਿਅਰਥ ਖ਼ਰਚ ਹੋ ਜਾਣਾ — Gloss. Wasted expenditure, also V under ਭੰਗ ਦੇ ਭਾਣੇ ਜਾਣਾ. The original loss-of-esteem reading was unsupported. |
 | IDM-R150 | ਭੰਬਲਭੂਸੇ ਪੈਣਾ | L | ਭੰਬਲ ਭੂਸੇ ਖਾਣੇ variant. |
 | IDM-R151 | ਮੱਖਣ ਵਿੱਚੋਂ ਵਾਲ਼ ਵਾਂਗ ਕੱਢਣਾ | V | V explicitly supports removal. L gives a narrower hostile sense. |
 | IDM-R152 | ਮੱਖੀਆਂ ਮਾਰਨਾ | L |  |
@@ -213,7 +239,7 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R154 | ਮਿੱਟੀ ਵਿੱਚ ਮਿਲਾਉਣਾ | M |  |
 | IDM-R155 | ਮੂੰਹ ਦੀ ਖਾਣੀ | M |  |
 | IDM-R156 | ਮੂੰਹ ਵਿੱਚ ਪਾਣੀ ਆਉਣਾ | L |  |
-| IDM-R157 | ਯਾਰੜੀ ਗੰਢਣਾ | [ns1.punjabipedia.org](https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AF%E0%A8%BE%E0%A8%B0%E0%A9%80) | **Open** ਯਾਰੀ supports friendship. Check ਯਾਰੜੀ ਗੰਢਣਾ as a phrase. |
+| IDM-R212 | ਯਾਰੀ ਗੰਢਣੀ | [ਕਟਹਿਰਾ, PDF p. 25, ਯਾਰੀ ਗੰਢੀ](https://www.punjabikahani.punjabi-kavita.com/Katehra.pdf#page=25) | ਕਿਸੇ ਨਾਲ ਗੂੜ੍ਹੀ ਦੋਸਤੀ ਜਾਂ ਮਿੱਤਰਤਾ ਕਾਇਮ ਕਰਨੀ — Literary usage. Normalize the attested inflection to the infinitive. The diminutive ਯਾਰੜੀ was not established. See L under ਸਾਂਝ ਗੰਢਣਾ. |
 | IDM-R158 | ਰੰਗ ਉੱਡ ਜਾਣਾ | L |  |
 | IDM-R159 | ਰੰਗ ਉੱਡਣਾ | L |  |
 | IDM-R160 | ਰੰਗ ਵਿੱਚ ਭੰਗ ਪੈਣਾ | L |  |
@@ -223,9 +249,9 @@ Search by the headword or the indicated variant. **L** refers to [ਲੋਕ ਸ�
 | IDM-R164 | ਲਹੂ ਪਸੀਨਾ ਇੱਕ ਕਰਨਾ | L |  |
 | IDM-R165 | ਲੱਕ ਬੰਨ੍ਹਣਾ | L |  |
 | IDM-R166 | ਲਾਲ ਪੀਲਾ ਹੋਣਾ | L |  |
-| IDM-R167 | ਵਹਿੜਕਾ ਹੋਣਾ | [punjabijagran.com](https://www.punjabijagran.com/lifestyle/sahit-and-sabhyachar-matha-pya-theth-punjabi-words-trends-9323579.html) | **Open** Regional usage describes an idle youth. Need evidence of wilfulness. |
+| IDM-R213 | ਆਪਣੀ ਆਈ ਕਰਨਾ | L · ਆਪਣੀ ਆਈ ਕਰਨਾ | ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਹੀ ਕੰਮ ਕਰਨਾ — Gloss. The [regional example](https://www.punjabijagran.com/lifestyle/sahit-and-sabhyachar-matha-pya-theth-punjabi-words-trends-9323579.html) describes an idle youth. Use a documented idiom for insisting on one’s own way. |
 | IDM-R168 | ਵਲ਼ ਛਲ ਕਰਨਾ | L |  |
-| IDM-R169 | ਵਲੇਵੇਂ ਮਾਰਨਾ | [pbpunjab.com](https://www.pbpunjab.com/punjabi/Punjab/3512/surangale-shire-s-s-misha-comes-to-mind-very-much) | **Open** Winding argument image only. Check evasion or excuse-making. |
+| IDM-R214 | ਵਲ਼ਾ-ਵਲ਼ਾ ਕੇ ਗੱਲ ਕਰਨੀ | L · ਵਲ਼ਾ ਵਲ਼ਾ ਕੇ ਗੱਲ ਕਰਨੀ | ਅਸਲ ਗੱਲ ਲੁਕਾ ਕੇ ਹੋਰ ਗੱਲਾਂ ਕਰੀ ਜਾਣੀਆਂ — Gloss. Use the documented expression for concealing the point by talking about other things, with an editorial hyphen. |
 | IDM-R170 | ਵਾਛਾਂ ਖਿੜਨਾ | L |  |
 | IDM-R171 | ਛਿੰਝ ਪਾਉਣੀ | L |  |
 | IDM-R172 | ਅੰਨ੍ਹੇ ਖੂਹ ਵਿੱਚ ਛਾਲ ਮਾਰਨਾ | L |  |

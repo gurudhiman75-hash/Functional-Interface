@@ -4,9 +4,9 @@
   "status": "AWAITING_HUMAN_REVIEW",
   "authorityInventory": {
     "idioms": 204,
-    "safeOrderedPairs": 40636
+    "safeOrderedPairs": 40438
   },
-  "semanticCapacity": 244836,
+  "semanticCapacity": 243648,
   "totalReviewQuestions": 120,
   "difficulty": {
     "Easy": 40,

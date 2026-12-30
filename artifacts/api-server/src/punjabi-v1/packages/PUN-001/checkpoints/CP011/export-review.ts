@@ -1,13 +1,15 @@
 import { writeFileSync } from "node:fs";
 import type { PunjabiDifficulty } from "../../../../core/types";
-import { CP011_FAMILIES } from "./engine";
+import { CP011_FAMILIES, getCP011BreadthReport } from "./engine";
 const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
  Easy:[["F01",20],["F02",20]],
  Medium:[["F03",10],["F04",10],["F05",10],["F06",10]],
  Hard:[["F07",20],["F08",20]],
 };
 const stride:Record<string,number>={F01:7,F02:11,F03:13,F04:17,F05:19,F06:1549,F07:1553,F08:1};
-const out:string[]=["# PUN-001 CP011 Retrofit Review — ਮੁਹਾਵਰੇ","","Status: AWAITING HUMAN REVIEW (34 PSSSB idioms added)","","Authority inventory: 204 exhaustive idiom concepts.","","Safe ordered semantic pairs: 28,344. Governed breadth: 170,914 combinations.",""];
+const { totalAtomicAuthorities, safeOrderedPairs, totalSemanticCapacity } = getCP011BreadthReport();
+const out:string[]=["# PUN-001 CP011 Retrofit Review — ਮੁਹਾਵਰੇ","","Awaiting human review","",
+  `${totalAtomicAuthorities} active idioms and ${safeOrderedPairs} safe ordered pairs across ${totalSemanticCapacity} core ranks.`,""];
 const seen=new Set<string>(),counts=new Map<string,number>(),outcomes=new Set<string>();
 for(const difficulty of ["Easy","Medium","Hard"] as PunjabiDifficulty[]){
  out.push("## "+difficulty,"");let n=0;

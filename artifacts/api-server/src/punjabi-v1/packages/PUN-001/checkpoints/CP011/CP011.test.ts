@@ -28,11 +28,16 @@ assert.deepEqual(Object.keys(situations).sort(),[...ids].sort());
 assert.equal(new Set(Object.values(situations)).size,204);
 assert.match(byId.get("IDM-R088")!.meaningPa,/ਗੁਜ਼ਾਰਾ/u);
 assert.equal(byId.get("IDM-R105")!.meaningPa,"ਅਣਹੋਣਾ ਕੰਮ ਕਰ ਵਿਖਾਉਣਾ");
+// Old donor readings remain in the ledger only. No prompt or distractor can use them.
+for (const id of [48,64,97,101,118,128,149,157,167,169]) {
+ assert(!ids.has("IDM-R"+String(id).padStart(3,"0")));
+}
+for(let i=205;i<=214;i++)assert(ids.has("IDM-R"+i));
 const byIdiom=new Map(CP011_AUTHORITIES.map(a=>[a.idiomPa,a]));
 const byMeaning=new Map(CP011_AUTHORITIES.map(a=>[a.meaningPa,a]));
 const synonyms = [
  [1,12,168],[16,65,113,166,178],[17,39,92],[19,88],[21,22],[49,83],
- [55,72,140,143,170],[62,202],[89,103],[145,146],[158,159]
+ [55,72,140,143,170],[62,202],[89,103],[145,146],[158,159],[23,213],[80,117,182],[126,199,210],[148,25],[133,211],[205,53,78,137],[206,119,162],[71,123,212],[69,209],[214,184]
 ].map(group=>new Set(group.map(n=>"IDM-R"+String(n).padStart(3,"0"))));
 function assertContrast(a:string,b:string){
  assert.notEqual(a,b);
@@ -43,9 +48,9 @@ const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕ�
 const distribution=[0,0,0,0];
 const breadth=getCP011BreadthReport();
 assert.equal(breadth.totalAtomicAuthorities,204);
-assert.equal(breadth.safeOrderedPairs,40510);
-assert.equal(breadth.totalSemanticCapacity,244080);
-const expected:Record<string,number>={F01:204,F02:204,F03:204,F04:204,F05:204,F06:40510,F07:40510,F08:162040};
+assert.equal(breadth.safeOrderedPairs,40438);
+assert.equal(breadth.totalSemanticCapacity,243648);
+const expected:Record<string,number>={F01:204,F02:204,F03:204,F04:204,F05:204,F06:40438,F07:40438,F08:161752};
 const global=new Set<string>(),outcomes=new Set<string>();
 for(const family of CP011_FAMILIES){
  assert.equal(family.semanticCapacity,expected[family.familyId]);
@@ -107,8 +112,8 @@ for(const family of CP011_FAMILIES){
  assert.equal(first.size,204,family.familyId+": primary authority coverage required");
  if(["F06","F07","F08"].includes(family.familyId))assert.equal(second.size,204,family.familyId+": second-position coverage required");
 }
-assert.equal(global.size,244080);
+assert.equal(global.size,243648);
 assert.equal(outcomes.size,4);
 console.log("CP011 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...outcomes]},null,2));
-assert.deepEqual(distribution,[40510,40510,40510,40510]);
+assert.deepEqual(distribution,[40438,40438,40438,40438]);

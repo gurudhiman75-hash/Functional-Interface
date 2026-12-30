@@ -437,7 +437,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         for(const candidate of order){
           const id=candidate.familyId;
           const slot=cp.cpId+"-"+id;
-          const size=poolReport.capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
+          const size = poolReport.capacities[id] ?? batchLimits.get(slot);
+          if (!size) throw new Error("Missing family capacity for " + slot);
           const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
           const level=candidate.targetDifficulties[0]!;
           let offset=rankCursors.get(slot)??0;

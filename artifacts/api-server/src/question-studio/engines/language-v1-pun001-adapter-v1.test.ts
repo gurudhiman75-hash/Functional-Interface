@@ -34,7 +34,7 @@ assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_023_EDITORIAL_REVIEW_PENDING");
 assert.equal(metadata.atomicAuthorityCount, 11689);
 assert.equal(metadata.questionFamilyCount, 462);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108284685);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108284241);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -73,30 +73,54 @@ const explicitRequest = {
   count: 6,
   seed: "pun001-regression-explicit",
 };
-// A history retry should change more than the outlier in an odd-one-out question.
-const idiomAdapter = languageV1Pun001QuestionStudioAdapterV1;
-const idiomRequest = {packageId:"PUN-001",canonicalProblemId:"PUN-001-CP011-F03",
-  language:"pa" as const,difficulty:"Medium" as const,seed:"idioms-coverage",count:50};
-const idiomKeys = new Set<string>();
-const replay = await idiomAdapter.generate(idiomRequest);
-for(const count of [50,50,50,50,4]){
-  const batch = await idiomAdapter.generate({...idiomRequest,count,punExcludedKeys:[...idiomKeys]});
-  if(!idiomKeys.size)assert.deepEqual(batch.questions.map(q=>q.questionId),replay.questions.map(q=>q.questionId));
-  assert.equal(batch.questions.length,count);
-  for(const q of batch.questions){
-    assert(!String(q.stem).includes("____"));
-    const key=punKey(q.stem,q.options,q.questionId,q.correctIndex);
-    assert(!idiomKeys.has(key));
-    idiomKeys.add(key);
+// Compare the real language router with the package adapter, including history.
+const idiomRequest = {
+  packageId: "PUN-001", language: "pa" as const,
+  canonicalProblemId: "PUN-001-CP011", seed: "idioms-coverage",
+  difficulty: "Mixed" as const, count: 27,
+};
+const idiomMixed = await languageV1QuestionStudioAdapter.generate(idiomRequest);
+assert.equal(idiomMixed.questions.length, 27);
+assert.equal(new Set(idiomMixed.questions.map(q => q.familyId)).size, 9);
+for (const [id, difficulty, capacity] of [
+  ["F01", "Easy", 204], ["F02", "Easy", 204], ["F03", "Medium", 204],
+  ["F04", "Medium", 204], ["F05", "Medium", 204], ["F06", "Medium", 40438],
+  ["F07", "Hard", 40438], ["F08", "Hard", 161752], ["F09", "Medium", 8],
+] as const) {
+  const request = { ...idiomRequest, canonicalProblemId: "PUN-001-CP011-" + id,
+    difficulty, count: Math.min(50, capacity) };
+  const direct = await languageV1Pun001QuestionStudioAdapterV1.generate(request);
+  const keys = new Set<string>();
+  const limit = Math.min(capacity, 204);
+  while (keys.size < limit) {
+    const count = Math.min(50, limit - keys.size);
+    const batch = await languageV1QuestionStudioAdapter.generate({
+      ...request, count, punExcludedKeys: [...keys],
+    });
+    if (!keys.size) assert.deepEqual(batch.questions, direct.questions);
+    assert.equal(batch.questions.length, count);
+    for (const q of batch.questions) {
+      assert.equal(q.familyId, id);
+      assert.equal(q.humanReviewApproved, false);
+      assert.equal(q.testEligible, false);
+      assert.equal(q.publiclyPublishable, false);
+      assert.equal(q.difficulty, difficulty);
+      if (id === "F03") assert(!String(q.stem).includes("____"));
+      const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+      assert(!keys.has(key), id + " repeated a question");
+      keys.add(key);
+    }
   }
+  if (limit === capacity) {
+    await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+      ...request, count: 1, punExcludedKeys: [...keys],
+    }), { statusCode: 409, message: /No unused CP011/ });
+  }
+  const reset = await languageV1QuestionStudioAdapter.generate(request);
+  assert.deepEqual(reset.questions, direct.questions);
 }
-assert.equal(idiomKeys.size,204);
-await assert.rejects(()=>idiomAdapter.generate({...idiomRequest,count:1,punExcludedKeys:[...idiomKeys]}),/No unused CP011/);
-const idiomReset = await idiomAdapter.generate(idiomRequest);
-assert.deepEqual(idiomReset.questions.map(q=>q.questionId),replay.questions.map(q=>q.questionId));
-const idiomMixed = await idiomAdapter.generate({...idiomRequest,canonicalProblemId:"PUN-001-CP011",difficulty:"Mixed",count:27});
-assert.equal(new Set(idiomMixed.questions.map(q=>q.familyId)).size,9);
 
+// A history retry should change more than the outlier in an odd-one-out question.
 const oddRequest = { ...explicitRequest, canonicalProblemId: "PUN-001-CP003-F05",
   seed: "fixed", difficulty: "Medium" as const, count: 25 };
 const firstOdd = await languageV1Pun001QuestionStudioAdapterV1.generate(oddRequest);

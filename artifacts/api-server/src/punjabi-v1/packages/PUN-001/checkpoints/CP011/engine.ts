@@ -12,22 +12,46 @@ function requireDiff(actual:PunjabiDifficulty,allowed:readonly PunjabiDifficulty
 function tokens(s:string){return new Set(norm(s).replace(/[‘’“”"'.,;:!?()\-–—/]/g," ").split(/\s+/).filter(x=>x.length>1));}
 function similarity(a:string,b:string){const A=tokens(a),B=tokens(b);let shared=0;for(const x of A)if(B.has(x))shared++;return shared/(A.size+B.size-shared||1);}
 const legacyNear=(a:CP011Authority,b:CP011Authority)=>Boolean(a.nearIds?.includes(b.id)||b.nearIds?.includes(a.id));
-// Same comparison pool for every seed. Preserve corpus order.
-const contrasts=new Map(CP011_AUTHORITIES.map(a=>[a.id,CP011_AUTHORITIES.filter(x=>x.id!==a.id&&!legacyNear(a,x)&&similarity(a.meaningPa,x.meaningPa)<=0.2)] as const));
+// Old glosses determine rank order only. Rewording one entry must not
+// renumber unrelated pairs or shift all of their seeded distractors.
+const rankGloss: Readonly<Record<string,string>> = {
+  "IDM-R038": "ਡੂੰਘਾ ਪਛਤਾਵਾ ਜਾਂ ਅਫ਼ਸੋਸ ਪ੍ਰਗਟ ਕਰਨਾ",
+  "IDM-R205": "ਘਬਰਾਹਟ ਵਿੱਚ ਹੋਸ਼ ਉੱਡ ਜਾਣਾ",
+  "IDM-R206": "ਬਹੁਤ ਜ਼ਿਆਦਾ ਚਿੰਤਾ ਜਾਂ ਗੁੱਸਾ ਹੋਣਾ",
+  "IDM-R207": "ਅਸੰਭਵ ਜਾਂ ਬਹੁਤ ਔਖਾ ਕੰਮ ਕਰਨਾ",
+  "IDM-R208": "ਅਸਲੀਅਤ ਜਾਂ ਲੁਕਿਆ ਭੇਤ ਪ੍ਰਗਟ ਕਰ ਦੇਣਾ",
+  "IDM-R117": "ਬੁਰੀ ਤਰ੍ਹਾਂ ਖੰਡਨ ਕਰਨਾ ਜਾਂ ਬੇਇੱਜ਼ਤ ਕਰਨਾ",
+  "IDM-R210": "ਕਿਸੇ ਨੂੰ ਬਹੁਤ ਮੁਸ਼ਕਲ ਵਿੱਚ ਪਾ ਦੇਣਾ",
+  "IDM-R148": "ਆਪਣੇ ਹੀ ਸਾਥੀਆਂ ਦਾ ਨੁਕਸਾਨ ਕਰਨਾ",
+  "IDM-R211": "ਕੋਈ ਕਦਰ ਨਾ ਰਹਿਣਾ",
+  "IDM-R213": "ਆਪਣੀ ਮਨਮਰਜ਼ੀ ਕਰਨ ਵਾਲਾ ਅਤੇ ਬੇਮੁਹਾਰਾ ਹੋਣਾ",
+  "IDM-R214": "ਬਹਾਨੇ ਬਣਾਉਣਾ ਜਾਂ ਗੱਲ ਘੁਮਾਉਣਾ"
+};
+const rankText=(a:CP011Authority)=>rankGloss[a.id]??a.meaningPa;
+const contrasts=new Map(CP011_AUTHORITIES.map(a=>[a.id,CP011_AUTHORITIES.filter(x=>x.id!==a.id&&!legacyNear(a,x)&&similarity(rankText(a),rankText(x))<=0.2)] as const));
 // These idioms have overlapping readings even when the wording shares no tokens.
 // Keep the old pools for seed stability. Replace only unsafe choices.
 const alternatives = new Map<string,Set<string>>();
 const clusters = [
  [1,12,168],[1,9],[7,196],[16,65,113,166,178],[17,39,92],
- [19,88],[21,22],[28,129,130],[31,79,112],[32,154],[34,70,120,155],
- [37,43,85,86],[38,50,179],[42,105],[45,96],[48,53,76,78,108,137,158,159,201],
- [49,83],[55,72,140,143,170],[62,202],[64,65],[64,119,162],[66,163,200],
- [69,118],[71,123,157],[79,112,128],[80,117,182],[89,103],[98,152,191],
- [114,190],[126,199],[134,198],[145,146],[171,68],
+ [19,88],[21,22],[28,129,130],[31,79,112],[34,70,120,155],
+ [37,43,85,86],[38,50,179],[42,105],[45,96],[205,53,76,78,108,137,158,159,201],
+ [49,83],[55,72,140,143,170],[62,202],[206,65],[206,119,162],[66,163,200],
+ [69,209],[71,123,212],[79,112,210],[80,117,182],[89,103],[98,152,191],
+ [23,213],[126,199,210],[32,154,148],[25,148],[45,148],[96,148],[148,210],[126,148],[148,199],[207,105],[207,164],[206,59],[205,150],[214,184],[38,59],[133,211],[205,119],[114,190],[134,198],[145,146],[171,68],
 ];
 for(const group of clusters){
  const ids=group.map(n=>"IDM-R"+String(n).padStart(3,"0"));
  for(const id of ids)alternatives.set(id,new Set([...(alternatives.get(id)??[]),...ids]));
+}
+// Check the live glosses once, including new overlaps introduced by the audit.
+for (const a of CP011_AUTHORITIES) {
+ for (const b of contrasts.get(a.id)!) {
+  if ((rankGloss[a.id] || rankGloss[b.id]) && similarity(a.meaningPa,b.meaningPa)>0.2) {
+   if (!alternatives.has(a.id)) alternatives.set(a.id,new Set());
+   alternatives.get(a.id)!.add(b.id);
+  }
+ }
 }
 function conflicts(a:CP011Authority,b:CP011Authority){
  return alternatives.get(a.id)?.has(b.id)??false;
