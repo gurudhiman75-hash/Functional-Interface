@@ -1,3 +1,4 @@
+import { SCI_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/science/sci-001-exam-additions-v1";
 import punjabiReviewed from "../../knowledge-v1/science/sci-001-punjabi-reviewed-text-v1.json";
 import { strict as assert } from "node:assert";
 
@@ -24,7 +25,11 @@ for (const id of SCI_001_KEPT_PHYSICS_PAIR_IDS_V1) {
   assert.ok(ids.has(id) && !(id in SCI_001_EDITORIAL_CORRECTIONS_V1), `${id}: kept pair`);
 }
 const kept = source.filter((q) => !isRetiredSciPhysicsPairV1(q.questionId));
-assert.deepEqual(served.en.map((q) => q.questionId), kept.map((q) => q.questionId));
+assert.deepEqual(served.en.slice(0, kept.length).map((q) => q.questionId), kept.map((q) => q.questionId));
+// Exam additions only follow the frozen questions, and keep the same stem rule.
+const additions = served.en.slice(kept.length);
+assert.deepEqual(additions.map((q) => q.questionId), SCI_001_EXAM_ADDITIONS_V1.map((q) => q.questionId));
+for (const q of additions) assert.doesNotMatch(q.stem, /[:：]$/u, `${q.questionId}: stem must not end with a colon`);
 assert.equal(source.filter((q) => isRetiredSciPhysicsPairV1(q.questionId)).every((q) => q.sourceFactIds.length === 2), true);
 assert.deepEqual(new Set(kept.map((q) => q.qlId)), new Set(source.map((q) => q.qlId)), "every topic is still covered");
 const factUse = new Map<string, number>();

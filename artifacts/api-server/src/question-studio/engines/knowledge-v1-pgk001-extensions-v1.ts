@@ -58,6 +58,11 @@ export function pgkWildlifeGapQl(id: string) {
   return wildlifeGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
 }
 
+// The banked basmati item retains its native extension identity.
+export function pgkAgricultureGapQl(id: string) {
+  return id.replace(/-(EN|HI|PA)$/, "") === "PGK-001-GAP-039" ? "PGK-001-QL-050" : undefined;
+}
+
 const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
 function gapRows(language: PgkGapLocaleV1) {
   let index = gapIndex.get(language);
@@ -108,7 +113,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
   const canonicalProblemId = q.questionId.replace(/-(EN|HI|PA)$/, "");
   const river = riverGaps.get(canonicalProblemId);
-  const gap = river ?? wildlifeGaps.get(canonicalProblemId);
+  const agricultureQl = pgkAgricultureGapQl(canonicalProblemId);
+  const gap = river ?? wildlifeGaps.get(canonicalProblemId) ?? (agricultureQl ? [agricultureQl, "bass"] as const : undefined);
   const answer = q.options[q.correctIndex];
   return {
     ...lifecycle,
@@ -146,7 +152,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     ...common,
     ...(gap ? {
       qlId: gap[0], sourceQlIds: [gap[0]],
-      sourceIds: [(river ? "PGK-RIVER-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
+      sourceIds: [(river ? "PGK-RIVER-" : agricultureQl ? "PGK-AGRICULTURE-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
     } : {}),
   };
 }
