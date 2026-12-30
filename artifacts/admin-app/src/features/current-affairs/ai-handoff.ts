@@ -17,26 +17,37 @@ const LANGUAGE_NAME: Record<Translation, string> = { hi: 'Hindi (Devanagari scri
 
 const crore = 'Write Indian figures the Indian way in Hindi and Punjabi: crore and lakh instead of million (75.6 crore, not 756 million), and keep rupee signs and digits as in English.';
 
-export function buildPickRequest(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
+const priorityOf = (item: HandoffHeadline) => item.priorityReview || item.bankingReview;
+
+/** The headlines still open for the day, must-include and priority leads first, one JSON object per line. */
+function headlineLines(headlines: HandoffHeadline[], skipUrls: ReadonlySet<string>, extra: (item: HandoffHeadline) => Record<string, unknown> = () => ({})) {
   const available = headlines.filter((item) => !skipUrls.has(item.url) && !item.relatedUrls?.some((url) => skipUrls.has(url)));
-  const priority = (item: HandoffHeadline) => item.priorityReview || item.bankingReview;
-  const rank = (item: HandoffHeadline) => (item.mustInclude ? 0 : priority(item) ? 1 : 2);
+  const rank = (item: HandoffHeadline) => (item.mustInclude ? 0 : priorityOf(item) ? 1 : 2);
   const open = [...available].sort((a, b) => rank(a) - rank(b)).slice(0, MAX_HEADLINES);
-  const lines = open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}), ...(item.priorityReview ? { priorityReview: item.priorityReview } : {}), ...(item.mustInclude ? { mustInclude: item.mustInclude } : {}) }));
-  return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
+  return open.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, summary: item.summary, ...extra(item), ...(item.bankingReview ? { bankingReview: item.bankingReview } : {}), ...(item.priorityReview ? { priorityReview: item.priorityReview } : {}), ...(item.mustInclude ? { mustInclude: item.mustInclude } : {}) }));
+}
 
-Below are news headlines, one JSON object per line. ${count > 0 ? `Choose the ${count} that are most likely to be asked in exams.` : 'Choose every headline that deserves a place in an exam-prep daily brief. There is NO fixed number: a quiet day may have 20, a busy day 50 or more. Include anything likely to be asked; skip routine, repeated and weak items, and never pad the list.'} Do NOT write stories yet; only choose.
+const countRule = (count: number) => (count > 0 ? `Choose the ${count} that are most likely to be asked in exams.` : 'Choose every headline that deserves a place in an exam-prep daily brief. There is NO fixed number: a quiet day may have 20, a busy day 50 or more. Include anything likely to be asked; skip routine, repeated and weak items, and never pad the list.');
 
-PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
+/** What to choose. Both the two-round and the one-round requests use exactly these rules. */
+const PICK_GUIDANCE = `PREFER (highest first): Parliament, Constitution, laws, bills and court rulings; Union Cabinet and government schemes; RBI rate decisions and economy figures (GDP, inflation, rates, budget numbers); international summits, treaties and visits; appointments; awards and rankings; reports and indices with figures; science, space and defence; national-level sports results and squads; Punjab state policy and Punjab-related news.
 MUST INCLUDE: disease outbreaks, major disasters with mass casualties, India's role in global groups, inter-state water disputes, Supreme Court rulings and national sports titles. Include one story for each such event among headlines marked mustInclude, unless it has nothing examinable.
 AVOID: crime or accidents involving individuals (a mass-casualty disaster is not one), gossip, local civic news, party-political rows and quotes, routine notices (bank-specific directions, auction results, weekly statistics) unless they carry an examinable change.
 BALANCE: Use no more than 3 stories on routine RBI or regulator notices, and normally no more than 4 from one source. Prioritise exam-relevant development-bank loans, rural finance, schemes and regulator decisions flagged as bankingReview. Review priorityReview items for state schemes, national decisions, official reports, appointments, honours, science and major sports. No category quotas. The routine-notice cap does not apply to substantive banking developments. Cover different subjects; do not skip a major item merely because the same provider published other stories.
-If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".
+If several headlines are about the same event, choose the one with the most information and mention the others' ids in "alsoSee".`;
+
+export function buildPickRequest(date: string, headlines: HandoffHeadline[], count: number, skipUrls: ReadonlySet<string> = new Set()) {
+  const lines = headlineLines(headlines, skipUrls);
+  return `TASK: Pick the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams).
+
+Below are news headlines, one JSON object per line. ${countRule(count)} Do NOT write stories yet; only choose.
+
+${PICK_GUIDANCE}
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named picks-${date}.json:
 {"picks":[{"id":"<id from the list, copied exactly>","headline":"<the headline, copied exactly>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}]}
 
-HEADLINES (${open.length}):
+HEADLINES (${lines.length}):
 ${lines.join('\n')}
 `;
 }
@@ -44,15 +55,8 @@ ${lines.join('\n')}
 export type WriteItem = { id: string; title: string; sourceName: string; text: string };
 const MAX_TEXT = 3500;
 
-export function buildWriteRequest(date: string, items: WriteItem[], withTranslations = true) {
-  const stories = items.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, text: item.text.slice(0, MAX_TEXT) || '(no article text available, so use the headline only and write less)' }));
-  return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), ${withTranslations ? 'in English, Hindi and Punjabi' : 'in English only (Hindi and Punjabi are made later, so do not write them)'}.
-
-Below are the chosen news items, one JSON object per line, with the article text. Write one finished story for each.
-
-RULES
-1. Facts about the event come ONLY from the given text. Never invent names, dates, figures or reasons. If the text does not say something, leave it out.
-2. "background" is optional, separate from the description. Add one or two short sentences of reliable STATIC context only if it helps explain the story. Do not repeat the description or add new event facts. Use "" when it adds nothing.
+/** Writing rules 2-9, shared by the two-round writing file and the one-round request. */
+const writingRules = (withTranslations: boolean) => `2. "background" is optional, separate from the description. Add one or two short sentences of reliable STATIC context only if it helps explain the story. Do not repeat the description or add new event facts. Use "" when it adds nothing.
 3. Give 2–4 short "keyPoints" when the source supports them. Use fewer when the source is thin. Each point should add an exam-worthy detail, not repeat the headline or description. Use **paired asterisks** around at most one or two short terms per bullet (such as the scheme name, state, figure, date or provision), not whole sentences. Do not add list markers or any other Markdown.
 4. Leave "whyItMatters" empty ("") in every language. "revision" is the student’s What to remember line: state the single most exam-worthy verified takeaway, such as which state launched a named scheme or which body issued a report. Use one short sentence, no generic advice. Use "" only if there is no useful verified takeaway.
 5. Practice questions (0-2 per story) are for exam revision after students have read the news. Test facts worth recalling, such as which state launched a scheme, which body released a report, who received an award, or an important figure, date, place, provision or concept. A fact is eligible even if it appears in the headline. Make the question stand alone: name the scheme, report or event without giving the answer away in the question itself.
@@ -65,9 +69,9 @@ ${glossaryLines()}
 7. Write Indian figures the Indian way: crore and lakh instead of million where natural.
 `}8. "pictureIdea": the exact proper name of the ONE real, photographable subject of the story: an institution or building ("Reserve Bank of India headquarters Mumbai"), a named place ("Kovalam Vizhinjam port"), a named person who holds office, a named ship, aircraft, satellite or monument. 2-5 words. Do NOT use events, topics, agreements, reports or concepts ("rate cut", "trade deal", "inflation"), and do not describe a scene. If the story has no such subject, use "". An empty idea is better than a loose one.
 8b. "pictureUrl": a direct https link to ONE image file of the subject in rule 8. Do NOT use Wikimedia, Wikimedia Commons or Wikipedia, and no address containing "wikimedia.org" or "wikipedia.org". Take the picture from another relevant source: PIB or the ministry for government events and officials, the institution's or organisation's own website, a news agency or a newspaper or magazine photo, or any other site with a good photo. Search the web and give the best real image you actually found for EVERY story that has a picture idea. Prefer a large, recent, clear photo of exactly that subject. The link must open the image file itself (usually ending .jpg, .jpeg, .png or .webp), not a web page. Never invent or guess a link; the panel checks every link and drops any that do not load.
-9. "quickFacts" is the separate box at the bottom of the student story. Include it only for the main institution or country when a few verified reference facts are useful. Institutions: headquarters, current head, year established or type. Countries: capital, currency and current head of state or government, as relevant. Use short label/value rows, not event bullets. Verify any current officeholder against an official source; leave out uncertain rows rather than guessing or filling a quota. Use {"name":"","rows":[]} if there is no useful box.
+9. "quickFacts" is the separate box at the bottom of the student story. Include it only for the main institution or country when a few verified reference facts are useful. Institutions: headquarters, current head, year established or type. Countries: capital, currency and current head of state or government, as relevant. Use short label/value rows, not event bullets. Verify any current officeholder against an official source; leave out uncertain rows rather than guessing or filling a quota. Use {"name":"","rows":[]} if there is no useful box.`;
 
-STORY FORMAT (plain text in JSON, except paired asterisks inside "keyPoints"):
+const storyFormat = (withTranslations: boolean) => `STORY FORMAT (plain text in JSON, except paired asterisks inside "keyPoints"):
 - "headline": short, clear headline
 - "summary": 1-2 short sentences telling the student what happened; distinguish an announcement from an action already completed
 - "keyPoints": an array of short, selectively emphasized exam facts (see rule 3)
@@ -79,14 +83,79 @@ STORY FORMAT (plain text in JSON, except paired asterisks inside "keyPoints"):
 - "pictureUrl": see rule 8b
 - "quickFacts": see rule 9${withTranslations ? ' (also give it in "hi" and "pa", in their script, with the same rows in the same order)' : ''}
 - "mcqs": each has "question", "options" (exactly 4), "answer" (0-3) and "explanation"
-${withTranslations ? `- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English` : ''}
+${withTranslations ? `- "hi" and "pa": the same fields (headline, summary, keyPoints, background, whyItMatters, revision, mcqs), with the same number of questions and the same option order as English` : ''}`;
+
+/** One story in the reply, as a JSON template. */
+const storyTemplate = (withTranslations: boolean) => `{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}]${withTranslations ? `,"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}` : ''}}`;
+
+export function buildWriteRequest(date: string, items: WriteItem[], withTranslations = true) {
+  const stories = items.map((item) => JSON.stringify({ id: item.id, headline: item.title, source: item.sourceName, text: item.text.slice(0, MAX_TEXT) || '(no article text available, so use the headline only and write less)' }));
+  return `TASK: Write the Current Affairs stories for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), ${withTranslations ? 'in English, Hindi and Punjabi' : 'in English only (Hindi and Punjabi are made later, so do not write them)'}.
+
+Below are the chosen news items, one JSON object per line, with the article text. Write one finished story for each.
+
+RULES
+1. Facts about the event come ONLY from the given text. Never invent names, dates, figures or reasons. If the text does not say something, leave it out.
+${writingRules(withTranslations)}
+
+${storyFormat(withTranslations)}
 
 REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json:
-{"stories":[{"id":"<id from the list>","headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","categories":[""],"pictureIdea":"","pictureUrl":"","quickFacts":{"name":"","rows":[{"label":"","value":""}]},"mcqs":[{"question":"","options":["","","",""],"answer":0,"explanation":""}]${withTranslations ? `,"hi":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]},"pa":{"headline":"","summary":"","keyPoints":[""],"background":"","whyItMatters":"","revision":"","quickFacts":{"name":"","rows":[]},"mcqs":[]}` : ''}}]}
+{"stories":[${storyTemplate(withTranslations)}]}
 
 STORIES (${items.length}):
 ${stories.join('\n')}
 `;
+}
+
+/**
+ * One round: the AI chooses the day's news and writes the stories in the same chat.
+ * There is no article text here (it would mean fetching every headline), so the AI reads each
+ * pick's own link where it can and otherwise writes from the summary.
+ */
+export function buildOneRoundRequest(date: string, headlines: HandoffHeadline[], { count = 0, skipUrls = new Set<string>(), include = new Set<string>(), withTranslations = true, batch = DEFAULT_BATCH }: {
+  count?: number; skipUrls?: ReadonlySet<string>; include?: ReadonlySet<string>; withTranslations?: boolean; batch?: number;
+} = {}) {
+  const lines = headlineLines(headlines, skipUrls, (item) => ({ link: item.url, ...(include.has(item.id) ? { editorInclude: 'The editor asked for this story' } : {}) }));
+  return `TASK: Choose the most exam-relevant news for ${date} for Indian government exam preparation (SSC, Banking, Punjab state exams), then write a finished story for each one you choose, ${withTranslations ? 'in English, Hindi and Punjabi' : 'in English only (Hindi and Punjabi are made later, so do not write them)'}. Do both in this chat.
+
+Below are news headlines, one JSON object per line, each with a short summary and the link to its article.
+
+PART 1. CHOOSE THE NEWS
+${countRule(count)} Choose as carefully as if you were not writing anything afterwards: the choice decides what students read.
+${PICK_GUIDANCE}
+Always include headlines marked editorInclude.
+
+PART 2. WRITE A STORY FOR EACH PICK
+1. Facts about the event come ONLY from that headline's summary and the article at its link. Open the link and read the article whenever you can. If you cannot open it, write from the summary only and write less. Never invent names, dates, figures or reasons. If the sources do not say something, leave it out.
+${writingRules(withTranslations)}
+
+${storyFormat(withTranslations)}
+
+REPLY FORMAT: one JSON object only, in a code block, and if you can also offer it as a downloadable file named stories-${date}.json.
+- "picks" lists EVERY headline you chose, highest score first.
+- "stories" holds the finished stories for the first ${batch} picks only, in the same order, so the reply is not cut off.
+- If you chose more than ${batch}, end the reply with the line: MORE STORIES: type next. Each time I type next, reply with the next ${batch} stories in the same format, {"stories":[…]} only, until every pick has a story.
+{"picks":[{"id":"<id from the list, copied exactly>","headline":"<the headline, copied exactly>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}],"stories":[${storyTemplate(withTranslations)}]}
+
+HEADLINES (${lines.length}):
+${lines.join('\n')}
+`;
+}
+
+export type OneRoundResult = { picks: { picks: Picked[]; skipped: string[] } | null; stories: HandoffResult };
+
+/** Reads a one-round reply: the picks (first reply only) and the stories written so far. */
+export function readOneRoundReply(text: string, headlines: HandoffHeadline[], existingUrls: ReadonlySet<string> = new Set()): OneRoundResult {
+  const data = extractJson(text);
+  const body = Array.isArray(data) ? { stories: data } : record(data);
+  const hasPicks = Array.isArray(body.picks) && body.picks.length > 0;
+  const hasStories = Array.isArray(body.stories) && body.stories.length > 0;
+  if (!hasPicks && !hasStories) throw new Error('The reply has no picks or stories. It should look like {"picks":[…],"stories":[…]}.');
+  return {
+    picks: hasPicks ? readPicks(JSON.stringify({ picks: body.picks }), headlines, existingUrls) : null,
+    stories: hasStories ? readHandoff(JSON.stringify({ stories: body.stories }), headlines, existingUrls) : { stories: [], skipped: [], warnings: [] },
+  };
 }
 
 export type Picked = { id: string; title: string; sourceName: string; score: number; reason: string; alsoSee: string[] };
@@ -269,4 +338,15 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
   });
   return { stories, skipped, warnings };
+}
+
+/** Adds newly read stories to ones read earlier and not yet added, so several Gemini replies can be brought back in a row. */
+export function mergeResults(previous: HandoffResult | null, next: HandoffResult): HandoffResult {
+  if (!previous) return next;
+  const urls = new Set(next.stories.map((story) => story.url));
+  return {
+    stories: [...previous.stories.filter((story) => !urls.has(story.url)), ...next.stories],
+    skipped: [...new Set([...previous.skipped, ...next.skipped])],
+    warnings: [...new Set([...previous.warnings, ...next.warnings])],
+  };
 }
