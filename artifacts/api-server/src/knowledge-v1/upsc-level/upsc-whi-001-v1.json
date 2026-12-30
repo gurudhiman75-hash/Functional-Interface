@@ -1,0 +1,2481 @@
+[
+ {
+  "questionId": "UPSC-WHI-CP001-001",
+  "cpId": "UPSC-WHI-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Ancient civilisation and its writing):\n1. Sumer – cuneiform\n2. Egypt – hieroglyphs\n3. Inca Empire – alphabet cut on stone\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Incas had no known script and kept records with knotted cords called quipu. The Rosetta Stone helped scholars to read Egyptian writing."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्राचीन सभ्यता और उसकी लिपि):\n1. सुमेर – कीलाक्षर\n2. मिस्र – चित्रलिपि\n3. इंका साम्राज्य – पत्थर पर खुदी वर्णमाला\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इंका लोगों की कोई ज्ञात लिपि नहीं थी; वे गाँठ वाली डोरियों (क्विपू) से हिसाब रखते थे। रोसेटा पत्थर से मिस्र की लिपि पढ़ी जा सकी।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪੁਰਾਣੀ ਸਭਿਅਤਾ ਅਤੇ ਉਸ ਦੀ ਲਿਪੀ):\n1. ਸੁਮੇਰ – ਕਿੱਲ ਅੱਖਰੀ\n2. ਮਿਸਰ – ਚਿੱਤਰ ਲਿਪੀ\n3. ਇੰਕਾ ਸਾਮਰਾਜ – ਪੱਥਰ ਉੱਤੇ ਉੱਕਰੀ ਵਰਨਮਾਲਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇੰਕਾ ਲੋਕਾਂ ਦੀ ਕੋਈ ਲਿਪੀ ਨਹੀਂ ਮਿਲਦੀ; ਉਹ ਗੰਢਾਂ ਵਾਲੀਆਂ ਡੋਰੀਆਂ (ਕੁਇਪੂ) ਨਾਲ ਹਿਸਾਬ ਰੱਖਦੇ ਸਨ। ਰੋਸੇਟਾ ਪੱਥਰ ਦੀ ਮਦਦ ਨਾਲ ਮਿਸਰ ਦੀ ਲਿਪੀ ਪੜ੍ਹੀ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP001-002",
+  "cpId": "UPSC-WHI-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Code of Hammurabi, consider the following statements:\n1. It belonged to Babylon.\n2. It gave the same punishment to people of every class.\n3. It was carved on a stone pillar.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Its rule was close to 'an eye for an eye', but harming a noble was punished more severely than harming a slave."
+  },
+  "hi": {
+   "stem": "हम्मूराबी की विधि संहिता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह बेबीलोन की थी।\n2. इसमें सभी वर्गों के लिए समान सज़ा थी।\n3. यह पत्थर के स्तंभ पर उत्कीर्ण थी।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसका नियम 'आँख के बदले आँख' के निकट था, पर कुलीन को हानि पहुँचाने की सज़ा दास को हानि पहुँचाने से कठोर थी।"
+  },
+  "pa": {
+   "stem": "ਹਮੂਰਾਬੀ ਦੇ ਕਾਨੂੰਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬੇਬੀਲੋਨ ਦੇ ਸਨ।\n2. ਇਨ੍ਹਾਂ ਵਿੱਚ ਹਰ ਵਰਗ ਲਈ ਇੱਕੋ ਜਿਹੀ ਸਜ਼ਾ ਸੀ।\n3. ਇਹ ਪੱਥਰ ਦੇ ਥੰਮ੍ਹ ਉੱਤੇ ਉੱਕਰੇ ਗਏ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦਾ ਨਿਯਮ 'ਅੱਖ ਦੇ ਬਦਲੇ ਅੱਖ' ਦੇ ਨੇੜੇ ਸੀ, ਪਰ ਕੁਲੀਨ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਦੀ ਸਜ਼ਾ ਗ਼ੁਲਾਮ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਨਾਲੋਂ ਸਖ਼ਤ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP001-003",
+  "cpId": "UPSC-WHI-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to ancient China, consider the following statements:\n1. Under the Shang, questions to the gods were cut on bones.\n2. The Qin ruler brought China under one empire in 221 BCE.\n3. Trade on the Silk Road grew under the Han.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The first Qin emperor joined older walls into an early Great Wall and was buried near the terracotta army. The Han made Confucian ideas the basis of government."
+  },
+  "hi": {
+   "stem": "प्राचीन चीन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. शांग काल में देवताओं से पूछे प्रश्न हड्डियों पर लिखे जाते थे।\n2. छिन शासक ने 221 ईसा पूर्व में चीन को एक साम्राज्य बनाया।\n3. हान काल में रेशम मार्ग का व्यापार बढ़ा।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "प्रथम छिन सम्राट ने पुरानी दीवारों को जोड़कर प्रारंभिक महान दीवार बनवाई और उसकी समाधि के पास टेराकोटा सेना मिली। हान शासकों ने कन्फ्यूशियस के विचारों को शासन का आधार बनाया।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਣੇ ਚੀਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸ਼ਾਂਗ ਕਾਲ ਵਿੱਚ ਦੇਵਤਿਆਂ ਤੋਂ ਪੁੱਛੇ ਸਵਾਲ ਹੱਡੀਆਂ ਉੱਤੇ ਉੱਕਰੇ ਜਾਂਦੇ ਸਨ।\n2. ਚਿਨ ਸ਼ਾਸਕ ਨੇ 221 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਚੀਨ ਨੂੰ ਇੱਕ ਸਾਮਰਾਜ ਬਣਾਇਆ।\n3. ਹਾਨ ਕਾਲ ਵਿੱਚ ਰੇਸ਼ਮ ਮਾਰਗ ਦਾ ਵਪਾਰ ਵਧਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਹਿਲੇ ਚਿਨ ਬਾਦਸ਼ਾਹ ਨੇ ਪੁਰਾਣੀਆਂ ਕੰਧਾਂ ਜੋੜ ਕੇ ਮੁੱਢਲੀ ਮਹਾਨ ਕੰਧ ਬਣਵਾਈ ਅਤੇ ਉਸ ਦੀ ਕਬਰ ਨੇੜਿਓਂ ਮਿੱਟੀ ਦੇ ਸਿਪਾਹੀਆਂ ਦੀ ਫ਼ੌਜ ਮਿਲੀ। ਹਾਨ ਸ਼ਾਸਕਾਂ ਨੇ ਕਨਫ਼ਿਊਸ਼ਸ ਦੇ ਵਿਚਾਰਾਂ ਨੂੰ ਸ਼ਾਸਨ ਦਾ ਆਧਾਰ ਬਣਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP001-004",
+  "cpId": "UPSC-WHI-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (American civilisation and its region):\n1. Aztec – central Mexico\n2. Inca – Andes Mountains\n3. Maya – Guatemala and Yucatan\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Cortes of Spain defeated the Aztecs and Pizarro defeated the Incas. Diseases from Europe killed even more people than the wars."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (अमेरिकी सभ्यता और उसका क्षेत्र):\n1. एज़्टेक – मध्य मेक्सिको\n2. इंका – एंडीज़ पर्वत\n3. माया – ग्वाटेमाला और युकातान\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "स्पेन के कोर्तेस ने एज़्टेक को और पिज़ारो ने इंका को हराया। यूरोप से आए रोगों ने युद्धों से भी अधिक लोगों की जान ली।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਅਮਰੀਕੀ ਸਭਿਅਤਾ ਅਤੇ ਉਸ ਦਾ ਖੇਤਰ):\n1. ਐਜ਼ਟੈਕ – ਮੱਧ ਮੈਕਸੀਕੋ\n2. ਇੰਕਾ – ਐਂਡੀਜ਼ ਪਹਾੜ\n3. ਮਾਇਆ – ਗੁਆਟੇਮਾਲਾ ਅਤੇ ਯੂਕਾਟਾਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਪੇਨ ਦੇ ਕੋਰਤੇਸ ਨੇ ਐਜ਼ਟੈਕ ਨੂੰ ਅਤੇ ਪਿਜ਼ਾਰੋ ਨੇ ਇੰਕਾ ਨੂੰ ਹਰਾਇਆ। ਯੂਰਪ ਤੋਂ ਆਏ ਰੋਗਾਂ ਨੇ ਜੰਗਾਂ ਨਾਲੋਂ ਵੀ ਵੱਧ ਲੋਕਾਂ ਦੀ ਜਾਨ ਲਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP002-001",
+  "cpId": "UPSC-WHI-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to democracy in ancient Athens, consider the following statements:\n1. Citizens voted on laws themselves.\n2. Many officials were chosen by drawing lots.\n3. Women and slaves could also vote.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Only free adult men born of citizens had the vote. Athenian democracy was at its height under Pericles."
+  },
+  "hi": {
+   "stem": "प्राचीन एथेंस के लोकतंत्र के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. नागरिक स्वयं कानूनों पर मतदान करते थे।\n2. अनेक अधिकारी लॉटरी से चुने जाते थे।\n3. स्त्रियाँ और दास भी मतदान कर सकते थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "मत का अधिकार केवल नागरिक परिवार के स्वतंत्र वयस्क पुरुषों को था। पेरिक्लीज़ के समय यह लोकतंत्र अपने शिखर पर था।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਣੇ ਏਥਨਜ਼ ਦੇ ਲੋਕਤੰਤਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਨਾਗਰਿਕ ਕਾਨੂੰਨਾਂ ਉੱਤੇ ਆਪ ਵੋਟ ਪਾਉਂਦੇ ਸਨ।\n2. ਕਈ ਅਧਿਕਾਰੀ ਪਰਚੀਆਂ ਪਾ ਕੇ ਚੁਣੇ ਜਾਂਦੇ ਸਨ।\n3. ਔਰਤਾਂ ਅਤੇ ਗ਼ੁਲਾਮ ਵੀ ਵੋਟ ਪਾ ਸਕਦੇ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਵੋਟ ਦਾ ਹੱਕ ਸਿਰਫ਼ ਨਾਗਰਿਕ ਪਰਿਵਾਰਾਂ ਦੇ ਆਜ਼ਾਦ ਬਾਲਗ਼ ਮਰਦਾਂ ਨੂੰ ਸੀ। ਪੈਰੀਕਲੀਜ਼ ਦੇ ਸਮੇਂ ਇਹ ਲੋਕਤੰਤਰ ਸਿਖਰ ਉੱਤੇ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP002-002",
+  "cpId": "UPSC-WHI-CP-002",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange the following events of the ancient world from the earliest to the latest.\n1. Death of Alexander the Great\n2. Fall of the Western Roman Empire\n3. Battle of Marathon\n4. Murder of Julius Caesar\nSelect the correct order.",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "The years are 490 BCE, 323 BCE, 44 BCE and 476 CE. The eastern part of the empire lasted until 1453."
+  },
+  "hi": {
+   "stem": "प्राचीन विश्व की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. सिकंदर महान की मृत्यु\n2. पश्चिमी रोमन साम्राज्य का पतन\n3. मैराथन का युद्ध\n4. जूलियस सीज़र की हत्या\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "ये वर्ष क्रमशः 490 ईसा पूर्व, 323 ईसा पूर्व, 44 ईसा पूर्व और 476 ईस्वी हैं। साम्राज्य का पूर्वी भाग 1453 तक चला।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਣੀ ਦੁਨੀਆ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਸਿਕੰਦਰ ਮਹਾਨ ਦੀ ਮੌਤ\n2. ਪੱਛਮੀ ਰੋਮਨ ਸਾਮਰਾਜ ਦਾ ਪਤਨ\n3. ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ\n4. ਜੂਲੀਅਸ ਸੀਜ਼ਰ ਦਾ ਕਤਲ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 490 ਈਸਾ ਪੂਰਵ, 323 ਈਸਾ ਪੂਰਵ, 44 ਈਸਾ ਪੂਰਵ ਅਤੇ 476 ਈਸਵੀ ਹਨ। ਸਾਮਰਾਜ ਦਾ ਪੂਰਬੀ ਹਿੱਸਾ 1453 ਤੱਕ ਚੱਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP002-003",
+  "cpId": "UPSC-WHI-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Roman world, consider the following statements:\n1. Rome fought the Punic Wars against Carthage.\n2. Julius Caesar was the first Roman emperor.\n3. Constantine banned the Christian faith.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Augustus was the first emperor. Constantine allowed Christians to worship freely in 313 CE."
+  },
+  "hi": {
+   "stem": "रोमन संसार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. रोम ने प्यूनिक युद्ध कार्थेज के विरुद्ध लड़े।\n2. जूलियस सीज़र रोम का पहला सम्राट था।\n3. कॉन्स्टेंटाइन ने ईसाई धर्म पर प्रतिबंध लगाया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पहला सम्राट ऑगस्टस था। कॉन्स्टेंटाइन ने 313 ईस्वी में ईसाइयों को पूजा की स्वतंत्रता दी।"
+  },
+  "pa": {
+   "stem": "ਰੋਮਨ ਦੁਨੀਆ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰੋਮ ਨੇ ਪਿਊਨਿਕ ਜੰਗਾਂ ਕਾਰਥੇਜ ਵਿਰੁੱਧ ਲੜੀਆਂ।\n2. ਜੂਲੀਅਸ ਸੀਜ਼ਰ ਰੋਮ ਦਾ ਪਹਿਲਾ ਬਾਦਸ਼ਾਹ ਸੀ।\n3. ਕਾਂਸਟੈਂਟਾਈਨ ਨੇ ਈਸਾਈ ਧਰਮ ਉੱਤੇ ਪਾਬੰਦੀ ਲਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਹਿਲਾ ਬਾਦਸ਼ਾਹ ਔਗਸਟਸ ਸੀ। ਕਾਂਸਟੈਂਟਾਈਨ ਨੇ 313 ਈਸਵੀ ਵਿੱਚ ਈਸਾਈਆਂ ਨੂੰ ਪੂਜਾ ਦੀ ਆਜ਼ਾਦੀ ਦਿੱਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP003-001",
+  "cpId": "UPSC-WHI-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to feudalism in medieval Europe, consider the following statements:\n1. Land was given in return for military service.\n2. Serfs could leave the land whenever they wished.\n3. The manor was the basic unit of village life.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Serfs were tied to the lord's land and had to work on it. The growth of towns and trade slowly weakened the system."
+  },
+  "hi": {
+   "stem": "मध्यकालीन यूरोप के सामंतवाद के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भूमि सैनिक सेवा के बदले दी जाती थी।\n2. कृषि दास (सर्फ) जब चाहें भूमि छोड़ सकते थे।\n3. मेनर ग्रामीण जीवन की मूल इकाई थी।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "सर्फ सामंत की भूमि से बँधे थे और उन्हें उस पर काम करना पड़ता था। नगरों और व्यापार के विकास से यह व्यवस्था धीरे-धीरे कमज़ोर हुई।"
+  },
+  "pa": {
+   "stem": "ਮੱਧਕਾਲੀ ਯੂਰਪ ਦੀ ਜਾਗੀਰਦਾਰੀ ਪ੍ਰਣਾਲੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜ਼ਮੀਨ ਫ਼ੌਜੀ ਸੇਵਾ ਦੇ ਬਦਲੇ ਦਿੱਤੀ ਜਾਂਦੀ ਸੀ।\n2. ਬੰਧੂਆ ਕਿਸਾਨ (ਸਰਫ਼) ਜਦੋਂ ਚਾਹੁਣ ਜ਼ਮੀਨ ਛੱਡ ਸਕਦੇ ਸਨ।\n3. ਮੈਨਰ ਪੇਂਡੂ ਜੀਵਨ ਦੀ ਮੁੱਢਲੀ ਇਕਾਈ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਰਫ਼ ਜਾਗੀਰਦਾਰ ਦੀ ਜ਼ਮੀਨ ਨਾਲ ਬੱਝੇ ਹੋਏ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸ ਉੱਤੇ ਕੰਮ ਕਰਨਾ ਪੈਂਦਾ ਸੀ। ਸ਼ਹਿਰਾਂ ਅਤੇ ਵਪਾਰ ਦੇ ਵਧਣ ਨਾਲ ਇਹ ਪ੍ਰਣਾਲੀ ਹੌਲੀ-ਹੌਲੀ ਕਮਜ਼ੋਰ ਹੋ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP003-002",
+  "cpId": "UPSC-WHI-CP-003",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Black Death raised the wages of workers in many parts of Europe.\nStatement-II: It killed so many people that workers became scarce.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This plague of the 1340s killed about one-third of Europe's people. It also helped to end serfdom in western Europe."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: ब्लैक डेथ के बाद यूरोप के अनेक भागों में मज़दूरी बढ़ी।\nकथन-II: इसमें इतने लोग मरे कि मज़दूरों की कमी हो गई।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "1340 के दशक की इस महामारी में यूरोप के लगभग एक-तिहाई लोग मरे। इससे पश्चिमी यूरोप में कृषि दासता के अंत में भी सहायता मिली।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਬਲੈਕ ਡੈੱਥ (ਪਲੇਗ) ਤੋਂ ਬਾਅਦ ਯੂਰਪ ਦੇ ਕਈ ਹਿੱਸਿਆਂ ਵਿੱਚ ਮਜ਼ਦੂਰੀ ਵਧੀ।\nਬਿਆਨ-II: ਇਸ ਵਿੱਚ ਇੰਨੇ ਲੋਕ ਮਰੇ ਕਿ ਮਜ਼ਦੂਰਾਂ ਦੀ ਘਾਟ ਹੋ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "1340 ਦੇ ਦਹਾਕੇ ਦੀ ਇਸ ਮਹਾਂਮਾਰੀ ਵਿੱਚ ਯੂਰਪ ਦੇ ਲਗਭਗ ਇੱਕ-ਤਿਹਾਈ ਲੋਕ ਮਰੇ। ਇਸ ਨਾਲ ਪੱਛਮੀ ਯੂਰਪ ਵਿੱਚ ਬੰਧੂਆ ਕਿਸਾਨੀ ਖ਼ਤਮ ਹੋਣ ਵਿੱਚ ਵੀ ਮਦਦ ਮਿਲੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP003-003",
+  "cpId": "UPSC-WHI-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Traveller and his homeland):\n1. Marco Polo – Venice\n2. Ibn Battuta – Morocco\n3. Zheng He – Japan\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Admiral Zheng He led seven great voyages for Ming China between 1405 and 1433, reaching India and East Africa."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (यात्री और उसका मूल देश):\n1. मार्को पोलो – वेनिस\n2. इब्न बतूता – मोरक्को\n3. झेंग ही – जापान\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "नौसेनापति झेंग ही ने मिंग चीन के लिए 1405 से 1433 के बीच सात बड़ी समुद्री यात्राएँ कीं और भारत तथा पूर्वी अफ्रीका तक पहुँचे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਯਾਤਰੀ ਅਤੇ ਉਸ ਦਾ ਮੂਲ ਦੇਸ਼):\n1. ਮਾਰਕੋ ਪੋਲੋ – ਵੀਨਸ (ਇਟਲੀ)\n2. ਇਬਨ ਬਤੂਤਾ – ਮੋਰਾਕੋ\n3. ਝੇਂਗ ਹੇ – ਜਪਾਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜਲ ਸੈਨਾਪਤੀ ਝੇਂਗ ਹੇ ਨੇ ਮਿੰਗ ਚੀਨ ਲਈ 1405 ਤੋਂ 1433 ਦੇ ਵਿਚਕਾਰ ਸੱਤ ਵੱਡੀਆਂ ਸਮੁੰਦਰੀ ਯਾਤਰਾਵਾਂ ਕੀਤੀਆਂ ਅਤੇ ਭਾਰਤ ਤੇ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਤੱਕ ਪਹੁੰਚਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP003-004",
+  "cpId": "UPSC-WHI-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Magna Carta, consider the following statements:\n1. King John accepted it in 1215.\n2. It placed the king himself under the law.\n3. It gave every adult in England the vote.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The barons forced it on the king to protect their own rights. Later its promise of lawful trial was extended to all."
+  },
+  "hi": {
+   "stem": "मैग्ना कार्टा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राजा जॉन ने इसे 1215 में स्वीकार किया।\n2. इसने राजा को भी कानून के अधीन किया।\n3. इसने इंग्लैंड के प्रत्येक वयस्क को मताधिकार दिया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सामंतों ने अपने अधिकारों की रक्षा के लिए राजा को इसे मानने पर विवश किया। बाद में विधिसम्मत न्याय का इसका वचन सभी पर लागू हुआ।"
+  },
+  "pa": {
+   "stem": "ਮੈਗਨਾ ਕਾਰਟਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜਾ ਜੌਨ ਨੇ ਇਸ ਨੂੰ 1215 ਵਿੱਚ ਮੰਨਿਆ।\n2. ਇਸ ਨੇ ਰਾਜੇ ਨੂੰ ਵੀ ਕਾਨੂੰਨ ਦੇ ਅਧੀਨ ਕੀਤਾ।\n3. ਇਸ ਨੇ ਇੰਗਲੈਂਡ ਦੇ ਹਰ ਬਾਲਗ਼ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦਿੱਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਜਾਗੀਰਦਾਰਾਂ ਨੇ ਆਪਣੇ ਹੱਕ ਬਚਾਉਣ ਲਈ ਰਾਜੇ ਨੂੰ ਇਸ ਨੂੰ ਮੰਨਣ ਲਈ ਮਜਬੂਰ ਕੀਤਾ। ਬਾਅਦ ਵਿੱਚ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਮੁਕੱਦਮੇ ਦਾ ਇਸ ਦਾ ਵਾਅਦਾ ਸਾਰਿਆਂ ਉੱਤੇ ਲਾਗੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP004-001",
+  "cpId": "UPSC-WHI-CP-004",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Work and its author or artist):\n1. The Prince – Machiavelli\n2. Utopia – Thomas More\n3. The Last Supper – Michelangelo\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Leonardo da Vinci painted The Last Supper. Michelangelo painted the ceiling of the Sistine Chapel."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (रचना और उसका रचयिता):\n1. द प्रिंस – मैकियावेली\n2. यूटोपिया – टॉमस मोर\n3. द लास्ट सपर – माइकल एंजेलो\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "द लास्ट सपर लियोनार्डो दा विंची ने बनाई। माइकल एंजेलो ने सिस्टीन चैपल की छत चित्रित की।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਰਚਨਾ ਅਤੇ ਉਸ ਦਾ ਰਚਣਹਾਰ):\n1. ਦ ਪ੍ਰਿੰਸ – ਮੈਕਿਆਵੇਲੀ\n2. ਯੂਟੋਪੀਆ – ਟੌਮਸ ਮੋਰ\n3. ਦ ਲਾਸਟ ਸਪਰ – ਮਾਈਕਲਐਂਜਲੋ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦ ਲਾਸਟ ਸਪਰ ਲਿਓਨਾਰਡੋ ਦਾ ਵਿੰਚੀ ਨੇ ਬਣਾਈ। ਮਾਈਕਲਐਂਜਲੋ ਨੇ ਸਿਸਟੀਨ ਚੈਪਲ ਦੀ ਛੱਤ ਚਿੱਤਰੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP004-002",
+  "cpId": "UPSC-WHI-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Protestant Reformation, consider the following statements:\n1. Luther opposed the sale of indulgences.\n2. Printing helped its ideas to spread.\n3. The Jesuits were founded to support it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Jesuits, founded by Ignatius Loyola, worked for the Catholic side in the Counter-Reformation. Luther posted his 95 Theses in 1517."
+  },
+  "hi": {
+   "stem": "प्रोटेस्टेंट धर्म सुधार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लूथर ने पाप-मुक्ति पत्रों की बिक्री का विरोध किया।\n2. मुद्रण ने इसके विचारों को फैलाने में सहायता की।\n3. जेसुइट संघ की स्थापना इसके समर्थन के लिए हुई।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इग्नेशियस लोयोला के जेसुइट संघ ने प्रति-धर्मसुधार में कैथोलिक पक्ष के लिए काम किया। लूथर ने 1517 में अपनी 95 स्थापनाएँ रखीं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਟੈਸਟੈਂਟ ਧਰਮ ਸੁਧਾਰ ਲਹਿਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲੂਥਰ ਨੇ ਪਾਪਾਂ ਦੀ ਮਾਫ਼ੀ ਦੇ ਪੱਤਰ ਵੇਚਣ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।\n2. ਛਪਾਈ ਨੇ ਇਸ ਦੇ ਵਿਚਾਰ ਫੈਲਾਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।\n3. ਜੈਸੂਇਟ ਸੰਸਥਾ ਇਸ ਦੀ ਹਮਾਇਤ ਲਈ ਬਣੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਗਨੇਸ਼ੀਅਸ ਲੋਯੋਲਾ ਦੀ ਬਣਾਈ ਜੈਸੂਇਟ ਸੰਸਥਾ ਨੇ ਜਵਾਬੀ ਲਹਿਰ ਵਿੱਚ ਕੈਥੋਲਿਕ ਪੱਖ ਲਈ ਕੰਮ ਕੀਤਾ। ਲੂਥਰ ਨੇ 1517 ਵਿੱਚ ਆਪਣੇ 95 ਨੁਕਤੇ ਪੇਸ਼ ਕੀਤੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP004-003",
+  "cpId": "UPSC-WHI-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Treaty of Tordesillas, 1494, consider the following statements:\n1. It divided new lands between Spain and Portugal.\n2. It helps to explain why Brazil speaks Portuguese.\n3. England and France were parties to it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "A line was drawn from north to south in the Atlantic: lands to its west went to Spain and those to its east to Portugal. Other powers ignored it."
+  },
+  "hi": {
+   "stem": "1494 की टॉर्डेसिलास संधि के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने नई भूमियों को स्पेन और पुर्तगाल में बाँटा।\n2. इससे समझ आता है कि ब्राज़ील में पुर्तगाली क्यों बोली जाती है।\n3. इंग्लैंड और फ्रांस भी इसके पक्षकार थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अटलांटिक में उत्तर से दक्षिण एक रेखा खींची गई: पश्चिम की भूमि स्पेन को और पूर्व की पुर्तगाल को मिली। अन्य शक्तियों ने इसे नहीं माना।"
+  },
+  "pa": {
+   "stem": "1494 ਦੀ ਤੋਰਦੇਸੀਲਾਸ ਸੰਧੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਨਵੀਆਂ ਜ਼ਮੀਨਾਂ ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ ਵਿੱਚ ਵੰਡੀਆਂ।\n2. ਇਸ ਤੋਂ ਸਮਝ ਆਉਂਦਾ ਹੈ ਕਿ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚ ਪੁਰਤਗਾਲੀ ਕਿਉਂ ਬੋਲੀ ਜਾਂਦੀ ਹੈ।\n3. ਇੰਗਲੈਂਡ ਅਤੇ ਫ਼ਰਾਂਸ ਵੀ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅੰਧ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਉੱਤਰ ਤੋਂ ਦੱਖਣ ਵੱਲ ਇੱਕ ਲਕੀਰ ਖਿੱਚੀ ਗਈ: ਪੱਛਮ ਦੀਆਂ ਜ਼ਮੀਨਾਂ ਸਪੇਨ ਨੂੰ ਅਤੇ ਪੂਰਬ ਦੀਆਂ ਪੁਰਤਗਾਲ ਨੂੰ ਮਿਲੀਆਂ। ਹੋਰ ਤਾਕਤਾਂ ਨੇ ਇਸ ਨੂੰ ਨਹੀਂ ਮੰਨਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP004-004",
+  "cpId": "UPSC-WHI-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the triangular trade across the Atlantic, consider the following statements:\n1. Goods from Europe were exchanged for slaves in Africa.\n2. The slaves were taken to work in the Americas.\n3. Sugar and tobacco were carried back to Europe.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The journey of the slaves was called the Middle Passage, and many died on it. Britain banned the trade in 1807 and slavery in most colonies in 1833."
+  },
+  "hi": {
+   "stem": "अटलांटिक के त्रिकोणीय व्यापार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यूरोप के माल के बदले अफ्रीका में दास लिए जाते थे।\n2. दासों को काम के लिए अमेरिकी महाद्वीपों में ले जाया जाता था।\n3. चीनी और तंबाकू यूरोप ले जाए जाते थे।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दासों की यात्रा को मिडिल पैसेज कहते थे और इसमें अनेक मर जाते थे। ब्रिटेन ने 1807 में दास व्यापार और 1833 में अधिकांश उपनिवेशों में दासता समाप्त की।"
+  },
+  "pa": {
+   "stem": "ਅੰਧ ਮਹਾਂਸਾਗਰ ਦੇ ਤਿਕੋਣੇ ਵਪਾਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਯੂਰਪ ਦੇ ਮਾਲ ਦੇ ਬਦਲੇ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਗ਼ੁਲਾਮ ਲਏ ਜਾਂਦੇ ਸਨ।\n2. ਗ਼ੁਲਾਮਾਂ ਨੂੰ ਕੰਮ ਲਈ ਅਮਰੀਕੀ ਮਹਾਂਦੀਪਾਂ ਵਿੱਚ ਲਿਜਾਇਆ ਜਾਂਦਾ ਸੀ।\n3. ਖੰਡ ਅਤੇ ਤੰਬਾਕੂ ਯੂਰਪ ਲਿਜਾਏ ਜਾਂਦੇ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਗ਼ੁਲਾਮਾਂ ਦੇ ਸਫ਼ਰ ਨੂੰ ਮਿਡਲ ਪੈਸੇਜ ਕਹਿੰਦੇ ਸਨ ਅਤੇ ਇਸ ਵਿੱਚ ਕਈ ਮਰ ਜਾਂਦੇ ਸਨ। ਬ੍ਰਿਟੇਨ ਨੇ 1807 ਵਿੱਚ ਇਹ ਵਪਾਰ ਅਤੇ 1833 ਵਿੱਚ ਜ਼ਿਆਦਾਤਰ ਬਸਤੀਆਂ ਵਿੱਚ ਗ਼ੁਲਾਮੀ ਖ਼ਤਮ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP005-001",
+  "cpId": "UPSC-WHI-CP-005",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange the following events in the history of England from the earliest to the latest.\n1. Return of the monarchy under Charles II\n2. Petition of Right\n3. Bill of Rights\n4. Execution of Charles I\nSelect the correct order.",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 4 → 3 → 1",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "The years are 1628, 1649, 1660 and 1689. Between 1649 and 1660 England was a republic, led for a time by Oliver Cromwell."
+  },
+  "hi": {
+   "stem": "इंग्लैंड के इतिहास की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. चार्ल्स द्वितीय के साथ राजतंत्र की वापसी\n2. अधिकार याचिका (पिटीशन ऑफ राइट)\n3. अधिकार विधेयक (बिल ऑफ राइट्स)\n4. चार्ल्स प्रथम को मृत्युदंड\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 4 → 3 → 1",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ये वर्ष क्रमशः 1628, 1649, 1660 और 1689 हैं। 1649 से 1660 तक इंग्लैंड गणराज्य था, जिसका कुछ समय नेतृत्व ओलिवर क्रॉमवेल ने किया।"
+  },
+  "pa": {
+   "stem": "ਇੰਗਲੈਂਡ ਦੇ ਇਤਿਹਾਸ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਚਾਰਲਸ ਦੂਜੇ ਨਾਲ ਰਾਜਾਸ਼ਾਹੀ ਦੀ ਵਾਪਸੀ\n2. ਹੱਕਾਂ ਦੀ ਅਰਜ਼ੀ (ਪਟੀਸ਼ਨ ਆਫ਼ ਰਾਈਟ)\n3. ਹੱਕਾਂ ਦਾ ਬਿੱਲ (ਬਿੱਲ ਆਫ਼ ਰਾਈਟਸ)\n4. ਚਾਰਲਸ ਪਹਿਲੇ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 4 → 3 → 1",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 1628, 1649, 1660 ਅਤੇ 1689 ਹਨ। 1649 ਤੋਂ 1660 ਤੱਕ ਇੰਗਲੈਂਡ ਗਣਰਾਜ ਸੀ, ਜਿਸ ਦੀ ਅਗਵਾਈ ਕੁਝ ਸਮਾਂ ਓਲੀਵਰ ਕ੍ਰੌਮਵੈੱਲ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP005-002",
+  "cpId": "UPSC-WHI-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Thinker and his main idea):\n1. Montesquieu – separation of powers\n2. John Locke – rights to life, liberty and property\n3. Rousseau – divine right of kings\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Rousseau held that power belongs to the people and wrote The Social Contract. Divine right was the claim of kings such as James I and Louis XIV."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (विचारक और उसका मुख्य विचार):\n1. मोंतेस्क्यू – शक्तियों का पृथक्करण\n2. जॉन लॉक – जीवन, स्वतंत्रता और संपत्ति के अधिकार\n3. रूसो – राजाओं का दैवी अधिकार\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रूसो के अनुसार सत्ता जनता की है; उन्होंने द सोशल कॉन्ट्रैक्ट लिखी। दैवी अधिकार जेम्स प्रथम और लुई चौदहवें जैसे राजाओं का दावा था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਵਿਚਾਰਕ ਅਤੇ ਉਸ ਦਾ ਮੁੱਖ ਵਿਚਾਰ):\n1. ਮੌਂਤੇਸਕਿਊ – ਸ਼ਕਤੀਆਂ ਦੀ ਵੰਡ\n2. ਜੌਨ ਲੌਕ – ਜੀਵਨ, ਆਜ਼ਾਦੀ ਅਤੇ ਜਾਇਦਾਦ ਦੇ ਹੱਕ\n3. ਰੂਸੋ – ਰਾਜਿਆਂ ਦਾ ਰੱਬੀ ਹੱਕ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੂਸੋ ਅਨੁਸਾਰ ਸੱਤਾ ਲੋਕਾਂ ਦੀ ਹੈ; ਉਸ ਨੇ ਦ ਸੋਸ਼ਲ ਕੰਟ੍ਰੈਕਟ ਲਿਖੀ। ਰੱਬੀ ਹੱਕ ਜੇਮਜ਼ ਪਹਿਲੇ ਅਤੇ ਲੂਈ ਚੌਦਵੇਂ ਵਰਗੇ ਰਾਜਿਆਂ ਦਾ ਦਾਅਵਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP005-003",
+  "cpId": "UPSC-WHI-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Peace of Westphalia, 1648, consider the following statements:\n1. It ended the Thirty Years' War.\n2. It made the Pope the ruler of the German states.\n3. It is linked with the modern idea of state sovereignty.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It let German princes settle most matters in their own lands, which reduced the power of the Pope and the Holy Roman Emperor."
+  },
+  "hi": {
+   "stem": "1648 की वेस्टफेलिया शांति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इससे तीस वर्षीय युद्ध समाप्त हुआ।\n2. इसने पोप को जर्मन राज्यों का शासक बनाया।\n3. इसे राज्य की संप्रभुता के आधुनिक विचार से जोड़ा जाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इससे जर्मन राजकुमार अपने क्षेत्र के अधिकांश विषय स्वयं तय करने लगे, जिससे पोप और पवित्र रोमन सम्राट की शक्ति घटी।"
+  },
+  "pa": {
+   "stem": "1648 ਦੀ ਵੈਸਟਫ਼ੇਲੀਆ ਦੀ ਸੁਲ੍ਹਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨਾਲ ਤੀਹ ਸਾਲਾ ਜੰਗ ਖ਼ਤਮ ਹੋਈ।\n2. ਇਸ ਨੇ ਪੋਪ ਨੂੰ ਜਰਮਨ ਰਾਜਾਂ ਦਾ ਸ਼ਾਸਕ ਬਣਾਇਆ।\n3. ਇਸ ਨੂੰ ਰਾਜ ਦੀ ਪ੍ਰਭੂਸੱਤਾ ਦੇ ਆਧੁਨਿਕ ਵਿਚਾਰ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਜਰਮਨ ਰਾਜਕੁਮਾਰ ਆਪਣੇ ਇਲਾਕੇ ਦੇ ਜ਼ਿਆਦਾਤਰ ਮਾਮਲੇ ਆਪ ਤੈਅ ਕਰਨ ਲੱਗੇ, ਜਿਸ ਨਾਲ ਪੋਪ ਅਤੇ ਪਵਿੱਤਰ ਰੋਮਨ ਬਾਦਸ਼ਾਹ ਦੀ ਤਾਕਤ ਘਟੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP006-001",
+  "cpId": "UPSC-WHI-CP-006",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The American colonies protested against the Stamp Act of 1765.\nStatement-II: They had no elected members in the British Parliament that taxed them.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Their slogan was 'no taxation without representation'. The Boston Tea Party of 1773 was a later protest of the same kind."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: अमेरिकी उपनिवेशों ने 1765 के स्टाम्प अधिनियम का विरोध किया।\nकथन-II: उन पर कर लगाने वाली ब्रिटिश संसद में उनके निर्वाचित सदस्य नहीं थे।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "उनका नारा था 'प्रतिनिधित्व नहीं तो कर नहीं'। 1773 की बोस्टन चाय पार्टी इसी प्रकार का बाद का विरोध था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਅਮਰੀਕੀ ਬਸਤੀਆਂ ਨੇ 1765 ਦੇ ਸਟੈਂਪ ਐਕਟ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।\nਬਿਆਨ-II: ਉਨ੍ਹਾਂ ਉੱਤੇ ਟੈਕਸ ਲਾਉਣ ਵਾਲੀ ਬ੍ਰਿਟਿਸ਼ ਸੰਸਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ ਨਹੀਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਨਾਅਰਾ ਸੀ 'ਨੁਮਾਇੰਦਗੀ ਨਹੀਂ ਤਾਂ ਟੈਕਸ ਨਹੀਂ'। 1773 ਦੀ ਬੋਸਟਨ ਟੀ ਪਾਰਟੀ ਇਸੇ ਤਰ੍ਹਾਂ ਦਾ ਬਾਅਦ ਦਾ ਵਿਰੋਧ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP006-002",
+  "cpId": "UPSC-WHI-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the American War of Independence, consider the following statements:\n1. France helped the colonies.\n2. Thomas Paine wrote against independence.\n3. The Treaty of Paris of 1783 ended the war.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Paine's pamphlet Common Sense won wide support for independence. General Cornwallis, who surrendered at Yorktown in 1781, later became Governor-General in India."
+  },
+  "hi": {
+   "stem": "अमेरिकी स्वतंत्रता संग्राम के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. फ्रांस ने उपनिवेशों की सहायता की।\n2. टॉमस पेन ने स्वतंत्रता के विरोध में लिखा।\n3. 1783 की पेरिस संधि से युद्ध समाप्त हुआ।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पेन की पुस्तिका कॉमन सेंस ने स्वतंत्रता के लिए व्यापक समर्थन जुटाया। 1781 में यॉर्कटाउन में समर्पण करने वाले कॉर्नवालिस बाद में भारत के गवर्नर-जनरल बने।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕਾ ਦੀ ਆਜ਼ਾਦੀ ਦੀ ਜੰਗ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਫ਼ਰਾਂਸ ਨੇ ਬਸਤੀਆਂ ਦੀ ਮਦਦ ਕੀਤੀ।\n2. ਟੌਮਸ ਪੇਨ ਨੇ ਆਜ਼ਾਦੀ ਦੇ ਵਿਰੋਧ ਵਿੱਚ ਲਿਖਿਆ।\n3. 1783 ਦੀ ਪੈਰਿਸ ਸੰਧੀ ਨਾਲ ਜੰਗ ਖ਼ਤਮ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੇਨ ਦੇ ਕਿਤਾਬਚੇ ਕੌਮਨ ਸੈਂਸ ਨੇ ਆਜ਼ਾਦੀ ਲਈ ਵੱਡੀ ਹਮਾਇਤ ਜੁਟਾਈ। 1781 ਵਿੱਚ ਯੌਰਕਟਾਊਨ ਵਿੱਚ ਹਥਿਆਰ ਸੁੱਟਣ ਵਾਲਾ ਕਾਰਨਵਾਲਿਸ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP006-003",
+  "cpId": "UPSC-WHI-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the American Civil War, consider the following statements:\n1. Southern states broke away from the Union.\n2. It ended with the victory of the South.\n3. It increased the demand for Indian cotton for some years.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The North won in 1865, and slavery was abolished by the 13th Amendment. The fall in American cotton had led British mills to buy from western India."
+  },
+  "hi": {
+   "stem": "अमेरिकी गृहयुद्ध के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दक्षिणी राज्य संघ से अलग हो गए।\n2. इसका अंत दक्षिण की विजय से हुआ।\n3. इससे कुछ वर्षों तक भारतीय कपास की माँग बढ़ी।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "1865 में उत्तर की जीत हुई और 13वें संशोधन से दासता समाप्त हुई। अमेरिकी कपास घटने से ब्रिटिश मिलों ने पश्चिमी भारत से कपास खरीदी।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕਾ ਦੀ ਘਰੇਲੂ ਜੰਗ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਦੱਖਣੀ ਰਾਜ ਸੰਘ ਤੋਂ ਵੱਖ ਹੋ ਗਏ।\n2. ਇਹ ਦੱਖਣ ਦੀ ਜਿੱਤ ਨਾਲ ਖ਼ਤਮ ਹੋਈ।\n3. ਇਸ ਨਾਲ ਕੁਝ ਸਾਲ ਭਾਰਤੀ ਕਪਾਹ ਦੀ ਮੰਗ ਵਧੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "1865 ਵਿੱਚ ਉੱਤਰ ਜਿੱਤਿਆ ਅਤੇ 13ਵੀਂ ਸੋਧ ਨਾਲ ਗ਼ੁਲਾਮੀ ਖ਼ਤਮ ਹੋਈ। ਅਮਰੀਕੀ ਕਪਾਹ ਘਟਣ ਕਾਰਨ ਬ੍ਰਿਟਿਸ਼ ਮਿੱਲਾਂ ਨੇ ਪੱਛਮੀ ਭਾਰਤ ਤੋਂ ਕਪਾਹ ਖ਼ਰੀਦੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP007-001",
+  "cpId": "UPSC-WHI-CP-007",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange the following events of the French Revolution from the earliest to the latest.\n1. Storming of the Bastille\n2. Rule of the Directory\n3. Tennis Court Oath\n4. Execution of Louis XVI\nSelect the correct order.",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 2 → 4",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "The first two took place in June and July 1789. The king was executed in January 1793, and the Directory ruled from 1795 to 1799."
+  },
+  "hi": {
+   "stem": "फ्रांसीसी क्रांति की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. बास्तील पर आक्रमण\n2. डायरेक्टरी का शासन\n3. टेनिस कोर्ट की शपथ\n4. लुई सोलहवें को मृत्युदंड\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 2 → 4",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "पहली दो घटनाएँ जून और जुलाई 1789 की हैं। राजा को जनवरी 1793 में मृत्युदंड दिया गया और डायरेक्टरी ने 1795 से 1799 तक शासन किया।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸ ਦੇ ਇਨਕਲਾਬ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਬਾਸਤੀਲ ਉੱਤੇ ਹਮਲਾ\n2. ਡਾਇਰੈਕਟਰੀ ਦਾ ਸ਼ਾਸਨ\n3. ਟੈਨਿਸ ਕੋਰਟ ਦੀ ਸਹੁੰ\n4. ਲੂਈ ਸੋਲ੍ਹਵੇਂ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 2 → 4",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ਪਹਿਲੀਆਂ ਦੋ ਘਟਨਾਵਾਂ ਜੂਨ ਅਤੇ ਜੁਲਾਈ 1789 ਦੀਆਂ ਹਨ। ਰਾਜੇ ਨੂੰ ਜਨਵਰੀ 1793 ਵਿੱਚ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ ਅਤੇ ਡਾਇਰੈਕਟਰੀ ਨੇ 1795 ਤੋਂ 1799 ਤੱਕ ਸ਼ਾਸਨ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP007-002",
+  "cpId": "UPSC-WHI-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to French society before 1789, consider the following statements:\n1. The clergy formed the First Estate.\n2. The Third Estate carried most of the tax burden.\n3. The Third Estate consisted only of peasants.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Third Estate also had lawyers, merchants, doctors and workers. Its educated middle class led the Revolution."
+  },
+  "hi": {
+   "stem": "1789 से पूर्व के फ्रांसीसी समाज के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पादरी वर्ग प्रथम एस्टेट था।\n2. कर का अधिकांश भार तृतीय एस्टेट पर था।\n3. तृतीय एस्टेट में केवल किसान थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "तृतीय एस्टेट में वकील, व्यापारी, चिकित्सक और मज़दूर भी थे। इसके शिक्षित मध्य वर्ग ने क्रांति का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "1789 ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਫ਼ਰਾਂਸੀਸੀ ਸਮਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪਾਦਰੀ ਪਹਿਲੀ ਅਸਟੇਟ ਸਨ।\n2. ਟੈਕਸਾਂ ਦਾ ਜ਼ਿਆਦਾਤਰ ਭਾਰ ਤੀਜੀ ਅਸਟੇਟ ਉੱਤੇ ਸੀ।\n3. ਤੀਜੀ ਅਸਟੇਟ ਵਿੱਚ ਸਿਰਫ਼ ਕਿਸਾਨ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਤੀਜੀ ਅਸਟੇਟ ਵਿੱਚ ਵਕੀਲ, ਵਪਾਰੀ, ਡਾਕਟਰ ਅਤੇ ਮਜ਼ਦੂਰ ਵੀ ਸਨ। ਇਸ ਦੇ ਪੜ੍ਹੇ-ਲਿਖੇ ਮੱਧ ਵਰਗ ਨੇ ਇਨਕਲਾਬ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP007-003",
+  "cpId": "UPSC-WHI-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to Napoleon's rule, consider the following statements:\n1. His civil code treated men as equal before the law.\n2. His Continental System aimed to help British trade.\n3. He won the naval battle of Trafalgar.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Continental System tried to shut Britain out of European markets. Admiral Nelson defeated the French fleet at Trafalgar in 1805."
+  },
+  "hi": {
+   "stem": "नेपोलियन के शासन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उसकी नागरिक संहिता ने पुरुषों को कानून के समक्ष समान माना।\n2. उसकी महाद्वीपीय व्यवस्था का उद्देश्य ब्रिटिश व्यापार की सहायता था।\n3. उसने ट्राफलगर का नौसैनिक युद्ध जीता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "महाद्वीपीय व्यवस्था का उद्देश्य ब्रिटेन को यूरोपीय बाज़ारों से बाहर रखना था। 1805 में ट्राफलगर में नेल्सन ने फ्रांसीसी बेड़े को हराया।"
+  },
+  "pa": {
+   "stem": "ਨੈਪੋਲੀਅਨ ਦੇ ਸ਼ਾਸਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਸ ਦੇ ਸਿਵਲ ਕੋਡ ਨੇ ਮਰਦਾਂ ਨੂੰ ਕਾਨੂੰਨ ਅੱਗੇ ਬਰਾਬਰ ਮੰਨਿਆ।\n2. ਉਸ ਦੀ ਮਹਾਂਦੀਪੀ ਪ੍ਰਣਾਲੀ ਦਾ ਮਕਸਦ ਬ੍ਰਿਟਿਸ਼ ਵਪਾਰ ਦੀ ਮਦਦ ਕਰਨਾ ਸੀ।\n3. ਉਸ ਨੇ ਟ੍ਰਫ਼ੈਲਗਰ ਦੀ ਸਮੁੰਦਰੀ ਲੜਾਈ ਜਿੱਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਹਾਂਦੀਪੀ ਪ੍ਰਣਾਲੀ ਦਾ ਮਕਸਦ ਬ੍ਰਿਟੇਨ ਨੂੰ ਯੂਰਪੀ ਬਾਜ਼ਾਰਾਂ ਤੋਂ ਬਾਹਰ ਰੱਖਣਾ ਸੀ। 1805 ਵਿੱਚ ਟ੍ਰਫ਼ੈਲਗਰ ਵਿਖੇ ਨੈਲਸਨ ਨੇ ਫ਼ਰਾਂਸੀਸੀ ਬੇੜੇ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP007-004",
+  "cpId": "UPSC-WHI-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the revolution in Haiti, consider the following statements:\n1. It was led by people who had been slaves.\n2. It ended French rule there.\n3. Simon Bolivar was its main leader.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Toussaint Louverture was its best-known leader, and Haiti became independent in 1804. Bolivar freed several countries of South America from Spain."
+  },
+  "hi": {
+   "stem": "हैती की क्रांति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका नेतृत्व उन लोगों ने किया जो दास रहे थे।\n2. इससे वहाँ फ्रांसीसी शासन समाप्त हुआ।\n3. साइमन बोलिवर इसके मुख्य नेता थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "1, 2 और 3"
+   ],
+   "explanation": "तूसां लूवरत्यूर इसके सबसे प्रसिद्ध नेता थे और हैती 1804 में स्वतंत्र हुआ। बोलिवर ने दक्षिण अमेरिका के कई देशों को स्पेन से मुक्त कराया।"
+  },
+  "pa": {
+   "stem": "ਹੈਤੀ ਦੇ ਇਨਕਲਾਬ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀ ਅਗਵਾਈ ਉਨ੍ਹਾਂ ਲੋਕਾਂ ਨੇ ਕੀਤੀ ਜੋ ਗ਼ੁਲਾਮ ਰਹੇ ਸਨ।\n2. ਇਸ ਨਾਲ ਉੱਥੇ ਫ਼ਰਾਂਸੀਸੀ ਰਾਜ ਖ਼ਤਮ ਹੋਇਆ।\n3. ਸਾਈਮਨ ਬੋਲੀਵਾਰ ਇਸ ਦਾ ਮੁੱਖ ਆਗੂ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਤੂਸਾਂ ਲੂਵਰਤੂਰ ਇਸ ਦਾ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਆਗੂ ਸੀ ਅਤੇ ਹੈਤੀ 1804 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋਇਆ। ਬੋਲੀਵਾਰ ਨੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਈ ਦੇਸ਼ਾਂ ਨੂੰ ਸਪੇਨ ਤੋਂ ਆਜ਼ਾਦ ਕਰਵਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP008-001",
+  "cpId": "UPSC-WHI-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Inventor and invention):\n1. James Hargreaves – spinning jenny\n2. Edmund Cartwright – power loom\n3. Richard Arkwright – flying shuttle\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "John Kay made the flying shuttle in 1733. Arkwright is known for the water frame, which was driven by water power."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (आविष्कारक और आविष्कार):\n1. जेम्स हारग्रीव्स – स्पिनिंग जेनी\n2. एडमंड कार्टराइट – पावर लूम\n3. रिचर्ड आर्कराइट – फ्लाइंग शटल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "फ्लाइंग शटल 1733 में जॉन के ने बनाई। आर्कराइट जलशक्ति से चलने वाले वॉटर फ्रेम के लिए प्रसिद्ध हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਕਾਢਕਾਰ ਅਤੇ ਕਾਢ):\n1. ਜੇਮਜ਼ ਹਾਰਗ੍ਰੀਵਜ਼ – ਸਪਿਨਿੰਗ ਜੈਨੀ\n2. ਐਡਮੰਡ ਕਾਰਟਰਾਈਟ – ਪਾਵਰ ਲੂਮ\n3. ਰਿਚਰਡ ਆਰਕਰਾਈਟ – ਫਲਾਇੰਗ ਸ਼ਟਲ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਫਲਾਇੰਗ ਸ਼ਟਲ 1733 ਵਿੱਚ ਜੌਨ ਕੇਅ ਨੇ ਬਣਾਈ। ਆਰਕਰਾਈਟ ਪਾਣੀ ਦੀ ਤਾਕਤ ਨਾਲ ਚੱਲਣ ਵਾਲੇ ਵਾਟਰ ਫ਼ਰੇਮ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP008-002",
+  "cpId": "UPSC-WHI-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the reasons why the Industrial Revolution began in Britain, consider the following statements:\n1. Coal and iron were found close together.\n2. Enclosure of fields sent many villagers to look for work in towns.\n3. Colonies gave raw material and markets.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A stable government, banks and many ports also helped. Germany and the United States became industrial powers later, in the 19th century."
+  },
+  "hi": {
+   "stem": "औद्योगिक क्रांति ब्रिटेन में शुरू होने के कारणों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कोयला और लोहा पास-पास मिलते थे।\n2. खेतों की बाड़ाबंदी से अनेक ग्रामीण नगरों में काम खोजने गए।\n3. उपनिवेशों से कच्चा माल और बाज़ार मिले।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "स्थिर शासन, बैंकों और अनेक बंदरगाहों से भी सहायता मिली। जर्मनी और अमेरिका बाद में, 19वीं शताब्दी में, औद्योगिक शक्ति बने।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਉਦਯੋਗਿਕ ਇਨਕਲਾਬ ਸ਼ੁਰੂ ਹੋਣ ਦੇ ਕਾਰਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੋਲਾ ਅਤੇ ਲੋਹਾ ਨੇੜੇ-ਨੇੜੇ ਮਿਲਦੇ ਸਨ।\n2. ਖੇਤਾਂ ਦੀ ਵਾੜਬੰਦੀ ਕਾਰਨ ਕਈ ਪੇਂਡੂ ਲੋਕ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਕੰਮ ਲੱਭਣ ਗਏ।\n3. ਬਸਤੀਆਂ ਤੋਂ ਕੱਚਾ ਮਾਲ ਅਤੇ ਬਾਜ਼ਾਰ ਮਿਲੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਥਿਰ ਸਰਕਾਰ, ਬੈਂਕਾਂ ਅਤੇ ਕਈ ਬੰਦਰਗਾਹਾਂ ਤੋਂ ਵੀ ਮਦਦ ਮਿਲੀ। ਜਰਮਨੀ ਅਤੇ ਅਮਰੀਕਾ ਬਾਅਦ ਵਿੱਚ, 19ਵੀਂ ਸਦੀ ਵਿੱਚ, ਉਦਯੋਗਿਕ ਤਾਕਤਾਂ ਬਣੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP008-003",
+  "cpId": "UPSC-WHI-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Movement in Britain and its aim):\n1. Luddites – wider use of machines\n2. Chartists – vote for working men\n3. Suffragettes – end of the slave trade\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Luddites broke machines because they feared losing work. Suffragettes demanded the vote for women."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (ब्रिटेन का आंदोलन और उसका उद्देश्य):\n1. लुड्डाइट – मशीनों का अधिक प्रयोग\n2. चार्टिस्ट – मज़दूर पुरुषों को मताधिकार\n3. सफ्रेजेट – दास व्यापार का अंत\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लुड्डाइट काम छिनने के डर से मशीनें तोड़ते थे। सफ्रेजेट महिलाओं के मताधिकार की माँग करती थीं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਬ੍ਰਿਟੇਨ ਦੀ ਲਹਿਰ ਅਤੇ ਉਸ ਦਾ ਮਕਸਦ):\n1. ਲੱਡਾਈਟ – ਮਸ਼ੀਨਾਂ ਦੀ ਵੱਧ ਵਰਤੋਂ\n2. ਚਾਰਟਿਸਟ – ਮਜ਼ਦੂਰ ਮਰਦਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ\n3. ਸਫ਼ਰਾਜੈੱਟ – ਗ਼ੁਲਾਮਾਂ ਦੇ ਵਪਾਰ ਦਾ ਅੰਤ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲੱਡਾਈਟ ਕੰਮ ਖੁੱਸਣ ਦੇ ਡਰੋਂ ਮਸ਼ੀਨਾਂ ਤੋੜਦੇ ਸਨ। ਸਫ਼ਰਾਜੈੱਟ ਔਰਤਾਂ ਲਈ ਵੋਟ ਦਾ ਹੱਕ ਮੰਗਦੀਆਂ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP008-004",
+  "cpId": "UPSC-WHI-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to early socialist thought, consider the following statements:\n1. Robert Owen ran a model factory town at New Lanark.\n2. Adam Smith wrote the Communist Manifesto.\n3. Marx said that history moves through struggle between classes.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Marx and Engels published the Communist Manifesto in 1848. Adam Smith's Wealth of Nations of 1776 argued for free trade."
+  },
+  "hi": {
+   "stem": "आरंभिक समाजवादी विचारधारा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. रॉबर्ट ओवेन ने न्यू लैनार्क में आदर्श कारखाना बस्ती चलाई।\n2. कम्युनिस्ट घोषणापत्र एडम स्मिथ ने लिखा।\n3. मार्क्स के अनुसार इतिहास वर्ग संघर्ष से आगे बढ़ता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "मार्क्स और एंगेल्स ने कम्युनिस्ट घोषणापत्र 1848 में प्रकाशित किया। एडम स्मिथ की 1776 की वेल्थ ऑफ नेशंस मुक्त व्यापार के पक्ष में थी।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਢਲੀ ਸਮਾਜਵਾਦੀ ਸੋਚ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰੌਬਰਟ ਓਵਨ ਨੇ ਨਿਊ ਲੈਨਾਰਕ ਵਿੱਚ ਆਦਰਸ਼ ਕਾਰਖ਼ਾਨਾ ਬਸਤੀ ਚਲਾਈ।\n2. ਕਮਿਊਨਿਸਟ ਮੈਨੀਫ਼ੈਸਟੋ ਐਡਮ ਸਮਿਥ ਨੇ ਲਿਖਿਆ।\n3. ਮਾਰਕਸ ਅਨੁਸਾਰ ਇਤਿਹਾਸ ਵਰਗਾਂ ਦੇ ਸੰਘਰਸ਼ ਨਾਲ ਅੱਗੇ ਵਧਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਮਾਰਕਸ ਅਤੇ ਏਂਗਲਜ਼ ਨੇ ਕਮਿਊਨਿਸਟ ਮੈਨੀਫ਼ੈਸਟੋ 1848 ਵਿੱਚ ਛਾਪਿਆ। ਐਡਮ ਸਮਿਥ ਦੀ 1776 ਦੀ ਵੈਲਥ ਆਫ਼ ਨੇਸ਼ਨਜ਼ ਖੁੱਲ੍ਹੇ ਵਪਾਰ ਦੇ ਪੱਖ ਵਿੱਚ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP009-001",
+  "cpId": "UPSC-WHI-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Congress of Vienna, 1815, consider the following statements:\n1. Metternich of Austria played a leading part.\n2. It wanted to bring back the old ruling families.\n3. It united Germany into one nation.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It set up a loose confederation of 39 German states. German unity came only in 1871 under Bismarck."
+  },
+  "hi": {
+   "stem": "1815 की वियना कांग्रेस के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ऑस्ट्रिया के मेटरनिख ने प्रमुख भूमिका निभाई।\n2. यह पुराने राजवंशों को वापस लाना चाहती थी।\n3. इसने जर्मनी को एक राष्ट्र बनाया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इसने 39 जर्मन राज्यों का ढीला परिसंघ बनाया। जर्मनी का एकीकरण 1871 में बिस्मार्क के नेतृत्व में हुआ।"
+  },
+  "pa": {
+   "stem": "1815 ਦੀ ਵੀਆਨਾ ਕਾਂਗਰਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਆਸਟਰੀਆ ਦੇ ਮੈਟਰਨਿਖ਼ ਨੇ ਮੁੱਖ ਭੂਮਿਕਾ ਨਿਭਾਈ।\n2. ਇਹ ਪੁਰਾਣੇ ਰਾਜ ਘਰਾਣਿਆਂ ਨੂੰ ਵਾਪਸ ਲਿਆਉਣਾ ਚਾਹੁੰਦੀ ਸੀ।\n3. ਇਸ ਨੇ ਜਰਮਨੀ ਨੂੰ ਇੱਕ ਦੇਸ਼ ਬਣਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨੇ 39 ਜਰਮਨ ਰਾਜਾਂ ਦਾ ਢਿੱਲਾ ਸੰਘ ਬਣਾਇਆ। ਜਰਮਨੀ ਦਾ ਏਕੀਕਰਨ 1871 ਵਿੱਚ ਬਿਸਮਾਰਕ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP009-002",
+  "cpId": "UPSC-WHI-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Leader of Italian unity and his role):\n1. Mazzini – founded Young Italy\n2. Cavour – won allies through diplomacy\n3. Garibaldi – took Sicily with the Red Shirts\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Victor Emmanuel II became king of Italy in 1861. Rome was added in 1870."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (इटली के एकीकरण के नेता और उनकी भूमिका):\n1. मेज़िनी – यंग इटली की स्थापना\n2. कावूर – कूटनीति से मित्र जुटाना\n3. गैरीबाल्डी – लाल कुर्ती दल के साथ सिसिली पर अधिकार\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "विक्टर इमैनुएल द्वितीय 1861 में इटली के राजा बने। रोम 1870 में मिला।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਇਟਲੀ ਦੇ ਏਕੀਕਰਨ ਦੇ ਆਗੂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਭੂਮਿਕਾ):\n1. ਮੈਜ਼ੀਨੀ – ਯੰਗ ਇਟਲੀ ਦੀ ਸਥਾਪਨਾ\n2. ਕਾਵੂਰ – ਕੂਟਨੀਤੀ ਨਾਲ ਸਾਥੀ ਜੁਟਾਉਣਾ\n3. ਗੈਰੀਬਾਲਡੀ – ਲਾਲ ਕੁੜਤੀ ਦਲ ਨਾਲ ਸਿਸਲੀ ਉੱਤੇ ਕਬਜ਼ਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿਕਟਰ ਇਮੈਨੁਅਲ ਦੂਜਾ 1861 ਵਿੱਚ ਇਟਲੀ ਦਾ ਰਾਜਾ ਬਣਿਆ। ਰੋਮ 1870 ਵਿੱਚ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP009-003",
+  "cpId": "UPSC-WHI-CP-009",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Zollverein removed customs duties between many German states.\nStatement-II: Bismarck used three wars to unite Germany under Prussia.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The customs union began in 1834, long before Bismarck came to power, and brought the states closer in trade. The wars were against Denmark, Austria and France."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: ज़ोलवरीन ने अनेक जर्मन राज्यों के बीच सीमा शुल्क हटाया।\nकथन-II: बिस्मार्क ने तीन युद्धों से प्रशा के अधीन जर्मनी को एक किया।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह सीमा शुल्क संघ 1834 में, बिस्मार्क के सत्ता में आने से बहुत पहले बना और व्यापार में राज्यों को निकट लाया। युद्ध डेनमार्क, ऑस्ट्रिया और फ्रांस से हुए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਜ਼ੋਲਵਰਾਈਨ ਨੇ ਕਈ ਜਰਮਨ ਰਾਜਾਂ ਵਿਚਕਾਰ ਚੁੰਗੀ ਕਰ ਹਟਾਏ।\nਬਿਆਨ-II: ਬਿਸਮਾਰਕ ਨੇ ਤਿੰਨ ਜੰਗਾਂ ਰਾਹੀਂ ਪ੍ਰਸ਼ੀਆ ਅਧੀਨ ਜਰਮਨੀ ਨੂੰ ਇੱਕ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਚੁੰਗੀ ਸੰਘ 1834 ਵਿੱਚ, ਬਿਸਮਾਰਕ ਦੇ ਸੱਤਾ ਵਿੱਚ ਆਉਣ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਬਣਿਆ ਅਤੇ ਵਪਾਰ ਵਿੱਚ ਰਾਜਾਂ ਨੂੰ ਨੇੜੇ ਲਿਆਇਆ। ਜੰਗਾਂ ਡੈਨਮਾਰਕ, ਆਸਟਰੀਆ ਅਤੇ ਫ਼ਰਾਂਸ ਨਾਲ ਹੋਈਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP009-004",
+  "cpId": "UPSC-WHI-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the revolutions of 1848 in Europe, consider the following statements:\n1. France became a republic again.\n2. Metternich became stronger after them.\n3. The Frankfurt Parliament succeeded in uniting Germany.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Metternich fled from Vienna. The Prussian king refused the crown that the Frankfurt Parliament offered him."
+  },
+  "hi": {
+   "stem": "यूरोप की 1848 की क्रांतियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. फ्रांस फिर से गणराज्य बना।\n2. इनके बाद मेटरनिख और शक्तिशाली हुआ।\n3. फ्रैंकफर्ट संसद जर्मनी को एक करने में सफल रही।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मेटरनिख वियना से भाग गया। प्रशा के राजा ने फ्रैंकफर्ट संसद का दिया राजमुकुट अस्वीकार कर दिया।"
+  },
+  "pa": {
+   "stem": "ਯੂਰਪ ਦੇ 1848 ਦੇ ਇਨਕਲਾਬਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਫ਼ਰਾਂਸ ਮੁੜ ਗਣਰਾਜ ਬਣਿਆ।\n2. ਇਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ਮੈਟਰਨਿਖ਼ ਹੋਰ ਤਾਕਤਵਰ ਹੋਇਆ।\n3. ਫ਼ਰੈਂਕਫ਼ਰਟ ਸੰਸਦ ਜਰਮਨੀ ਨੂੰ ਇੱਕ ਕਰਨ ਵਿੱਚ ਸਫਲ ਰਹੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮੈਟਰਨਿਖ਼ ਵੀਆਨਾ ਤੋਂ ਭੱਜ ਗਿਆ। ਪ੍ਰਸ਼ੀਆ ਦੇ ਰਾਜੇ ਨੇ ਫ਼ਰੈਂਕਫ਼ਰਟ ਸੰਸਦ ਵੱਲੋਂ ਦਿੱਤਾ ਤਾਜ ਠੁਕਰਾ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-001",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Berlin Conference of 1884-85, consider the following statements:\n1. It set rules for European claims in Africa.\n2. African rulers took part in it.\n3. It accepted King Leopold's control of the Congo.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "No African was invited, and Bismarck was the host. Many straight borders in Africa come from this period of partition."
+  },
+  "hi": {
+   "stem": "1884-85 के बर्लिन सम्मेलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने अफ्रीका में यूरोपीय दावों के नियम तय किए।\n2. इसमें अफ्रीकी शासकों ने भाग लिया।\n3. इसने कांगो पर राजा लियोपोल्ड के नियंत्रण को माना।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "किसी अफ्रीकी को नहीं बुलाया गया और मेज़बान बिस्मार्क था। अफ्रीका की अनेक सीधी सीमाएँ इसी बँटवारे के काल की हैं।"
+  },
+  "pa": {
+   "stem": "1884-85 ਦੀ ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਯੂਰਪੀ ਦਾਅਵਿਆਂ ਦੇ ਨਿਯਮ ਤੈਅ ਕੀਤੇ।\n2. ਇਸ ਵਿੱਚ ਅਫ਼ਰੀਕੀ ਸ਼ਾਸਕਾਂ ਨੇ ਹਿੱਸਾ ਲਿਆ।\n3. ਇਸ ਨੇ ਕਾਂਗੋ ਉੱਤੇ ਰਾਜਾ ਲਿਓਪੋਲਡ ਦਾ ਕਬਜ਼ਾ ਮੰਨਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਿਸੇ ਅਫ਼ਰੀਕੀ ਨੂੰ ਨਹੀਂ ਸੱਦਿਆ ਗਿਆ ਅਤੇ ਮੇਜ਼ਬਾਨ ਬਿਸਮਾਰਕ ਸੀ। ਅਫ਼ਰੀਕਾ ਦੀਆਂ ਕਈ ਸਿੱਧੀਆਂ ਸਰਹੱਦਾਂ ਵੰਡ ਦੇ ਇਸੇ ਸਮੇਂ ਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-002",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (African country and its colonial ruler):\n1. Algeria – France\n2. Angola – Portugal\n3. Libya – Italy\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Ethiopia and Liberia were the two countries that stayed free during the partition. Ethiopia defeated Italy at Adwa in 1896."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (अफ्रीकी देश और उसका औपनिवेशिक शासक):\n1. अल्जीरिया – फ्रांस\n2. अंगोला – पुर्तगाल\n3. लीबिया – इटली\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बँटवारे के समय इथियोपिया और लाइबेरिया दो स्वतंत्र देश रहे। इथियोपिया ने 1896 में अडोवा में इटली को हराया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਅਤੇ ਉਸ ਉੱਤੇ ਰਾਜ ਕਰਨ ਵਾਲੀ ਤਾਕਤ):\n1. ਅਲਜੀਰੀਆ – ਫ਼ਰਾਂਸ\n2. ਅੰਗੋਲਾ – ਪੁਰਤਗਾਲ\n3. ਲੀਬੀਆ – ਇਟਲੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵੰਡ ਦੇ ਸਮੇਂ ਇਥੋਪੀਆ ਅਤੇ ਲਾਈਬੇਰੀਆ ਦੋ ਦੇਸ਼ ਆਜ਼ਾਦ ਰਹੇ। ਇਥੋਪੀਆ ਨੇ 1896 ਵਿੱਚ ਅਡਵਾ ਵਿਖੇ ਇਟਲੀ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-003",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange the following events in the history of China from the earliest to the latest.\n1. Start of the Taiping Rebellion\n2. End of the rule of emperors\n3. Treaty of Nanking\n4. Boxer Rebellion\nSelect the correct order.",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "The years are 1842, 1850, 1899-1901 and 1912. The Treaty of Nanking gave Hong Kong to Britain after the First Opium War."
+  },
+  "hi": {
+   "stem": "चीन के इतिहास की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. ताइपिंग विद्रोह का आरंभ\n2. राजशाही शासन का अंत\n3. नानकिंग की संधि\n4. बॉक्सर विद्रोह\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "ये वर्ष क्रमशः 1842, 1850, 1899-1901 और 1912 हैं। प्रथम अफीम युद्ध के बाद नानकिंग संधि से हांगकांग ब्रिटेन को मिला।"
+  },
+  "pa": {
+   "stem": "ਚੀਨ ਦੇ ਇਤਿਹਾਸ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਤਾਈਪਿੰਗ ਬਗ਼ਾਵਤ ਦੀ ਸ਼ੁਰੂਆਤ\n2. ਬਾਦਸ਼ਾਹੀ ਰਾਜ ਦਾ ਅੰਤ\n3. ਨਾਨਕਿੰਗ ਦੀ ਸੰਧੀ\n4. ਬੌਕਸਰ ਬਗ਼ਾਵਤ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 1842, 1850, 1899-1901 ਅਤੇ 1912 ਹਨ। ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ ਤੋਂ ਬਾਅਦ ਨਾਨਕਿੰਗ ਦੀ ਸੰਧੀ ਨਾਲ ਹਾਂਗਕਾਂਗ ਬ੍ਰਿਟੇਨ ਨੂੰ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-004",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to Japan after the Meiji Restoration of 1868, consider the following statements:\n1. The special rights of the samurai were ended.\n2. The state itself set up some early factories.\n3. Japan closed itself to Western knowledge.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Japan sent students abroad and hired foreign experts. The earlier closed policy had been broken by Commodore Perry of the United States in 1853-54."
+  },
+  "hi": {
+   "stem": "1868 की मेइजी पुनर्स्थापना के बाद जापान के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. समुराई के विशेषाधिकार समाप्त किए गए।\n2. राज्य ने स्वयं कुछ आरंभिक कारखाने लगाए।\n3. जापान ने पश्चिमी ज्ञान के लिए द्वार बंद कर दिए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "जापान ने विद्यार्थियों को विदेश भेजा और विदेशी विशेषज्ञ रखे। पुरानी बंद नीति को 1853-54 में अमेरिका के कमोडोर पेरी ने तोड़ा था।"
+  },
+  "pa": {
+   "stem": "1868 ਦੀ ਮੇਜੀ ਬਹਾਲੀ ਤੋਂ ਬਾਅਦ ਦੇ ਜਪਾਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਮੁਰਾਈ ਯੋਧਿਆਂ ਦੇ ਖ਼ਾਸ ਹੱਕ ਖ਼ਤਮ ਕੀਤੇ ਗਏ।\n2. ਸਰਕਾਰ ਨੇ ਆਪ ਕੁਝ ਮੁੱਢਲੇ ਕਾਰਖ਼ਾਨੇ ਲਾਏ।\n3. ਜਪਾਨ ਨੇ ਪੱਛਮੀ ਗਿਆਨ ਲਈ ਬੂਹੇ ਬੰਦ ਕਰ ਦਿੱਤੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਜਪਾਨ ਨੇ ਵਿਦਿਆਰਥੀ ਵਿਦੇਸ਼ ਭੇਜੇ ਅਤੇ ਵਿਦੇਸ਼ੀ ਮਾਹਿਰ ਰੱਖੇ। ਪੁਰਾਣੀ ਬੰਦ ਬੂਹਿਆਂ ਦੀ ਨੀਤੀ ਨੂੰ 1853-54 ਵਿੱਚ ਅਮਰੀਕਾ ਦੇ ਕਮੋਡੋਰ ਪੈਰੀ ਨੇ ਤੋੜਿਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-005",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Russo-Japanese War of 1904-05 encouraged nationalists in India and other parts of Asia.\nStatement-II: In it an Asian country defeated a major European power.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The Treaty of Portsmouth ended it, with the American President Theodore Roosevelt as mediator. The defeat also helped to cause the Russian Revolution of 1905."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: 1904-05 के रूस-जापान युद्ध ने भारत और एशिया के अन्य भागों के राष्ट्रवादियों का उत्साह बढ़ाया।\nकथन-II: इसमें एक एशियाई देश ने एक बड़ी यूरोपीय शक्ति को हराया।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "अमेरिकी राष्ट्रपति थियोडोर रूज़वेल्ट की मध्यस्थता में पोर्ट्समाउथ संधि से यह समाप्त हुआ। यह हार रूस की 1905 की क्रांति का भी एक कारण बनी।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: 1904-05 ਦੀ ਰੂਸ-ਜਪਾਨ ਜੰਗ ਨੇ ਭਾਰਤ ਅਤੇ ਏਸ਼ੀਆ ਦੇ ਹੋਰ ਹਿੱਸਿਆਂ ਦੇ ਆਜ਼ਾਦੀ ਪਸੰਦਾਂ ਦਾ ਹੌਸਲਾ ਵਧਾਇਆ।\nਬਿਆਨ-II: ਇਸ ਵਿੱਚ ਇੱਕ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਨੇ ਇੱਕ ਵੱਡੀ ਯੂਰਪੀ ਤਾਕਤ ਨੂੰ ਹਰਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਥੀਓਡੋਰ ਰੂਜ਼ਵੈਲਟ ਦੀ ਵਿਚੋਲਗੀ ਨਾਲ ਹੋਈ ਪੋਰਟਸਮਾਊਥ ਸੰਧੀ ਨਾਲ ਇਹ ਖ਼ਤਮ ਹੋਈ। ਇਹ ਹਾਰ ਰੂਸ ਦੇ 1905 ਦੇ ਇਨਕਲਾਬ ਦਾ ਵੀ ਇੱਕ ਕਾਰਨ ਬਣੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP010-006",
+  "cpId": "UPSC-WHI-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Boer War of 1899-1902, consider the following statements:\n1. The Boers were mainly of Dutch descent.\n2. Gandhi formed an ambulance corps on the British side.\n3. It was fought in East Africa.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It was fought in southern Africa, where gold and diamonds had been found. Britain won, and the Union of South Africa was formed in 1910."
+  },
+  "hi": {
+   "stem": "1899-1902 के बोअर युद्ध के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बोअर मुख्यतः डच मूल के थे।\n2. गांधी ने ब्रिटिश पक्ष में एंबुलेंस दल बनाया।\n3. यह पूर्वी अफ्रीका में लड़ा गया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह दक्षिणी अफ्रीका में लड़ा गया, जहाँ सोना और हीरे मिले थे। ब्रिटेन जीता और 1910 में दक्षिण अफ्रीका संघ बना।"
+  },
+  "pa": {
+   "stem": "1899-1902 ਦੀ ਬੋਅਰ ਜੰਗ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬੋਅਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਡੱਚ ਮੂਲ ਦੇ ਸਨ।\n2. ਗਾਂਧੀ ਨੇ ਬ੍ਰਿਟਿਸ਼ ਪੱਖ ਵਿੱਚ ਐਂਬੂਲੈਂਸ ਦਲ ਬਣਾਇਆ।\n3. ਇਹ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਲੜੀ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਲੜੀ ਗਈ, ਜਿੱਥੇ ਸੋਨਾ ਅਤੇ ਹੀਰੇ ਮਿਲੇ ਸਨ। ਬ੍ਰਿਟੇਨ ਜਿੱਤਿਆ ਅਤੇ 1910 ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਸੰਘ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP011-001",
+  "cpId": "UPSC-WHI-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Country and its group before the First World War):\n1. Russia – Triple Entente\n2. Italy – Triple Alliance\n3. Austria-Hungary – Triple Entente\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Austria-Hungary was in the Triple Alliance with Germany and Italy. Italy stayed out in 1914 and joined the other side in 1915."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रथम विश्व युद्ध से पूर्व देश और उसका गुट):\n1. रूस – त्रिपक्षीय मैत्री (ट्रिपल एंटेंट)\n2. इटली – त्रिगुट (ट्रिपल एलायंस)\n3. ऑस्ट्रिया-हंगरी – त्रिपक्षीय मैत्री (ट्रिपल एंटेंट)\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ऑस्ट्रिया-हंगरी जर्मनी और इटली के साथ त्रिगुट में था। इटली 1914 में अलग रहा और 1915 में दूसरे पक्ष से जुड़ गया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਪਹਿਲਾਂ ਦੇਸ਼ ਅਤੇ ਉਸ ਦਾ ਗੁੱਟ):\n1. ਰੂਸ – ਤਿੰਨ ਦੇਸ਼ਾਂ ਦੀ ਮਿੱਤਰਤਾ (ਟ੍ਰਿਪਲ ਆਂਤਾਂਤ)\n2. ਇਟਲੀ – ਤਿੰਨ ਦੇਸ਼ਾਂ ਦਾ ਗੱਠਜੋੜ (ਟ੍ਰਿਪਲ ਅਲਾਇੰਸ)\n3. ਆਸਟਰੀਆ-ਹੰਗਰੀ – ਤਿੰਨ ਦੇਸ਼ਾਂ ਦੀ ਮਿੱਤਰਤਾ (ਟ੍ਰਿਪਲ ਆਂਤਾਂਤ)\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਆਸਟਰੀਆ-ਹੰਗਰੀ ਜਰਮਨੀ ਅਤੇ ਇਟਲੀ ਨਾਲ ਗੱਠਜੋੜ ਵਿੱਚ ਸੀ। ਇਟਲੀ 1914 ਵਿੱਚ ਵੱਖ ਰਿਹਾ ਅਤੇ 1915 ਵਿੱਚ ਦੂਜੇ ਪੱਖ ਨਾਲ ਜਾ ਰਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP011-002",
+  "cpId": "UPSC-WHI-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the entry of the United States into the First World War, consider the following statements:\n1. Attacks by German submarines were a cause.\n2. It entered the war in 1914.\n3. The Zimmermann Telegram angered its people.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It entered in April 1917. The telegram showed that Germany was offering Mexico an alliance against the United States."
+  },
+  "hi": {
+   "stem": "प्रथम विश्व युद्ध में अमेरिका के प्रवेश के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जर्मन पनडुब्बियों के आक्रमण इसका एक कारण थे।\n2. वह 1914 में युद्ध में शामिल हुआ।\n3. ज़िमरमैन तार से वहाँ की जनता क्रुद्ध हुई।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "वह अप्रैल 1917 में शामिल हुआ। इस तार से पता चला कि जर्मनी मेक्सिको को अमेरिका के विरुद्ध गठबंधन का प्रस्ताव दे रहा था।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਅਮਰੀਕਾ ਦੇ ਦਾਖ਼ਲੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜਰਮਨ ਪਣਡੁੱਬੀਆਂ ਦੇ ਹਮਲੇ ਇਸ ਦਾ ਇੱਕ ਕਾਰਨ ਸਨ।\n2. ਉਹ 1914 ਵਿੱਚ ਜੰਗ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।\n3. ਜ਼ਿਮਰਮੈਨ ਤਾਰ ਨਾਲ ਉੱਥੋਂ ਦੇ ਲੋਕ ਭੜਕ ਉੱਠੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਉਹ ਅਪ੍ਰੈਲ 1917 ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ। ਇਸ ਤਾਰ ਤੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਜਰਮਨੀ ਮੈਕਸੀਕੋ ਨੂੰ ਅਮਰੀਕਾ ਵਿਰੁੱਧ ਗੱਠਜੋੜ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰ ਰਿਹਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP011-003",
+  "cpId": "UPSC-WHI-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Peace treaty after the First World War and the defeated country):\n1. Saint-Germain – Austria\n2. Trianon – Hungary\n3. Sevres – Bulgaria\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Sevres was signed with Ottoman Turkey, which later replaced it by the Treaty of Lausanne in 1923. Bulgaria signed the Treaty of Neuilly."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रथम विश्व युद्ध के बाद की संधि और पराजित देश):\n1. सेंट-जर्मेन – ऑस्ट्रिया\n2. ट्रायनोन – हंगरी\n3. सेव्र – बुल्गारिया\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सेव्र संधि उस्मानी तुर्की के साथ हुई, जिसकी जगह 1923 में लॉज़ान संधि आई। बुल्गारिया ने न्यूई संधि की।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ ਦੀ ਸੰਧੀ ਅਤੇ ਹਾਰਿਆ ਦੇਸ਼):\n1. ਸੇਂਟ-ਜਰਮੇਨ – ਆਸਟਰੀਆ\n2. ਟ੍ਰਾਇਨੋਨ – ਹੰਗਰੀ\n3. ਸੈਵਰ – ਬੁਲਗਾਰੀਆ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੈਵਰ ਦੀ ਸੰਧੀ ਉਸਮਾਨੀ ਤੁਰਕੀ ਨਾਲ ਹੋਈ, ਜਿਸ ਦੀ ਥਾਂ 1923 ਵਿੱਚ ਲੋਜ਼ਾਨ ਦੀ ਸੰਧੀ ਨੇ ਲਈ। ਬੁਲਗਾਰੀਆ ਨੇ ਨਿਊਈ ਦੀ ਸੰਧੀ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP011-004",
+  "cpId": "UPSC-WHI-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Treaty of Versailles, consider the following statements:\n1. It limited the German army to one lakh men.\n2. It returned Alsace-Lorraine to France.\n3. It held Germany and its allies responsible for the war.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The war guilt clause was Article 231, and it was used to demand heavy payments. Anger over the treaty later helped Hitler."
+  },
+  "hi": {
+   "stem": "वर्साय की संधि के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने जर्मन सेना को एक लाख सैनिकों तक सीमित किया।\n2. इसने एल्सास-लोरेन फ्रांस को लौटाया।\n3. इसने जर्मनी और उसके मित्र देशों को युद्ध का उत्तरदायी ठहराया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "युद्ध अपराध वाला अनुच्छेद 231 था, जिसके आधार पर भारी हर्जाना माँगा गया। संधि पर रोष ने बाद में हिटलर को लाभ पहुँचाया।"
+  },
+  "pa": {
+   "stem": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਜਰਮਨ ਫ਼ੌਜ ਨੂੰ ਇੱਕ ਲੱਖ ਸਿਪਾਹੀਆਂ ਤੱਕ ਸੀਮਤ ਕੀਤਾ।\n2. ਇਸ ਨੇ ਅਲਸਾਸ-ਲੋਰੇਨ ਫ਼ਰਾਂਸ ਨੂੰ ਮੋੜਿਆ।\n3. ਇਸ ਨੇ ਜਰਮਨੀ ਅਤੇ ਉਸ ਦੇ ਸਾਥੀਆਂ ਨੂੰ ਜੰਗ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਠਹਿਰਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜੰਗ ਦਾ ਦੋਸ਼ ਧਾਰਾ 231 ਵਿੱਚ ਸੀ, ਜਿਸ ਦੇ ਆਧਾਰ ਉੱਤੇ ਭਾਰੀ ਹਰਜਾਨਾ ਮੰਗਿਆ ਗਿਆ। ਸੰਧੀ ਵਿਰੁੱਧ ਗੁੱਸੇ ਦਾ ਬਾਅਦ ਵਿੱਚ ਹਿਟਲਰ ਨੂੰ ਲਾਭ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP011-005",
+  "cpId": "UPSC-WHI-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to plans for West Asia during the First World War, consider the following statements:\n1. The Sykes-Picot Agreement was between Britain and France.\n2. The Balfour Declaration supported a national home for Jews in Palestine.\n3. Palestine became a French mandate after the war.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Britain held the mandates for Palestine and Iraq, while France held Syria and Lebanon."
+  },
+  "hi": {
+   "stem": "प्रथम विश्व युद्ध के समय पश्चिम एशिया की योजनाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. साइक्स-पिको समझौता ब्रिटेन और फ्रांस के बीच था।\n2. बाल्फोर घोषणा ने फ़िलिस्तीन में यहूदियों के राष्ट्रीय घर का समर्थन किया।\n3. युद्ध के बाद फ़िलिस्तीन फ्रांसीसी मैंडेट बना।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "फ़िलिस्तीन और इराक के मैंडेट ब्रिटेन को मिले, जबकि सीरिया और लेबनान फ्रांस को।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਸਮੇਂ ਪੱਛਮੀ ਏਸ਼ੀਆ ਬਾਰੇ ਬਣੀਆਂ ਯੋਜਨਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਾਈਕਸ-ਪੀਕੋ ਸਮਝੌਤਾ ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਸੀ।\n2. ਬਾਲਫ਼ੋਰ ਐਲਾਨਨਾਮੇ ਨੇ ਫ਼ਲਸਤੀਨ ਵਿੱਚ ਯਹੂਦੀਆਂ ਲਈ ਕੌਮੀ ਘਰ ਦੀ ਹਮਾਇਤ ਕੀਤੀ।\n3. ਜੰਗ ਤੋਂ ਬਾਅਦ ਫ਼ਲਸਤੀਨ ਫ਼ਰਾਂਸ ਦਾ ਮੈਂਡੇਟ ਬਣਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਫ਼ਲਸਤੀਨ ਅਤੇ ਇਰਾਕ ਦੇ ਮੈਂਡੇਟ ਬ੍ਰਿਟੇਨ ਨੂੰ ਮਿਲੇ, ਜਦਕਿ ਸੀਰੀਆ ਅਤੇ ਲਿਬਨਾਨ ਫ਼ਰਾਂਸ ਨੂੰ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP012-001",
+  "cpId": "UPSC-WHI-CP-012",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange the following events in the history of Russia from the earliest to the latest.\n1. Tsar Nicholas II gives up the throne\n2. Start of the New Economic Policy\n3. Bloody Sunday\n4. Treaty of Brest-Litovsk\nSelect the correct order.",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "1 → 3 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "The years are 1905, 1917, 1918 and 1921. By the treaty Russia left the First World War."
+  },
+  "hi": {
+   "stem": "रूस के इतिहास की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. ज़ार निकोलस द्वितीय का सिंहासन त्याग\n2. नई आर्थिक नीति का आरंभ\n3. खूनी रविवार\n4. ब्रेस्ट-लिटोव्स्क की संधि\nसही क्रम चुनिए।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "1 → 3 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ये वर्ष क्रमशः 1905, 1917, 1918 और 1921 हैं। इस संधि से रूस प्रथम विश्व युद्ध से बाहर हुआ।"
+  },
+  "pa": {
+   "stem": "ਰੂਸ ਦੇ ਇਤਿਹਾਸ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਜ਼ਾਰ ਨਿਕੋਲਸ ਦੂਜੇ ਦਾ ਤਖ਼ਤ ਛੱਡਣਾ\n2. ਨਵੀਂ ਆਰਥਿਕ ਨੀਤੀ ਦੀ ਸ਼ੁਰੂਆਤ\n3. ਖ਼ੂਨੀ ਐਤਵਾਰ\n4. ਬ੍ਰੈਸਟ-ਲਿਟੋਵਸਕ ਦੀ ਸੰਧੀ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "1 → 3 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 1905, 1917, 1918 ਅਤੇ 1921 ਹਨ। ਇਸ ਸੰਧੀ ਨਾਲ ਰੂਸ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਹਰ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP012-002",
+  "cpId": "UPSC-WHI-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to Lenin's New Economic Policy, consider the following statements:\n1. Peasants could sell their surplus grain.\n2. Small private businesses were allowed.\n3. Banks and heavy industry were given to private owners.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The state kept banks, heavy industry and foreign trade. Stalin ended this policy and began Five-Year Plans in 1928."
+  },
+  "hi": {
+   "stem": "लेनिन की नई आर्थिक नीति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. किसान अपना अतिरिक्त अनाज बेच सकते थे।\n2. छोटे निजी व्यवसायों की अनुमति थी।\n3. बैंक और भारी उद्योग निजी स्वामियों को दे दिए गए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "बैंक, भारी उद्योग और विदेशी व्यापार राज्य के पास रहे। स्टालिन ने यह नीति समाप्त कर 1928 में पंचवर्षीय योजनाएँ शुरू कीं।"
+  },
+  "pa": {
+   "stem": "ਲੈਨਿਨ ਦੀ ਨਵੀਂ ਆਰਥਿਕ ਨੀਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਿਸਾਨ ਆਪਣਾ ਵਾਧੂ ਅਨਾਜ ਵੇਚ ਸਕਦੇ ਸਨ।\n2. ਛੋਟੇ ਨਿੱਜੀ ਕਾਰੋਬਾਰਾਂ ਦੀ ਆਗਿਆ ਸੀ।\n3. ਬੈਂਕ ਅਤੇ ਭਾਰੀ ਉਦਯੋਗ ਨਿੱਜੀ ਮਾਲਕਾਂ ਨੂੰ ਦੇ ਦਿੱਤੇ ਗਏ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਬੈਂਕ, ਭਾਰੀ ਉਦਯੋਗ ਅਤੇ ਵਿਦੇਸ਼ੀ ਵਪਾਰ ਸਰਕਾਰ ਕੋਲ ਰਹੇ। ਸਟਾਲਿਨ ਨੇ ਇਹ ਨੀਤੀ ਖ਼ਤਮ ਕਰਕੇ 1928 ਵਿੱਚ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾਵਾਂ ਸ਼ੁਰੂ ਕੀਤੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP012-003",
+  "cpId": "UPSC-WHI-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Russian Revolution of 1917, consider the following statements:\n1. The Bolsheviks removed the Tsar in February.\n2. Lenin's April Theses called for an end to the war.\n3. Kerensky led the Bolsheviks in October.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Tsar fell after strikes and an army mutiny. Kerensky headed the Provisional Government that Lenin's Bolsheviks removed in October."
+  },
+  "hi": {
+   "stem": "1917 की रूसी क्रांति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बोल्शेविकों ने फरवरी में ज़ार को हटाया।\n2. लेनिन की अप्रैल थीसिस में युद्ध समाप्त करने की माँग थी।\n3. अक्टूबर में केरेन्स्की ने बोल्शेविकों का नेतृत्व किया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ज़ार हड़तालों और सैनिक विद्रोह के बाद गिरा। केरेन्स्की उस अस्थायी सरकार का प्रमुख था जिसे लेनिन के बोल्शेविकों ने अक्टूबर में हटाया।"
+  },
+  "pa": {
+   "stem": "1917 ਦੇ ਰੂਸੀ ਇਨਕਲਾਬ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬੋਲਸ਼ੇਵਿਕਾਂ ਨੇ ਫ਼ਰਵਰੀ ਵਿੱਚ ਜ਼ਾਰ ਨੂੰ ਹਟਾਇਆ।\n2. ਲੈਨਿਨ ਦੇ ਅਪ੍ਰੈਲ ਥੀਸਿਸ ਵਿੱਚ ਜੰਗ ਖ਼ਤਮ ਕਰਨ ਦੀ ਮੰਗ ਸੀ।\n3. ਅਕਤੂਬਰ ਵਿੱਚ ਕੇਰੇਂਸਕੀ ਨੇ ਬੋਲਸ਼ੇਵਿਕਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜ਼ਾਰ ਹੜਤਾਲਾਂ ਅਤੇ ਫ਼ੌਜੀ ਬਗ਼ਾਵਤ ਤੋਂ ਬਾਅਦ ਡਿੱਗਿਆ। ਕੇਰੇਂਸਕੀ ਉਸ ਆਰਜ਼ੀ ਸਰਕਾਰ ਦਾ ਮੁਖੀ ਸੀ ਜਿਸ ਨੂੰ ਲੈਨਿਨ ਦੇ ਬੋਲਸ਼ੇਵਿਕਾਂ ਨੇ ਅਕਤੂਬਰ ਵਿੱਚ ਹਟਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP012-004",
+  "cpId": "UPSC-WHI-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Stalin's collective farming, consider the following statements:\n1. Peasants had to give their land to large joint farms.\n2. Better-off peasants called kulaks were punished.\n3. It quickly ended hunger in the country.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Many peasants resisted and killed their cattle. The famine of 1932-33 killed millions, especially in Ukraine."
+  },
+  "hi": {
+   "stem": "स्टालिन की सामूहिक खेती के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. किसानों को अपनी भूमि बड़े सामूहिक फार्मों को देनी पड़ी।\n2. कुलक कहलाने वाले संपन्न किसानों को सज़ा दी गई।\n3. इससे देश में भुखमरी शीघ्र समाप्त हुई।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अनेक किसानों ने विरोध किया और अपने पशु मार डाले। 1932-33 के अकाल में लाखों लोग मरे, विशेषकर यूक्रेन में।"
+  },
+  "pa": {
+   "stem": "ਸਟਾਲਿਨ ਦੀ ਸਾਂਝੀ ਖੇਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਿਸਾਨਾਂ ਨੂੰ ਆਪਣੀ ਜ਼ਮੀਨ ਵੱਡੇ ਸਾਂਝੇ ਫਾਰਮਾਂ ਨੂੰ ਦੇਣੀ ਪਈ।\n2. ਕੁਲਕ ਕਹਾਉਂਦੇ ਸਰਦੇ-ਪੁੱਜਦੇ ਕਿਸਾਨਾਂ ਨੂੰ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।\n3. ਇਸ ਨਾਲ ਦੇਸ਼ ਵਿੱਚ ਭੁੱਖਮਰੀ ਛੇਤੀ ਖ਼ਤਮ ਹੋ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਈ ਕਿਸਾਨਾਂ ਨੇ ਵਿਰੋਧ ਕੀਤਾ ਅਤੇ ਆਪਣੇ ਪਸ਼ੂ ਮਾਰ ਦਿੱਤੇ। 1932-33 ਦੇ ਕਾਲ ਵਿੱਚ ਲੱਖਾਂ ਲੋਕ ਮਰੇ, ਖ਼ਾਸ ਕਰਕੇ ਯੂਕਰੇਨ ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP013-001",
+  "cpId": "UPSC-WHI-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the League of Nations, consider the following statements:\n1. The United States never joined it.\n2. India was a member before its independence.\n3. It had a permanent army of its own.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It depended on its members to act, so it failed to stop Japan in Manchuria and Italy in Ethiopia. Its headquarters were at Geneva."
+  },
+  "hi": {
+   "stem": "राष्ट्र संघ (लीग ऑफ नेशंस) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अमेरिका कभी इसका सदस्य नहीं बना।\n2. भारत अपनी स्वतंत्रता से पहले इसका सदस्य था।\n3. इसकी अपनी स्थायी सेना थी।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह कार्रवाई के लिए सदस्यों पर निर्भर था, इसलिए मंचूरिया में जापान और इथियोपिया में इटली को नहीं रोक सका। इसका मुख्यालय जिनेवा में था।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰ ਸੰਘ (ਲੀਗ ਆਫ਼ ਨੇਸ਼ਨਜ਼) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਮਰੀਕਾ ਕਦੇ ਇਸ ਦਾ ਮੈਂਬਰ ਨਹੀਂ ਬਣਿਆ।\n2. ਭਾਰਤ ਆਪਣੀ ਆਜ਼ਾਦੀ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਦਾ ਮੈਂਬਰ ਸੀ।\n3. ਇਸ ਦੀ ਆਪਣੀ ਪੱਕੀ ਫ਼ੌਜ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਕਾਰਵਾਈ ਲਈ ਮੈਂਬਰਾਂ ਉੱਤੇ ਨਿਰਭਰ ਸੀ, ਇਸ ਲਈ ਮੰਚੂਰੀਆ ਵਿੱਚ ਜਪਾਨ ਅਤੇ ਇਥੋਪੀਆ ਵਿੱਚ ਇਟਲੀ ਨੂੰ ਨਾ ਰੋਕ ਸਕਿਆ। ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP013-002",
+  "cpId": "UPSC-WHI-CP-013",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Prices in Germany rose out of control in 1923.\nStatement-II: The Weimar government printed huge amounts of paper money.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "France had occupied the Ruhr to collect war payments, and the government printed money to pay striking workers there. The Dawes Plan of 1924 brought relief."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: 1923 में जर्मनी में कीमतें नियंत्रण से बाहर हो गईं।\nकथन-II: वाइमर सरकार ने बहुत बड़ी मात्रा में कागज़ी मुद्रा छापी।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "फ्रांस ने हर्जाना वसूलने के लिए रूर पर कब्ज़ा किया था और सरकार ने वहाँ हड़ताली मज़दूरों को देने के लिए मुद्रा छापी। 1924 की डॉज़ योजना से राहत मिली।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: 1923 ਵਿੱਚ ਜਰਮਨੀ ਵਿੱਚ ਕੀਮਤਾਂ ਕਾਬੂ ਤੋਂ ਬਾਹਰ ਹੋ ਗਈਆਂ।\nਬਿਆਨ-II: ਵਾਈਮਰ ਸਰਕਾਰ ਨੇ ਬਹੁਤ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਕਾਗਜ਼ੀ ਮੁਦਰਾ ਛਾਪੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਫ਼ਰਾਂਸ ਨੇ ਹਰਜਾਨਾ ਵਸੂਲਣ ਲਈ ਰੂਰ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ ਸੀ ਅਤੇ ਸਰਕਾਰ ਨੇ ਉੱਥੋਂ ਦੇ ਹੜਤਾਲੀ ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਦੇਣ ਲਈ ਮੁਦਰਾ ਛਾਪੀ। 1924 ਦੀ ਡਾਜ਼ ਯੋਜਨਾ ਨਾਲ ਰਾਹਤ ਮਿਲੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP013-003",
+  "cpId": "UPSC-WHI-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Great Depression, consider the following statements:\n1. It began with a fall in share prices in New York in 1929.\n2. It raised the prices that Indian farmers received.\n3. Roosevelt answered it with the New Deal.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Farm prices in India fell sharply, but land revenue was not reduced to match. This rural distress added strength to the Civil Disobedience Movement."
+  },
+  "hi": {
+   "stem": "महामंदी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह 1929 में न्यूयॉर्क में शेयरों के दाम गिरने से शुरू हुई।\n2. इससे भारतीय किसानों को मिलने वाले दाम बढ़े।\n3. रूज़वेल्ट ने इसका सामना न्यू डील से किया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "भारत में कृषि उपज के दाम तेज़ी से गिरे, पर भू-राजस्व उसी अनुपात में नहीं घटा। इस ग्रामीण संकट से सविनय अवज्ञा आंदोलन को बल मिला।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਮੰਦੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ 1929 ਵਿੱਚ ਨਿਊਯਾਰਕ ਵਿੱਚ ਸ਼ੇਅਰਾਂ ਦੇ ਭਾਅ ਡਿੱਗਣ ਨਾਲ ਸ਼ੁਰੂ ਹੋਈ।\n2. ਇਸ ਨਾਲ ਭਾਰਤੀ ਕਿਸਾਨਾਂ ਨੂੰ ਮਿਲਣ ਵਾਲੇ ਭਾਅ ਵਧੇ।\n3. ਰੂਜ਼ਵੈਲਟ ਨੇ ਇਸ ਦਾ ਸਾਹਮਣਾ ਨਿਊ ਡੀਲ ਨਾਲ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਭਾਰਤ ਵਿੱਚ ਫ਼ਸਲਾਂ ਦੇ ਭਾਅ ਤੇਜ਼ੀ ਨਾਲ ਡਿੱਗੇ, ਪਰ ਜ਼ਮੀਨੀ ਮਾਲੀਆ ਉਸੇ ਹਿਸਾਬ ਨਾਲ ਨਾ ਘਟਿਆ। ਇਸ ਪੇਂਡੂ ਸੰਕਟ ਨਾਲ ਸਿਵਲ ਨਾਫ਼ਰਮਾਨੀ ਅੰਦੋਲਨ ਨੂੰ ਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP013-004",
+  "cpId": "UPSC-WHI-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the rise of Hitler, consider the following statements:\n1. He became Chancellor by an armed revolt.\n2. The Enabling Act let him make laws without parliament.\n3. The Nuremberg Laws of 1935 took citizenship away from Jews.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "President Hindenburg appointed him Chancellor in January 1933. His armed revolt of 1923 in Munich had failed."
+  },
+  "hi": {
+   "stem": "हिटलर के उदय के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वह सशस्त्र विद्रोह से चांसलर बना।\n2. एनेबलिंग एक्ट से वह संसद के बिना कानून बना सकता था।\n3. 1935 के न्यूरेमबर्ग कानूनों ने यहूदियों की नागरिकता छीन ली।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "राष्ट्रपति हिंडनबर्ग ने उसे जनवरी 1933 में चांसलर नियुक्त किया। 1923 का उसका म्यूनिख विद्रोह असफल रहा था।"
+  },
+  "pa": {
+   "stem": "ਹਿਟਲਰ ਦੇ ਉਭਾਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਹ ਹਥਿਆਰਬੰਦ ਬਗ਼ਾਵਤ ਰਾਹੀਂ ਚਾਂਸਲਰ ਬਣਿਆ।\n2. ਇਨੇਬਲਿੰਗ ਐਕਟ ਨਾਲ ਉਹ ਸੰਸਦ ਤੋਂ ਬਿਨਾਂ ਕਾਨੂੰਨ ਬਣਾ ਸਕਦਾ ਸੀ।\n3. 1935 ਦੇ ਨੂਰਮਬਰਗ ਕਾਨੂੰਨਾਂ ਨੇ ਯਹੂਦੀਆਂ ਦੀ ਨਾਗਰਿਕਤਾ ਖੋਹ ਲਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਹਿੰਡਨਬਰਗ ਨੇ ਉਸ ਨੂੰ ਜਨਵਰੀ 1933 ਵਿੱਚ ਚਾਂਸਲਰ ਲਾਇਆ। 1923 ਦੀ ਉਸ ਦੀ ਮਿਊਨਿਖ ਵਾਲੀ ਬਗ਼ਾਵਤ ਫ਼ੇਲ੍ਹ ਹੋ ਗਈ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP013-005",
+  "cpId": "UPSC-WHI-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Mustafa Kemal Ataturk of Turkey, consider the following statements:\n1. He ended the Caliphate in 1924.\n2. He brought in the Latin script for Turkish.\n3. He moved the capital to Ankara.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "He made Turkey a republic in 1923 with himself as first President. The end of the Caliphate also took away the main cause of India's Khilafat Movement."
+  },
+  "hi": {
+   "stem": "तुर्की के मुस्तफा कमाल अतातुर्क के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उन्होंने 1924 में ख़िलाफ़त समाप्त की।\n2. उन्होंने तुर्की भाषा के लिए लैटिन लिपि लागू की।\n3. उन्होंने राजधानी अंकारा में स्थापित की।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "उन्होंने 1923 में तुर्की को गणराज्य बनाया और पहले राष्ट्रपति बने। ख़िलाफ़त के अंत से भारत के ख़िलाफ़त आंदोलन का मुख्य मुद्दा भी समाप्त हो गया।"
+  },
+  "pa": {
+   "stem": "ਤੁਰਕੀ ਦੇ ਮੁਸਤਫ਼ਾ ਕਮਾਲ ਅਤਾਤੁਰਕ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਸ ਨੇ 1924 ਵਿੱਚ ਖ਼ਿਲਾਫ਼ਤ ਖ਼ਤਮ ਕੀਤੀ।\n2. ਉਸ ਨੇ ਤੁਰਕੀ ਭਾਸ਼ਾ ਲਈ ਲਾਤੀਨੀ ਲਿਪੀ ਲਾਗੂ ਕੀਤੀ।\n3. ਉਸ ਨੇ ਰਾਜਧਾਨੀ ਅੰਕਾਰਾ ਵਿੱਚ ਬਣਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1923 ਵਿੱਚ ਤੁਰਕੀ ਨੂੰ ਗਣਰਾਜ ਬਣਾਇਆ ਅਤੇ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ। ਖ਼ਿਲਾਫ਼ਤ ਦੇ ਅੰਤ ਨਾਲ ਭਾਰਤ ਦੀ ਖ਼ਿਲਾਫ਼ਤ ਲਹਿਰ ਦਾ ਮੁੱਖ ਮੁੱਦਾ ਵੀ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP014-001",
+  "cpId": "UPSC-WHI-CP-014",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange the following steps towards the Second World War from the earliest to the latest.\n1. Germany takes over Austria\n2. Nazi-Soviet Pact\n3. German troops enter the Rhineland\n4. Munich Agreement\nSelect the correct order.",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "The dates are March 1936, March 1938, September 1938 and August 1939. Germany attacked Poland on 1 September 1939."
+  },
+  "hi": {
+   "stem": "द्वितीय विश्व युद्ध की ओर ले जाने वाली निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. जर्मनी का ऑस्ट्रिया पर अधिकार\n2. नाज़ी-सोवियत समझौता\n3. जर्मन सेना का राइनलैंड में प्रवेश\n4. म्यूनिख समझौता\nसही क्रम चुनिए।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ये तिथियाँ मार्च 1936, मार्च 1938, सितंबर 1938 और अगस्त 1939 हैं। जर्मनी ने 1 सितंबर 1939 को पोलैंड पर आक्रमण किया।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਵੱਲ ਲਿਜਾਣ ਵਾਲੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਜਰਮਨੀ ਦਾ ਆਸਟਰੀਆ ਉੱਤੇ ਕਬਜ਼ਾ\n2. ਨਾਜ਼ੀ-ਸੋਵੀਅਤ ਸਮਝੌਤਾ\n3. ਜਰਮਨ ਫ਼ੌਜ ਦਾ ਰਾਈਨਲੈਂਡ ਵਿੱਚ ਦਾਖ਼ਲਾ\n4. ਮਿਊਨਿਖ ਸਮਝੌਤਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ਇਹ ਤਾਰੀਖ਼ਾਂ ਮਾਰਚ 1936, ਮਾਰਚ 1938, ਸਤੰਬਰ 1938 ਅਤੇ ਅਗਸਤ 1939 ਹਨ। ਜਰਮਨੀ ਨੇ 1 ਸਤੰਬਰ 1939 ਨੂੰ ਪੋਲੈਂਡ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP014-002",
+  "cpId": "UPSC-WHI-CP-014",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Battle and where it was fought):\n1. Stalingrad – Soviet Union\n2. El Alamein – Italy\n3. Midway – Pacific Ocean\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "El Alamein is in Egypt, where British and Indian troops stopped Rommel in 1942. All three battles turned the war against the Axis powers."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (युद्ध और उसका स्थान):\n1. स्टालिनग्राद – सोवियत संघ\n2. अल अलामीन – इटली\n3. मिडवे – प्रशांत महासागर\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अल अलामीन मिस्र में है, जहाँ 1942 में ब्रिटिश और भारतीय सैनिकों ने रोमेल को रोका। तीनों युद्धों ने धुरी शक्तियों के विरुद्ध पासा पलट दिया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਲੜਾਈ ਅਤੇ ਉਸ ਦੀ ਥਾਂ):\n1. ਸਟਾਲਿਨਗਰਾਦ – ਸੋਵੀਅਤ ਸੰਘ\n2. ਅਲ ਅਲਾਮੀਨ – ਇਟਲੀ\n3. ਮਿਡਵੇ – ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਲ ਅਲਾਮੀਨ ਮਿਸਰ ਵਿੱਚ ਹੈ, ਜਿੱਥੇ 1942 ਵਿੱਚ ਬ੍ਰਿਟਿਸ਼ ਅਤੇ ਭਾਰਤੀ ਫ਼ੌਜੀਆਂ ਨੇ ਰੋਮਲ ਨੂੰ ਰੋਕਿਆ। ਤਿੰਨਾਂ ਲੜਾਈਆਂ ਨੇ ਧੁਰੀ ਦੇਸ਼ਾਂ ਵਿਰੁੱਧ ਪਾਸਾ ਪਲਟ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP014-003",
+  "cpId": "UPSC-WHI-CP-014",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Wartime meeting or document and its result):\n1. Atlantic Charter – people may choose their own government\n2. Yalta – division of Germany into zones\n3. Bretton Woods – World Bank and IMF\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Churchill said that the Atlantic Charter of 1941 did not apply to India, which disappointed Indian leaders."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (युद्धकालीन सम्मेलन या दस्तावेज़ और उसका परिणाम):\n1. अटलांटिक चार्टर – लोग अपनी सरकार स्वयं चुनें\n2. याल्टा – जर्मनी का क्षेत्रों में विभाजन\n3. ब्रेटन वुड्स – विश्व बैंक और IMF\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चर्चिल ने कहा कि 1941 का अटलांटिक चार्टर भारत पर लागू नहीं होता, जिससे भारतीय नेता निराश हुए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜੰਗ ਸਮੇਂ ਦੀ ਮੀਟਿੰਗ ਜਾਂ ਦਸਤਾਵੇਜ਼ ਅਤੇ ਉਸ ਦਾ ਸਿੱਟਾ):\n1. ਅਟਲਾਂਟਿਕ ਚਾਰਟਰ – ਲੋਕ ਆਪਣੀ ਸਰਕਾਰ ਆਪ ਚੁਣਨ\n2. ਯਾਲਟਾ – ਜਰਮਨੀ ਦੀ ਖੇਤਰਾਂ ਵਿੱਚ ਵੰਡ\n3. ਬ੍ਰੈਟਨ ਵੁੱਡਜ਼ – ਵਿਸ਼ਵ ਬੈਂਕ ਅਤੇ IMF\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚਰਚਿਲ ਨੇ ਕਿਹਾ ਕਿ 1941 ਦਾ ਅਟਲਾਂਟਿਕ ਚਾਰਟਰ ਭਾਰਤ ਉੱਤੇ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦਾ, ਜਿਸ ਨਾਲ ਭਾਰਤੀ ਆਗੂ ਨਿਰਾਸ਼ ਹੋਏ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP014-004",
+  "cpId": "UPSC-WHI-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Nuremberg Trials, consider the following statements:\n1. They tried Nazi leaders after the war.\n2. Hitler was sentenced to death in them.\n3. The charges included crimes against humanity.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Hitler had died in April 1945, before the trials began. In the similar Tokyo Trials, the Indian judge Radhabinod Pal gave a well-known dissent."
+  },
+  "hi": {
+   "stem": "न्यूरेमबर्ग मुकदमों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनमें युद्ध के बाद नाज़ी नेताओं पर मुकदमा चला।\n2. इनमें हिटलर को मृत्युदंड दिया गया।\n3. आरोपों में मानवता के विरुद्ध अपराध शामिल थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "मुकदमों से पहले अप्रैल 1945 में हिटलर की मृत्यु हो चुकी थी। ऐसे ही टोक्यो मुकदमों में भारतीय न्यायाधीश राधाबिनोद पाल का असहमति निर्णय प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਨੂਰਮਬਰਗ ਮੁਕੱਦਮਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਵਿੱਚ ਜੰਗ ਤੋਂ ਬਾਅਦ ਨਾਜ਼ੀ ਆਗੂਆਂ ਉੱਤੇ ਮੁਕੱਦਮਾ ਚੱਲਿਆ।\n2. ਇਨ੍ਹਾਂ ਵਿੱਚ ਹਿਟਲਰ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।\n3. ਦੋਸ਼ਾਂ ਵਿੱਚ ਮਨੁੱਖਤਾ ਵਿਰੁੱਧ ਅਪਰਾਧ ਸ਼ਾਮਲ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਮੁਕੱਦਮਿਆਂ ਤੋਂ ਪਹਿਲਾਂ ਅਪ੍ਰੈਲ 1945 ਵਿੱਚ ਹਿਟਲਰ ਦੀ ਮੌਤ ਹੋ ਚੁੱਕੀ ਸੀ। ਇਹੋ ਜਿਹੇ ਟੋਕੀਓ ਮੁਕੱਦਮਿਆਂ ਵਿੱਚ ਭਾਰਤੀ ਜੱਜ ਰਾਧਾਬਿਨੋਦ ਪਾਲ ਦਾ ਵੱਖਰਾ ਫ਼ੈਸਲਾ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP015-001",
+  "cpId": "UPSC-WHI-CP-015",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the beginning of the Cold War, consider the following statements:\n1. The Truman Doctrine promised help against communism.\n2. The Marshall Plan gave money to rebuild western Europe.\n3. NATO was formed in reply to the Warsaw Pact.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "NATO came first, in 1949. The Warsaw Pact followed in 1955 after West Germany joined NATO."
+  },
+  "hi": {
+   "stem": "शीत युद्ध के आरंभ के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ट्रूमैन सिद्धांत ने साम्यवाद के विरुद्ध सहायता का वचन दिया।\n2. मार्शल योजना ने पश्चिमी यूरोप के पुनर्निर्माण के लिए धन दिया।\n3. नाटो वारसॉ संधि के उत्तर में बना।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "नाटो पहले, 1949 में बना। पश्चिम जर्मनी के नाटो में आने पर 1955 में वारसॉ संधि हुई।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੀ ਜੰਗ ਦੀ ਸ਼ੁਰੂਆਤ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਟਰੂਮੈਨ ਸਿਧਾਂਤ ਨੇ ਕਮਿਊਨਿਜ਼ਮ ਵਿਰੁੱਧ ਮਦਦ ਦਾ ਵਾਅਦਾ ਕੀਤਾ।\n2. ਮਾਰਸ਼ਲ ਯੋਜਨਾ ਨੇ ਪੱਛਮੀ ਯੂਰਪ ਦੀ ਮੁੜ ਉਸਾਰੀ ਲਈ ਪੈਸਾ ਦਿੱਤਾ।\n3. ਨਾਟੋ ਵਾਰਸਾ ਸੰਧੀ ਦੇ ਜਵਾਬ ਵਿੱਚ ਬਣਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਨਾਟੋ ਪਹਿਲਾਂ, 1949 ਵਿੱਚ ਬਣਿਆ। ਪੱਛਮੀ ਜਰਮਨੀ ਦੇ ਨਾਟੋ ਵਿੱਚ ਆਉਣ ਉੱਤੇ 1955 ਵਿੱਚ ਵਾਰਸਾ ਸੰਧੀ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP015-002",
+  "cpId": "UPSC-WHI-CP-015",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange the following events of the Cold War from the earliest to the latest.\n1. Building of the Berlin Wall\n2. Soviet troops enter Afghanistan\n3. Berlin Blockade\n4. Cuban Missile Crisis\nSelect the correct order.",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "2 → 1 → 4 → 3",
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "The years are 1948, 1961, 1962 and 1979. The Berlin Wall fell in 1989."
+  },
+  "hi": {
+   "stem": "शीत युद्ध की निम्न घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. बर्लिन की दीवार का निर्माण\n2. सोवियत सेना का अफगानिस्तान में प्रवेश\n3. बर्लिन की नाकाबंदी\n4. क्यूबा मिसाइल संकट\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "2 → 1 → 4 → 3",
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "ये वर्ष क्रमशः 1948, 1961, 1962 और 1979 हैं। बर्लिन की दीवार 1989 में गिरी।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੀ ਜੰਗ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਬਰਲਿਨ ਦੀ ਕੰਧ ਦੀ ਉਸਾਰੀ\n2. ਸੋਵੀਅਤ ਫ਼ੌਜ ਦਾ ਅਫ਼ਗਾਨਿਸਤਾਨ ਵਿੱਚ ਦਾਖ਼ਲਾ\n3. ਬਰਲਿਨ ਦੀ ਨਾਕਾਬੰਦੀ\n4. ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "2 → 1 → 4 → 3",
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 1948, 1961, 1962 ਅਤੇ 1979 ਹਨ। ਬਰਲਿਨ ਦੀ ਕੰਧ 1989 ਵਿੱਚ ਡਿੱਗੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP015-003",
+  "cpId": "UPSC-WHI-CP-015",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Term used in Soviet history and its meaning):\n1. Glasnost – openness\n2. Perestroika – restructuring of the economy\n3. Politburo – secret police\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Politburo was the highest policy body of the Communist Party; the KGB was the secret police. Gorbachev began the two reforms in the 1980s."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (सोवियत इतिहास का शब्द और उसका अर्थ):\n1. ग्लासनोस्त – खुलापन\n2. पेरेस्त्रोइका – अर्थव्यवस्था का पुनर्गठन\n3. पोलित ब्यूरो – गुप्त पुलिस\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पोलित ब्यूरो कम्युनिस्ट पार्टी की सर्वोच्च नीति समिति थी; गुप्त पुलिस KGB थी। दोनों सुधार 1980 के दशक में गोर्बाचेव ने शुरू किए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸੋਵੀਅਤ ਇਤਿਹਾਸ ਦਾ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ):\n1. ਗਲਾਸਨੋਸਤ – ਖੁੱਲ੍ਹਾਪਣ\n2. ਪੇਰੇਸਤਰੋਇਕਾ – ਅਰਥਚਾਰੇ ਦਾ ਪੁਨਰਗਠਨ\n3. ਪੋਲਿਟ ਬਿਊਰੋ – ਖ਼ੁਫ਼ੀਆ ਪੁਲਿਸ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੋਲਿਟ ਬਿਊਰੋ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਨੀਤੀ ਕਮੇਟੀ ਸੀ; ਖ਼ੁਫ਼ੀਆ ਪੁਲਿਸ KGB ਸੀ। ਦੋਵੇਂ ਸੁਧਾਰ 1980 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਗੋਰਬਾਚੇਵ ਨੇ ਸ਼ੁਰੂ ਕੀਤੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP015-004",
+  "cpId": "UPSC-WHI-CP-015",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Cuban Missile Crisis, consider the following statements:\n1. Soviet missiles had been placed in Cuba.\n2. Stalin led the Soviet Union at that time.\n3. It ended with an American invasion of Cuba.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Khrushchev agreed to remove the missiles, and Kennedy promised not to invade Cuba. It took place in October 1962, at the same time as the war between India and China."
+  },
+  "hi": {
+   "stem": "क्यूबा मिसाइल संकट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. क्यूबा में सोवियत मिसाइलें लगाई गई थीं।\n2. उस समय सोवियत संघ का नेता स्टालिन था।\n3. इसका अंत क्यूबा पर अमेरिकी आक्रमण से हुआ।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ख्रुश्चेव मिसाइलें हटाने को माने और कैनेडी ने क्यूबा पर आक्रमण न करने का वचन दिया। यह अक्टूबर 1962 में, भारत-चीन युद्ध के समय ही हुआ।"
+  },
+  "pa": {
+   "stem": "ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਿਊਬਾ ਵਿੱਚ ਸੋਵੀਅਤ ਮਿਜ਼ਾਈਲਾਂ ਲਾਈਆਂ ਗਈਆਂ ਸਨ।\n2. ਉਸ ਸਮੇਂ ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਆਗੂ ਸਟਾਲਿਨ ਸੀ।\n3. ਇਹ ਕਿਊਬਾ ਉੱਤੇ ਅਮਰੀਕੀ ਹਮਲੇ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਖ਼ਰੁਸ਼ਚੇਵ ਮਿਜ਼ਾਈਲਾਂ ਹਟਾਉਣ ਲਈ ਮੰਨ ਗਿਆ ਅਤੇ ਕੈਨੇਡੀ ਨੇ ਕਿਊਬਾ ਉੱਤੇ ਹਮਲਾ ਨਾ ਕਰਨ ਦਾ ਵਾਅਦਾ ਕੀਤਾ। ਇਹ ਅਕਤੂਬਰ 1962 ਵਿੱਚ, ਭਾਰਤ-ਚੀਨ ਜੰਗ ਦੇ ਸਮੇਂ ਹੀ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-001",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Leader and the country he led to freedom):\n1. Kwame Nkrumah – Ghana\n2. Sukarno – Indonesia\n3. Jomo Kenyatta – Nigeria\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kenyatta led Kenya, where the Mau Mau revolt had shaken British rule in the 1950s. Ghana became free in 1957."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (नेता और जिस देश को उन्होंने स्वतंत्र कराया):\n1. क्वामे एन्क्रूमा – घाना\n2. सुकर्णो – इंडोनेशिया\n3. जोमो केन्याटा – नाइजीरिया\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "केन्याटा ने केन्या का नेतृत्व किया, जहाँ 1950 के दशक में माऊ माऊ विद्रोह ने ब्रिटिश शासन को हिला दिया था। घाना 1957 में स्वतंत्र हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਆਗੂ ਅਤੇ ਜਿਸ ਦੇਸ਼ ਨੂੰ ਉਸ ਨੇ ਆਜ਼ਾਦ ਕਰਵਾਇਆ):\n1. ਕਵਾਮੇ ਐਨਕਰੂਮਾ – ਘਾਨਾ\n2. ਸੁਕਾਰਨੋ – ਇੰਡੋਨੇਸ਼ੀਆ\n3. ਜੋਮੋ ਕੇਨਿਆਟਾ – ਨਾਈਜੀਰੀਆ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੇਨਿਆਟਾ ਨੇ ਕੀਨੀਆ ਦੀ ਅਗਵਾਈ ਕੀਤੀ, ਜਿੱਥੇ 1950 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਮਾਊ ਮਾਊ ਬਗ਼ਾਵਤ ਨੇ ਬ੍ਰਿਟਿਸ਼ ਰਾਜ ਨੂੰ ਹਿਲਾ ਦਿੱਤਾ ਸੀ। ਘਾਨਾ 1957 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-002",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Suez Crisis of 1956, consider the following statements:\n1. It began after Nasser took over the canal company.\n2. Britain, France and Israel attacked Egypt.\n3. The United States supported the attack.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Both the United States and the Soviet Union pressed the attackers to leave. Indian soldiers joined the UN force that was sent there."
+  },
+  "hi": {
+   "stem": "1956 के स्वेज संकट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह नासिर द्वारा नहर कंपनी के राष्ट्रीयकरण के बाद शुरू हुआ।\n2. ब्रिटेन, फ्रांस और इज़राइल ने मिस्र पर आक्रमण किया।\n3. अमेरिका ने इस आक्रमण का समर्थन किया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अमेरिका और सोवियत संघ दोनों ने आक्रमणकारियों पर लौटने का दबाव डाला। वहाँ भेजे गए संयुक्त राष्ट्र बल में भारतीय सैनिक भी थे।"
+  },
+  "pa": {
+   "stem": "1956 ਦੇ ਸੁਏਜ਼ ਸੰਕਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਨਾਸਿਰ ਵੱਲੋਂ ਨਹਿਰ ਦੀ ਕੰਪਨੀ ਸਰਕਾਰੀ ਕਬਜ਼ੇ ਵਿੱਚ ਲੈਣ ਤੋਂ ਬਾਅਦ ਸ਼ੁਰੂ ਹੋਇਆ।\n2. ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ ਅਤੇ ਇਜ਼ਰਾਈਲ ਨੇ ਮਿਸਰ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ।\n3. ਅਮਰੀਕਾ ਨੇ ਇਸ ਹਮਲੇ ਦੀ ਹਮਾਇਤ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਮਰੀਕਾ ਅਤੇ ਸੋਵੀਅਤ ਸੰਘ ਦੋਵਾਂ ਨੇ ਹਮਲਾਵਰਾਂ ਉੱਤੇ ਮੁੜਨ ਲਈ ਦਬਾਅ ਪਾਇਆ। ਉੱਥੇ ਭੇਜੀ ਗਈ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਭਾਰਤੀ ਸਿਪਾਹੀ ਵੀ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-003",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Bandung Conference and the Non-Aligned Movement, consider the following statements:\n1. The Bandung Conference was held in Indonesia in 1955.\n2. The first Non-Aligned summit was held at Belgrade in 1961.\n3. China was kept out of the Bandung Conference.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Zhou Enlai represented China at Bandung, along with Nehru, Nasser and Sukarno. Tito, Nehru and Nasser led the founding of the Non-Aligned Movement."
+  },
+  "hi": {
+   "stem": "बांडुंग सम्मेलन और गुटनिरपेक्ष आंदोलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बांडुंग सम्मेलन 1955 में इंडोनेशिया में हुआ।\n2. गुटनिरपेक्ष देशों का पहला शिखर सम्मेलन 1961 में बेलग्रेड में हुआ।\n3. चीन को बांडुंग सम्मेलन से बाहर रखा गया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बांडुंग में नेहरू, नासिर और सुकर्णो के साथ चीन से झोउ एनलाई आए थे। गुटनिरपेक्ष आंदोलन की स्थापना का नेतृत्व टीटो, नेहरू और नासिर ने किया।"
+  },
+  "pa": {
+   "stem": "ਬਾਂਡੁੰਗ ਕਾਨਫ਼ਰੰਸ ਅਤੇ ਗੁੱਟ-ਨਿਰਲੇਪ ਲਹਿਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਾਂਡੁੰਗ ਕਾਨਫ਼ਰੰਸ 1955 ਵਿੱਚ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਹੋਈ।\n2. ਗੁੱਟ-ਨਿਰਲੇਪ ਦੇਸ਼ਾਂ ਦਾ ਪਹਿਲਾ ਸਿਖਰ ਸੰਮੇਲਨ 1961 ਵਿੱਚ ਬੇਲਗ੍ਰੇਡ ਵਿੱਚ ਹੋਇਆ।\n3. ਚੀਨ ਨੂੰ ਬਾਂਡੁੰਗ ਕਾਨਫ਼ਰੰਸ ਤੋਂ ਬਾਹਰ ਰੱਖਿਆ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਾਂਡੁੰਗ ਵਿੱਚ ਨਹਿਰੂ, ਨਾਸਿਰ ਅਤੇ ਸੁਕਾਰਨੋ ਨਾਲ ਚੀਨ ਵੱਲੋਂ ਚਾਊ ਐਨ-ਲਾਈ ਆਇਆ ਸੀ। ਗੁੱਟ-ਨਿਰਲੇਪ ਲਹਿਰ ਦੀ ਸਥਾਪਨਾ ਦੀ ਅਗਵਾਈ ਟੀਟੋ, ਨਹਿਰੂ ਅਤੇ ਨਾਸਿਰ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-004",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to China under Mao, consider the following statements:\n1. The Long March took place after 1949.\n2. The Great Leap Forward was followed by a severe famine.\n3. The Cultural Revolution began in 1966.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "The Long March was the retreat of the Communists from the Kuomintang army in 1934-35. Mao founded the People's Republic in 1949."
+  },
+  "hi": {
+   "stem": "माओ के शासनकाल के चीन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लॉन्ग मार्च 1949 के बाद हुआ।\n2. ग्रेट लीप फॉरवर्ड के बाद भीषण अकाल पड़ा।\n3. सांस्कृतिक क्रांति 1966 में शुरू हुई।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "लॉन्ग मार्च 1934-35 में कुओमिन्तांग सेना से बचते हुए कम्युनिस्टों का पीछे हटना था। माओ ने 1949 में जनवादी गणराज्य स्थापित किया।"
+  },
+  "pa": {
+   "stem": "ਮਾਓ ਦੇ ਸਮੇਂ ਦੇ ਚੀਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲੌਂਗ ਮਾਰਚ 1949 ਤੋਂ ਬਾਅਦ ਹੋਇਆ।\n2. ਗ੍ਰੇਟ ਲੀਪ ਫ਼ਾਰਵਰਡ ਤੋਂ ਬਾਅਦ ਭਿਆਨਕ ਕਾਲ ਪਿਆ।\n3. ਸਭਿਆਚਾਰਕ ਇਨਕਲਾਬ 1966 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਲੌਂਗ ਮਾਰਚ 1934-35 ਵਿੱਚ ਕੁਓਮਿਨਤਾਂਗ ਫ਼ੌਜ ਤੋਂ ਬਚਦਿਆਂ ਕਮਿਊਨਿਸਟਾਂ ਦਾ ਪਿੱਛੇ ਹਟਣਾ ਸੀ। ਮਾਓ ਨੇ 1949 ਵਿੱਚ ਲੋਕ ਗਣਰਾਜ ਕਾਇਮ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-005",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the end of apartheid in South Africa, consider the following statements:\n1. Mandela was freed in 1990.\n2. People of all races voted in the election of 1994.\n3. India had cut trade with South Africa in 1946 in protest against racial policy.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Apartheid became state policy in 1948. Mandela and President F. W. de Klerk shared the Nobel Peace Prize in 1993."
+  },
+  "hi": {
+   "stem": "दक्षिण अफ्रीका में रंगभेद के अंत के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मंडेला 1990 में रिहा हुए।\n2. 1994 के चुनाव में सभी नस्लों के लोगों ने मतदान किया।\n3. भारत ने नस्लीय नीति के विरोध में 1946 में दक्षिण अफ्रीका से व्यापार बंद किया था।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रंगभेद 1948 में राजकीय नीति बना। मंडेला और राष्ट्रपति एफ. डब्ल्यू. डी क्लार्क को 1993 का नोबेल शांति पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਰੰਗਭੇਦ ਦੇ ਅੰਤ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੰਡੇਲਾ 1990 ਵਿੱਚ ਰਿਹਾਅ ਹੋਏ।\n2. 1994 ਦੀ ਚੋਣ ਵਿੱਚ ਸਾਰੀਆਂ ਨਸਲਾਂ ਦੇ ਲੋਕਾਂ ਨੇ ਵੋਟ ਪਾਈ।\n3. ਭਾਰਤ ਨੇ ਨਸਲੀ ਨੀਤੀ ਦੇ ਵਿਰੋਧ ਵਿੱਚ 1946 ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਵਪਾਰ ਬੰਦ ਕਰ ਦਿੱਤਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੰਗਭੇਦ 1948 ਵਿੱਚ ਸਰਕਾਰੀ ਨੀਤੀ ਬਣਿਆ। ਮੰਡੇਲਾ ਅਤੇ ਰਾਸ਼ਟਰਪਤੀ ਐੱਫ. ਡਬਲਿਊ. ਡੀ ਕਲਾਰਕ ਨੂੰ 1993 ਦਾ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WHI-CP016-006",
+  "cpId": "UPSC-WHI-CP-016",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange the following steps towards European unity from the earliest to the latest.\n1. Maastricht Treaty\n2. European Coal and Steel Community\n3. Euro notes and coins come into use\n4. Treaty of Rome\nSelect the correct order.",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "The coal and steel treaty was signed in 1951. The next two came in 1957 and 1992, and euro cash in 2002. The Maastricht Treaty created the European Union."
+  },
+  "hi": {
+   "stem": "यूरोपीय एकता की ओर निम्न चरणों को सबसे पहले से सबसे बाद की ओर क्रम में लगाइए।\n1. मास्ट्रिख्ट संधि\n2. यूरोपीय कोयला और इस्पात समुदाय\n3. यूरो नोट और सिक्कों का चलन\n4. रोम की संधि\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "कोयला और इस्पात संधि 1951 में हुई। अगली दो 1957 और 1992 में हुईं और यूरो नकद 2002 में आया। मास्ट्रिख्ट संधि से यूरोपीय संघ बना।"
+  },
+  "pa": {
+   "stem": "ਯੂਰਪੀ ਏਕਤਾ ਵੱਲ ਚੁੱਕੇ ਹੇਠ ਲਿਖੇ ਕਦਮਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੇ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੇ ਵੱਲ ਲਗਾਓ।\n1. ਮਾਸਟ੍ਰਿਖ਼ਟ ਸੰਧੀ\n2. ਯੂਰਪੀ ਕੋਲਾ ਅਤੇ ਸਟੀਲ ਭਾਈਚਾਰਾ\n3. ਯੂਰੋ ਦੇ ਨੋਟ ਅਤੇ ਸਿੱਕੇ ਚੱਲਣੇ\n4. ਰੋਮ ਦੀ ਸੰਧੀ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "ਕੋਲਾ ਅਤੇ ਸਟੀਲ ਸੰਧੀ 1951 ਵਿੱਚ ਹੋਈ। ਅਗਲੀਆਂ ਦੋ 1957 ਅਤੇ 1992 ਵਿੱਚ ਹੋਈਆਂ ਅਤੇ ਯੂਰੋ ਨਕਦੀ 2002 ਵਿੱਚ ਆਈ। ਮਾਸਟ੍ਰਿਖ਼ਟ ਸੰਧੀ ਨਾਲ ਯੂਰਪੀ ਸੰਘ ਬਣਿਆ।"
+  }
+ }
+]
