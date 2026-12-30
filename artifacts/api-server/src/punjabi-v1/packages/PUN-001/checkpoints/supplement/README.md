@@ -1,6 +1,6 @@
-# Punjabi Grammar review · CP001–CP023
+# Punjabi Grammar review · CP001–CP024
 
-The current supplement adds 88 families and 7,024 prompts from 1,028 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 103 families and 8,392 prompts from 1,292 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -10,6 +10,7 @@ The current supplement adds 88 families and 7,024 prompts from 1,028 entries. CP
 | CP021 | Vowel sandhi, compounds and contrasts with reduplication | 840 |
 | CP022 | Active, passive and impersonal voice | 2,832 |
 | CP023 | Multiple meanings, moved from the draft CP018 | 3,352 |
+| CP024 | Direct and indirect speech, interjections and quotation punctuation | 1,368 |
 
 Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 1,112 easy, 1,112 medium and 1,128 hard questions. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
@@ -98,3 +99,41 @@ NFC comparisons found 79 headwords in CP002 spelling and 67 in CP019 contrasts. 
 PSEB Punjabi grammar grade 6, page 49, illustrates contrast across contexts.
 https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=49
 No past-paper provenance is asserted. Keep the package review-only.
+
+## CP024 · ਸਿੱਧਾ ਤੇ ਅਸਿੱਧਾ ਕਥਨ
+
+At 3bf78aad the selector was rejected. The first pass added 96 situations, each used by six families. The second adds 96 three-turn dialogues and another six families. A001–024 are statements, A025–048 questions, A049–072 requests and A073–096 prohibitions. The two action phrases in each row form a contrast. Only the first is the source action. They are not two independent contexts.
+
+| Level | Families | Fixed prompts |
+|---|---|---:|
+| Easy | Speaker and intent, day reference, intent and place | 384 |
+| Medium | Report a quotation, reconstruct a quotation in single statements and dialogues | 384 |
+| Hard | Diagnose a report, evaluate two accounts, locate a change and evaluate linked claims | 384 |
+
+CP013 covers sentence transformation, CP016 punctuation and CP022 voice. This set tests preservation of speaker, listener, intent, action and date. No normalized stem matched in 4,596 CP013 comparisons including eight expansion prompts, 643 CP016 comparisons, or the CP021–023 supplement. Similar concepts may recur.
+
+The two Punjabi University Patiala ਬਾਲ ਵਿਸ਼ਵਕੋਸ਼ (ਭਾਸ਼ਾ, ਸਾਹਿਤ ਅਤੇ ਸੱਭਿਆਚਾਰ) entries hosted by Punjabipedia support the roles of speaker and listener and the treatment of quotations.
+
+- [ਪੁਰਖ](https://punjabipedia.org/topic.aspx?txt=ਪੁਰਖ)
+- [ਵਿਸ਼ਰਾਮ ਚਿੰਨ੍ਹ](https://ns1.punjabipedia.org/topic.aspx?txt=ਵਿਸ਼ਰਾਮ+ਚਿੰਨ੍ਹ)
+
+These are concept references. No question is attributed to an exam paper. Past events disambiguate ਕੱਲ੍ਹ. Future tasks use ਭਲਕੇ. Weekdays refer to the stated conversation. Names are repeated in reports to avoid a second possible referent. The exercise checks the alternatives shown, without claiming a single permissible Punjabi phrasing.
+
+Run grammar.test.ts for family counts, independent keyed checks, 48 fresh batches, replay and exhaustion. speech-check.ts lists the verb forms separately from the generation logic. Keep independent language review and publication approval pending.
+
+
+### CP024 dialogue expansion
+
+F07–F12 use A097–A192. The 16 themes each have six final turns and six distinct location descriptions, one for each speech act. The two introductory turns establish where each caller is. The openings draw from eight sentence frames. The six groups have 16 situations each covering delight, regret, wishes, orders, information questions and joint actions. In the last group, a named companion shares the speaker's location. In this closed two-location exercise, ਉੱਥੇ refers to the other caller's location. This is a constraint of the scenarios.
+
+The additional concept reference for information questions is ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਅਤੇ ਭਾਸ਼ਾ ਵਿਗਿਆਨ ਤਕਨੀਕੀ ਸ਼ਬਦਾਵਲੀ ਦਾ ਵਿਸ਼ਾ-ਕੋਸ਼, [ਪ੍ਰਸ਼ਨ-ਸੂਚਕ ਸ਼ਬਦ / ਵਾਕ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%B6%E0%A8%A8-%E0%A8%B8%E0%A9%82%E0%A8%9A%E0%A8%95+%E0%A8%B6%E0%A8%AC%E0%A8%A6%5C%E0%A8%B5%E0%A8%BE%E0%A8%95). All 1,152 tasks are authored practice. The earlier 576 items retain their stems, correct answers and explanations. The options in F03 and F04 changed to remove frequency clues.
+
+### CP024 editorial pass 3
+
+The pool stays at 192 contexts and 1,152 questions. F03, F04, F09 and F10 cross two contrasts. Each whitespace-delimited token must occur in two or four options in these families. This check addresses one answer shortcut, not every possible cue. F11 keeps single errors for diagnosis. The competing actions for F10 and F11 now belong to the same topic. Changed prompts have new fingerprints. Old review histories can therefore show revised versions of a previously seen context.
+
+### CP024 exam practice
+
+A193–264 add eight contexts for each of the nine interjection categories in [PSEB Punjabi grammar 6, pp. 44–45](https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=44). F13 classifies a quoted interjection. F14 checks both quotation boundaries and punctuation. F15 tests the ordered interpretation of two quotations, covering all 72 ordered pairs of distinct categories once. Each difficulty has 456 prompts. F06 avoids repeating the day rule. F07–F12 use the reported event to explain delight.
+
+The [2023 Patwari joint paper copy, Q21](https://files.houseofaspirants.in/content/previous-year-questions/psssb-patwari/2023-question-paper-joint-exam.pdf#page=5) and [Punjab Police Constable 6 August 2024 shift 1 reproduction](https://testbook.com/question-answer/%E0%A8%B8%E0%A8%B9%E0%A9%80-%E0%A8%B5%E0%A8%BF%E0%A8%B8%E0%A8%BC%E0%A8%B0%E0%A8%BE%E0%A8%AE-%E0%A8%9A%E0%A8%BF%E0%A9%B0%E0%A8%A8%E0%A9%8D%E0%A8%B9--67daf38e007a377922881a1a) informed F13 and F14 respectively. F15 extends those skills. All examples are original. The reproductions do not establish conversion frequency or certify the new answers. Tests compare visible answers against authored data and cannot replace linguistic review.
