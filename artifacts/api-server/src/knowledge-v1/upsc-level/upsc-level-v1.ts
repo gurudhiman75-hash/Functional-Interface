@@ -1,6 +1,7 @@
 import upscEco001 from "./upsc-eco-001-v1.json";
 import upscEnv001 from "./upsc-env-001-v1.json";
 import upscSci001 from "./upsc-sci-001-v1.json";
+import upscWhi001 from "./upsc-whi-001-v1.json";
 import upscGeo001 from "./upsc-geo-001-v1.json";
 import upscHis001 from "./upsc-his-001-v1.json";
 import upscPol001 from "./upsc-pol-001-v1.json";
@@ -93,6 +94,14 @@ const SCIENCE_TITLES = [
   "Medical Tests and Treatments", "Plants and Animals",
 ];
 
+const WORLD_HISTORY_TITLES = [
+  "Ancient Civilisations", "Greece and Rome", "Medieval World", "Renaissance, Reformation and Voyages",
+  "England and the Enlightenment", "American Revolution and Civil War", "French Revolution and Napoleon",
+  "Industrial Revolution and Socialism", "Nationalism in Europe", "Imperialism in Asia and Africa",
+  "First World War", "Russian Revolution", "World Between the Wars", "Second World War", "Cold War",
+  "Decolonisation and the Modern World",
+];
+
 function pack(
   code: string, topic: string, titles: readonly string[], raw: unknown,
 ): UpscPackV1 {
@@ -117,4 +126,5 @@ export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
   pack("ECO", "Indian Economy", ECONOMY_TITLES, upscEco001),
   pack("ENV", "Environment & Ecology", ENVIRONMENT_TITLES, upscEnv001),
   pack("SCI", "General Science", SCIENCE_TITLES, upscSci001),
+  pack("WHI", "World History", WORLD_HISTORY_TITLES, upscWhi001),
 ]);
