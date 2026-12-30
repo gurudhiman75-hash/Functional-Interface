@@ -1,0 +1,3225 @@
+[
+  {
+    "id": 101,
+    "ql": 56,
+    "difficulty": "Easy",
+    "sources": [
+      "swaraj"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which tractor brand was started at Mohali by a Punjab government company in 1974?",
+      "options": [
+        "Eicher",
+        "Swaraj",
+        "Sonalika",
+        "Escorts"
+      ],
+      "explanation": "Punjab Tractors Limited began manufacturing Swaraj tractors at Mohali in 1974. The brand later became part of Mahindra."
+    },
+    "hi": {
+      "stem": "1974 में पंजाब सरकार की कंपनी ने मोहाली में कौन-सा ट्रैक्टर ब्रांड शुरू किया?",
+      "options": [
+        "आयशर",
+        "स्वराज",
+        "सोनालिका",
+        "एस्कॉर्ट्स"
+      ],
+      "explanation": "पंजाब ट्रैक्टर्स लिमिटेड ने 1974 में मोहाली में स्वराज ट्रैक्टर बनाने शुरू किए। बाद में यह ब्रांड महिंद्रा का हिस्सा बना।"
+    },
+    "pa": {
+      "stem": "1974 ਵਿੱਚ ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ ਕੰਪਨੀ ਨੇ ਮੋਹਾਲੀ ਵਿੱਚ ਕਿਹੜਾ ਟਰੈਕਟਰ ਬਣਾਉਣਾ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "options": [
+        "ਆਈਸ਼ਰ",
+        "ਸਵਰਾਜ",
+        "ਸੋਨਾਲਿਕਾ",
+        "ਐਸਕਾਰਟਸ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਟਰੈਕਟਰਜ਼ ਲਿਮਿਟਡ ਨੇ 1974 ਵਿੱਚ ਮੁਹਾਲੀ ਵਿੱਚ ਸਵਰਾਜ ਟਰੈਕਟਰ ਬਣਾਉਣੇ ਸ਼ੁਰੂ ਕੀਤੇ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਬ੍ਰਾਂਡ ਮਹਿੰਦਰਾ ਦਾ ਹਿੱਸਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "sonalika"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which city houses Sonalika’s tractor manufacturing plant in Punjab?",
+      "options": [
+        "Hoshiarpur",
+        "Batala",
+        "Patiala",
+        "Mohali"
+      ],
+      "explanation": "Sonalika builds tractors at Hoshiarpur. Mohali was the original manufacturing centre for Swaraj tractors."
+    },
+    "hi": {
+      "stem": "पंजाब में सोनालिका का ट्रैक्टर कारखाना किस शहर में है?",
+      "options": [
+        "होशियारपुर",
+        "बटाला",
+        "पटियाला",
+        "मोहाली"
+      ],
+      "explanation": "सोनालिका के ट्रैक्टर होशियारपुर में बनते हैं। स्वराज ट्रैक्टरों का उत्पादन मोहाली में शुरू हुआ था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੋਨਾਲਿਕਾ ਦਾ ਟਰੈਕਟਰ ਕਾਰਖਾਨਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਬਟਾਲਾ",
+        "ਪਟਿਆਲਾ",
+        "ਮੁਹਾਲੀ"
+      ],
+      "explanation": "ਸੋਨਾਲਿਕਾ ਦੇ ਟਰੈਕਟਰ ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ ਬਣਦੇ ਹਨ। ਸਵਰਾਜ ਟਰੈਕਟਰਾਂ ਦਾ ਉਤਪਾਦਨ ਮੁਹਾਲੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "scl"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which Punjab city is the Semi-Conductor Laboratory?",
+      "options": [
+        "Mohali",
+        "Ludhiana",
+        "Jalandhar",
+        "Patiala"
+      ],
+      "explanation": "The Semi-Conductor Laboratory at Mohali designs and fabricates integrated circuits, including chips for space applications."
+    },
+    "hi": {
+      "stem": "सेमी-कंडक्टर लेबोरेटरी पंजाब के किस शहर में है?",
+      "options": [
+        "मोहाली",
+        "लुधियाना",
+        "जालंधर",
+        "पटियाला"
+      ],
+      "explanation": "मोहाली की सेमी-कंडक्टर लेबोरेटरी में अंतरिक्ष कार्यक्रम के लिए भी चिपों का डिज़ाइन और निर्माण होता है।"
+    },
+    "pa": {
+      "stem": "ਸੈਮੀ-ਕੰਡਕਟਰ ਲੈਬਾਰਟਰੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮੋਹਾਲੀ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਮੁਹਾਲੀ ਦੀ ਸੈਮੀ-ਕੰਡਕਟਰ ਲੈਬੋਰਟਰੀ ਵਿੱਚ ਪੁਲਾੜ ਪ੍ਰੋਗਰਾਮ ਲਈ ਵੀ ਚਿੱਪਾਂ ਦਾ ਡਿਜ਼ਾਈਨ ਅਤੇ ਨਿਰਮਾਣ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "furn"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab town is known for its handmade furniture?",
+      "options": [
+        "Mansa",
+        "Kartarpur",
+        "Zira",
+        "Gurdaspur"
+      ],
+      "explanation": "Kartarpur in Jalandhar district is a centre for wooden furniture. It is distinct from Kartarpur across the Ravi in Pakistan."
+    },
+    "hi": {
+      "stem": "हाथ से बने फर्नीचर के लिए पंजाब का कौन-सा नगर जाना जाता है?",
+      "options": [
+        "मानसा",
+        "करतारपुर",
+        "जीरा",
+        "गुरदासपुर"
+      ],
+      "explanation": "जालंधर ज़िले का करतारपुर लकड़ी के फर्नीचर के लिए प्रसिद्ध है। यह पाकिस्तान में रावी के पार स्थित करतारपुर से अलग है।"
+    },
+    "pa": {
+      "stem": "ਹੱਥੀਂ ਬਣੇ ਫਰਨੀਚਰ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਕਰਤਾਰਪੁਰ",
+        "ਜ਼ੀਰਾ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਰਤਾਰਪੁਰ ਲੱਕੜ ਦੇ ਫ਼ਰਨੀਚਰ ਲਈ ਮਸ਼ਹੂਰ ਹੈ। ਇਹ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਰਾਵੀ ਪਾਰਲੇ ਕਰਤਾਰਪੁਰ ਤੋਂ ਵੱਖਰਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 56,
+    "difficulty": "Hard",
+    "sources": [
+      "shawl"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which Punjab city did Kashmiri artisans establish a major shawl-weaving industry?",
+      "options": [
+        "Ludhiana",
+        "Jalandhar",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "Kashmiri weavers settled in Amritsar in the nineteenth century and brought their skills in weaving fine woollen shawls."
+    },
+    "hi": {
+      "stem": "कश्मीरी कारीगरों ने पंजाब के किस शहर में शॉल बुनाई का बड़ा उद्योग स्थापित किया?",
+      "options": [
+        "लुधियाना",
+        "जालंधर",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "उन्नीसवीं सदी में अमृतसर में बसे कश्मीरी बुनकर अपने साथ महीन ऊनी शॉल बुनने की कला लाए।"
+    },
+    "pa": {
+      "stem": "ਕਸ਼ਮੀਰੀ ਕਾਰੀਗਰਾਂ ਨੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸ਼ਾਲਾਂ ਦੀ ਬੁਣਾਈ ਦਾ ਵੱਡਾ ਉਦਯੋਗ ਕਾਇਮ ਕੀਤਾ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਉੱਨੀਵੀਂ ਸਦੀ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਆ ਕੇ ਵਸੇ ਕਸ਼ਮੀਰੀ ਜੁਲਾਹੇ ਆਪਣੇ ਨਾਲ ਮਹੀਨ ਉੱਨੀ ਸ਼ਾਲਾਂ ਬੁਣਨ ਦੀ ਕਲਾ ਲਿਆਏ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 56,
+    "difficulty": "Easy",
+    "sources": [
+      "rail"
+    ],
+    "aliases": [
+      "GAP-1161"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab city houses the Rail Coach Factory that produced its first passenger coach in March 1988?",
+      "options": [
+        "Patiala",
+        "Nangal",
+        "Rajpura",
+        "Kapurthala"
+      ],
+      "explanation": "The Kapurthala factory builds passenger coaches. The railway works in Patiala specialises in locomotives."
+    },
+    "hi": {
+      "stem": "पंजाब के किस शहर की रेल कोच फैक्टरी ने मार्च 1988 में अपना पहला यात्री डिब्बा बनाया था?",
+      "options": [
+        "पटियाला",
+        "नंगल",
+        "राजपुरा",
+        "कपूरथला"
+      ],
+      "explanation": "कपूरथला में यात्री डिब्बे बनते हैं। पटियाला का रेल कारखाना इंजन बनाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੀ ਰੇਲ ਕੋਚ ਫੈਕਟਰੀ ਨੇ ਮਾਰਚ 1988 ਵਿੱਚ ਆਪਣਾ ਪਹਿਲਾ ਸਵਾਰੀ ਡੱਬਾ ਬਣਾਇਆ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਨੰਗਲ",
+        "ਰਾਜਪੁਰਾ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਕਪੂਰਥਲੇ ਵਿੱਚ ਸਵਾਰੀ ਡੱਬੇ ਬਣਦੇ ਹਨ। ਪਟਿਆਲੇ ਦਾ ਰੇਲ ਕਾਰਖਾਨਾ ਇੰਜਣ ਬਣਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "rail"
+    ],
+    "aliases": [
+      "GAP-1162"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Rajiv Gandhi lay the foundation stone of the Rail Coach Factory at Kapurthala?",
+      "options": [
+        "1988",
+        "1985",
+        "1982",
+        "1977"
+      ],
+      "explanation": "The foundation stone was laid on 17 August 1985. Production began in 1988."
+    },
+    "hi": {
+      "stem": "राजीव गांधी ने कपूरथला की रेल कोच फैक्टरी की आधारशिला किस वर्ष रखी थी?",
+      "options": [
+        "1988",
+        "1985",
+        "1982",
+        "1977"
+      ],
+      "explanation": "नींव 17 अगस्त 1985 को रखी गई थी। उत्पादन 1988 में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਰਾਜੀਵ ਗਾਂਧੀ ਨੇ ਕਪੂਰਥਲਾ ਦੀ ਰੇਲ ਕੋਚ ਫੈਕਟਰੀ ਦਾ ਨੀਂਹ ਪੱਥਰ ਕਿਹੜੇ ਸਾਲ ਰੱਖਿਆ ਸੀ?",
+      "options": [
+        "1988",
+        "1985",
+        "1982",
+        "1977"
+      ],
+      "explanation": "ਨੀਂਹ ਪੱਥਰ 17 ਅਗਸਤ 1985 ਨੂੰ ਰੱਖਿਆ ਗਿਆ ਸੀ। ਉਤਪਾਦਨ 1988 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "plw"
+    ],
+    "aliases": [
+      "GAP-1163"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What name did the Railway Board give Diesel Loco Modernization Works in 2022?",
+      "options": [
+        "Banaras Locomotive Works",
+        "Rail Wheel Factory",
+        "Patiala Locomotive Works",
+        "Rail Coach Factory"
+      ],
+      "explanation": "The January 2022 notification renamed the unit Patiala Locomotive Works and retained its headquarters in Patiala."
+    },
+    "hi": {
+      "stem": "रेलवे बोर्ड ने 2022 में डीजल लोको मॉडर्नाइजेशन वर्क्स का नाम बदलकर क्या रखा?",
+      "options": [
+        "बनारस लोकोमोटिव वर्क्स",
+        "रेल व्हील फैक्टरी",
+        "पटियाला लोकोमोटिव वर्क्स",
+        "रेल कोच फैक्टरी"
+      ],
+      "explanation": "जनवरी 2022 की अधिसूचना में नया नाम पटियाला लोकोमोटिव वर्क्स रखा गया। मुख्यालय पटियाला में ही रहा।"
+    },
+    "pa": {
+      "stem": "ਰੇਲਵੇ ਬੋਰਡ ਨੇ 2022 ਵਿੱਚ ਡੀਜ਼ਲ ਲੋਕੋ ਮੌਡਰਨਾਈਜ਼ੇਸ਼ਨ ਵਰਕਸ ਦਾ ਨਾਂ ਬਦਲ ਕੇ ਕੀ ਰੱਖਿਆ?",
+      "options": [
+        "ਬਨਾਰਸ ਲੋਕੋਮੋਟਿਵ ਵਰਕਸ",
+        "ਰੇਲ ਵ੍ਹੀਲ ਫੈਕਟਰੀ",
+        "ਪਟਿਆਲਾ ਲੋਕੋਮੋਟਿਵ ਵਰਕਸ",
+        "ਰੇਲ ਕੋਚ ਫੈਕਟਰੀ"
+      ],
+      "explanation": "ਜਨਵਰੀ 2022 ਦੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਿੱਚ ਨਵਾਂ ਨਾਂ ਪਟਿਆਲਾ ਲੋਕੋਮੋਟਿਵ ਵਰਕਸ ਰੱਖਿਆ ਗਿਆ। ਮੁੱਖ ਦਫ਼ਤਰ ਪਟਿਆਲੇ ਵਿੱਚ ਹੀ ਰਿਹਾ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "mill"
+    ],
+    "aliases": [
+      "GAP-1164"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which town of Gurdaspur district is the New Egerton Woollen Mills unit located?",
+      "options": [
+        "Qadian",
+        "Batala",
+        "Dhariwal",
+        "Dinanagar"
+      ],
+      "explanation": "The mill is on the Grand Trunk Road in Dhariwal, a historic centre of the woollen industry."
+    },
+    "hi": {
+      "stem": "गुरदासपुर जिले के किस नगर में न्यू एगर्टन वूलन मिल्स की इकाई है?",
+      "options": [
+        "कादियाँ",
+        "बटाला",
+        "धारीवाल",
+        "दीनानगर"
+      ],
+      "explanation": "यह मिल धारीवाल में जीटी रोड पर है। धारीवाल ऊनी कपड़े के उद्योग का पुराना केंद्र है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਨਿਊ ਐਗਰਟਨ ਵੂਲਨ ਮਿੱਲਜ਼ ਦਾ ਕਾਰਖਾਨਾ ਹੈ?",
+      "options": [
+        "ਕਾਦੀਆਂ",
+        "ਬਟਾਲਾ",
+        "ਧਾਰੀਵਾਲ",
+        "ਦੀਨਾਨਗਰ"
+      ],
+      "explanation": "ਇਹ ਮਿੱਲ ਧਾਰੀਵਾਲ ਵਿੱਚ ਜੀਟੀ ਰੋਡ ਉੱਤੇ ਹੈ। ਧਾਰੀਵਾਲ ਉੱਨੀ ਕੱਪੜੇ ਦੇ ਉਦਯੋਗ ਦਾ ਪੁਰਾਣਾ ਕੇਂਦਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 56,
+    "difficulty": "Hard",
+    "sources": [
+      "phag"
+    ],
+    "aliases": [
+      "GAP-1165"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which industrial town in Kapurthala district is known for sugar, glucose, starch and fine textiles?",
+      "options": [
+        "Phagwara",
+        "Bholath",
+        "Kapurthala",
+        "Sultanpur Lodhi"
+      ],
+      "explanation": "Phagwara combines agro-processing with textile and engine-parts manufacturing."
+    },
+    "hi": {
+      "stem": "कपूरथला जिले का कौन सा औद्योगिक नगर चीनी, ग्लूकोज, स्टार्च और महीन कपड़े के लिए प्रसिद्ध है?",
+      "options": [
+        "फगवाड़ा",
+        "भुलत्थ",
+        "कपूरथला",
+        "सुल्तानपुर लोधी"
+      ],
+      "explanation": "फगवाड़ा में कृषि उत्पादों के प्रसंस्करण के साथ कपड़ा और इंजन के पुर्जे भी बनते हैं।"
+    },
+    "pa": {
+      "stem": "ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਉਦਯੋਗਿਕ ਸ਼ਹਿਰ ਖੰਡ, ਗਲੂਕੋਜ਼, ਸਟਾਰਚ ਅਤੇ ਮਹੀਨ ਕੱਪੜੇ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+      "options": [
+        "ਫਗਵਾੜਾ",
+        "ਭੁਲੱਥ",
+        "ਕਪੂਰਥਲਾ",
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ"
+      ],
+      "explanation": "ਫਗਵਾੜੇ ਵਿੱਚ ਖੇਤੀ ਉਪਜ ਤੋਂ ਵੱਖ-ਵੱਖ ਚੀਜ਼ਾਂ ਬਣਾਉਣ ਦੇ ਨਾਲ ਕੱਪੜਾ ਅਤੇ ਇੰਜਣਾਂ ਦੇ ਪੁਰਜ਼ੇ ਵੀ ਬਣਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 56,
+    "difficulty": "Easy",
+    "sources": [
+      "nfl"
+    ],
+    "aliases": [
+      "GAP-1166"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which two places in Punjab does National Fertilizers Limited have urea plants?",
+      "options": [
+        "Batala and Phagwara",
+        "Bathinda and Batala",
+        "Nangal and Patiala",
+        "Nangal and Bathinda"
+      ],
+      "explanation": "The two Punjab units produce urea at Nangal in Rupnagar district and at Bathinda."
+    },
+    "hi": {
+      "stem": "पंजाब में नेशनल फर्टिलाइजर्स लिमिटेड के यूरिया संयंत्र किन दो स्थानों पर हैं?",
+      "options": [
+        "बटाला और फगवाड़ा",
+        "बठिंडा और बटाला",
+        "नंगल और पटियाला",
+        "नंगल और बठिंडा"
+      ],
+      "explanation": "एक इकाई रूपनगर जिले के नंगल में है और दूसरी बठिंडा में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਨੈਸ਼ਨਲ ਫਰਟੀਲਾਈਜ਼ਰਜ਼ ਲਿਮਟਿਡ ਦੇ ਯੂਰੀਆ ਪਲਾਂਟ ਕਿਹੜੀਆਂ ਦੋ ਥਾਵਾਂ ਉੱਤੇ ਹਨ?",
+      "options": [
+        "ਬਟਾਲਾ ਅਤੇ ਫਗਵਾੜਾ",
+        "ਬਠਿੰਡਾ ਅਤੇ ਬਟਾਲਾ",
+        "ਨੰਗਲ ਅਤੇ ਪਟਿਆਲਾ",
+        "ਨੰਗਲ ਅਤੇ ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਇੱਕ ਪਲਾਂਟ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨੰਗਲ ਵਿੱਚ ਹੈ ਅਤੇ ਦੂਜਾ ਬਠਿੰਡੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 56,
+    "difficulty": "Medium",
+    "sources": [
+      "jutti"
+    ],
+    "aliases": [
+      "GAP-1336"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which old royal city of Punjab is known for its trade in Punjabi juttis?",
+      "options": [
+        "Mansa",
+        "Moga",
+        "Patiala",
+        "Pathankot"
+      ],
+      "explanation": "Patiala is known for the Punjabi jutti, a traditional shoe often decorated with embroidery. The city also has a tradition of making parandas."
+    },
+    "hi": {
+      "stem": "'पंजाबी जूती' के कारोबार के लिए पंजाब का कौन-सा पुराना शाही नगर जाना जाता है?",
+      "options": [
+        "मानसा",
+        "मोगा",
+        "पटियाला",
+        "पठानकोट"
+      ],
+      "explanation": "पटियाला की पंजाबी जूती पर अक्सर कढ़ाई होती है। शहर में परांदे बनाने की भी परंपरा है।"
+    },
+    "pa": {
+      "stem": "'ਪੰਜਾਬੀ ਜੁੱਤੀ' ਦੇ ਕਾਰੋਬਾਰ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਪੁਰਾਣਾ ਸ਼ਾਹੀ ਸ਼ਹਿਰ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਮੋਗਾ",
+        "ਪਟਿਆਲਾ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਪਟਿਆਲੇ ਦੀ ਪੰਜਾਬੀ ਜੁੱਤੀ ਉੱਤੇ ਅਕਸਰ ਕਢਾਈ ਹੁੰਦੀ ਹੈ। ਸ਼ਹਿਰ ਵਿੱਚ ਪਰਾਂਦੇ ਬਣਾਉਣ ਦੀ ਵੀ ਰਵਾਇਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 57,
+    "difficulty": "Easy",
+    "sources": [
+      "ls"
+    ],
+    "aliases": [
+      "007",
+      "001",
+      "GAP-1188"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Ludhiana’s production of pullovers and knitted winter garments belongs to which industry?",
+      "options": [
+        "Hosiery and knitwear",
+        "Silk reeling",
+        "Carpet weaving",
+        "Shawl weaving"
+      ],
+      "explanation": "Hosiery units knit yarn into fabric or garments. Pullovers are a characteristic product of Ludhiana’s knitwear industry."
+    },
+    "hi": {
+      "stem": "लुधियाना में पुलओवर और बुने हुए गर्म कपड़ों का उत्पादन किस उद्योग में आता है?",
+      "options": [
+        "होज़री और बुने हुए कपड़े",
+        "रेशम का धागा निकालना",
+        "कालीन बुनाई",
+        "शॉल बुनाई"
+      ],
+      "explanation": "होज़री इकाइयाँ धागे के फंदे बनाकर कपड़ा या वस्त्र तैयार करती हैं। पुलओवर लुधियाना के इस उद्योग का प्रमुख उत्पाद है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਪੁਲਓਵਰ ਤੇ ਬੁਣੇ ਹੋਏ ਗਰਮ ਕੱਪੜੇ ਬਣਾਉਣ ਦਾ ਕੰਮ ਕਿਸ ਉਦਯੋਗ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਹੌਜ਼ਰੀ ਤੇ ਬੁਣੇ ਹੋਏ ਕੱਪੜੇ",
+        "ਰੇਸ਼ਮ ਦਾ ਧਾਗਾ ਕੱਢਣਾ",
+        "ਗਲੀਚਿਆਂ ਦੀ ਬੁਣਾਈ",
+        "ਸ਼ਾਲਾਂ ਦੀ ਬੁਣਾਈ"
+      ],
+      "explanation": "ਹੌਜ਼ਰੀ ਇਕਾਈਆਂ ਧਾਗੇ ਦੇ ਕੁੰਡੇ ਬਣਾ ਕੇ ਕੱਪੜਾ ਜਾਂ ਪਹਿਰਾਵਾ ਤਿਆਰ ਕਰਦੀਆਂ ਹਨ। ਲੁਧਿਆਣੇ ਦੇ ਇਸ ਉਦਯੋਗ ਵਿੱਚ ਪੁਲਓਵਰ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਬਣਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "ludhianaPlan"
+    ],
+    "aliases": [
+      "GAP-1279",
+      "008"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "A Ludhiana factory supplies pedals and hubs to a local assembler. Which product does the assembler make?",
+      "options": [
+        "Lathes",
+        "Railway coaches",
+        "Bicycles",
+        "Sewing machines"
+      ],
+      "explanation": "The hub forms the centre of a wheel. Ludhiana firms supply hubs, pedals and other parts to bicycle assembly units."
+    },
+    "hi": {
+      "stem": "लुधियाना का एक कारखाना स्थानीय इकाई को पैडल और पहियों के हब भेजता है। यह इकाई क्या तैयार करती है?",
+      "options": [
+        "खराद मशीनें",
+        "रेल के डिब्बे",
+        "साइकिलें",
+        "सिलाई मशीनें"
+      ],
+      "explanation": "हब पहिए का बीच वाला हिस्सा है। लुधियाना के कारखाने साइकिल बनाने वाली इकाइयों को हब, पैडल और दूसरे पुर्जे देते हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣੇ ਦਾ ਇੱਕ ਕਾਰਖਾਨਾ ਸਥਾਨਕ ਇਕਾਈ ਨੂੰ ਪੈਡਲ ਅਤੇ ਪਹੀਆਂ ਦੇ ਹੱਬ ਭੇਜਦਾ ਹੈ। ਇਹ ਇਕਾਈ ਕੀ ਤਿਆਰ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਖਰਾਦ ਮਸ਼ੀਨਾਂ",
+        "ਰੇਲ ਦੇ ਡੱਬੇ",
+        "ਸਾਈਕਲਾਂ",
+        "ਸਿਲਾਈ ਮਸ਼ੀਨਾਂ"
+      ],
+      "explanation": "ਹੱਬ ਪਹੀਏ ਦਾ ਵਿਚਕਾਰਲਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ। ਲੁਧਿਆਣੇ ਦੇ ਕਾਰਖਾਨੇ ਸਾਈਕਲ ਬਣਾਉਣ ਵਾਲੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਹੱਬ, ਪੈਡਲ ਅਤੇ ਹੋਰ ਪੁਰਜ਼ੇ ਦਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "ludhianaPlan"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which product of Ludhiana’s light engineering industry uses a bobbin and a needle to form a lockstitch?",
+      "options": [
+        "Hand tools",
+        "Lathes",
+        "Sewing machines",
+        "Bicycles"
+      ],
+      "explanation": "A sewing machine interlocks the upper thread with the bobbin thread. Ludhiana manufactures both machines and spare parts."
+    },
+    "hi": {
+      "stem": "लुधियाना में बनने वाली किस घरेलू मशीन में बॉबिन और सुई से लॉकस्टिच बनती है?",
+      "options": [
+        "हाथ के औज़ार",
+        "खराद मशीनें",
+        "सिलाई मशीनें",
+        "साइकिलें"
+      ],
+      "explanation": "सिलाई मशीन में सुई का धागा बॉबिन के धागे से जुड़ता है। लुधियाना में मशीनें और इनके पुर्जे दोनों बनते हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਬਣਨ ਵਾਲੀ ਕਿਹੜੀ ਘਰੇਲੂ ਮਸ਼ੀਨ ਵਿੱਚ ਬੌਬਿਨ ਤੇ ਸੂਈ ਨਾਲ ਪੱਕਾ ਟਾਂਕਾ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਹੱਥ ਨਾਲ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਔਜ਼ਾਰ",
+        "ਖਰਾਦ ਮਸ਼ੀਨਾਂ",
+        "ਸਿਲਾਈ ਮਸ਼ੀਨਾਂ",
+        "ਸਾਈਕਲਾਂ"
+      ],
+      "explanation": "ਸਿਲਾਈ ਮਸ਼ੀਨ ਵਿੱਚ ਸੂਈ ਦਾ ਧਾਗਾ ਬੌਬਿਨ ਦੇ ਧਾਗੇ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਲੁਧਿਆਣੇ ਵਿੱਚ ਮਸ਼ੀਨਾਂ ਤੇ ਇਨ੍ਹਾਂ ਦੇ ਪੁਰਜ਼ੇ ਦੋਵੇਂ ਬਣਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "ludhianaPlan"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "A Ludhiana unit supplies axles and gears to car manufacturers. How is its output classified?",
+      "options": [
+        "Surgical instruments",
+        "Hand tools",
+        "Lathes",
+        "Auto components"
+      ],
+      "explanation": "Axles and gears are fitted into vehicles during assembly. Their suppliers form part of Ludhiana’s auto-component industry."
+    },
+    "hi": {
+      "stem": "लुधियाना की एक इकाई कार निर्माताओं को धुरियाँ और गियर देती है। उसके उत्पाद किस श्रेणी में आएँगे?",
+      "options": [
+        "शल्य चिकित्सा के उपकरण",
+        "हाथ के औज़ार",
+        "खराद मशीनें",
+        "वाहनों के पुर्जे"
+      ],
+      "explanation": "कार जोड़ते समय धुरियाँ और गियर लगाए जाते हैं। इनकी आपूर्ति करने वाली इकाइयाँ लुधियाना के वाहन-पुर्जा उद्योग का हिस्सा हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣੇ ਦੀ ਇੱਕ ਇਕਾਈ ਕਾਰ ਬਣਾਉਣ ਵਾਲੀਆਂ ਕੰਪਨੀਆਂ ਨੂੰ ਧੁਰੇ ਤੇ ਗੇਅਰ ਦਿੰਦੀ ਹੈ। ਇਸ ਦੇ ਉਤਪਾਦ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਸਰਜਰੀ ਦੇ ਔਜ਼ਾਰ",
+        "ਹੱਥ ਨਾਲ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਔਜ਼ਾਰ",
+        "ਖਰਾਦ ਮਸ਼ੀਨਾਂ",
+        "ਵਾਹਨਾਂ ਦੇ ਪੁਰਜ਼ੇ"
+      ],
+      "explanation": "ਕਾਰ ਜੋੜਨ ਵੇਲੇ ਧੁਰੇ ਤੇ ਗੇਅਰ ਲਾਏ ਜਾਂਦੇ ਹਨ। ਇਹ ਪੁਰਜ਼ੇ ਬਣਾਉਣ ਵਾਲੀਆਂ ਇਕਾਈਆਂ ਲੁਧਿਆਣੇ ਦੇ ਵਾਹਨ ਪੁਰਜ਼ਾ ਉਦਯੋਗ ਦਾ ਹਿੱਸਾ ਹਨ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 57,
+    "difficulty": "Hard",
+    "sources": [
+      "hero"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which city did the Munjal brothers establish Hero Cycles in 1956?",
+      "options": [
+        "Jalandhar",
+        "Ludhiana",
+        "Amritsar",
+        "Mohali"
+      ],
+      "explanation": "Hero Cycles began manufacturing in Ludhiana, where local workshops also supplied parts for bicycle assembly."
+    },
+    "hi": {
+      "stem": "मुंजाल भाइयों ने 1956 में हीरो साइकिल्स की स्थापना किस शहर में की थी?",
+      "options": [
+        "जालंधर",
+        "लुधियाना",
+        "अमृतसर",
+        "मोहाली"
+      ],
+      "explanation": "हीरो साइकिल्स ने लुधियाना में उत्पादन शुरू किया। स्थानीय कारखाने साइकिल जोड़ने के लिए पुर्जे भी बनाते थे।"
+    },
+    "pa": {
+      "stem": "ਮੁੰਜਾਲ ਭਰਾਵਾਂ ਨੇ 1956 ਵਿੱਚ ਹੀਰੋ ਸਾਈਕਲਜ਼ ਦੀ ਸਥਾਪਨਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਕੀਤੀ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਮੋਹਾਲੀ"
+      ],
+      "explanation": "ਹੀਰੋ ਸਾਈਕਲਜ਼ ਨੇ ਲੁਧਿਆਣੇ ਵਿੱਚ ਉਤਪਾਦਨ ਸ਼ੁਰੂ ਕੀਤਾ। ਸਥਾਨਕ ਕਾਰਖਾਨੇ ਸਾਈਕਲ ਜੋੜਨ ਲਈ ਪੁਰਜ਼ੇ ਵੀ ਬਣਾਉਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 57,
+    "difficulty": "Easy",
+    "sources": [
+      "khanna"
+    ],
+    "aliases": [
+      "GAP-1167"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which town on the Grand Trunk Road in Ludhiana district is known for its large grain market?",
+      "options": [
+        "Khanna",
+        "Malout",
+        "Dhuri",
+        "Nakodar"
+      ],
+      "explanation": "Khanna is a major market for wheat and paddy brought in by farmers from surrounding areas."
+    },
+    "hi": {
+      "stem": "लुधियाना ज़िले में ग्रैंड ट्रंक रोड पर कौन-सा नगर अपनी बड़ी अनाज मंडी के लिए प्रसिद्ध है?",
+      "options": [
+        "खन्ना",
+        "मलोट",
+        "धूरी",
+        "नकोदर"
+      ],
+      "explanation": "खन्ना की मंडी में आसपास के क्षेत्रों से किसान गेहूँ और धान बेचने आते हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਜੀ.ਟੀ. ਰੋਡ ਉੱਤੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਆਪਣੀ ਵੱਡੀ ਦਾਣਾ ਮੰਡੀ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+      "options": [
+        "ਖੰਨਾ",
+        "ਮਲੋਟ",
+        "ਧੂਰੀ",
+        "ਨਕੋਦਰ"
+      ],
+      "explanation": "ਖੰਨਾ ਮੰਡੀ ਵਿੱਚ ਨੇੜਲੇ ਇਲਾਕਿਆਂ ਦੇ ਕਿਸਾਨ ਕਣਕ ਤੇ ਝੋਨਾ ਵੇਚਣ ਆਉਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "air"
+    ],
+    "aliases": [
+      "GAP-1175"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjab city is served by the civil airport terminal at Halwara?",
+      "options": [
+        "Ludhiana",
+        "Pathankot",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "The civil terminal at Halwara in Ludhiana district shares the airfield with the Air Force station."
+    },
+    "hi": {
+      "stem": "हलवारा का नागरिक हवाई अड्डा टर्मिनल पंजाब के किस नगर के लिए है?",
+      "options": [
+        "लुधियाना",
+        "पठानकोट",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "लुधियाना ज़िले के हलवारा में नागरिक टर्मिनल और वायुसेना स्टेशन एक ही हवाई पट्टी का उपयोग करते हैं।"
+    },
+    "pa": {
+      "stem": "ਹਲਵਾਰਾ ਦਾ ਹਵਾਈ ਅੱਡਾ ਟਰਮੀਨਲ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਲਈ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਪਠਾਨਕੋਟ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਹਲਵਾਰਾ ਵਿੱਚ ਸਿਵਲ ਟਰਮੀਨਲ ਤੇ ਹਵਾਈ ਫ਼ੌਜ ਦੇ ਅੱਡੇ ਲਈ ਇੱਕੋ ਹਵਾਈ ਪੱਟੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "food"
+    ],
+    "aliases": [
+      "GAP-1225"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Near which city is the Mega Food Park at Ladhowal?",
+      "options": [
+        "Pathankot",
+        "Amritsar",
+        "Bathinda",
+        "Ludhiana"
+      ],
+      "explanation": "Ladhowal is near Ludhiana. Its food park provides shared facilities for processing local farm produce."
+    },
+    "hi": {
+      "stem": "लाढोवाल का मेगा फूड पार्क किस नगर के पास है?",
+      "options": [
+        "पठानकोट",
+        "अमृतसर",
+        "बठिंडा",
+        "लुधियाना"
+      ],
+      "explanation": "लाढोवाल लुधियाना के पास है। इसके फूड पार्क में स्थानीय कृषि उपज के प्रसंस्करण के लिए साझा सुविधाएँ हैं।"
+    },
+    "pa": {
+      "stem": "ਲਾਢੋਵਾਲ ਦਾ ਮੈਗਾ ਫੂਡ ਪਾਰਕ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਕੋਲ ਹੈ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਬਠਿੰਡਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਲਾਢੋਵਾਲ ਲੁਧਿਆਣੇ ਨੇੜੇ ਹੈ। ਇੱਥੋਂ ਦੇ ਫੂਡ ਪਾਰਕ ਵਿੱਚ ਸਥਾਨਕ ਖੇਤੀ ਉਪਜ ਦੀ ਪ੍ਰੋਸੈਸਿੰਗ ਲਈ ਸਾਂਝੀਆਂ ਸਹੂਲਤਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "edfc"
+    ],
+    "aliases": [
+      "GAP-1261"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which town near Ludhiana marks the Punjab end of the Eastern Dedicated Freight Corridor?",
+      "options": [
+        "Doraha",
+        "Khanna",
+        "Sahnewal",
+        "Jagraon"
+      ],
+      "explanation": "The railway corridor for goods trains extends from Sahnewal towards Haryana and Uttar Pradesh."
+    },
+    "hi": {
+      "stem": "लुधियाना के पास किस कस्बे से पूर्वी समर्पित माल ढुलाई गलियारा शुरू होता है?",
+      "options": [
+        "दोराहा",
+        "खन्ना",
+        "साहनेवाल",
+        "जगराँव"
+      ],
+      "explanation": "मालगाड़ियों के लिए बना यह रेल मार्ग साहनेवाल से हरियाणा और उत्तर प्रदेश की ओर जाता है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਨੇੜੇ ਕਿਹੜੇ ਕਸਬੇ ਤੋਂ ਮਾਲ ਢੋਆਈ ਲਈ ਬਣਿਆ ਪੂਰਬੀ ਰੇਲ ਗਲਿਆਰਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਦੋਰਾਹਾ",
+        "ਖੰਨਾ",
+        "ਸਾਹਨੇਵਾਲ",
+        "ਜਗਰਾਉਂ"
+      ],
+      "explanation": "ਮਾਲ ਗੱਡੀਆਂ ਲਈ ਬਣਿਆ ਇਹ ਰੇਲ ਮਾਰਗ ਸਾਹਨੇਵਾਲ ਤੋਂ ਹਰਿਆਣਾ ਅਤੇ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵੱਲ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 57,
+    "difficulty": "Hard",
+    "sources": [
+      "icd"
+    ],
+    "aliases": [
+      "GAP-1262"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which freight facility does the Container Corporation of India operate at Dhandari Kalan in Ludhiana?",
+      "options": [
+        "Air cargo terminal",
+        "Inland container depot",
+        "Oil terminal",
+        "Grain silo"
+      ],
+      "explanation": "The depot near Dhandari railway station handles containers inland. Such a facility is also called a dry port."
+    },
+    "hi": {
+      "stem": "लुधियाना के ढंडारी कलाँ में भारतीय कंटेनर निगम किस सुविधा का संचालन करता है?",
+      "options": [
+        "हवाई माल टर्मिनल",
+        "अंतर्देशीय कंटेनर डिपो",
+        "तेल टर्मिनल",
+        "अनाज साइलो"
+      ],
+      "explanation": "ढंडारी रेलवे स्टेशन के पास इस डिपो में कंटेनरों की लदाई और उतराई होती है। इसे शुष्क बंदरगाह भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਦੇ ਢੰਡਾਰੀ ਕਲਾਂ ਵਿੱਚ ਭਾਰਤੀ ਕੰਟੇਨਰ ਨਿਗਮ ਕਿਹੜੀ ਸਹੂਲਤ ਚਲਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਹਵਾਈ ਮਾਲ ਟਰਮੀਨਲ",
+        "ਅੰਦਰੂਨੀ ਕੰਟੇਨਰ ਡਿਪੂ",
+        "ਤੇਲ ਟਰਮੀਨਲ",
+        "ਅਨਾਜ ਦਾ ਸਾਈਲੋ"
+      ],
+      "explanation": "ਢੰਡਾਰੀ ਰੇਲਵੇ ਸਟੇਸ਼ਨ ਨੇੜੇ ਇਸ ਡਿਪੂ ਵਿੱਚ ਕੰਟੇਨਰ ਲੱਦੇ ਅਤੇ ਲਾਹੇ ਜਾਂਦੇ ਹਨ। ਇਸ ਨੂੰ ਖ਼ੁਸ਼ਕ ਬੰਦਰਗਾਹ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 57,
+    "difficulty": "Easy",
+    "sources": [
+      "ctr"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which country provided technical cooperation to set up the Central Tool Room in Ludhiana?",
+      "options": [
+        "Britain",
+        "Germany",
+        "Japan",
+        "France"
+      ],
+      "explanation": "The Federal Republic of Germany provided technical assistance. The Punjab government supported the project for small industries."
+    },
+    "hi": {
+      "stem": "लुधियाना में केंद्रीय टूल रूम स्थापित करने के लिए किस देश ने तकनीकी सहयोग दिया?",
+      "options": [
+        "ब्रिटेन",
+        "जर्मनी",
+        "जापान",
+        "फ्रांस"
+      ],
+      "explanation": "जर्मनी के संघीय गणराज्य ने तकनीकी सहायता दी। पंजाब सरकार ने छोटे उद्योगों के लिए इस परियोजना में सहयोग दिया।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਸੈਂਟਰਲ ਟੂਲ ਰੂਮ ਕਾਇਮ ਕਰਨ ਲਈ ਕਿਸ ਦੇਸ਼ ਨੇ ਤਕਨੀਕੀ ਸਹਿਯੋਗ ਦਿੱਤਾ?",
+      "options": [
+        "ਬਰਤਾਨੀਆ",
+        "ਜਰਮਨੀ",
+        "ਜਪਾਨ",
+        "ਫ਼ਰਾਂਸ"
+      ],
+      "explanation": "ਜਰਮਨੀ ਦੇ ਸੰਘੀ ਗਣਰਾਜ ਨੇ ਤਕਨੀਕੀ ਸਹਾਇਤਾ ਦਿੱਤੀ। ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ ਛੋਟੇ ਉਦਯੋਗਾਂ ਲਈ ਇਸ ਪ੍ਰਾਜੈਕਟ ਵਿੱਚ ਸਹਿਯੋਗ ਦਿੱਤਾ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 57,
+    "difficulty": "Medium",
+    "sources": [
+      "bik"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab city was the site of the bicycle research and development project documented by UNIDO?",
+      "options": [
+        "Mohali",
+        "Batala",
+        "Jalandhar",
+        "Ludhiana"
+      ],
+      "explanation": "The research centre in Ludhiana provided technical support for the local bicycle industry, including component testing."
+    },
+    "hi": {
+      "stem": "संयुक्त राष्ट्र औद्योगिक विकास संगठन की रिपोर्ट में वर्णित साइकिल अनुसंधान एवं विकास परियोजना पंजाब के किस शहर में थी?",
+      "options": [
+        "मोहाली",
+        "बटाला",
+        "जालंधर",
+        "लुधियाना"
+      ],
+      "explanation": "लुधियाना के इस केंद्र ने स्थानीय साइकिल उद्योग को पुर्जों की जाँच जैसी तकनीकी सेवाएँ दीं।"
+    },
+    "pa": {
+      "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਸੰਗਠਨ ਦੀ ਰਿਪੋਰਟ ਵਿੱਚ ਦਰਜ ਸਾਈਕਲ ਖੋਜ ਤੇ ਵਿਕਾਸ ਪ੍ਰਾਜੈਕਟ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਮੁਹਾਲੀ",
+        "ਬਟਾਲਾ",
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਲੁਧਿਆਣੇ ਦੇ ਇਸ ਕੇਂਦਰ ਨੇ ਸਥਾਨਕ ਸਾਈਕਲ ਉਦਯੋਗ ਨੂੰ ਪੁਰਜ਼ਿਆਂ ਦੀ ਜਾਂਚ ਵਰਗੀਆਂ ਤਕਨੀਕੀ ਸੇਵਾਵਾਂ ਦਿੱਤੀਆਂ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 58,
+    "difficulty": "Easy",
+    "sources": [
+      "j",
+      "sg"
+    ],
+    "aliases": [
+      "002",
+      "013",
+      "QL-176-R01",
+      "MTF-023"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Punjab city is a major centre for sports-goods manufacturing?",
+      "options": [
+        "Ludhiana",
+        "Patiala",
+        "Jalandhar",
+        "Amritsar"
+      ],
+      "explanation": "Jalandhar’s small and medium enterprises manufacture footballs, hockey sticks and cricket bats for the sports trade."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन-सा शहर खेल-सामान निर्माण का प्रमुख केंद्र है?",
+      "options": [
+        "लुधियाना",
+        "पटियाला",
+        "जालंधर",
+        "अमृतसर"
+      ],
+      "explanation": "जालंधर के छोटे और मझोले कारखानों में फुटबॉल, हॉकी स्टिक और क्रिकेट के बल्ले बनते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਖੇਡਾਂ ਦਾ ਸਾਮਾਨ ਬਣਾਉਣ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਦੇ ਛੋਟੇ ਤੇ ਦਰਮਿਆਨੇ ਕਾਰਖਾਨਿਆਂ ਵਿੱਚ ਫੁੱਟਬਾਲ, ਹਾਕੀ ਸਟਿੱਕਾਂ ਤੇ ਕ੍ਰਿਕਟ ਦੇ ਬੱਲੇ ਬਣਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "js"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Jalandhar industry produces spanners, pliers and hammers?",
+      "options": [
+        "Hand tools",
+        "Auto components",
+        "Surgical instruments",
+        "Lathes"
+      ],
+      "explanation": "These tools are operated by hand. Jalandhar’s manufacturers forge steel into tool shapes and finish the working surfaces."
+    },
+    "hi": {
+      "stem": "जालंधर में पाना, प्लास और हथौड़ा बनाने वाली इकाइयाँ किस उद्योग का हिस्सा हैं?",
+      "options": [
+        "हाथ के औज़ार",
+        "वाहनों के पुर्जे",
+        "शल्य चिकित्सा के उपकरण",
+        "खराद मशीनें"
+      ],
+      "explanation": "ये औज़ार हाथ से चलाए जाते हैं। जालंधर में इस्पात को फोर्जिंग से आकार देकर औज़ारों की सतह तैयार की जाती है।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਵਿੱਚ ਪਾਨੇ, ਪਲਾਸ ਤੇ ਹਥੌੜੇ ਬਣਾਉਣ ਵਾਲੀਆਂ ਇਕਾਈਆਂ ਕਿਹੜੇ ਉਦਯੋਗ ਦਾ ਹਿੱਸਾ ਹਨ?",
+      "options": [
+        "ਹੱਥ ਨਾਲ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਔਜ਼ਾਰ",
+        "ਵਾਹਨਾਂ ਦੇ ਪੁਰਜ਼ੇ",
+        "ਸਰਜਰੀ ਦੇ ਔਜ਼ਾਰ",
+        "ਖਰਾਦ ਮਸ਼ੀਨਾਂ"
+      ],
+      "explanation": "ਇਹ ਔਜ਼ਾਰ ਹੱਥ ਨਾਲ ਚਲਾਏ ਜਾਂਦੇ ਹਨ। ਜਲੰਧਰ ਵਿੱਚ ਸਟੀਲ ਨੂੰ ਕੁੱਟ ਕੇ ਆਕਾਰ ਦੇਣ ਮਗਰੋਂ ਔਜ਼ਾਰਾਂ ਦੀ ਸਤਹ ਨੂੰ ਤਰਾਸ਼ਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "jalandharPlan",
+      "tan"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which process is used in Jalandhar’s leather industry to preserve hides and make them durable?",
+      "options": [
+        "Spinning",
+        "Leather tanning",
+        "Pressing",
+        "Dyeing"
+      ],
+      "explanation": "Tanning stabilises the fibres in a hide. Dyeing changes its colour and cannot replace this step."
+    },
+    "hi": {
+      "stem": "जालंधर के चमड़ा उद्योग में खाल को सड़ने से बचाने और टिकाऊ बनाने के लिए कौन-सी प्रक्रिया अपनाई जाती है?",
+      "options": [
+        "कताई",
+        "चमड़ा पकाना",
+        "दबाना",
+        "रंगाई"
+      ],
+      "explanation": "चर्मशोधन से खाल के रेशे टिकाऊ बनते हैं। रंगाई केवल रंग बदलती है।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੇ ਚਮੜਾ ਉਦਯੋਗ ਵਿੱਚ ਖੱਲ ਨੂੰ ਸੜਨ ਤੋਂ ਬਚਾਉਣ ਤੇ ਹੰਢਣਸਾਰ ਬਣਾਉਣ ਲਈ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਕਤਾਈ",
+        "ਚਮੜਾ ਪਕਾਉਣਾ",
+        "ਦਬਾਉਣਾ",
+        "ਰੰਗਾਈ"
+      ],
+      "explanation": "ਚਮੜਾ ਪਕਾਉਣ ਨਾਲ ਖੱਲ ਦੇ ਰੇਸ਼ੇ ਟਿਕਾਊ ਬਣਦੇ ਹਨ। ਰੰਗਾਈ ਨਾਲ ਸਿਰਫ਼ ਰੰਗ ਬਦਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "jalandharPlan"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "A Jalandhar unit makes scalpels and artery forceps. Which industry does it supply?",
+      "options": [
+        "Auto components",
+        "Sports goods",
+        "Hand tools",
+        "Surgical instruments"
+      ],
+      "explanation": "Scalpels make incisions and artery forceps clamp blood vessels. Both are products of Jalandhar’s surgical instrument industry."
+    },
+    "hi": {
+      "stem": "जालंधर की एक इकाई ऑपरेशन में काम आने वाले स्कैल्पल और धमनी पकड़ने के फोर्सेप बनाती है। यह किस उद्योग से जुड़ी है?",
+      "options": [
+        "वाहनों के पुर्जे",
+        "खेल का सामान",
+        "हाथ के औज़ार",
+        "शल्य चिकित्सा के उपकरण"
+      ],
+      "explanation": "स्कैल्पल से चीरा लगाया जाता है और फोर्सेप से रक्त वाहिका दबाई जाती है। दोनों जालंधर में बनने वाले शल्य उपकरण हैं।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੀ ਇੱਕ ਇਕਾਈ ਅਪਰੇਸ਼ਨ ਵੇਲੇ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਸਕੈਲਪਲ ਤੇ ਧਮਣੀ ਫੜਨ ਵਾਲੇ ਫੋਰਸੈਪ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਕਿਹੜੇ ਉਦਯੋਗ ਨਾਲ ਜੁੜੀ ਹੈ?",
+      "options": [
+        "ਵਾਹਨਾਂ ਦੇ ਪੁਰਜ਼ੇ",
+        "ਖੇਡਾਂ ਦਾ ਸਾਮਾਨ",
+        "ਹੱਥ ਨਾਲ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਔਜ਼ਾਰ",
+        "ਸਰਜਰੀ ਦੇ ਔਜ਼ਾਰ"
+      ],
+      "explanation": "ਸਕੈਲਪਲ ਨਾਲ ਚੀਰਾ ਲਾਇਆ ਜਾਂਦਾ ਹੈ ਤੇ ਫੋਰਸੈਪ ਨਾਲ ਖ਼ੂਨ ਦੀ ਨਾੜੀ ਦੱਬੀ ਜਾਂਦੀ ਹੈ। ਦੋਵੇਂ ਜਲੰਧਰ ਵਿੱਚ ਬਣਦੇ ਸਰਜਰੀ ਦੇ ਔਜ਼ਾਰ ਹਨ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 58,
+    "difficulty": "Hard",
+    "sources": [
+      "j"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "From which city, now in Pakistan, did many of Jalandhar's sports-goods makers come in 1947?",
+      "options": [
+        "Peshawar",
+        "Karachi",
+        "Multan",
+        "Sialkot"
+      ],
+      "explanation": "Sialkot was an established centre for sports equipment before 1947. Migrant artisans brought these skills to Jalandhar during Partition."
+    },
+    "hi": {
+      "stem": "1947 में जालंधर के कई खेल-सामान निर्माता वर्तमान पाकिस्तान के किस शहर से आए?",
+      "options": [
+        "पेशावर",
+        "कराची",
+        "मुल्तान",
+        "सियालकोट"
+      ],
+      "explanation": "1947 से पहले सियालकोट खेल सामग्री का प्रमुख केंद्र था। विभाजन के समय वहाँ से आए कारीगर यह हुनर जालंधर लाए।"
+    },
+    "pa": {
+      "stem": "1947 ਵਿੱਚ ਜਲੰਧਰ ਦੇ ਕਈ ਖੇਡ ਸਾਮਾਨ ਬਣਾਉਣ ਵਾਲੇ ਅੱਜ ਦੇ ਪਾਕਿਸਤਾਨ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਤੋਂ ਆਏ?",
+      "options": [
+        "ਪਿਸ਼ਾਵਰ",
+        "ਕਰਾਚੀ",
+        "ਮੁਲਤਾਨ",
+        "ਸਿਆਲਕੋਟ"
+      ],
+      "explanation": "1947 ਤੋਂ ਪਹਿਲਾਂ ਸਿਆਲਕੋਟ ਖੇਡ ਸਮਾਨ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਸੀ। ਵੰਡ ਵੇਲੇ ਉੱਥੋਂ ਆਏ ਕਾਰੀਗਰ ਇਹ ਹੁਨਰ ਜਲੰਧਰ ਲਿਆਏ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 58,
+    "difficulty": "Easy",
+    "sources": [
+      "kh"
+    ],
+    "aliases": [
+      "GAP-1173"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which district is MARKFED’s canning unit at Chuharwali?",
+      "options": [
+        "Kapurthala",
+        "Ludhiana",
+        "Jalandhar",
+        "Hoshiarpur"
+      ],
+      "explanation": "MARKFED lists its canning unit at Chuharwali on Adampur Road in Jalandhar district."
+    },
+    "hi": {
+      "stem": "चूहड़वाली स्थित मार्कफेड की डिब्बाबंदी इकाई किस ज़िले में है?",
+      "options": [
+        "कपूरथला",
+        "लुधियाना",
+        "जालंधर",
+        "होशियारपुर"
+      ],
+      "explanation": "मार्कफेड की डिब्बाबंदी इकाई जालंधर ज़िले में आदमपुर रोड पर चूहड़वाली में है।"
+    },
+    "pa": {
+      "stem": "ਚੂਹੜਵਾਲੀ ਵਿੱਚ ਮਾਰਕਫੈੱਡ ਦੀ ਡੱਬਾਬੰਦੀ ਇਕਾਈ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਮਾਰਕਫੈੱਡ ਦੀ ਡੱਬਾਬੰਦੀ ਇਕਾਈ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਆਦਮਪੁਰ ਰੋਡ ਉੱਤੇ ਚੂਹੜਵਾਲੀ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "hand"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year was the Central Institute of Hand Tools established in Jalandhar?",
+      "options": [
+        "1973",
+        "1993",
+        "1963",
+        "1983"
+      ],
+      "explanation": "The institute was set up in 1983 to train workers and provide technical support to tool manufacturers."
+    },
+    "hi": {
+      "stem": "जालंधर में केंद्रीय हस्त औज़ार संस्थान की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1973",
+        "1993",
+        "1963",
+        "1983"
+      ],
+      "explanation": "इस संस्थान की स्थापना 1983 में कामगारों के प्रशिक्षण और औज़ार निर्माताओं की तकनीकी सहायता के लिए हुई।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਵਿੱਚ ਸੈਂਟਰਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਹੈਂਡ ਟੂਲਜ਼ ਕਿਹੜੇ ਸਾਲ ਸਥਾਪਤ ਹੋਇਆ?",
+      "options": [
+        "1973",
+        "1993",
+        "1963",
+        "1983"
+      ],
+      "explanation": "ਇਹ ਸੰਸਥਾ 1983 ਵਿੱਚ ਕਾਮਿਆਂ ਨੂੰ ਸਿਖਲਾਈ ਦੇਣ ਤੇ ਔਜ਼ਾਰ ਬਣਾਉਣ ਵਾਲਿਆਂ ਨੂੰ ਤਕਨੀਕੀ ਸਹਾਇਤਾ ਦੇਣ ਲਈ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "hand"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which UN programme helped establish Jalandhar’s Central Institute of Hand Tools?",
+      "options": [
+        "UNICEF",
+        "WFP",
+        "UNDP",
+        "UNEP"
+      ],
+      "explanation": "The Government of India set up the institute with assistance from the United Nations Development Programme and the Punjab government."
+    },
+    "hi": {
+      "stem": "संयुक्त राष्ट्र के किस कार्यक्रम ने जालंधर के केंद्रीय हस्त औज़ार संस्थान की स्थापना में सहायता दी?",
+      "options": [
+        "UNICEF",
+        "WFP",
+        "UNDP",
+        "UNEP"
+      ],
+      "explanation": "भारत सरकार ने संयुक्त राष्ट्र विकास कार्यक्रम और पंजाब सरकार की सहायता से यह संस्थान बनाया।"
+    },
+    "pa": {
+      "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੇ ਕਿਹੜੇ ਪ੍ਰੋਗਰਾਮ ਨੇ ਜਲੰਧਰ ਦੇ ਸੈਂਟਰਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਹੈਂਡ ਟੂਲਜ਼ ਦੀ ਸਥਾਪਨਾ ਵਿੱਚ ਮਦਦ ਕੀਤੀ?",
+      "options": [
+        "UNICEF",
+        "WFP",
+        "UNDP",
+        "UNEP"
+      ],
+      "explanation": "ਭਾਰਤ ਸਰਕਾਰ ਨੇ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਤੇ ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ ਮਦਦ ਨਾਲ ਇਹ ਸੰਸਥਾ ਬਣਾਈ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 58,
+    "difficulty": "Medium",
+    "sources": [
+      "js"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which process shapes a heated steel blank between dies in a Jalandhar spanner factory?",
+      "options": [
+        "Forging",
+        "Machining",
+        "Welding",
+        "Iron casting"
+      ],
+      "explanation": "Forging shapes solid metal by pressure or blows. Casting requires liquid metal to fill a mould."
+    },
+    "hi": {
+      "stem": "जालंधर में पाना बनाने के कारखाने में गर्म इस्पात को दो डाइयों के बीच दबाकर आकार देने की प्रक्रिया क्या कहलाती है?",
+      "options": [
+        "धातु को पीटकर आकार देना",
+        "मशीन से धातु की कटाई",
+        "वेल्डिंग",
+        "लोहे की ढलाई"
+      ],
+      "explanation": "फोर्जिंग में ठोस धातु पर दबाव या चोट से आकार बनता है। ढलाई में पिघली धातु साँचे में भरी जाती है।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੇ ਪਾਨੇ ਬਣਾਉਣ ਵਾਲੇ ਕਾਰਖਾਨੇ ਵਿੱਚ ਗਰਮ ਸਟੀਲ ਨੂੰ ਦੋ ਡਾਈਆਂ ਵਿਚਕਾਰ ਦਬਾ ਕੇ ਆਕਾਰ ਦੇਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਧਾਤ ਨੂੰ ਕੁੱਟ ਕੇ ਆਕਾਰ ਦੇਣਾ",
+        "ਮਸ਼ੀਨ ਨਾਲ ਧਾਤ ਦੀ ਕਟਾਈ",
+        "ਵੈਲਡਿੰਗ",
+        "ਲੋਹੇ ਦੀ ਢਲਾਈ"
+      ],
+      "explanation": "ਫੋਰਜਿੰਗ ਵਿੱਚ ਠੋਸ ਧਾਤ ਨੂੰ ਦਬਾ ਕੇ ਜਾਂ ਸੱਟ ਮਾਰ ਕੇ ਆਕਾਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਢਲਾਈ ਵਿੱਚ ਪਿਘਲੀ ਧਾਤ ਸਾਂਚੇ ਵਿੱਚ ਪਾਈ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 58,
+    "difficulty": "Hard",
+    "sources": [
+      "tube"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is the main purpose of the common effluent treatment plant at Jalandhar’s Leather Complex?",
+      "options": [
+        "Drying leather",
+        "Treating wastewater",
+        "Grading hides",
+        "Preparing dyes"
+      ],
+      "explanation": "Several tanneries send wastewater to one facility so pollutants can be removed before discharge."
+    },
+    "hi": {
+      "stem": "जालंधर के लेदर कॉम्प्लेक्स में साझा शोधन संयंत्र का मुख्य कार्य क्या है?",
+      "options": [
+        "चमड़ा सुखाना",
+        "अपशिष्ट जल का शोधन",
+        "खालों की छँटाई",
+        "रंग तैयार करना"
+      ],
+      "explanation": "कई इकाइयों का दूषित पानी एक ही संयंत्र में पहुँचता है जहाँ निकासी से पहले प्रदूषक हटाए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੇ ਲੈਦਰ ਕੰਪਲੈਕਸ ਵਿੱਚ ਸਾਂਝੇ ਟਰੀਟਮੈਂਟ ਪਲਾਂਟ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+      "options": [
+        "ਚਮੜਾ ਸੁਕਾਉਣਾ",
+        "ਗੰਦੇ ਪਾਣੀ ਦੀ ਸਫ਼ਾਈ",
+        "ਖੱਲਾਂ ਦੀ ਛਾਂਟੀ",
+        "ਰੰਗ ਤਿਆਰ ਕਰਨਾ"
+      ],
+      "explanation": "ਕਈ ਇਕਾਈਆਂ ਦਾ ਗੰਦਾ ਪਾਣੀ ਇੱਕੋ ਪਲਾਂਟ ਵਿੱਚ ਆਉਂਦਾ ਹੈ ਜਿੱਥੇ ਨਿਕਾਸੀ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਦੂਸ਼ਕ ਹਟਾਏ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 58,
+    "difficulty": "Easy",
+    "sources": [
+      "hand",
+      "ctr"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which institute in Jalandhar offers training in computer-aided design and CNC machining for toolmakers?",
+      "options": [
+        "Central Tool Room",
+        "Central Institute of Hand Tools",
+        "Bicycle Research and Development Centre",
+        "National Institute of Secondary Steel Technology"
+      ],
+      "explanation": "The Central Institute of Hand Tools trains technicians at Jalandhar. The Central Tool Room is in Ludhiana."
+    },
+    "hi": {
+      "stem": "जालंधर का कौन-सा संस्थान औज़ार बनाने वालों को कंप्यूटर की सहायता से डिज़ाइन और सीएनसी मशीनिंग का प्रशिक्षण देता है?",
+      "options": [
+        "केंद्रीय टूल रूम",
+        "केंद्रीय हस्त औज़ार संस्थान",
+        "साइकिल अनुसंधान एवं विकास केंद्र",
+        "राष्ट्रीय द्वितीयक इस्पात प्रौद्योगिकी संस्थान"
+      ],
+      "explanation": "केंद्रीय हस्त औज़ार संस्थान जालंधर में तकनीशियनों को प्रशिक्षण देता है। केंद्रीय टूल रूम लुधियाना में है।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੀ ਕਿਹੜੀ ਸੰਸਥਾ ਔਜ਼ਾਰ ਬਣਾਉਣ ਵਾਲਿਆਂ ਨੂੰ ਕੰਪਿਊਟਰ ਦੀ ਮਦਦ ਨਾਲ ਡਿਜ਼ਾਈਨ ਤੇ ਸੀਐੱਨਸੀ ਮਸ਼ੀਨਿੰਗ ਦੀ ਸਿਖਲਾਈ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਸੈਂਟਰਲ ਟੂਲ ਰੂਮ",
+        "ਸੈਂਟਰਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਹੈਂਡ ਟੂਲਜ਼",
+        "ਸਾਈਕਲ ਖੋਜ ਤੇ ਵਿਕਾਸ ਕੇਂਦਰ",
+        "ਨੈਸ਼ਨਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਸੈਕੰਡਰੀ ਸਟੀਲ ਟੈਕਨਾਲੋਜੀ"
+      ],
+      "explanation": "ਸੈਂਟਰਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਹੈਂਡ ਟੂਲਜ਼ ਜਲੰਧਰ ਵਿੱਚ ਤਕਨੀਸ਼ੀਅਨਾਂ ਨੂੰ ਸਿਖਲਾਈ ਦਿੰਦਾ ਹੈ। ਸੈਂਟਰਲ ਟੂਲ ਰੂਮ ਲੁਧਿਆਣੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 401,
+    "ql": 59,
+    "difficulty": "Easy",
+    "sources": [
+      "steel2"
+    ],
+    "aliases": [
+      "003",
+      "011",
+      "019",
+      "020"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab town has a concentration of steel re-rolling mills supplied by local furnaces?",
+      "options": [
+        "Jalandhar",
+        "Batala",
+        "Ludhiana",
+        "Mandi Gobindgarh"
+      ],
+      "explanation": "Mandi Gobindgarh’s mills roll semi-finished steel into bars and sections. Nearby furnaces supply material to these mills."
+    },
+    "hi": {
+      "stem": "पंजाब के किस नगर में स्थानीय भट्ठियों से इस्पात लेने वाली री-रोलिंग मिलों का बड़ा समूह है?",
+      "options": [
+        "जालंधर",
+        "बटाला",
+        "लुधियाना",
+        "मंडी गोबिंदगढ़"
+      ],
+      "explanation": "मंडी गोबिंदगढ़ की मिलें अधबने इस्पात से छड़ें और अलग-अलग आकार के खंड बनाती हैं। पास की भट्ठियाँ इन्हें माल देती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸਥਾਨਕ ਭੱਠੀਆਂ ਤੋਂ ਸਟੀਲ ਲੈਣ ਵਾਲੀਆਂ ਰੀ-ਰੋਲਿੰਗ ਮਿੱਲਾਂ ਦਾ ਵੱਡਾ ਸਮੂਹ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਬਟਾਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ"
+      ],
+      "explanation": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਦੀਆਂ ਮਿੱਲਾਂ ਅੱਧ-ਤਿਆਰ ਸਟੀਲ ਤੋਂ ਛੜਾਂ ਤੇ ਵੱਖ-ਵੱਖ ਆਕਾਰ ਦੇ ਹਿੱਸੇ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਨੇੜਲੀਆਂ ਭੱਠੀਆਂ ਇਨ੍ਹਾਂ ਨੂੰ ਮਾਲ ਦਿੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 402,
+    "ql": 59,
+    "difficulty": "Medium",
+    "sources": [
+      "bat"
+    ],
+    "aliases": [
+      "004",
+      "021",
+      "022"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Punjab city has a long-established cast-iron and machine-tools industry?",
+      "options": [
+        "Kapurthala",
+        "Mandi Gobindgarh",
+        "Batala",
+        "Hoshiarpur"
+      ],
+      "explanation": "Batala in Gurdaspur district combines iron foundries with workshops that make machine tools such as lathes."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन-सा शहर लंबे समय से कास्ट आयरन और मशीन टूल्स उद्योग के लिए प्रसिद्ध औद्योगिक केंद्र है?",
+      "options": [
+        "कपूरथला",
+        "मंडी गोबिंदगढ़",
+        "बटाला",
+        "होशियारपुर"
+      ],
+      "explanation": "गुरदासपुर ज़िले के बटाला में लोहे की ढलाई के साथ खराद जैसी मशीनें भी बनाई जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਕਾਸਟ ਆਇਰਨ ਅਤੇ ਮਸ਼ੀਨ ਟੂਲ ਉਦਯੋਗ ਦਾ ਕੇਂਦਰ ਰਿਹਾ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ",
+        "ਬਟਾਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਬਟਾਲੇ ਵਿੱਚ ਲੋਹੇ ਦੀ ਢਲਾਈ ਦੇ ਨਾਲ ਖਰਾਦ ਵਰਗੀਆਂ ਮਸ਼ੀਨਾਂ ਵੀ ਬਣਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 403,
+    "ql": 59,
+    "difficulty": "Easy",
+    "sources": [
+      "steel"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where is the National Institute of Secondary Steel Technology located in Punjab?",
+      "options": [
+        "Mohali",
+        "Batala",
+        "Ludhiana",
+        "Mandi Gobindgarh"
+      ],
+      "explanation": "The institute is on the Sirhind side of Mandi Gobindgarh in Fatehgarh Sahib district. It provides testing and training for steel units."
+    },
+    "hi": {
+      "stem": "पंजाब में राष्ट्रीय द्वितीयक इस्पात प्रौद्योगिकी संस्थान कहाँ स्थित है?",
+      "options": [
+        "मोहाली",
+        "बटाला",
+        "लुधियाना",
+        "मंडी गोबिंदगढ़"
+      ],
+      "explanation": "यह संस्थान फ़तेहगढ़ साहिब ज़िले में मंडी गोबिंदगढ़ की सरहिंद वाली ओर है। यह इस्पात इकाइयों को परीक्षण और प्रशिक्षण सेवाएँ देता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਨੈਸ਼ਨਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਸੈਕੰਡਰੀ ਸਟੀਲ ਟੈਕਨਾਲੋਜੀ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਮੁਹਾਲੀ",
+        "ਬਟਾਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ"
+      ],
+      "explanation": "ਇਹ ਸੰਸਥਾ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਦੇ ਸਰਹਿੰਦ ਵਾਲੇ ਪਾਸੇ ਹੈ। ਇਹ ਸਟੀਲ ਇਕਾਈਆਂ ਨੂੰ ਜਾਂਚ ਤੇ ਸਿਖਲਾਈ ਦੀਆਂ ਸੇਵਾਵਾਂ ਦਿੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 404,
+    "ql": 59,
+    "difficulty": "Medium",
+    "sources": [
+      "steel3"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "When did the Union Ministry of Steel establish the National Institute of Secondary Steel Technology in Punjab?",
+      "options": [
+        "2007",
+        "1997",
+        "1987",
+        "1977"
+      ],
+      "explanation": "The ministry established the institute as a registered society on 18 August 1987."
+    },
+    "hi": {
+      "stem": "केंद्रीय इस्पात मंत्रालय ने पंजाब में राष्ट्रीय द्वितीयक इस्पात प्रौद्योगिकी संस्थान कब स्थापित किया?",
+      "options": [
+        "2007",
+        "1997",
+        "1987",
+        "1977"
+      ],
+      "explanation": "मंत्रालय ने 18 अगस्त 1987 को पंजीकृत सोसाइटी के रूप में संस्थान की स्थापना की।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਇਸਪਾਤ ਮੰਤਰਾਲੇ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਨੈਸ਼ਨਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਸੈਕੰਡਰੀ ਸਟੀਲ ਟੈਕਨਾਲੋਜੀ ਕਦੋਂ ਬਣਾਇਆ?",
+      "options": [
+        "2007",
+        "1997",
+        "1987",
+        "1977"
+      ],
+      "explanation": "ਮੰਤਰਾਲੇ ਨੇ 18 ਅਗਸਤ 1987 ਨੂੰ ਰਜਿਸਟਰਡ ਸੁਸਾਇਟੀ ਵਜੋਂ ਸੰਸਥਾ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 405,
+    "ql": 59,
+    "difficulty": "Hard",
+    "sources": [
+      "steel2"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which input can a Mandi Gobindgarh mill reheat and roll directly into bars?",
+      "options": [
+        "Steel billets",
+        "Coking coal",
+        "Limestone",
+        "Iron ore"
+      ],
+      "explanation": "Billets are semi-finished steel. A rolling mill changes their shape without first extracting iron from ore."
+    },
+    "hi": {
+      "stem": "मंडी गोबिंदगढ़ की मिल किस सामग्री को दोबारा गर्म करके सीधे छड़ों में ढाल सकती है?",
+      "options": [
+        "इस्पात के बिलेट",
+        "कोकिंग कोयला",
+        "चूना पत्थर",
+        "लौह अयस्क"
+      ],
+      "explanation": "बिलेट अधबना इस्पात है। मिल में उसे रोलरों से आकार दिया जाता है। अयस्क से पहले लोहा निकालना पड़ता है।"
+    },
+    "pa": {
+      "stem": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਦੀ ਮਿੱਲ ਕਿਹੜੀ ਸਮੱਗਰੀ ਨੂੰ ਮੁੜ ਗਰਮ ਕਰ ਕੇ ਰੋਲਰਾਂ ਰਾਹੀਂ ਸਿੱਧਾ ਛੜਾਂ ਵਿੱਚ ਬਦਲ ਸਕਦੀ ਹੈ?",
+      "options": [
+        "ਸਟੀਲ ਦੇ ਬਿਲਟ",
+        "ਕੋਕਿੰਗ ਕੋਲਾ",
+        "ਚੂਨਾ ਪੱਥਰ",
+        "ਲੋਹਾ ਕੱਢਣ ਵਾਲੀ ਕੱਚੀ ਧਾਤ"
+      ],
+      "explanation": "ਬਿਲਟ ਅੱਧ-ਤਿਆਰ ਸਟੀਲ ਹੁੰਦੇ ਹਨ। ਮਿੱਲ ਵਿੱਚ ਰੋਲਰਾਂ ਨਾਲ ਇਨ੍ਹਾਂ ਨੂੰ ਆਕਾਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਕੱਚੀ ਧਾਤ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਲੋਹਾ ਕੱਢਣਾ ਪੈਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 406,
+    "ql": 59,
+    "difficulty": "Medium",
+    "sources": [
+      "bat"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "A Batala foundry pours molten iron into a sand mould to make a machine bed. Which process is this?",
+      "options": [
+        "Iron casting",
+        "Forging",
+        "Machining",
+        "Welding"
+      ],
+      "explanation": "In casting, liquid metal takes the shape of the mould as it solidifies. Machining may follow to finish the surface."
+    },
+    "hi": {
+      "stem": "बटाला के कारखाने में मशीन का आधार बनाने के लिए पिघला लोहा रेत के साँचे में डाला जाता है। यह कौन-सी प्रक्रिया है?",
+      "options": [
+        "लोहे की ढलाई",
+        "धातु को पीटकर आकार देना",
+        "मशीन से धातु की कटाई",
+        "वेल्डिंग"
+      ],
+      "explanation": "ढलाई में तरल धातु जमकर साँचे का आकार लेती है। सतह को चिकना करने के लिए बाद में मशीन से कटाई की जा सकती है।"
+    },
+    "pa": {
+      "stem": "ਬਟਾਲੇ ਦੇ ਕਾਰਖਾਨੇ ਵਿੱਚ ਮਸ਼ੀਨ ਦਾ ਆਧਾਰ ਬਣਾਉਣ ਲਈ ਪਿਘਲਿਆ ਲੋਹਾ ਰੇਤ ਦੇ ਸਾਂਚੇ ਵਿੱਚ ਪਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+      "options": [
+        "ਲੋਹੇ ਦੀ ਢਲਾਈ",
+        "ਧਾਤ ਨੂੰ ਕੁੱਟ ਕੇ ਆਕਾਰ ਦੇਣਾ",
+        "ਮਸ਼ੀਨ ਨਾਲ ਧਾਤ ਦੀ ਕਟਾਈ",
+        "ਵੈਲਡਿੰਗ"
+      ],
+      "explanation": "ਢਲਾਈ ਵਿੱਚ ਤਰਲ ਧਾਤ ਜੰਮ ਕੇ ਸਾਂਚੇ ਦਾ ਆਕਾਰ ਲੈ ਲੈਂਦੀ ਹੈ। ਸਤਹ ਨੂੰ ਪੱਧਰਾ ਕਰਨ ਲਈ ਬਾਅਦ ਵਿੱਚ ਮਸ਼ੀਨ ਨਾਲ ਕਟਾਈ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 407,
+    "ql": 59,
+    "difficulty": "Medium",
+    "sources": [
+      "found2",
+      "bat"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which machine tool turns a rotating shaft against a cutting tool to reduce its diameter in a Batala workshop?",
+      "options": [
+        "Grinding machine",
+        "Lathe",
+        "Drilling machine",
+        "Milling machine"
+      ],
+      "explanation": "A lathe rotates the workpiece while a cutting tool removes metal. This operation is called turning."
+    },
+    "hi": {
+      "stem": "बटाला की कार्यशाला में घूमते शाफ्ट का व्यास घटाने के लिए किस मशीन पर टर्निंग की जाती है?",
+      "options": [
+        "ग्राइंडिंग मशीन",
+        "खराद मशीन",
+        "ड्रिल मशीन",
+        "मिलिंग मशीन"
+      ],
+      "explanation": "खराद पर पुर्जा घूमता है और काटने वाला औज़ार धातु की परत हटाता है। इसे टर्निंग कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਬਟਾਲੇ ਦੀ ਵਰਕਸ਼ਾਪ ਵਿੱਚ ਘੁੰਮਦੇ ਸ਼ਾਫ਼ਟ ਦਾ ਵਿਆਸ ਘਟਾਉਣ ਲਈ ਕਿਹੜੀ ਮਸ਼ੀਨ ਉੱਤੇ ਟਰਨਿੰਗ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਗਰਾਈਂਡਿੰਗ ਮਸ਼ੀਨ",
+        "ਖਰਾਦ ਮਸ਼ੀਨ",
+        "ਡਰਿੱਲ ਮਸ਼ੀਨ",
+        "ਮਿਲਿੰਗ ਮਸ਼ੀਨ"
+      ],
+      "explanation": "ਖਰਾਦ ਉੱਤੇ ਪੁਰਜ਼ਾ ਘੁੰਮਦਾ ਹੈ ਤੇ ਕੱਟਣ ਵਾਲਾ ਔਜ਼ਾਰ ਧਾਤ ਦੀ ਪਰਤ ਲਾਹੁੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਟਰਨਿੰਗ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 408,
+    "ql": 59,
+    "difficulty": "Medium",
+    "sources": [
+      "steel2"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which equipment melts steel scrap by electromagnetic induction in a Mandi Gobindgarh unit?",
+      "options": [
+        "Rolling mill",
+        "Induction furnace",
+        "Shearing machine",
+        "Hydraulic press"
+      ],
+      "explanation": "An induction furnace generates heat in the metal through induced currents. Rolling mills shape steel after it has solidified."
+    },
+    "hi": {
+      "stem": "मंडी गोबिंदगढ़ में इस्पात का कबाड़ विद्युतचुंबकीय प्रेरण से पिघलाने के लिए कौन-सा उपकरण काम आता है?",
+      "options": [
+        "रोलिंग मिल",
+        "इंडक्शन भट्ठी",
+        "कतरने की मशीन",
+        "हाइड्रॉलिक प्रेस"
+      ],
+      "explanation": "इंडक्शन भट्ठी में प्रेरित धाराओं से धातु गर्म होती है। रोलिंग मिल में जम चुके इस्पात को आकार दिया जाता है।"
+    },
+    "pa": {
+      "stem": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਵਿੱਚ ਸਟੀਲ ਦਾ ਕਬਾੜ ਬਿਜਲਈ ਚੁੰਬਕੀ ਪ੍ਰੇਰਣ ਨਾਲ ਪਿਘਲਾਉਣ ਲਈ ਕਿਹੜਾ ਉਪਕਰਨ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਰੋਲਿੰਗ ਮਿੱਲ",
+        "ਇੰਡਕਸ਼ਨ ਭੱਠੀ",
+        "ਕੱਟਣ ਵਾਲੀ ਮਸ਼ੀਨ",
+        "ਹਾਈਡ੍ਰੌਲਿਕ ਪ੍ਰੈੱਸ"
+      ],
+      "explanation": "ਇੰਡਕਸ਼ਨ ਭੱਠੀ ਵਿੱਚ ਪ੍ਰੇਰਿਤ ਬਿਜਲਈ ਧਾਰਾਵਾਂ ਨਾਲ ਧਾਤ ਗਰਮ ਹੁੰਦੀ ਹੈ। ਰੋਲਿੰਗ ਮਿੱਲ ਵਿੱਚ ਜੰਮ ਚੁੱਕੇ ਸਟੀਲ ਨੂੰ ਆਕਾਰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 409,
+    "ql": 59,
+    "difficulty": "Hard",
+    "sources": [
+      "gov",
+      "bat"
+    ],
+    "aliases": [
+      "QL-178-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which pair of districts contains Mandi Gobindgarh and Batala, respectively?",
+      "options": [
+        "Gurdaspur – Fatehgarh Sahib",
+        "Rupnagar – Hoshiarpur",
+        "Fatehgarh Sahib – Gurdaspur",
+        "Rupnagar – Gurdaspur"
+      ],
+      "explanation": "Mandi Gobindgarh is in Fatehgarh Sahib district in Malwa. Batala is in Gurdaspur district in Majha."
+    },
+    "hi": {
+      "stem": "मंडी गोबिंदगढ़ और बटाला क्रमशः किन ज़िलों में हैं?",
+      "options": [
+        "गुरदासपुर – फ़तेहगढ़ साहिब",
+        "रूपनगर – होशियारपुर",
+        "फ़तेहगढ़ साहिब – गुरदासपुर",
+        "रूपनगर – गुरदासपुर"
+      ],
+      "explanation": "मंडी गोबिंदगढ़ मालवा के फ़तेहगढ़ साहिब ज़िले में है। बटाला माझा के गुरदासपुर ज़िले में है।"
+    },
+    "pa": {
+      "stem": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਤੇ ਬਟਾਲਾ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ – ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਰੂਪਨਗਰ – ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ – ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ – ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਮਾਲਵੇ ਦੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਬਟਾਲਾ ਮਾਝੇ ਦੇ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 410,
+    "ql": 59,
+    "difficulty": "Hard",
+    "sources": [
+      "steel2"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In a Mandi Gobindgarh rolling mill, why are billets heated before passing between rollers?",
+      "options": [
+        "To make shaping easier",
+        "To melt the entire billet",
+        "To deposit a zinc coating",
+        "To increase carbon content"
+      ],
+      "explanation": "Heating reduces the force needed to change the shape of solid steel. The billet remains solid throughout rolling."
+    },
+    "hi": {
+      "stem": "मंडी गोबिंदगढ़ की रोलिंग मिल में बिलेट को रोलरों के बीच भेजने से पहले क्यों गर्म किया जाता है?",
+      "options": [
+        "आकार देना आसान बनाने के लिए",
+        "पूरा बिलेट पिघलाने के लिए",
+        "जस्ते की परत चढ़ाने के लिए",
+        "कार्बन की मात्रा बढ़ाने के लिए"
+      ],
+      "explanation": "गर्म इस्पात को आकार देने में कम बल लगता है। रोलिंग के दौरान बिलेट ठोस रहता है।"
+    },
+    "pa": {
+      "stem": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਦੀ ਰੋਲਿੰਗ ਮਿੱਲ ਵਿੱਚ ਬਿਲਟ ਨੂੰ ਰੋਲਰਾਂ ਵਿਚਕਾਰ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਉਂ ਗਰਮ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਆਕਾਰ ਦੇਣਾ ਸੌਖਾ ਬਣਾਉਣ ਲਈ",
+        "ਸਾਰਾ ਬਿਲਟ ਪਿਘਲਾਉਣ ਲਈ",
+        "ਜ਼ਿੰਕ ਦੀ ਪਰਤ ਚੜ੍ਹਾਉਣ ਲਈ",
+        "ਕਾਰਬਨ ਦੀ ਮਾਤਰਾ ਵਧਾਉਣ ਲਈ"
+      ],
+      "explanation": "ਗਰਮ ਸਟੀਲ ਨੂੰ ਆਕਾਰ ਦੇਣ ਲਈ ਘੱਟ ਜ਼ੋਰ ਲੱਗਦਾ ਹੈ। ਰੋਲਿੰਗ ਦੌਰਾਨ ਬਿਲਟ ਠੋਸ ਰਹਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 60,
+    "difficulty": "Easy",
+    "sources": [
+      "hm",
+      "hmel"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which district of Punjab is the Guru Gobind Singh Refinery located?",
+      "options": [
+        "Ludhiana",
+        "Jalandhar",
+        "Amritsar",
+        "Bathinda"
+      ],
+      "explanation": "The refinery is at Phullokari village in Talwandi Sabo tehsil of Bathinda district."
+    },
+    "hi": {
+      "stem": "गुरु गोबिंद सिंह रिफाइनरी पंजाब के किस जिले में है?",
+      "options": [
+        "लुधियाना",
+        "जालंधर",
+        "अमृतसर",
+        "बठिंडा"
+      ],
+      "explanation": "यह रिफाइनरी बठिंडा जिले की तलवंडी साबो तहसील के फुल्लोखरी गाँव में है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਰਿਫਾਇਨਰੀ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਇਹ ਰਿਫਾਇਨਰੀ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਤਲਵੰਡੀ ਸਾਬੋ ਤਹਿਸੀਲ ਦੇ ਪਿੰਡ ਫੁੱਲੋਖਰੀ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 502,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "raj"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Near which town in Patiala district does Nabha Power operate two 700 MW generating units?",
+      "options": [
+        "Samana",
+        "Patran",
+        "Nabha",
+        "Rajpura"
+      ],
+      "explanation": "Nabha Power’s plant is near Rajpura. Its two units have a combined installed capacity of 1,400 MW."
+    },
+    "hi": {
+      "stem": "पटियाला ज़िले में नाभा पावर लिमिटेड की 700 मेगावाट की दो इकाइयाँ किस नगर के पास स्थित हैं?",
+      "options": [
+        "समाना",
+        "पातड़ां",
+        "नाभा",
+        "राजपुरा"
+      ],
+      "explanation": "नाभा पावर का संयंत्र राजपुरा के पास है। दोनों इकाइयों की कुल स्थापित क्षमता 1,400 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਾਭਾ ਪਾਵਰ ਲਿਮਿਟਡ ਦੀਆਂ 700 ਮੈਗਾਵਾਟ ਦੀਆਂ ਦੋ ਇਕਾਈਆਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਹਨ?",
+      "options": [
+        "ਸਮਾਣਾ",
+        "ਪਾਤੜਾਂ",
+        "ਨਾਭਾ",
+        "ਰਾਜਪੁਰਾ"
+      ],
+      "explanation": "ਨਾਭਾ ਪਾਵਰ ਦਾ ਪਲਾਂਟ ਰਾਜਪੁਰਾ ਨੇੜੇ ਹੈ। ਦੋਵਾਂ ਇਕਾਈਆਂ ਦੀ ਕੁੱਲ ਸਥਾਪਤ ਸਮਰੱਥਾ 1,400 ਮੈਗਾਵਾਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 503,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "pow"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjab thermal project at Banawala has three generating units of 660 MW each?",
+      "options": [
+        "Talwandi Sabo plant, Mansa",
+        "Lehra Mohabbat plant, Bathinda",
+        "Goindwal Sahib plant, Tarn Taran",
+        "Ropar plant, Rupnagar"
+      ],
+      "explanation": "The Talwandi Sabo project is in Mansa district. Its three units together provide 1,980 MW of installed capacity."
+    },
+    "hi": {
+      "stem": "बनावाला में पंजाब की किस ताप विद्युत परियोजना में 660 मेगावाट की तीन इकाइयाँ हैं?",
+      "options": [
+        "तलवंडी साबो प्लांट, मानसा",
+        "लहरा मोहब्बत प्लांट, बठिंडा",
+        "गोइंदवाल साहिब प्लांट, तरनतारन",
+        "रोपड़ प्लांट, रूपनगर"
+      ],
+      "explanation": "तलवंडी साबो परियोजना मानसा ज़िले में है। तीनों इकाइयों की कुल स्थापित क्षमता 1,980 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਬਣਾਂਵਾਲੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਤਾਪ ਬਿਜਲੀ ਪ੍ਰਾਜੈਕਟ ਵਿੱਚ 660 ਮੈਗਾਵਾਟ ਦੀਆਂ ਤਿੰਨ ਇਕਾਈਆਂ ਹਨ?",
+      "options": [
+        "ਤਲਵੰਡੀ ਸਾਬੋ ਪਲਾਂਟ, ਮਾਨਸਾ",
+        "ਲਹਿਰਾ ਮੁਹੱਬਤ ਪਲਾਂਟ, ਬਠਿੰਡਾ",
+        "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਪਲਾਂਟ, ਤਰਨ ਤਾਰਨ",
+        "ਰੋਪੜ ਪਲਾਂਟ, ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਤਲਵੰਡੀ ਸਾਬੋ ਪ੍ਰਾਜੈਕਟ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਤਿੰਨਾਂ ਇਕਾਈਆਂ ਦੀ ਕੁੱਲ ਸਥਾਪਤ ਸਮਰੱਥਾ 1,980 ਮੈਗਾਵਾਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 504,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "h"
+    ],
+    "aliases": [
+      "027",
+      "026"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which company operates the Guru Gobind Singh Refinery in Bathinda district?",
+      "options": [
+        "Bharat Petroleum Corporation Limited",
+        "HPCL-Mittal Energy Limited",
+        "Indian Oil Corporation Limited",
+        "Mangalore Refinery and Petrochemicals Limited"
+      ],
+      "explanation": "HPCL-Mittal Energy Limited (HMEL) operates the refinery. Its pipeline subsidiary transports crude oil from Gujarat."
+    },
+    "hi": {
+      "stem": "बठिंडा ज़िले में गुरु गोबिंद सिंह रिफाइनरी का संचालन कौन-सी कंपनी करती है?",
+      "options": [
+        "भारत पेट्रोलियम कॉरपोरेशन लिमिटेड",
+        "एचपीसीएल-मित्तल एनर्जी लिमिटेड",
+        "इंडियन ऑयल कॉरपोरेशन लिमिटेड",
+        "मैंगलोर रिफाइनरी एंड पेट्रोकेमिकल्स लिमिटेड"
+      ],
+      "explanation": "एचपीसीएल-मित्तल एनर्जी लिमिटेड रिफाइनरी चलाती है। इसकी पाइपलाइन कंपनी गुजरात से कच्चा तेल पहुँचाती है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਰਿਫ਼ਾਇਨਰੀ ਕਿਹੜੀ ਕੰਪਨੀ ਚਲਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਭਾਰਤ ਪੈਟਰੋਲੀਅਮ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਐੱਚਪੀਸੀਐੱਲ-ਮਿੱਤਲ ਐਨਰਜੀ ਲਿਮਿਟਡ",
+        "ਇੰਡੀਅਨ ਆਇਲ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਮੈਂਗਲੋਰ ਰਿਫ਼ਾਇਨਰੀ ਐਂਡ ਪੈਟਰੋਕੈਮੀਕਲਜ਼ ਲਿਮਿਟਡ"
+      ],
+      "explanation": "ਐੱਚਪੀਸੀਐੱਲ-ਮਿੱਤਲ ਐਨਰਜੀ ਲਿਮਿਟਡ ਰਿਫ਼ਾਇਨਰੀ ਚਲਾਉਂਦੀ ਹੈ। ਇਸ ਦੀ ਪਾਈਪਲਾਈਨ ਕੰਪਨੀ ਗੁਜਰਾਤ ਤੋਂ ਕੱਚਾ ਤੇਲ ਪਹੁੰਚਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 505,
+    "ql": 60,
+    "difficulty": "Hard",
+    "sources": [
+      "plant2",
+      "bath"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which thermal station in Bathinda began generating power in 1974 and was later closed?",
+      "options": [
+        "Ropar Thermal Plant, Ghanauli",
+        "Guru Amardas Thermal Plant, Goindwal",
+        "Nabha Power Plant, Rajpura",
+        "Guru Nanak Dev Thermal Plant, Bathinda"
+      ],
+      "explanation": "The first unit of the Guru Nanak Dev Thermal Plant began operating in 1974. The Guru Hargobind plant at Lehra Mohabbat is a separate station in the same district."
+    },
+    "hi": {
+      "stem": "बठिंडा के किस अब बंद पड़े ताप बिजलीघर में 1974 में उत्पादन शुरू हुआ था?",
+      "options": [
+        "रोपड़ थर्मल प्लांट, घनौली",
+        "गुरु अमरदास थर्मल प्लांट, गोइंदवाल",
+        "नाभा पावर प्लांट, राजपुरा",
+        "गुरु नानक देव थर्मल प्लांट, बठिंडा"
+      ],
+      "explanation": "गुरु नानक देव ताप बिजलीघर की पहली इकाई 1974 में चली। इसी ज़िले के लहरा मोहब्बत में गुरु हरगोबिंद बिजलीघर अलग है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡੇ ਦੇ ਕਿਹੜੇ ਤਾਪ ਬਿਜਲੀ ਘਰ ਵਿੱਚ 1974 ਵਿੱਚ ਉਤਪਾਦਨ ਸ਼ੁਰੂ ਹੋਇਆ ਤੇ ਜਿਸ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਬੰਦ ਕਰ ਦਿੱਤਾ ਗਿਆ?",
+      "options": [
+        "ਰੋਪੜ ਥਰਮਲ ਪਲਾਂਟ, ਘਨੌਲੀ",
+        "ਗੁਰੂ ਅਮਰਦਾਸ ਥਰਮਲ ਪਲਾਂਟ, ਗੋਇੰਦਵਾਲ",
+        "ਨਾਭਾ ਪਾਵਰ ਪਲਾਂਟ, ਰਾਜਪੁਰਾ",
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਥਰਮਲ ਪਲਾਂਟ, ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਤਾਪ ਬਿਜਲੀ ਘਰ ਦੀ ਪਹਿਲੀ ਇਕਾਈ 1974 ਵਿੱਚ ਚੱਲੀ। ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਹਿਰਾ ਮੁਹੱਬਤ ਵਿੱਚ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਬਿਜਲੀ ਘਰ ਵੱਖਰਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 506,
+    "ql": 60,
+    "difficulty": "Easy",
+    "sources": [
+      "board"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the full form of PSPCL, which supplies electricity in Punjab?",
+      "options": [
+        "Punjab State Power Corporation Limited",
+        "Punjab Solar Power Company Limited",
+        "Punjab Small Power Cooperative Limited",
+        "Punjab State Pipeline Corporation Limited"
+      ],
+      "explanation": "It was formed in 2010 when the State Electricity Board was split."
+    },
+    "hi": {
+      "stem": "पंजाब में बिजली देने वाली पीएसपीसीएल का पूरा नाम क्या है?",
+      "options": [
+        "पंजाब स्टेट पावर कॉरपोरेशन लिमिटेड",
+        "पंजाब सोलर पावर कंपनी लिमिटेड",
+        "पंजाब स्मॉल पावर कोऑपरेटिव लिमिटेड",
+        "पंजाब स्टेट पाइपलाइन कॉरपोरेशन लिमिटेड"
+      ],
+      "explanation": "यह 2010 में राज्य बिजली बोर्ड के बँटने पर बनी।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਬਿਜਲੀ ਦੇਣ ਵਾਲੀ ਪੀ.ਐੱਸ.ਪੀ.ਸੀ.ਐੱਲ. ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਸਟੇਟ ਪਾਵਰ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਟਿਡ",
+        "ਪੰਜਾਬ ਸੋਲਰ ਪਾਵਰ ਕੰਪਨੀ ਲਿਮਟਿਡ",
+        "ਪੰਜਾਬ ਸਮਾਲ ਪਾਵਰ ਕੋਆਪਰੇਟਿਵ ਲਿਮਟਿਡ",
+        "ਪੰਜਾਬ ਸਟੇਟ ਪਾਈਪਲਾਈਨ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਟਿਡ"
+      ],
+      "explanation": "ਇਹ 2010 ਵਿੱਚ ਰਾਜ ਬਿਜਲੀ ਬੋਰਡ ਦੀ ਵੰਡ ਹੋਣ ਉੱਤੇ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 507,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "p"
+    ],
+    "aliases": [
+      "GAP-051"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where is the Guru Hargobind Thermal Plant located?",
+      "options": [
+        "Goindwal Sahib",
+        "Ghanauli",
+        "Lehra Mohabbat",
+        "Rajpura"
+      ],
+      "explanation": "The plant is at Lehra Mohabbat in Bathinda district. Its installed capacity is 920 MW."
+    },
+    "hi": {
+      "stem": "गुरु हरगोबिंद ताप विद्युत संयंत्र कहाँ स्थित है?",
+      "options": [
+        "गोइंदवाल साहिब",
+        "घनौली",
+        "लहरा मुहब्बत",
+        "राजपुरा"
+      ],
+      "explanation": "यह संयंत्र बठिंडा जिले के लहरा मुहब्बत में है। इसकी स्थापित क्षमता 920 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ ਕਿੱਥੇ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ",
+        "ਘਨੌਲੀ",
+        "ਲਹਿਰਾ ਮੁਹੱਬਤ",
+        "ਰਾਜਪੁਰਾ"
+      ],
+      "explanation": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਹਿਰਾ ਮੁਹੱਬਤ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਬਿਜਲੀ ਪੈਦਾ ਕਰਨ ਦੀ ਸਮਰੱਥਾ 920 ਮੈਗਾਵਾਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 508,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "power"
+    ],
+    "aliases": [
+      "GAP-052"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which thermal power plant is near Ghanauli village in Rupnagar district?",
+      "options": [
+        "Guru Nanak Dev Thermal Plant",
+        "Guru Gobind Singh Super Thermal Plant",
+        "Guru Hargobind Thermal Plant",
+        "Guru Amardas Thermal Plant"
+      ],
+      "explanation": "Guru Gobind Singh Super Thermal Plant is near Ghanauli, about 12 kilometres from Ropar."
+    },
+    "hi": {
+      "stem": "रोपड़ के पास घनौली में कौन-सा ताप विद्युत संयंत्र है?",
+      "options": [
+        "गुरु नानक देव थर्मल प्लांट",
+        "गुरु गोबिंद सिंह सुपर थर्मल प्लांट",
+        "गुरु हरगोबिंद थर्मल प्लांट",
+        "गुरु अमरदास थर्मल प्लांट"
+      ],
+      "explanation": "गुरु गोबिंद सिंह सुपर थर्मल प्लांट रोपड़ से लगभग 12 किलोमीटर दूर घनौली गाँव के पास है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਨੇੜੇ ਘਨੌਲੀ ਵਿਖੇ ਕਿਹੜਾ ਥਰਮਲ ਪਲਾਂਟ ਹੈ?",
+      "options": [
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਥਰਮਲ ਪਲਾਂਟ",
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸੁਪਰ ਥਰਮਲ ਪਲਾਂਟ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਥਰਮਲ ਪਲਾਂਟ",
+        "ਗੁਰੂ ਅਮਰਦਾਸ ਥਰਮਲ ਪਲਾਂਟ"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸੁਪਰ ਥਰਮਲ ਪਲਾਂਟ ਰੋਪੜ ਤੋਂ ਲਗਭਗ 12 ਕਿਲੋਮੀਟਰ ਦੂਰ ਘਨੌਲੀ ਪਿੰਡ ਨੇੜੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 509,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "plant"
+    ],
+    "aliases": [
+      "GAP-053"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the installed capacity of the Dehar Power House on the Beas–Sutlej Link?",
+      "options": [
+        "990 MW",
+        "660 MW",
+        "825 MW",
+        "920 MW"
+      ],
+      "explanation": "The power house has six generating units of 165 MW each. Together they provide 990 MW of installed capacity."
+    },
+    "hi": {
+      "stem": "ब्यास–सतलुज लिंक परियोजना के देहर बिजलीघर की कुल स्थापित क्षमता कितनी है?",
+      "options": [
+        "990 मेगावाट",
+        "660 मेगावाट",
+        "825 मेगावाट",
+        "920 मेगावाट"
+      ],
+      "explanation": "देहर बिजलीघर में 165 मेगावाट की 6 इकाइयाँ हैं। इनकी कुल क्षमता 990 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਦੇਹਰ ਪਣ-ਬਿਜਲੀ ਘਰ ਦੀ ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "990 ਮੈਗਾਵਾਟ",
+        "660 ਮੈਗਾਵਾਟ",
+        "825 ਮੈਗਾਵਾਟ",
+        "920 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਪ੍ਰਾਜੈਕਟ ਅਧੀਨ ਬਣੇ ਇਸ ਬਿਜਲੀ ਘਰ ਵਿੱਚ 165 ਮੈਗਾਵਾਟ ਦੇ 6 ਯੂਨਿਟ ਹਨ। ਇਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਸਮਰੱਥਾ 990 ਮੈਗਾਵਾਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 510,
+    "ql": 60,
+    "difficulty": "Hard",
+    "sources": [
+      "go"
+    ],
+    "aliases": [
+      "GAP-1174"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which private thermal power plant did the Punjab government buy in 2024?",
+      "options": [
+        "Rajpura",
+        "Goindwal Sahib",
+        "Talwandi Sabo",
+        "Lehra Mohabbat"
+      ],
+      "explanation": "Punjab acquired the 540 MW Goindwal Sahib plant in Tarn Taran district and renamed it after Guru Amar Das."
+    },
+    "hi": {
+      "stem": "पंजाब सरकार ने 2024 में कौन-सा निजी ताप बिजलीघर खरीदा?",
+      "options": [
+        "राजपुरा",
+        "गोइंदवाल साहिब",
+        "तलवंडी साबो",
+        "लहरा मोहब्बत"
+      ],
+      "explanation": "पंजाब ने तरन तारन ज़िले का 540 मेगावाट का गोइंदवाल साहिब संयंत्र खरीदकर इसका नाम गुरु अमर दास जी के नाम पर रखा।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ 2024 ਵਿੱਚ ਕਿਹੜਾ ਨਿੱਜੀ ਥਰਮਲ ਪਲਾਂਟ ਖ਼ਰੀਦਿਆ?",
+      "options": [
+        "ਰਾਜਪੁਰਾ",
+        "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ",
+        "ਤਲਵੰਡੀ ਸਾਬੋ",
+        "ਲਹਿਰਾ ਮੁਹੱਬਤ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੇ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਦਾ 540 ਮੈਗਾਵਾਟ ਦਾ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਪਲਾਂਟ ਖ਼ਰੀਦ ਕੇ ਇਸ ਦਾ ਨਾਂ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ।"
+    }
+  },
+  {
+    "id": 511,
+    "ql": 60,
+    "difficulty": "Easy",
+    "sources": [
+      "gas"
+    ],
+    "aliases": [
+      "GAP-1223"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "The large plant opened at Lehragaga in 2022 makes which fuel from paddy straw?",
+      "options": [
+        "Kerosene",
+        "Coal gas",
+        "Compressed biogas",
+        "Diesel"
+      ],
+      "explanation": "The plant at Lehragaga in Sangrur district uses paddy straw to produce biogas, which is purified and compressed for use as fuel."
+    },
+    "hi": {
+      "stem": "2022 में लहरागागा में खुला बड़ा संयंत्र पराली से कौन-सा ईंधन बनाता है?",
+      "options": [
+        "मिट्टी का तेल",
+        "कोयला गैस",
+        "संपीड़ित बायोगैस",
+        "डीजल"
+      ],
+      "explanation": "संगरूर ज़िले के लहरागागा में पराली से बायोगैस बनती है। इसे शुद्ध कर दबाव में भरने से संपीड़ित बायोगैस मिलती है।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਲਹਿਰਾਗਾਗਾ ਵਿਖੇ ਖੁੱਲ੍ਹਿਆ ਵੱਡਾ ਪਲਾਂਟ ਪਰਾਲੀ ਤੋਂ ਕਿਹੜਾ ਬਾਲਣ ਬਣਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਿੱਟੀ ਦਾ ਤੇਲ",
+        "ਕੋਲਾ ਗੈਸ",
+        "ਕੰਪ੍ਰੈੱਸਡ ਬਾਇਓਗੈਸ",
+        "ਡੀਜ਼ਲ"
+      ],
+      "explanation": "ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਹਿਰਾਗਾਗਾ ਵਿੱਚ ਪਰਾਲੀ ਤੋਂ ਬਾਇਓਗੈਸ ਬਣਦੀ ਹੈ। ਇਸ ਨੂੰ ਸਾਫ਼ ਕਰ ਕੇ ਦਬਾਅ ਹੇਠ ਭਰਨ ਨਾਲ ਕੰਪਰੈੱਸਡ ਬਾਇਓਗੈਸ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 512,
+    "ql": 60,
+    "difficulty": "Medium",
+    "sources": [
+      "h"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "From which port in Gujarat does the dedicated crude oil pipeline to the Bathinda refinery originate?",
+      "options": [
+        "Vadinar",
+        "Kandla",
+        "Mundra",
+        "Hazira"
+      ],
+      "explanation": "Crude oil is received and stored at Mundra before being pumped through the pipeline to Bathinda."
+    },
+    "hi": {
+      "stem": "बठिंडा रिफाइनरी तक कच्चा तेल पहुँचाने वाली पाइपलाइन गुजरात के किस बंदरगाह से शुरू होती है?",
+      "options": [
+        "वाडिनार",
+        "कांडला",
+        "मुंद्रा",
+        "हजीरा"
+      ],
+      "explanation": "मुंद्रा में कच्चा तेल उतारकर भंडारण टैंकों में रखा जाता है। फिर इसे पाइपलाइन से बठिंडा भेजा जाता है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਰਿਫ਼ਾਇਨਰੀ ਤੱਕ ਕੱਚਾ ਤੇਲ ਪਹੁੰਚਾਉਣ ਵਾਲੀ ਪਾਈਪਲਾਈਨ ਗੁਜਰਾਤ ਦੀ ਕਿਹੜੀ ਬੰਦਰਗਾਹ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਵਾਡੀਨਾਰ",
+        "ਕਾਂਡਲਾ",
+        "ਮੁੰਦਰਾ",
+        "ਹਜ਼ੀਰਾ"
+      ],
+      "explanation": "ਮੁੰਦਰਾ ਵਿੱਚ ਕੱਚਾ ਤੇਲ ਉਤਾਰ ਕੇ ਟੈਂਕਾਂ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਇਸ ਨੂੰ ਪਾਈਪਲਾਈਨ ਰਾਹੀਂ ਬਠਿੰਡੇ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 601,
+    "ql": 61,
+    "difficulty": "Easy",
+    "sources": [
+      "markfed"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What is the full name of Punjab MARKFED?",
+      "options": [
+        "Punjab State Cooperative Milk Producers' Federation Limited",
+        "Punjab Small Industries & Export Corporation Limited",
+        "Punjab State Cooperative Supply and Marketing Federation Limited",
+        "Punjab Agro Export Board"
+      ],
+      "explanation": "MARKFED’s full name reflects two functions, supplying inputs to farmers and marketing their produce through cooperatives."
+    },
+    "hi": {
+      "stem": "मार्कफेड का पूरा नाम क्या है?",
+      "options": [
+        "पंजाब स्टेट कोऑपरेटिव मिल्क प्रोड्यूसर्स फेडरेशन लिमिटेड",
+        "पंजाब स्मॉल इंडस्ट्रीज एंड एक्सपोर्ट कॉरपोरेशन लिमिटेड",
+        "पंजाब स्टेट कोऑपरेटिव सप्लाई एंड मार्केटिंग फेडरेशन लिमिटेड",
+        "पंजाब एग्रो एक्सपोर्ट बोर्ड"
+      ],
+      "explanation": "मार्कफेड के नाम में उसके दो काम हैं। यह सहकारी संस्थाओं के जरिए किसानों को सामग्री देती है और उपज की बिक्री में मदद करती है।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਕਫੈਡ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਸਟੇਟ ਕੋਆਪਰੇਟਿਵ ਮਿਲਕ ਪ੍ਰੋਡਿਊਸਰਜ਼ ਫੈਡਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਸਮਾਲ ਇੰਡਸਟਰੀਜ਼ ਐਂਡ ਐਕਸਪੋਰਟ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਸਟੇਟ ਕੋਆਪਰੇਟਿਵ ਸਪਲਾਈ ਐਂਡ ਮਾਰਕੀਟਿੰਗ ਫੈਡਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਐਗਰੋ ਐਕਸਪੋਰਟ ਬੋਰਡ"
+      ],
+      "explanation": "ਮਾਰਕਫੈੱਡ ਦੇ ਨਾਂ ਵਿੱਚ ਇਸ ਦੇ ਦੋ ਕੰਮ ਹਨ। ਇਹ ਸਹਿਕਾਰੀ ਸੰਸਥਾਵਾਂ ਰਾਹੀਂ ਕਿਸਾਨਾਂ ਨੂੰ ਖੇਤੀ ਸਮੱਗਰੀ ਦਿੰਦੀ ਹੈ ਤੇ ਉਪਜ ਵੇਚਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 602,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "markfed"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjab MARKFED was registered in which year?",
+      "options": [
+        "1985",
+        "1954",
+        "1962",
+        "1973"
+      ],
+      "explanation": "Punjab MARKFED was registered in 1954 as a cooperative marketing organisation."
+    },
+    "hi": {
+      "stem": "पंजाब मार्कफेड का पंजीकरण किस वर्ष हुआ था?",
+      "options": [
+        "1985",
+        "1954",
+        "1962",
+        "1973"
+      ],
+      "explanation": "पंजाब मार्कफेड का पंजीकरण 1954 में एक सहकारी विपणन संगठन के रूप में हुआ था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਮਾਰਕਫੈਡ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਿਸ ਸਾਲ ਹੋਈ ਸੀ?",
+      "options": [
+        "1985",
+        "1954",
+        "1962",
+        "1973"
+      ],
+      "explanation": "ਪੰਜਾਬ ਮਾਰਕਫੈਡ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ 1954 ਵਿੱਚ ਸਹਿਕਾਰੀ ਮਾਰਕੀਟਿੰਗ ਸੰਸਥਾ ਵਜੋਂ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 603,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "milkfed"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is the full name of Punjab MILKFED?",
+      "options": [
+        "Punjab State Cooperative Supply and Marketing Federation Limited",
+        "Punjab State Cooperative Milk Producers' Federation Limited",
+        "Punjab Small Industries & Export Corporation Limited",
+        "Milk Industries Finance and Export Department"
+      ],
+      "explanation": "MILKFED brings district milk unions together at the state level. Village dairy societies supply milk to these unions."
+    },
+    "hi": {
+      "stem": "मिल्कफेड का पूरा नाम क्या है?",
+      "options": [
+        "पंजाब स्टेट कोऑपरेटिव सप्लाई एंड मार्केटिंग फेडरेशन लिमिटेड",
+        "पंजाब स्टेट कोऑपरेटिव मिल्क प्रोड्यूसर्स फेडरेशन लिमिटेड",
+        "पंजाब स्मॉल इंडस्ट्रीज एंड एक्सपोर्ट कॉरपोरेशन लिमिटेड",
+        "मिल्क इंडस्ट्रीज फाइनेंस एंड एक्सपोर्ट डिपार्टमेंट"
+      ],
+      "explanation": "मिल्कफेड राज्य स्तर पर ज़िला दुग्ध संघों को जोड़ती है। गाँवों की समितियाँ इन संघों को दूध देती हैं।"
+    },
+    "pa": {
+      "stem": "ਮਿਲਕਫੈਡ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਸਟੇਟ ਕੋਆਪਰੇਟਿਵ ਸਪਲਾਈ ਐਂਡ ਮਾਰਕੀਟਿੰਗ ਫੈਡਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਸਟੇਟ ਕੋਆਪਰੇਟਿਵ ਮਿਲਕ ਪ੍ਰੋਡਿਊਸਰਜ਼ ਫੈਡਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਸਮਾਲ ਇੰਡਸਟਰੀਜ਼ ਐਂਡ ਐਕਸਪੋਰਟ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਮਿਲਕ ਇੰਡਸਟਰੀਜ਼ ਫਾਇਨੈਂਸ ਐਂਡ ਐਕਸਪੋਰਟ ਡਿਪਾਰਟਮੈਂਟ"
+      ],
+      "explanation": "ਮਿਲਕਫੈੱਡ ਸੂਬਾ ਪੱਧਰ ਉੱਤੇ ਜ਼ਿਲ੍ਹਾ ਦੁੱਧ ਯੂਨੀਅਨਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਪਿੰਡਾਂ ਦੀਆਂ ਸਭਾਵਾਂ ਇਨ੍ਹਾਂ ਯੂਨੀਅਨਾਂ ਨੂੰ ਦੁੱਧ ਦਿੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 604,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "milkfed"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which is the flagship dairy brand of Punjab MILKFED?",
+      "options": [
+        "Sohna",
+        "Vita",
+        "Amul",
+        "Verka"
+      ],
+      "explanation": "Punjab’s cooperative milk unions market milk, butter and other dairy products under the Verka brand."
+    },
+    "hi": {
+      "stem": "पंजाब मिल्कफेड का प्रमुख डेयरी ब्रांड कौन-सा है?",
+      "options": [
+        "सोहना",
+        "वीटा",
+        "अमूल",
+        "वेरका"
+      ],
+      "explanation": "पंजाब के सहकारी दुग्ध संघ वेरका ब्रांड के तहत दूध, मक्खन और अन्य दुग्ध उत्पाद बेचते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਮਿਲਕਫੈਡ ਦਾ ਮੁੱਖ ਡੇਅਰੀ ਬ੍ਰਾਂਡ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸੋਹਣਾ",
+        "ਵੀਟਾ",
+        "ਅਮੂਲ",
+        "ਵੇਰਕਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀਆਂ ਸਹਿਕਾਰੀ ਦੁੱਧ ਯੂਨੀਅਨਾਂ ਵੇਰਕਾ ਨਾਂ ਹੇਠ ਦੁੱਧ, ਮੱਖਣ ਤੇ ਹੋਰ ਦੁੱਧ ਪਦਾਰਥ ਵੇਚਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 605,
+    "ql": 61,
+    "difficulty": "Hard",
+    "sources": [
+      "bank2"
+    ],
+    "aliases": [
+      "GAP-1168"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where was the Punjab State Cooperative Bank established in 1949?",
+      "options": [
+        "Amritsar",
+        "Jalandhar",
+        "Shimla",
+        "Chandigarh"
+      ],
+      "explanation": "The bank was established at Shimla on 31 August 1949. Its head office is now in Chandigarh."
+    },
+    "hi": {
+      "stem": "पंजाब राज्य सहकारी बैंक की स्थापना 1949 में कहाँ हुई थी?",
+      "options": [
+        "अमृतसर",
+        "जालंधर",
+        "शिमला",
+        "चंडीगढ़"
+      ],
+      "explanation": "बैंक की स्थापना 31 अगस्त 1949 को शिमला में हुई थी। इसका मुख्यालय अब चंडीगढ़ में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਸਹਿਕਾਰੀ ਬੈਂਕ ਦੀ ਸਥਾਪਨਾ 1949 ਵਿੱਚ ਕਿੱਥੇ ਹੋਈ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਸ਼ਿਮਲਾ",
+        "ਚੰਡੀਗੜ੍ਹ"
+      ],
+      "explanation": "ਬੈਂਕ ਦੀ ਸਥਾਪਨਾ 31 ਅਗਸਤ 1949 ਨੂੰ ਸ਼ਿਮਲੇ ਵਿੱਚ ਹੋਈ ਸੀ। ਹੁਣ ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 606,
+    "ql": 61,
+    "difficulty": "Easy",
+    "sources": [
+      "credit"
+    ],
+    "aliases": [
+      "GAP-1169"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which institution links village credit societies with the state bank in Punjab’s short-term cooperative credit system?",
+      "options": [
+        "State Cooperative Bank",
+        "Primary Agricultural Credit Society",
+        "District Central Cooperative Bank",
+        "Regional Rural Bank"
+      ],
+      "explanation": "The district central cooperative bank forms the middle tier between the village societies and the state cooperative bank."
+    },
+    "hi": {
+      "stem": "पंजाब की अल्पकालीन सहकारी ऋण व्यवस्था में गाँव की ऋण समितियों को राज्य सहकारी बैंक से कौन जोड़ता है?",
+      "options": [
+        "राज्य सहकारी बैंक",
+        "प्राथमिक कृषि ऋण समिति",
+        "जिला केंद्रीय सहकारी बैंक",
+        "क्षेत्रीय ग्रामीण बैंक"
+      ],
+      "explanation": "जिला केंद्रीय सहकारी बैंक गाँव की समितियों और राज्य सहकारी बैंक के बीच की कड़ी है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੇ ਸਹਿਕਾਰੀ ਕਰਜ਼ਿਆਂ ਦੀ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਪਿੰਡਾਂ ਦੀਆਂ ਕਰਜ਼ਾ ਸਭਾਵਾਂ ਨੂੰ ਰਾਜ ਸਹਿਕਾਰੀ ਬੈਂਕ ਨਾਲ ਕੌਣ ਜੋੜਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜ ਸਹਿਕਾਰੀ ਬੈਂਕ",
+        "ਮੁੱਢਲੀ ਖੇਤੀਬਾੜੀ ਕਰਜ਼ਾ ਸਭਾ",
+        "ਜ਼ਿਲ੍ਹਾ ਕੇਂਦਰੀ ਸਹਿਕਾਰੀ ਬੈਂਕ",
+        "ਖੇਤਰੀ ਪੇਂਡੂ ਬੈਂਕ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹਾ ਕੇਂਦਰੀ ਸਹਿਕਾਰੀ ਬੈਂਕ ਪਿੰਡਾਂ ਦੀਆਂ ਸਭਾਵਾਂ ਅਤੇ ਰਾਜ ਸਹਿਕਾਰੀ ਬੈਂਕ ਵਿਚਕਾਰ ਕੜੀ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 607,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "ver",
+      "milkfed"
+    ],
+    "aliases": [
+      "GAP-1170"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under which programme were the Punjab Dairy Development Corporation’s milk plants transferred to the cooperative sector in 1983?",
+      "options": [
+        "National Food Security Mission",
+        "Operation Flood",
+        "Operation Greens",
+        "National Horticulture Mission"
+      ],
+      "explanation": "Operation Flood expanded the role of MILKFED by bringing these dairy plants under cooperative management."
+    },
+    "hi": {
+      "stem": "1983 में पंजाब डेयरी विकास निगम के दूध संयंत्र किस कार्यक्रम के तहत सहकारी क्षेत्र को सौंपे गए?",
+      "options": [
+        "राष्ट्रीय खाद्य सुरक्षा मिशन",
+        "ऑपरेशन फ्लड",
+        "ऑपरेशन ग्रीन्स",
+        "राष्ट्रीय बागवानी मिशन"
+      ],
+      "explanation": "ऑपरेशन फ्लड में इन संयंत्रों का प्रबंधन सहकारी क्षेत्र को मिलने से मिल्कफेड की भूमिका बढ़ी।"
+    },
+    "pa": {
+      "stem": "1983 ਵਿੱਚ ਪੰਜਾਬ ਡੇਅਰੀ ਵਿਕਾਸ ਨਿਗਮ ਦੇ ਦੁੱਧ ਪਲਾਂਟ ਕਿਹੜੇ ਪ੍ਰੋਗਰਾਮ ਤਹਿਤ ਸਹਿਕਾਰੀ ਖੇਤਰ ਨੂੰ ਸੌਂਪੇ ਗਏ?",
+      "options": [
+        "ਕੌਮੀ ਖ਼ੁਰਾਕ ਸੁਰੱਖਿਆ ਮਿਸ਼ਨ",
+        "ਆਪ੍ਰੇਸ਼ਨ ਫਲੱਡ",
+        "ਆਪ੍ਰੇਸ਼ਨ ਗ੍ਰੀਨਜ਼",
+        "ਕੌਮੀ ਬਾਗ਼ਬਾਨੀ ਮਿਸ਼ਨ"
+      ],
+      "explanation": "ਆਪ੍ਰੇਸ਼ਨ ਫਲੱਡ ਤਹਿਤ ਇਨ੍ਹਾਂ ਪਲਾਂਟਾਂ ਦਾ ਪ੍ਰਬੰਧ ਸਹਿਕਾਰੀ ਖੇਤਰ ਨੂੰ ਮਿਲਣ ਨਾਲ ਮਿਲਕਫੈੱਡ ਦੀ ਭੂਮਿਕਾ ਵਧੀ।"
+    }
+  },
+  {
+    "id": 608,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "milkfed"
+    ],
+    "aliases": [
+      "GAP-1171"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sequence shows Punjab’s dairy cooperatives from village to district to state?",
+      "options": [
+        "Society → Union → Federation",
+        "Society → Federation → Union",
+        "Federation → Union → Society",
+        "Union → Society → Federation"
+      ],
+      "explanation": "Village milk producers’ societies form district milk unions. MILKFED is the state federation."
+    },
+    "hi": {
+      "stem": "पंजाब की डेयरी सहकारी संस्थाओं का गाँव, जिला और राज्य स्तर का सही क्रम क्या है?",
+      "options": [
+        "समिति → यूनियन → महासंघ",
+        "समिति → महासंघ → यूनियन",
+        "महासंघ → यूनियन → समिति",
+        "यूनियन → समिति → महासंघ"
+      ],
+      "explanation": "गाँव की दूध उत्पादक समितियाँ मिलकर जिला दूध यूनियन बनाती हैं। राज्य स्तर पर मिल्कफेड है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਡੇਅਰੀ ਸਹਿਕਾਰੀ ਸੰਸਥਾਵਾਂ ਦਾ ਪਿੰਡ, ਜ਼ਿਲ੍ਹਾ ਅਤੇ ਰਾਜ ਪੱਧਰ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸਭਾ → ਯੂਨੀਅਨ → ਫੈਡਰੇਸ਼ਨ",
+        "ਸਭਾ → ਫੈਡਰੇਸ਼ਨ → ਯੂਨੀਅਨ",
+        "ਫੈਡਰੇਸ਼ਨ → ਯੂਨੀਅਨ → ਸਭਾ",
+        "ਯੂਨੀਅਨ → ਸਭਾ → ਫੈਡਰੇਸ਼ਨ"
+      ],
+      "explanation": "ਪਿੰਡਾਂ ਦੀਆਂ ਦੁੱਧ ਉਤਪਾਦਕ ਸਭਾਵਾਂ ਮਿਲ ਕੇ ਜ਼ਿਲ੍ਹਾ ਦੁੱਧ ਯੂਨੀਅਨ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਰਾਜ ਪੱਧਰ ਉੱਤੇ ਮਿਲਕਫੈੱਡ ਹੈ।"
+    }
+  },
+  {
+    "id": 609,
+    "ql": 61,
+    "difficulty": "Medium",
+    "sources": [
+      "markfed",
+      "kh"
+    ],
+    "aliases": [
+      "GAP-1172"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab cooperative federation markets mustard oil and honey under the Sohna brand?",
+      "options": [
+        "MILKFED",
+        "SUGARFED",
+        "HOUSEFED",
+        "MARKFED"
+      ],
+      "explanation": "Sohna is MARKFED’s food brand. Verka is the dairy brand of MILKFED."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन सा सहकारी महासंघ सोहणा ब्रांड के तहत सरसों का तेल और शहद बेचता है?",
+      "options": [
+        "मिल्कफेड",
+        "शुगरफेड",
+        "हाउसफेड",
+        "मार्कफेड"
+      ],
+      "explanation": "सोहणा मार्कफेड का खाद्य ब्रांड है। वेरका मिल्कफेड का डेयरी ब्रांड है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਸਹਿਕਾਰੀ ਫੈਡਰੇਸ਼ਨ ਸੋਹਣਾ ਬ੍ਰਾਂਡ ਹੇਠ ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ ਅਤੇ ਸ਼ਹਿਦ ਵੇਚਦੀ ਹੈ?",
+      "options": [
+        "ਮਿਲਕਫੈੱਡ",
+        "ਸ਼ੂਗਰਫੈੱਡ",
+        "ਹਾਊਸਫੈੱਡ",
+        "ਮਾਰਕਫੈੱਡ"
+      ],
+      "explanation": "ਸੋਹਣਾ ਮਾਰਕਫੈੱਡ ਦੇ ਖਾਣ-ਪੀਣ ਦੇ ਪਦਾਰਥਾਂ ਦਾ ਬ੍ਰਾਂਡ ਹੈ। ਵੇਰਕਾ ਮਿਲਕਫੈੱਡ ਦਾ ਡੇਅਰੀ ਬ੍ਰਾਂਡ ਹੈ।"
+    }
+  },
+  {
+    "id": 610,
+    "ql": 61,
+    "difficulty": "Hard",
+    "sources": [
+      "kh"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which town in Sri Muktsar Sahib district has a MARKFED cattle-feed plant?",
+      "options": [
+        "Gidderbaha",
+        "Khanna",
+        "Jalandhar",
+        "Kapurthala"
+      ],
+      "explanation": "MARKFED operates a cattle-feed unit at Gidderbaha. Its other cattle-feed plant is at Kapurthala, outside the district."
+    },
+    "hi": {
+      "stem": "श्री मुक्तसर साहिब ज़िले के किस नगर में मार्कफेड का पशु आहार संयंत्र है?",
+      "options": [
+        "गिद्दड़बाहा",
+        "खन्ना",
+        "जालंधर",
+        "कपूरथला"
+      ],
+      "explanation": "मार्कफेड का पशु आहार संयंत्र गिद्दड़बाहा में है। इसका दूसरा संयंत्र ज़िले से बाहर कपूरथला में है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਮਾਰਕਫੈੱਡ ਦਾ ਪਸ਼ੂ ਖ਼ੁਰਾਕ ਪਲਾਂਟ ਹੈ?",
+      "options": [
+        "ਗਿੱਦੜਬਾਹਾ",
+        "ਖੰਨਾ",
+        "ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਮਾਰਕਫੈੱਡ ਦਾ ਪਸ਼ੂ ਖ਼ੁਰਾਕ ਪਲਾਂਟ ਗਿੱਦੜਬਾਹਾ ਵਿੱਚ ਹੈ। ਇਸ ਦਾ ਦੂਜਾ ਪਲਾਂਟ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਬਾਹਰ ਕਪੂਰਥਲਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 701,
+    "ql": 62,
+    "difficulty": "Easy",
+    "sources": [
+      "pnb"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which bank was founded at Lahore in 1894 with Lala Lajpat Rai among its supporters?",
+      "options": [
+        "Punjab and Sind Bank",
+        "Punjab National Bank",
+        "State Bank of Patiala",
+        "Oriental Bank of Commerce"
+      ],
+      "explanation": "Punjab National Bank was incorporated in Lahore in 1894 and opened for business in 1895. These dates refer to different stages."
+    },
+    "hi": {
+      "stem": "1894 में लाहौर में कौन-सा बैंक बना, जिससे लाला लाजपत राय भी जुड़े थे?",
+      "options": [
+        "पंजाब एंड सिंध बैंक",
+        "पंजाब नेशनल बैंक",
+        "स्टेट बैंक ऑफ पटियाला",
+        "ओरिएंटल बैंक ऑफ कॉमर्स"
+      ],
+      "explanation": "पंजाब नैशनल बैंक का पंजीकरण 1894 में लाहौर में हुआ। बैंक ने कारोबार 1895 में शुरू किया।"
+    },
+    "pa": {
+      "stem": "1894 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜਾ ਬੈਂਕ ਬਣਿਆ, ਜਿਸ ਨਾਲ ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਵੀ ਜੁੜੇ ਸਨ?",
+      "options": [
+        "ਪੰਜਾਬ ਐਂਡ ਸਿੰਧ ਬੈਂਕ",
+        "ਪੰਜਾਬ ਨੈਸ਼ਨਲ ਬੈਂਕ",
+        "ਸਟੇਟ ਬੈਂਕ ਆਫ਼ ਪਟਿਆਲਾ",
+        "ਓਰੀਐਂਟਲ ਬੈਂਕ ਆਫ਼ ਕਾਮਰਸ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੈਸ਼ਨਲ ਬੈਂਕ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ 1894 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਹੋਈ। ਬੈਂਕ ਨੇ ਕੰਮਕਾਜ 1895 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 702,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "psb"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Punjab and Sind Bank was founded in 1908 in which city?",
+      "options": [
+        "Patiala",
+        "Ludhiana",
+        "Amritsar",
+        "Lahore"
+      ],
+      "explanation": "Bhai Vir Singh, Sir Sundar Singh Majithia and Sardar Tarlochan Singh founded it."
+    },
+    "hi": {
+      "stem": "पंजाब एंड सिंध बैंक 1908 में किस शहर में बना?",
+      "options": [
+        "पटियाला",
+        "लुधियाना",
+        "अमृतसर",
+        "लाहौर"
+      ],
+      "explanation": "इसे भाई वीर सिंह, सर सुंदर सिंह मजीठिया और सरदार त्रिलोचन सिंह ने बनाया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਐਂਡ ਸਿੰਧ ਬੈਂਕ 1908 ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣਿਆ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲਾਹੌਰ"
+      ],
+      "explanation": "ਇਹ ਭਾਈ ਵੀਰ ਸਿੰਘ, ਸਰ ਸੁੰਦਰ ਸਿੰਘ ਮਜੀਠੀਆ ਅਤੇ ਸਰਦਾਰ ਤਰਲੋਚਨ ਸਿੰਘ ਨੇ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 703,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "port"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What is the name of Amritsar's international airport?",
+      "options": [
+        "Sri Guru Nanak Dev",
+        "Maharaja Ranjit Singh",
+        "Shaheed Bhagat Singh",
+        "Sri Guru Ram Dass Jee"
+      ],
+      "explanation": "Amritsar’s airport at Raja Sansi is named after Guru Ram Das, the fourth Sikh Guru and founder of Amritsar."
+    },
+    "hi": {
+      "stem": "अमृतसर के अंतरराष्ट्रीय हवाई अड्डे का नाम क्या है?",
+      "options": [
+        "श्री गुरु नानक देव",
+        "महाराजा रणजीत सिंह",
+        "शहीद भगत सिंह",
+        "श्री गुरु राम दास जी"
+      ],
+      "explanation": "राजासांसी स्थित अमृतसर हवाई अड्डे का नाम चौथे सिख गुरु और अमृतसर के संस्थापक गुरु राम दास जी के नाम पर रखा गया है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਕੌਮਾਂਤਰੀ ਹਵਾਈ ਅੱਡੇ ਦਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ",
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ",
+        "ਸ੍ਰੀ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
+      ],
+      "explanation": "ਰਾਜਾਸਾਂਸੀ ਵਿਖੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਹਵਾਈ ਅੱਡੇ ਦਾ ਨਾਂ ਚੌਥੇ ਸਿੱਖ ਗੁਰੂ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਬਾਨੀ ਸ੍ਰੀ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 704,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "psiec"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What does PSIEC stand for?",
+      "options": [
+        "Punjab Small Industries & Export Corporation Limited",
+        "Punjab Small Irrigation and Engineering Corporation",
+        "Punjab State Industrial Energy Corporation",
+        "Punjab Sports Industries Export Council"
+      ],
+      "explanation": "PSIEC supports small industries through industrial estates and export promotion. Both functions are reflected in its name."
+    },
+    "hi": {
+      "stem": "पी.एस.आई.ई.सी. का पूरा नाम क्या है?",
+      "options": [
+        "पंजाब स्मॉल इंडस्ट्रीज एंड एक्सपोर्ट कॉरपोरेशन लिमिटेड",
+        "पंजाब स्मॉल इरिगेशन एंड इंजीनियरिंग कॉरपोरेशन",
+        "पंजाब स्टेट इंडस्ट्रियल एनर्जी कॉरपोरेशन",
+        "पंजाब स्पोर्ट्स इंडस्ट्रीज एक्सपोर्ट काउंसिल"
+      ],
+      "explanation": "पीएसआईईसी औद्योगिक क्षेत्रों के विकास और निर्यात को बढ़ावा देकर छोटे उद्योगों की सहायता करता है।"
+    },
+    "pa": {
+      "stem": "ਪੀ.ਐੱਸ.ਆਈ.ਈ.ਸੀ. ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਸਮਾਲ ਇੰਡਸਟਰੀਜ਼ ਐਂਡ ਐਕਸਪੋਰਟ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ",
+        "ਪੰਜਾਬ ਸਮਾਲ ਇਰੀਗੇਸ਼ਨ ਐਂਡ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਰਪੋਰੇਸ਼ਨ",
+        "ਪੰਜਾਬ ਸਟੇਟ ਇੰਡਸਟਰੀਅਲ ਐਨਰਜੀ ਕਾਰਪੋਰੇਸ਼ਨ",
+        "ਪੰਜਾਬ ਸਪੋਰਟਸ ਇੰਡਸਟਰੀਜ਼ ਐਕਸਪੋਰਟ ਕੌਂਸਲ"
+      ],
+      "explanation": "ਪੀਐੱਸਆਈਈਸੀ ਉਦਯੋਗਿਕ ਖੇਤਰ ਵਿਕਸਿਤ ਕਰ ਕੇ ਤੇ ਬਰਾਮਦ ਨੂੰ ਉਤਸ਼ਾਹ ਦੇ ਕੇ ਛੋਟੇ ਉਦਯੋਗਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 705,
+    "ql": 62,
+    "difficulty": "Hard",
+    "sources": [
+      "psiec"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is a major role of PSIEC in Punjab?",
+      "options": [
+        "Operating the Bathinda refinery",
+        "Developing industrial focal points and infrastructure",
+        "Managing milk cooperatives",
+        "Running steel re-rolling mills"
+      ],
+      "explanation": "PSIEC develops industrial infrastructure and focal points to support industrial growth in Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब में पी.एस.आई.ई.सी. की प्रमुख भूमिका क्या है?",
+      "options": [
+        "बठिंडा रिफाइनरी चलाना",
+        "औद्योगिक फोकल पॉइंट और बुनियादी ढाँचा विकसित करना",
+        "दुग्ध सहकारी समितियाँ चलाना",
+        "स्टील री-रोलिंग मिलें चलाना"
+      ],
+      "explanation": "पी.एस.आई.ई.सी. औद्योगिक विकास के लिए फोकल पॉइंट और औद्योगिक बुनियादी ढाँचा विकसित करती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪੀ.ਐੱਸ.ਆਈ.ਈ.ਸੀ. ਦੀ ਮੁੱਖ ਭੂਮਿਕਾ ਕੀ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ ਰਿਫਾਇਨਰੀ ਚਲਾਉਣਾ",
+        "ਉਦਯੋਗਿਕ ਫੋਕਲ ਪੁਆਇੰਟ ਅਤੇ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਵਿਕਸਤ ਕਰਨਾ",
+        "ਦੁੱਧ ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਚਲਾਉਣਾ",
+        "ਸਟੀਲ ਰੀ-ਰੋਲਿੰਗ ਮਿਲਾਂ ਚਲਾਉਣਾ"
+      ],
+      "explanation": "ਪੀ.ਐੱਸ.ਆਈ.ਈ.ਸੀ. ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਲਈ ਫੋਕਲ ਪੁਆਇੰਟ ਅਤੇ ਹੋਰ ਉਦਯੋਗਿਕ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਵਿਕਸਤ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 706,
+    "ql": 62,
+    "difficulty": "Easy",
+    "sources": [
+      "gt"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "The historic Grand Trunk Road enters Pakistan from Punjab at which border post?",
+      "options": [
+        "Hussainiwala",
+        "Sulemanki",
+        "Attari-Wagah",
+        "Dera Baba Nanak"
+      ],
+      "explanation": "Attari is on the Indian side of the Amritsar–Lahore route. Wagah is the corresponding post in Pakistan."
+    },
+    "hi": {
+      "stem": "ऐतिहासिक ग्रैंड ट्रंक रोड पंजाब से पाकिस्तान में किस सीमा चौकी से जाती है?",
+      "options": [
+        "हुसैनीवाला",
+        "सुलेमानकी",
+        "अटारी-वाघा",
+        "डेरा बाबा नानक"
+      ],
+      "explanation": "अमृतसर से लाहौर जाते हुए भारतीय चौकी अटारी और पाकिस्तानी चौकी वाघा है।"
+    },
+    "pa": {
+      "stem": "ਇਤਿਹਾਸਕ ਗ੍ਰੈਂਡ ਟਰੰਕ ਰੋਡ ਪੰਜਾਬ ਤੋਂ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਕਿਹੜੀ ਸਰਹੱਦੀ ਚੌਕੀ ਤੋਂ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਹੁਸੈਨੀਵਾਲਾ",
+        "ਸੁਲੇਮਾਨਕੀ",
+        "ਅਟਾਰੀ-ਵਾਹਗਾ",
+        "ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਲਾਹੌਰ ਜਾਂਦੇ ਹੋਏ ਭਾਰਤੀ ਚੌਕੀ ਅਟਾਰੀ ਤੇ ਪਾਕਿਸਤਾਨੀ ਚੌਕੀ ਵਾਹਗਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 707,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "road"
+    ],
+    "aliases": [
+      "GAP-1220"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which pilgrimage town in Jammu and Kashmir is the planned northern terminus of the Delhi expressway with a spur to Amritsar?",
+      "options": [
+        "Kurukshetra",
+        "Katra",
+        "Anandpur Sahib",
+        "Haridwar"
+      ],
+      "explanation": "The main Delhi–Amritsar–Katra Expressway corridor leads to Katra in Jammu and Kashmir. A separate spur serves Amritsar."
+    },
+    "hi": {
+      "stem": "अमृतसर को एक शाखा से जोड़ने वाले दिल्ली से शुरू होने वाले एक्सप्रेसवे का उत्तरी छोर जम्मू-कश्मीर के किस तीर्थ नगर में प्रस्तावित है?",
+      "options": [
+        "कुरुक्षेत्र",
+        "कटरा",
+        "आनंदपुर साहिब",
+        "हरिद्वार"
+      ],
+      "explanation": "दिल्ली–अमृतसर–कटरा एक्सप्रेसवे का मुख्य मार्ग जम्मू-कश्मीर के कटरा तक जाता है। एक अलग शाखा अमृतसर को जोड़ती है।"
+    },
+    "pa": {
+      "stem": "ਦਿੱਲੀ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਇੱਕ ਸ਼ਾਖਾ ਰਾਹੀਂ ਅੰਮ੍ਰਿਤਸਰ ਨੂੰ ਜੋੜਨ ਵਾਲੇ ਐਕਸਪ੍ਰੈੱਸਵੇਅ ਦਾ ਉੱਤਰੀ ਸਿਰਾ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੇ ਕਿਹੜੇ ਤੀਰਥ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣਨਾ ਹੈ?",
+      "options": [
+        "ਕੁਰੂਕਸ਼ੇਤਰ",
+        "ਕਟੜਾ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਹਰਿਦੁਆਰ"
+      ],
+      "explanation": "ਦਿੱਲੀ–ਅੰਮ੍ਰਿਤਸਰ–ਕਟੜਾ ਐਕਸਪ੍ਰੈੱਸਵੇਅ ਦਾ ਮੁੱਖ ਰਸਤਾ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੇ ਕਟੜਾ ਤੱਕ ਜਾਂਦਾ ਹੈ। ਇੱਕ ਵੱਖਰੀ ਸ਼ਾਖਾ ਅੰਮ੍ਰਿਤਸਰ ਨੂੰ ਜੋੜਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 708,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "mandi"
+    ],
+    "aliases": [
+      "GAP-1221"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What are the commission agents of Punjab's grain markets called?",
+      "options": [
+        "Arhtiyas",
+        "Kardars",
+        "Lambardars",
+        "Patwaris"
+      ],
+      "explanation": "Arhtiyas arrange the sale of agricultural produce on commission. They act as intermediaries between sellers and buyers in the mandi."
+    },
+    "hi": {
+      "stem": "पंजाब की अनाज मंडियों के कमीशन एजेंट क्या कहलाते हैं?",
+      "options": [
+        "आढ़ती",
+        "कारदार",
+        "नंबरदार",
+        "पटवारी"
+      ],
+      "explanation": "आढ़ती कमीशन पर कृषि उपज की बिक्री करवाते हैं। वे मंडी में विक्रेता और खरीदार के बीच मध्यस्थ होते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਦਾਣਾ ਮੰਡੀਆਂ ਦੇ ਕਮਿਸ਼ਨ ਏਜੰਟਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਆੜ੍ਹਤੀ",
+        "ਕਾਰਦਾਰ",
+        "ਲੰਬੜਦਾਰ",
+        "ਪਟਵਾਰੀ"
+      ],
+      "explanation": "ਆੜ੍ਹਤੀ ਕਮਿਸ਼ਨ ਲੈ ਕੇ ਖੇਤੀ ਉਪਜ ਦੀ ਵਿਕਰੀ ਕਰਵਾਉਂਦੇ ਹਨ। ਉਹ ਮੰਡੀ ਵਿੱਚ ਵੇਚਣ ਵਾਲੇ ਤੇ ਖ਼ਰੀਦਦਾਰ ਵਿਚਕਾਰ ਵਿਚੋਲਗੀ ਕਰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 709,
+    "ql": 62,
+    "difficulty": "Medium",
+    "sources": [
+      "mandi"
+    ],
+    "aliases": [
+      "GAP-1222"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which body runs the network of regulated grain markets in Punjab?",
+      "options": [
+        "Punjab Financial Corporation",
+        "Punjab Infotech",
+        "Punjab School Board",
+        "Punjab Mandi Board"
+      ],
+      "explanation": "The Punjab Mandi Board oversees regulated markets through market committees and also develops rural link roads."
+    },
+    "hi": {
+      "stem": "पंजाब में विनियमित अनाज मंडियों का जाल कौन-सी संस्था चलाती है?",
+      "options": [
+        "पंजाब वित्त निगम",
+        "पंजाब इन्फोटेक",
+        "पंजाब स्कूल बोर्ड",
+        "पंजाब मंडी बोर्ड"
+      ],
+      "explanation": "पंजाब मंडी बोर्ड मंडी समितियों के माध्यम से विनियमित मंडियों की देखरेख करता है और ग्रामीण संपर्क सड़कें भी बनाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਦਾਣਾ ਮੰਡੀਆਂ ਦਾ ਪ੍ਰਬੰਧ ਕਿਹੜੀ ਸੰਸਥਾ ਚਲਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਵਿੱਤ ਨਿਗਮ",
+        "ਪੰਜਾਬ ਇਨਫੋਟੈੱਕ",
+        "ਪੰਜਾਬ ਸਕੂਲ ਬੋਰਡ",
+        "ਪੰਜਾਬ ਮੰਡੀ ਬੋਰਡ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਮੰਡੀ ਬੋਰਡ ਮਾਰਕੀਟ ਕਮੇਟੀਆਂ ਰਾਹੀਂ ਮੰਡੀਆਂ ਦੀ ਦੇਖਭਾਲ ਕਰਦਾ ਹੈ ਤੇ ਪੇਂਡੂ ਸੰਪਰਕ ਸੜਕਾਂ ਵੀ ਬਣਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 710,
+    "ql": 62,
+    "difficulty": "Hard",
+    "sources": [
+      "pun2"
+    ],
+    "aliases": [
+      "GAP-1224"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What is the main work of PUNSUP in Punjab?",
+      "options": [
+        "Generating electricity",
+        "Running sugar mills",
+        "Making bicycles",
+        "Buying food grains"
+      ],
+      "explanation": "PUNSUP is the Punjab State Civil Supplies Corporation. It procures food grains such as wheat and paddy for government agencies."
+    },
+    "hi": {
+      "stem": "पंजाब में पनसप का मुख्य काम क्या है?",
+      "options": [
+        "बिजली बनाना",
+        "चीनी मिलें चलाना",
+        "साइकिल बनाना",
+        "अनाज खरीदना"
+      ],
+      "explanation": "पनसप पंजाब राज्य नागरिक आपूर्ति निगम है। यह सरकार के लिए गेहूँ और धान जैसे अनाज खरीदता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪਨਸਪ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+      "options": [
+        "ਬਿਜਲੀ ਬਣਾਉਣਾ",
+        "ਖੰਡ ਮਿੱਲਾਂ ਚਲਾਉਣਾ",
+        "ਸਾਈਕਲ ਬਣਾਉਣਾ",
+        "ਅਨਾਜ ਖ਼ਰੀਦਣਾ"
+      ],
+      "explanation": "ਪਨਸਪ ਪੰਜਾਬ ਰਾਜ ਸਿਵਲ ਸਪਲਾਈ ਕਾਰਪੋਰੇਸ਼ਨ ਹੈ। ਇਹ ਸਰਕਾਰ ਲਈ ਕਣਕ ਤੇ ਝੋਨੇ ਵਰਗੇ ਅਨਾਜ ਖ਼ਰੀਦਦੀ ਹੈ।"
+    }
+  }
+]
