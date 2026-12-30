@@ -50,11 +50,18 @@ test("PGK matching prompts distinguish choices but ignore display order", () => 
 test("PGK fresh draws retain distinct matches and protect extension IDs on save", async () => {
   for (const language of ["en", "hi", "pa"] as const) {
     const pool = pools[language];
-    const independent = pool.filter(q => pgkConflictingIds(new Set([q.questionId]), language).length === 1);
-    const left = independent.find(q => independent.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
-    const right = independent.find(q => q.questionId !== left.questionId && q.stem === left.stem)!;
+    // CP012 now gives its old generic English prompts specific wording.
+    // Exercise the same introductory instruction with different matching lists.
     const extensions = pgkExtensionCandidates(language);
-    const keep = new Set([left.questionId, right.questionId, extensions[4]!.questionId, extensions.find(q => q.questionId.includes("GAP-047-"))!.questionId]);
+    const left = extensions.find(q => q.questionId.includes("MTF-005-"))!;
+    const right = extensions.find(q => q.questionId.includes("MTF-006-"))!;
+    assert.equal(left.stem.split("\n")[0], right.stem.split("\n")[0]);
+    assert.notEqual(pgkQuestionKey(left), pgkQuestionKey(right));
+    const keep = new Set([left.questionId, right.questionId,
+      extensions.find(q => q.questionId.includes("GAP-047-"))!.questionId,
+      pool.find(q => q.questionId.includes("CP013-Q037"))!.questionId,
+      pool.find(q => q.questionId.includes("CP015-Q037"))!.questionId,
+    ]);
     assert.deepEqual(pgkConflictingIds(new Set([left.questionId]), language), [left.questionId]);
     assert.deepEqual(new Set(pgkConflictingIds(keep, language)), keep);
     const all = [...pool, ...extensions];
