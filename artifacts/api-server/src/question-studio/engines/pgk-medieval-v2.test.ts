@@ -25,6 +25,7 @@ const equivalents = [
   [medieval(125), medieval(126)],
   [medieval(128), medieval(140), medieval(342)],
   [medieval(131), medieval(132)],
+  [medieval(166), medieval(317)],
   [medieval(167), medieval(168)],
   [medieval(176), medieval(255)],
   [medieval(177), medieval(222)],
@@ -33,6 +34,7 @@ const equivalents = [
   [medieval(188), medieval(189)],
   [medieval(201), medieval(274), medieval(293)],
   [medieval(232), medieval(250)],
+  [medieval(237), medieval(266)],
   [medieval(239), medieval(246)],
   [medieval(244), medieval(276), medieval(290)],
   [medieval(251), medieval(291)],
@@ -46,7 +48,7 @@ const concept = (id: string) => equivalents.find(group => group.includes(id))?.[
 for (const language of languages) {
   test(language + " medieval Punjab has aligned answers, balanced lanes and intact saved identities", async () => {
     const rows = pgkActiveCorpora[language].filter(q => q.cpId === cp);
-    assert.equal(rows.length, 238);
+    assert.equal(rows.length, 253);
     assert.equal(new Set(rows.map(q => q.stem.normalize("NFC"))).size, rows.length);
     assert.equal(new Set(rows.map(q => q.questionId)).size, rows.length);
     for (const n of [9]) {
@@ -99,11 +101,13 @@ for (const language of languages) {
   test(language + " historic, reverse and cross-checkpoint aliases block both reads and writes", () => {
     for (const group of [
       [medieval(6), medieval(37), medieval(106), medieval(137), medieval(142)],
+      [medieval(166), medieval(317)],
       [medieval(116), medieval(121), medieval(16), medieval(21)],
       [medieval(131), medieval(132), "PGK-001-CP001-Q077"],
       [medieval(135), "PGK-001-CP001-Q076"],
       [medieval(147), "PGK-001-QL-167-R05"],
       [medieval(329), "PGK-001-CP001-Q101"],
+      [medieval(237), medieval(266), "PGK-001-GAP-865", "PGK-001-GAP-907"],
       [medieval(272), medieval(273), "PGK-001-GAP-913", "PGK-001-GAP-914"],
       [medieval(256), "PGK-001-GAP-930"],
     ]) {

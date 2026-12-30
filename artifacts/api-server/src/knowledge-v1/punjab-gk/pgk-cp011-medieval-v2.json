@@ -1013,6 +1013,86 @@
     "correctIndex": 1
   },
   {
+    "id": 345,
+    "ql": 70,
+    "difficulty": "Hard",
+    "sources": [
+      "gh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which hill kingdom allied with Muhammad Ghori against Khusrau Malik and his Khokhar allies before the fall of Lahore?",
+      "options": [
+        "Kangra",
+        "Chamba",
+        "Kullu",
+        "Jammu"
+      ],
+      "explanation": "The rulers of Jammu helped Ghori isolate Khusrau Malik. The loss of Lahore ended Ghaznavid rule in Punjab."
+    },
+    "hi": {
+      "stem": "लाहौर के पतन से पहले किस पहाड़ी राज्य ने खुसरो मलिक और उसके खोखर सहयोगियों के विरुद्ध मुहम्मद गोरी का साथ दिया?",
+      "options": [
+        "कांगड़ा",
+        "चंबा",
+        "कुल्लू",
+        "जम्मू"
+      ],
+      "explanation": "जम्मू के शासकों की मदद से गोरी ने खुसरो मलिक को अलग-थलग कर दिया। लाहौर के पतन के साथ पंजाब में ग़ज़नवी शासन समाप्त हो गया।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੇ ਪਤਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਪਹਾੜੀ ਰਿਆਸਤ ਨੇ ਖ਼ੁਸਰੋ ਮਲਿਕ ਅਤੇ ਉਸ ਦੇ ਖੋਖਰ ਸਾਥੀਆਂ ਵਿਰੁੱਧ ਮੁਹੰਮਦ ਗੌਰੀ ਦਾ ਸਾਥ ਦਿੱਤਾ?",
+      "options": [
+        "ਕਾਂਗੜਾ",
+        "ਚੰਬਾ",
+        "ਕੁੱਲੂ",
+        "ਜੰਮੂ"
+      ],
+      "explanation": "ਜੰਮੂ ਦੇ ਹਾਕਮਾਂ ਦੀ ਮਦਦ ਨਾਲ ਗੌਰੀ ਨੇ ਖ਼ੁਸਰੋ ਮਲਿਕ ਨੂੰ ਇਕੱਲਾ ਕਰ ਦਿੱਤਾ। ਲਾਹੌਰ ਹੱਥੋਂ ਨਿਕਲਣ ਨਾਲ ਪੰਜਾਬ ਵਿੱਚ ਗ਼ਜ਼ਨਵੀਆਂ ਦਾ ਰਾਜ ਮੁੱਕ ਗਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 346,
+    "ql": 70,
+    "difficulty": "Medium",
+    "sources": [
+      "gh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pass did Muhammad Ghori use on his march towards Multan and Uch before his expedition into Gujarat in 1178?",
+      "options": [
+        "Gomal Pass",
+        "Khyber Pass",
+        "Bolan Pass",
+        "Karakoram Pass"
+      ],
+      "explanation": "The Gomal route brought Ghori into the Indus valley. He advanced through Multan and Uch towards Gujarat."
+    },
+    "hi": {
+      "stem": "1178 के गुजरात अभियान से पहले मुहम्मद गोरी किस दर्रे से होकर मुल्तान और उच की ओर बढ़ा था?",
+      "options": [
+        "गोमल दर्रा",
+        "खैबर दर्रा",
+        "बोलन दर्रा",
+        "काराकोरम दर्रा"
+      ],
+      "explanation": "गोमल दर्रे से गोरी सिंधु घाटी में पहुँचा। इसके बाद वह मुल्तान और उच से होकर गुजरात की ओर बढ़ा।"
+    },
+    "pa": {
+      "stem": "1178 ਦੀ ਗੁਜਰਾਤ ਮੁਹਿੰਮ ਤੋਂ ਪਹਿਲਾਂ ਮੁਹੰਮਦ ਗੌਰੀ ਕਿਹੜੇ ਦੱਰੇ ਰਾਹੀਂ ਮੁਲਤਾਨ ਅਤੇ ਉੱਚ ਵੱਲ ਵਧਿਆ ਸੀ?",
+      "options": [
+        "ਗੋਮਲ ਦੱਰਾ",
+        "ਖ਼ੈਬਰ ਦੱਰਾ",
+        "ਬੋਲਾਨ ਦੱਰਾ",
+        "ਕਾਰਾਕੋਰਮ ਦੱਰਾ"
+      ],
+      "explanation": "ਗੋਮਲ ਦੱਰੇ ਰਾਹੀਂ ਗੌਰੀ ਸਿੰਧ ਘਾਟੀ ਵਿੱਚ ਪਹੁੰਚਿਆ। ਫਿਰ ਉਹ ਮੁਲਤਾਨ ਅਤੇ ਉੱਚ ਰਾਹੀਂ ਗੁਜਰਾਤ ਵੱਲ ਵਧਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
     "id": 107,
     "ql": 71,
     "difficulty": "Easy",
@@ -1317,7 +1397,8 @@
       "sult"
     ],
     "aliases": [
-      "GAP-794"
+      "GAP-794",
+      "317"
     ],
     "en": {
       "stem": "Whom was Genghis Khan pursuing when his forces reached the Indus in the early thirteenth century?",
@@ -2491,6 +2572,86 @@
     "correctIndex": 3
   },
   {
+    "id": 347,
+    "ql": 71,
+    "difficulty": "Medium",
+    "sources": [
+      "sai"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Ajodhan, the seat of Baba Farid’s khanqah, was a stopping place on which medieval route?",
+      "options": [
+        "Lahore to Kashmir",
+        "Multan to Delhi",
+        "Multan to Kandahar",
+        "Delhi to Ajmer"
+      ],
+      "explanation": "Ajodhan lay on the Sutlej along the road linking Multan with Delhi. Travellers on this route passed through the town."
+    },
+    "hi": {
+      "stem": "बाबा फ़रीद की खानकाह वाला अजोधन किस मध्यकालीन मार्ग का पड़ाव था?",
+      "options": [
+        "लाहौर से कश्मीर",
+        "मुल्तान से दिल्ली",
+        "मुल्तान से कंधार",
+        "दिल्ली से अजमेर"
+      ],
+      "explanation": "अजोधन सतलुज के किनारे मुल्तान को दिल्ली से जोड़ने वाली सड़क पर था। इस रास्ते के यात्री यहाँ से गुज़रते थे।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਫ਼ਰੀਦ ਦੀ ਖ਼ਾਨਕਾਹ ਵਾਲਾ ਅਜੋਧਨ ਮੱਧਕਾਲ ਵਿੱਚ ਕਿਹੜੇ ਰਾਹ ਦਾ ਪੜਾਅ ਸੀ?",
+      "options": [
+        "ਲਾਹੌਰ ਤੋਂ ਕਸ਼ਮੀਰ",
+        "ਮੁਲਤਾਨ ਤੋਂ ਦਿੱਲੀ",
+        "ਮੁਲਤਾਨ ਤੋਂ ਕੰਧਾਰ",
+        "ਦਿੱਲੀ ਤੋਂ ਅਜਮੇਰ"
+      ],
+      "explanation": "ਅਜੋਧਨ ਸਤਲੁਜ ਕੰਢੇ ਮੁਲਤਾਨ ਨੂੰ ਦਿੱਲੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਸੜਕ ਉੱਤੇ ਸੀ। ਇਸ ਰਾਹ ਦੇ ਮੁਸਾਫ਼ਰ ਇੱਥੋਂ ਲੰਘਦੇ ਸਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 348,
+    "ql": 71,
+    "difficulty": "Hard",
+    "sources": [
+      "sai"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence traces Baba Farid’s early education, long residence and eventual establishment of his khanqah?",
+      "options": [
+        "Hansi → Multan → Ajodhan",
+        "Multan → Ajodhan → Hansi",
+        "Multan → Hansi → Ajodhan",
+        "Ajodhan → Hansi → Multan"
+      ],
+      "explanation": "Farid received his early education at Multan. After a long stay at Hansi he settled at Ajodhan."
+    },
+    "hi": {
+      "stem": "बाबा फ़रीद की शुरुआती शिक्षा, लंबे प्रवास और अंत में खानकाह की स्थापना का सही स्थान-क्रम क्या है?",
+      "options": [
+        "हांसी → मुल्तान → अजोधन",
+        "मुल्तान → अजोधन → हांसी",
+        "मुल्तान → हांसी → अजोधन",
+        "अजोधन → हांसी → मुल्तान"
+      ],
+      "explanation": "फ़रीद ने शुरुआती शिक्षा मुल्तान में ली। हांसी में कई साल रहने के बाद वे अजोधन में बस गए।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਫ਼ਰੀਦ ਦੀ ਮੁੱਢਲੀ ਪੜ੍ਹਾਈ, ਲੰਮੀ ਠਹਿਰ ਅਤੇ ਅਖ਼ੀਰ ਵਿੱਚ ਖ਼ਾਨਕਾਹ ਦੀ ਸਥਾਪਨਾ ਨਾਲ ਜੁੜੇ ਥਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਹਾਂਸੀ → ਮੁਲਤਾਨ → ਅਜੋਧਨ",
+        "ਮੁਲਤਾਨ → ਅਜੋਧਨ → ਹਾਂਸੀ",
+        "ਮੁਲਤਾਨ → ਹਾਂਸੀ → ਅਜੋਧਨ",
+        "ਅਜੋਧਨ → ਹਾਂਸੀ → ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਬਾਬਾ ਫ਼ਰੀਦ ਨੇ ਮੁੱਢਲੀ ਪੜ੍ਹਾਈ ਮੁਲਤਾਨ ਵਿੱਚ ਕੀਤੀ। ਹਾਂਸੀ ਵਿੱਚ ਕਈ ਸਾਲ ਰਹਿਣ ਮਗਰੋਂ ਉਹ ਅਜੋਧਨ ਵਿੱਚ ਵੱਸ ਗਏ।"
+    },
+    "correctIndex": 2
+  },
+  {
     "id": 113,
     "ql": 72,
     "difficulty": "Easy",
@@ -3625,6 +3786,86 @@
       "explanation": "ਬਹਿਲੋਲ ਤੋਂ ਬਾਅਦ ਉਸ ਦਾ ਪੁੱਤਰ ਸਿਕੰਦਰ ਤੇ ਫਿਰ ਸਿਕੰਦਰ ਦਾ ਪੁੱਤਰ ਇਬਰਾਹੀਮ ਸੁਲਤਾਨ ਬਣਿਆ। ਦੌਲਤ ਖ਼ਾਨ ਪੰਜਾਬ ਦਾ ਸੂਬੇਦਾਰ ਸੀ ਤੇ ਦਿੱਲੀ ਦਾ ਸੁਲਤਾਨ ਕਦੇ ਨਹੀਂ ਬਣਿਆ।"
     },
     "correctIndex": 1
+  },
+  {
+    "id": 349,
+    "ql": 72,
+    "difficulty": "Medium",
+    "sources": [
+      "roht"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which gateway of Rohtas Fort near Jhelum stands close to the Shahi Masjid?",
+      "options": [
+        "Sohail Gate",
+        "Langar Khani Gate",
+        "Talaqi Gate",
+        "Kabuli Gate"
+      ],
+      "explanation": "The Shahi Masjid stands near the Kabuli Gate within the fort. The gate is one of twelve monumental entrances in the fortifications."
+    },
+    "hi": {
+      "stem": "झेलम के पास रोहतास किले का कौन-सा दरवाज़ा शाही मस्जिद के निकट है?",
+      "options": [
+        "सोहेल दरवाज़ा",
+        "लंगर खानी दरवाज़ा",
+        "तलाक़ी दरवाज़ा",
+        "काबुली दरवाज़ा"
+      ],
+      "explanation": "किले के भीतर शाही मस्जिद काबुली दरवाज़े के पास है। यह किले के बारह बड़े दरवाज़ों में से एक है।"
+    },
+    "pa": {
+      "stem": "ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ ਕਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਦਰਵਾਜ਼ਾ ਸ਼ਾਹੀ ਮਸਜਿਦ ਕੋਲ ਹੈ?",
+      "options": [
+        "ਸੋਹੇਲ ਦਰਵਾਜ਼ਾ",
+        "ਲੰਗਰ ਖਾਨੀ ਦਰਵਾਜ਼ਾ",
+        "ਤਲਾਕੀ ਦਰਵਾਜ਼ਾ",
+        "ਕਾਬੁਲੀ ਦਰਵਾਜ਼ਾ"
+      ],
+      "explanation": "ਕਿਲ੍ਹੇ ਅੰਦਰ ਸ਼ਾਹੀ ਮਸਜਿਦ ਕਾਬੁਲੀ ਦਰਵਾਜ਼ੇ ਕੋਲ ਹੈ। ਇਹ ਕਿਲ੍ਹੇ ਦੇ ਬਾਰਾਂ ਵੱਡੇ ਦਰਵਾਜ਼ਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 350,
+    "ql": 72,
+    "difficulty": "Medium",
+    "sources": [
+      "roht"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which structure at Rohtas Fort near Jhelum was added in the Mughal period after Sher Shah’s reign?",
+      "options": [
+        "Haveli Man Singh",
+        "The main defensive wall",
+        "The original bastions",
+        "The fortified gateways"
+      ],
+      "explanation": "Sher Shah’s builders laid out the defences for a garrison. Haveli Man Singh was a later residential addition under the Mughals."
+    },
+    "hi": {
+      "stem": "झेलम के पास रोहतास किले में शेरशाह के शासन के बाद मुग़ल काल में कौन-सा निर्माण हुआ?",
+      "options": [
+        "मान सिंह की हवेली",
+        "मुख्य सुरक्षा दीवार",
+        "मूल बुर्ज",
+        "किलेबंद दरवाज़े"
+      ],
+      "explanation": "शेरशाह ने सैनिक छावनी की रक्षा के लिए दीवार, बुर्ज और दरवाज़े बनवाए। मान सिंह की हवेली बाद में मुग़ल काल में रहने के लिए बनाई गई।"
+    },
+    "pa": {
+      "stem": "ਜੇਹਲਮ ਨੇੜੇ ਰੋਹਤਾਸ ਕਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ੇਰ ਸ਼ਾਹ ਦੇ ਰਾਜ ਮਗਰੋਂ ਮੁਗ਼ਲ ਕਾਲ ਵੇਲੇ ਕੀ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਮਾਨ ਸਿੰਘ ਦੀ ਹਵੇਲੀ",
+        "ਮੁੱਖ ਸੁਰੱਖਿਆ ਦੀਵਾਰ",
+        "ਮੁੱਢਲੇ ਬੁਰਜ",
+        "ਕਿਲ੍ਹੇ ਦੇ ਮੋਰਚੇਦਾਰ ਦਰਵਾਜ਼ੇ"
+      ],
+      "explanation": "ਸ਼ੇਰ ਸ਼ਾਹ ਨੇ ਫ਼ੌਜੀ ਛਾਉਣੀ ਦੀ ਰਾਖੀ ਲਈ ਕੰਧ, ਬੁਰਜ ਅਤੇ ਦਰਵਾਜ਼ੇ ਬਣਵਾਏ। ਮਾਨ ਸਿੰਘ ਦੀ ਹਵੇਲੀ ਬਾਅਦ ਵਿੱਚ ਮੁਗ਼ਲ ਕਾਲ ਵੇਲੇ ਰਹਿਣ ਲਈ ਬਣੀ।"
+    },
+    "correctIndex": 0
   },
   {
     "id": 111,
@@ -5055,6 +5296,126 @@
     "correctIndex": 3
   },
   {
+    "id": 351,
+    "ql": 73,
+    "difficulty": "Medium",
+    "sources": [
+      "wa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which canal supplied the fountains and water channels of Lahore’s Shalimar Gardens?",
+      "options": [
+        "Western Yamuna Canal",
+        "Upper Bari Doab Canal",
+        "Sirhind Canal",
+        "Shah Nahar"
+      ],
+      "explanation": "The Shah Nahar, also called the Hansli Canal, fed the garden’s tanks. Water flowed down through successive terraces."
+    },
+    "hi": {
+      "stem": "लाहौर के शालीमार बाग़ के फव्वारों और जलमार्गों को पानी किस नहर से मिलता था?",
+      "options": [
+        "पश्चिमी यमुना नहर",
+        "ऊपरी बारी दोआब नहर",
+        "सरहिंद नहर",
+        "शाह नहर"
+      ],
+      "explanation": "शाह नहर को हंसली नहर भी कहते थे। इससे बाग़ के हौज़ भरते थे और पानी एक स्तर से दूसरे पर बहता था।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੇ ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼ ਦੇ ਫੁਹਾਰਿਆਂ ਅਤੇ ਪਾਣੀ ਦੀਆਂ ਨਾਲੀਆਂ ਨੂੰ ਪਾਣੀ ਕਿਹੜੀ ਨਹਿਰ ਤੋਂ ਮਿਲਦਾ ਸੀ?",
+      "options": [
+        "ਪੱਛਮੀ ਯਮੁਨਾ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ",
+        "ਸ਼ਾਹ ਨਹਿਰ"
+      ],
+      "explanation": "ਸ਼ਾਹ ਨਹਿਰ ਨੂੰ ਹੰਸਲੀ ਨਹਿਰ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਇਸ ਨਾਲ ਬਾਗ਼ ਦੇ ਹੌਜ਼ ਭਰਦੇ ਸਨ ਤੇ ਪਾਣੀ ਉੱਪਰਲੇ ਪੱਧਰ ਤੋਂ ਹੇਠਲੇ ਪੱਧਰ ਵੱਲ ਵਗਦਾ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 352,
+    "ql": 73,
+    "difficulty": "Medium",
+    "sources": [
+      "wa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Under what name did Hakim Ilm-ud-Din Ansari commission a mosque in Lahore during Shah Jahan’s reign?",
+      "options": [
+        "Wazir Khan",
+        "Asaf Khan",
+        "Ali Mardan Khan",
+        "Saadullah Khan"
+      ],
+      "explanation": "Hakim Ilm-ud-Din was known as Wazir Khan. The mosque inside Lahore’s Delhi Gate still bears his title."
+    },
+    "hi": {
+      "stem": "शाहजहाँ के शासन में लाहौर में मस्जिद बनवाने वाले हकीम इल्मुद्दीन अंसारी किस नाम से प्रसिद्ध थे?",
+      "options": [
+        "वज़ीर ख़ान",
+        "आसफ़ ख़ान",
+        "अली मर्दान ख़ान",
+        "सादुल्लाह ख़ान"
+      ],
+      "explanation": "हकीम इल्मुद्दीन को वज़ीर ख़ान कहा जाता था। लाहौर के दिल्ली दरवाज़े के भीतर बनी मस्जिद आज भी इसी नाम से जानी जाती है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹ ਜਹਾਂ ਦੇ ਰਾਜ ਵੇਲੇ ਲਾਹੌਰ ਵਿੱਚ ਮਸਜਿਦ ਬਣਵਾਉਣ ਵਾਲੇ ਹਕੀਮ ਇਲਮੁੱਦੀਨ ਅੰਸਾਰੀ ਕਿਸ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਸਨ?",
+      "options": [
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਆਸਫ਼ ਖ਼ਾਨ",
+        "ਅਲੀ ਮਰਦਾਨ ਖ਼ਾਨ",
+        "ਸਾਦੁੱਲਾ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਹਕੀਮ ਇਲਮੁੱਦੀਨ ਨੂੰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਲਾਹੌਰ ਦੇ ਦਿੱਲੀ ਦਰਵਾਜ਼ੇ ਅੰਦਰ ਬਣੀ ਮਸਜਿਦ ਅੱਜ ਵੀ ਇਸੇ ਨਾਂ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 353,
+    "ql": 73,
+    "difficulty": "Hard",
+    "sources": [
+      "bk"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who supervised the construction of the Badshahi Mosque at Lahore on Aurangzeb’s orders?",
+      "options": [
+        "Mir Jumla",
+        "Shaista Khan",
+        "Raja Jai Singh",
+        "Fidai Khan Koka"
+      ],
+      "explanation": "Aurangzeb commissioned the mosque in 1671. Muzaffar Hussain, known as Fidai Khan Koka, supervised the work until its completion in 1673."
+    },
+    "hi": {
+      "stem": "औरंगज़ेब के आदेश पर लाहौर की बादशाही मस्जिद का निर्माण किसकी देखरेख में हुआ?",
+      "options": [
+        "मीर जुमला",
+        "शाइस्ता ख़ान",
+        "राजा जय सिंह",
+        "फ़िदाई ख़ान कोका"
+      ],
+      "explanation": "औरंगज़ेब ने 1671 में मस्जिद बनवाने का आदेश दिया। फ़िदाई ख़ान कोका के नाम से प्रसिद्ध मुज़फ़्फ़र हुसैन की देखरेख में 1673 में काम पूरा हुआ।"
+    },
+    "pa": {
+      "stem": "ਔਰੰਗਜ਼ੇਬ ਦੇ ਹੁਕਮ ਉੱਤੇ ਲਾਹੌਰ ਦੀ ਬਾਦਸ਼ਾਹੀ ਮਸਜਿਦ ਕਿਸ ਦੀ ਦੇਖ-ਰੇਖ ਹੇਠ ਬਣੀ?",
+      "options": [
+        "ਮੀਰ ਜੁਮਲਾ",
+        "ਸ਼ਾਇਸਤਾ ਖ਼ਾਨ",
+        "ਰਾਜਾ ਜੈ ਸਿੰਘ",
+        "ਫ਼ਿਦਾਈ ਖ਼ਾਨ ਕੋਕਾ"
+      ],
+      "explanation": "ਔਰੰਗਜ਼ੇਬ ਨੇ 1671 ਵਿੱਚ ਮਸਜਿਦ ਬਣਵਾਉਣ ਦਾ ਹੁਕਮ ਦਿੱਤਾ। ਫ਼ਿਦਾਈ ਖ਼ਾਨ ਕੋਕਾ ਦੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਮੁਜ਼ੱਫ਼ਰ ਹੁਸੈਨ ਦੀ ਦੇਖ-ਰੇਖ ਹੇਠ 1673 ਵਿੱਚ ਕੰਮ ਪੂਰਾ ਹੋਇਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
     "id": 125,
     "ql": 74,
     "difficulty": "Easy",
@@ -6398,6 +6759,86 @@
     "correctIndex": 1
   },
   {
+    "id": 354,
+    "ql": 74,
+    "difficulty": "Easy",
+    "sources": [
+      "aam"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which building at Sirhind’s Aam Khas Bagh was designed to keep the royal rooms cool in summer?",
+      "options": [
+        "Sarad Khana",
+        "Hammam",
+        "Sheesh Mahal",
+        "Naubat Khana"
+      ],
+      "explanation": "The remains of the Sarad Khana show how the rooms were cooled. The nearby hammam had arrangements for heating bathwater."
+    },
+    "hi": {
+      "stem": "सरहिंद के आम ख़ास बाग़ में गर्मियों में शाही कमरों को ठंडा रखने की व्यवस्था किस इमारत में थी?",
+      "options": [
+        "सरद ख़ाना",
+        "हमाम",
+        "शीश महल",
+        "नौबत ख़ाना"
+      ],
+      "explanation": "सरद ख़ाने के अवशेषों से कमरों को ठंडा रखने की व्यवस्था का पता चलता है। पास के हमाम में नहाने का पानी गर्म करने की व्यवस्था थी।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੇ ਆਮ ਖ਼ਾਸ ਬਾਗ਼ ਦੀ ਕਿਹੜੀ ਇਮਾਰਤ ਵਿੱਚ ਗਰਮੀਆਂ ਦੌਰਾਨ ਸ਼ਾਹੀ ਕਮਰੇ ਠੰਢੇ ਰੱਖਣ ਦਾ ਪ੍ਰਬੰਧ ਸੀ?",
+      "options": [
+        "ਸਰਦ ਖ਼ਾਨਾ",
+        "ਹਮਾਮ",
+        "ਸ਼ੀਸ਼ ਮਹਿਲ",
+        "ਨੌਬਤ ਖ਼ਾਨਾ"
+      ],
+      "explanation": "ਸਰਦ ਖ਼ਾਨੇ ਦੇ ਖੰਡਰਾਂ ਤੋਂ ਕਮਰੇ ਠੰਢੇ ਰੱਖਣ ਦੇ ਤਰੀਕੇ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਨੇੜਲੇ ਹਮਾਮ ਵਿੱਚ ਨਹਾਉਣ ਲਈ ਪਾਣੀ ਗਰਮ ਕਰਨ ਦਾ ਪ੍ਰਬੰਧ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 355,
+    "ql": 74,
+    "difficulty": "Medium",
+    "sources": [
+      "wa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What was the purpose of the channels beneath the floor of Lahore’s Shahi Hammam?",
+      "options": [
+        "Filtering well water",
+        "Heating the bathing rooms",
+        "Draining rainwater",
+        "Supplying garden fountains"
+      ],
+      "explanation": "Hot gases circulated beneath the floor to warm the rooms. This heating system is called a hypocaust."
+    },
+    "hi": {
+      "stem": "लाहौर के शाही हमाम में फ़र्श के नीचे बनी नलिकाओं का क्या काम था?",
+      "options": [
+        "कुएँ का पानी छानना",
+        "स्नान कक्षों को गर्म रखना",
+        "बारिश का पानी निकालना",
+        "बाग़ के फव्वारों को पानी देना"
+      ],
+      "explanation": "फ़र्श के नीचे गर्म गैसें गुज़रने से कमरे गर्म रहते थे। गर्म करने की इस विधि को हाइपोकॉस्ट कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੇ ਸ਼ਾਹੀ ਹਮਾਮ ਵਿੱਚ ਫ਼ਰਸ਼ ਹੇਠਾਂ ਬਣੀਆਂ ਨਾਲੀਆਂ ਦਾ ਕੀ ਕੰਮ ਸੀ?",
+      "options": [
+        "ਖੂਹ ਦਾ ਪਾਣੀ ਪੁਣਨਾ",
+        "ਨਹਾਉਣ ਵਾਲੇ ਕਮਰੇ ਗਰਮ ਰੱਖਣੇ",
+        "ਮੀਂਹ ਦਾ ਪਾਣੀ ਕੱਢਣਾ",
+        "ਬਾਗ਼ ਦੇ ਫੁਹਾਰਿਆਂ ਨੂੰ ਪਾਣੀ ਦੇਣਾ"
+      ],
+      "explanation": "ਫ਼ਰਸ਼ ਹੇਠੋਂ ਗਰਮ ਗੈਸਾਂ ਲੰਘਣ ਨਾਲ ਕਮਰੇ ਗਰਮ ਰਹਿੰਦੇ ਸਨ। ਗਰਮ ਕਰਨ ਦੇ ਇਸ ਤਰੀਕੇ ਨੂੰ ਹਾਈਪੋਕਾਸਟ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
     "id": 131,
     "ql": 75,
     "difficulty": "Easy",
@@ -6539,7 +6980,7 @@
       "034"
     ],
     "en": {
-      "stem": "Who wrote the Ain-i-Akbari?",
+      "stem": "Who compiled the Ain-i-Akbari, which records the revenue and administrative divisions of the Lahore suba?",
       "options": [
         "Gulbadan Begum",
         "Abbas Khan Sarwani",
@@ -6549,7 +6990,7 @@
       "explanation": "Abul Fazl wrote the Ain-i-Akbari. It describes how Akbar's empire was organised and administered."
     },
     "hi": {
-      "stem": "आईन-ए-अकबरी किसने लिखी?",
+      "stem": "लाहौर सूबे के राजस्व और प्रशासनिक इकाइयों का विवरण देने वाली आइन-ए-अकबरी किसने संकलित की?",
       "options": [
         "गुलबदन बेगम",
         "अब्बास ख़ाँ सरवानी",
@@ -6559,7 +7000,7 @@
       "explanation": "अबुल फजल ने आईन-ए-अकबरी लिखी, जो अकबर के साम्राज्य का महत्त्वपूर्ण स्रोत है।"
     },
     "pa": {
-      "stem": "ਆਇਨ-ਏ-ਅਕਬਰੀ ਕਿਸ ਨੇ ਲਿਖੀ?",
+      "stem": "ਲਾਹੌਰ ਸੂਬੇ ਦੇ ਮਾਲੀਏ ਅਤੇ ਪ੍ਰਬੰਧਕੀ ਇਕਾਈਆਂ ਦਾ ਵੇਰਵਾ ਦੇਣ ਵਾਲੀ ਆਇਨ-ਏ-ਅਕਬਰੀ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤੀ?",
       "options": [
         "ਗੁਲਬਦਨ ਬੇਗਮ",
         "ਅੱਬਾਸ ਖ਼ਾਨ ਸਰਵਾਨੀ",
@@ -7749,6 +8190,86 @@
     "correctIndex": 3
   },
   {
+    "id": 356,
+    "ql": 75,
+    "difficulty": "Medium",
+    "sources": [
+      "naq2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In which language did Sheikh Ahmad Sirhindi write the letters collected in the three volumes of his Maktubat?",
+      "options": [
+        "Arabic",
+        "Punjabi",
+        "Persian",
+        "Chagatai Turkish"
+      ],
+      "explanation": "The three volumes contain 534 Persian letters. Their recipients included disciples and officials of the Mughal court."
+    },
+    "hi": {
+      "stem": "शेख़ अहमद सरहिंदी के मकतूबात के तीन खंडों में संकलित पत्र किस भाषा में लिखे गए थे?",
+      "options": [
+        "अरबी",
+        "पंजाबी",
+        "फ़ारसी",
+        "चगताई तुर्की"
+      ],
+      "explanation": "तीनों खंडों में फ़ारसी के 534 पत्र हैं। इन्हें पाने वालों में उनके शिष्य और मुग़ल दरबार के अधिकारी भी थे।"
+    },
+    "pa": {
+      "stem": "ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੇ ਮਕਤੂਬਾਤ ਦੀਆਂ ਤਿੰਨ ਜਿਲਦਾਂ ਵਿੱਚ ਇਕੱਠੀਆਂ ਕੀਤੀਆਂ ਚਿੱਠੀਆਂ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੀਆਂ ਗਈਆਂ ਸਨ?",
+      "options": [
+        "ਅਰਬੀ",
+        "ਪੰਜਾਬੀ",
+        "ਫ਼ਾਰਸੀ",
+        "ਚਗਤਾਈ ਤੁਰਕੀ"
+      ],
+      "explanation": "ਤਿੰਨਾਂ ਜਿਲਦਾਂ ਵਿੱਚ ਫ਼ਾਰਸੀ ਦੀਆਂ 534 ਚਿੱਠੀਆਂ ਹਨ। ਇਹ ਚਿੱਠੀਆਂ ਲੈਣ ਵਾਲਿਆਂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਚੇਲੇ ਅਤੇ ਮੁਗ਼ਲ ਦਰਬਾਰ ਦੇ ਅਧਿਕਾਰੀ ਵੀ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 357,
+    "ql": 75,
+    "difficulty": "Hard",
+    "sources": [
+      "poet"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which Persian poet mentored Masud Sa’d Salman of Lahore at the Ghaznavid court?",
+      "options": [
+        "Amir Khusrau",
+        "Abul Faraj Runi",
+        "Firdawsi",
+        "Unsuri"
+      ],
+      "explanation": "Runi was an older contemporary who guided Masud. The younger poets Sanai and Mukhtari later admired Masud’s verse."
+    },
+    "hi": {
+      "stem": "ग़ज़नवी दरबार में किस फ़ारसी कवि ने लाहौर के मसऊद साद सलमान का मार्गदर्शन किया?",
+      "options": [
+        "अमीर खुसरो",
+        "अबुल फ़रज रूनी",
+        "फ़िरदौसी",
+        "उन्सुरी"
+      ],
+      "explanation": "रूनी मसऊद के वरिष्ठ समकालीन और मार्गदर्शक थे। बाद में सनाई और मुख़्तारी जैसे युवा कवियों ने मसऊद की कविता को सराहा।"
+    },
+    "pa": {
+      "stem": "ਗ਼ਜ਼ਨਵੀ ਦਰਬਾਰ ਵਿੱਚ ਲਾਹੌਰ ਦੇ ਮਸਊਦ ਸਾਅਦ ਸਲਮਾਨ ਨੇ ਕਿਸ ਫ਼ਾਰਸੀ ਕਵੀ ਤੋਂ ਕਵਿਤਾ ਦੀ ਸੇਧ ਲਈ?",
+      "options": [
+        "ਅਮੀਰ ਖ਼ੁਸਰੋ",
+        "ਅਬੁਲ ਫ਼ਰਜ ਰੂਨੀ",
+        "ਫ਼ਿਰਦੌਸੀ",
+        "ਉਨਸੁਰੀ"
+      ],
+      "explanation": "ਰੂਨੀ ਮਸਊਦ ਦੇ ਸਮਕਾਲੀ ਸਨ ਅਤੇ ਉਮਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਤੋਂ ਵੱਡੇ ਸਨ। ਰੂਨੀ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸੇਧ ਦਿੱਤੀ ਤੇ ਬਾਅਦ ਵਿੱਚ ਸਨਾਈ ਅਤੇ ਮੁਖ਼ਤਾਰੀ ਵਰਗੇ ਨੌਜਵਾਨ ਕਵੀਆਂ ਨੇ ਉਨ੍ਹਾਂ ਦੀ ਕਵਿਤਾ ਦੀ ਤਾਰੀਫ਼ ਕੀਤੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
     "id": 118,
     "ql": 76,
     "difficulty": "Hard",
@@ -7759,7 +8280,7 @@
       "018"
     ],
     "en": {
-      "stem": "Who defeated the Marathas in the Third Battle of Panipat in 1761?",
+      "stem": "Which Afghan ruler returned to India after the Maratha advance into Punjab in 1758 and defeated the Marathas at Panipat in 1761?",
       "options": [
         "Zaman Shah",
         "Nadir Shah",
@@ -7769,7 +8290,7 @@
       "explanation": "Ahmad Shah Abdali, also known as Ahmad Shah Durrani, defeated the Marathas at Panipat on 14 January 1761. His army had advanced through Punjab."
     },
     "hi": {
-      "stem": "1761 में पानीपत की तीसरी लड़ाई में मराठों को किसने हराया?",
+      "stem": "1758 में पंजाब में मराठों की बढ़त के बाद किस अफ़ग़ान शासक ने भारत लौटकर 1761 में पानीपत में मराठों को हराया?",
       "options": [
         "जमान शाह",
         "नादिर शाह",
@@ -7779,7 +8300,7 @@
       "explanation": "अहमद शाह अब्दाली को अहमद शाह दुर्रानी भी कहते हैं। उसकी सेना पंजाब से होकर आई और 14 जनवरी 1761 को पानीपत में मराठों को हराया।"
     },
     "pa": {
-      "stem": "1761 ਵਿੱਚ ਪਾਣੀਪਤ ਦੀ ਤੀਜੀ ਲੜਾਈ ਵਿੱਚ ਮਰਾਠਿਆਂ ਨੂੰ ਕਿਸ ਨੇ ਹਰਾਇਆ?",
+      "stem": "1758 ਵਿੱਚ ਮਰਾਠਿਆਂ ਦੇ ਪੰਜਾਬ ਵੱਲ ਵਧਣ ਮਗਰੋਂ ਕਿਹੜੇ ਅਫ਼ਗਾਨ ਹਾਕਮ ਨੇ ਭਾਰਤ ਪਰਤ ਕੇ 1761 ਵਿੱਚ ਪਾਣੀਪਤ ਵਿਖੇ ਉਨ੍ਹਾਂ ਨੂੰ ਹਰਾਇਆ?",
       "options": [
         "ਜ਼ਮਾਨ ਸ਼ਾਹ",
         "ਨਾਦਰ ਸ਼ਾਹ",
@@ -8823,7 +9344,8 @@
       "suh2"
     ],
     "aliases": [
-      "GAP-865"
+      "GAP-865",
+      "266"
     ],
     "en": {
       "stem": "Which town in southern Punjab was home to Makhdum Jahaniyan Jahangasht?",
@@ -10005,6 +10527,86 @@
         "ਸੱਯਦ → ਤੁਗ਼ਲਕ → ਲੋਧੀ"
       ],
       "explanation": "1414 ਵਿੱਚ ਤੁਗ਼ਲਕਾਂ ਤੋਂ ਬਾਅਦ ਸੱਯਦਾਂ ਦਾ ਰਾਜ ਆਇਆ। ਲੋਧੀਆਂ ਨੇ 1451 ਵਿੱਚ ਰਾਜ ਸੰਭਾਲਿਆ ਤੇ 1526 ਦੀ ਪਾਣੀਪਤ ਦੀ ਪਹਿਲੀ ਲੜਾਈ ਤੱਕ ਰਾਜ ਕੀਤਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 358,
+    "ql": 76,
+    "difficulty": "Medium",
+    "sources": [
+      "ahm"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who led the Maratha forces that entered Lahore with Sikh troops and Adina Beg’s forces in April 1758?",
+      "options": [
+        "Sadashivrao Bhau",
+        "Baji Rao I",
+        "Balaji Vishwanath",
+        "Raghunath Rao"
+      ],
+      "explanation": "Raghunath Rao led the Maratha advance into Lahore. Adina Beg then obtained the governorship of Punjab against an annual payment to the Marathas."
+    },
+    "hi": {
+      "stem": "अप्रैल 1758 में सिखों और अदीना बेग की सेना के साथ लाहौर में दाखिल हुए मराठा सैनिकों का नेतृत्व किसने किया?",
+      "options": [
+        "सदाशिवराव भाऊ",
+        "बाजीराव प्रथम",
+        "बालाजी विश्वनाथ",
+        "रघुनाथ राव"
+      ],
+      "explanation": "रघुनाथ राव की अगुवाई में मराठे लाहौर पहुँचे। इसके बाद मराठों को सालाना रकम देने की शर्त पर अदीना बेग को पंजाब की सूबेदारी मिली।"
+    },
+    "pa": {
+      "stem": "ਅਪਰੈਲ 1758 ਵਿੱਚ ਸਿੱਖਾਂ ਅਤੇ ਅਦੀਨਾ ਬੇਗ ਦੀਆਂ ਫ਼ੌਜਾਂ ਨਾਲ ਲਾਹੌਰ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਏ ਮਰਾਠਾ ਸੈਨਿਕਾਂ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਸਦਾਸ਼ਿਵਰਾਓ ਭਾਊ",
+        "ਬਾਜੀ ਰਾਓ ਪਹਿਲਾ",
+        "ਬਾਲਾਜੀ ਵਿਸ਼ਵਨਾਥ",
+        "ਰਘੂਨਾਥ ਰਾਓ"
+      ],
+      "explanation": "ਰਘੂਨਾਥ ਰਾਓ ਦੀ ਅਗਵਾਈ ਹੇਠ ਮਰਾਠੇ ਲਾਹੌਰ ਪਹੁੰਚੇ। ਇਸ ਮਗਰੋਂ ਮਰਾਠਿਆਂ ਨੂੰ ਸਾਲਾਨਾ ਰਕਮ ਦੇਣ ਦੀ ਸ਼ਰਤ ਉੱਤੇ ਅਦੀਨਾ ਬੇਗ ਨੂੰ ਪੰਜਾਬ ਦੀ ਸੂਬੇਦਾਰੀ ਮਿਲੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 359,
+    "ql": 76,
+    "difficulty": "Medium",
+    "sources": [
+      "ahm"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who served as diwan when Muin-ul-Mulk (Mir Mannu) became governor of Lahore in 1748?",
+      "options": [
+        "Adina Beg Khan",
+        "Kaura Mal",
+        "Yahya Khan",
+        "Shah Nawaz Khan"
+      ],
+      "explanation": "Kaura Mal looked after revenue as diwan. Adina Beg continued as faujdar of the Jalandhar Doab."
+    },
+    "hi": {
+      "stem": "1748 में मुईन-उल-मुल्क (मीर मन्नू) के लाहौर का सूबेदार बनने पर दीवान का पद किसने संभाला?",
+      "options": [
+        "अदीना बेग ख़ान",
+        "कौड़ा मल",
+        "याह्या ख़ान",
+        "शाह नवाज़ ख़ान"
+      ],
+      "explanation": "दीवान के रूप में कौड़ा मल राजस्व का काम देखते थे। अदीना बेग जालंधर दोआब के फ़ौजदार बने रहे।"
+    },
+    "pa": {
+      "stem": "1748 ਵਿੱਚ ਮੁਈਨ-ਉਲ-ਮੁਲਕ (ਮੀਰ ਮੰਨੂ) ਦੇ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਬਣਨ ਵੇਲੇ ਦੀਵਾਨ ਦਾ ਅਹੁਦਾ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਅਦੀਨਾ ਬੇਗ ਖ਼ਾਨ",
+        "ਕੌੜਾ ਮੱਲ",
+        "ਯਾਹੀਆ ਖ਼ਾਨ",
+        "ਸ਼ਾਹ ਨਵਾਜ਼ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਦੀਵਾਨ ਵਜੋਂ ਕੌੜਾ ਮੱਲ ਮਾਲੀਏ ਦਾ ਕੰਮ ਸੰਭਾਲਦੇ ਸਨ। ਅਦੀਨਾ ਬੇਗ ਜਲੰਧਰ ਦੁਆਬ ਦੇ ਫ਼ੌਜਦਾਰ ਬਣੇ ਰਹੇ।"
     },
     "correctIndex": 1
   }
