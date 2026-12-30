@@ -34,7 +34,7 @@ assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_025_EDITORIAL_REVIEW_PENDING");
 assert.equal(metadata.atomicAuthorityCount, 12869);
 assert.equal(metadata.questionFamilyCount, 502);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108497973);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108499098);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -297,3 +297,42 @@ for (const [index, capacity] of [52,48,90,215,215,215,540,860,30,30,36,36,108,8,
 assert.equal(readingKeys.size, 2845);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(readingRequest)).questions, mixedReading.questions);
 console.log("PUN-001 Studio integration passed, including all 2,845 CP014 combinations");
+
+const numeralRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP015", seed: "numeral-coverage", count: 50 };
+const numeralKeys = new Set<string>();
+const mixedNumeral = await languageV1QuestionStudioAdapter.generate(numeralRequest);
+assert.equal(new Set(mixedNumeral.questions.map(q => q.familyId)).size, 23);
+for (const [index, capacity] of [89,89,26,60,60,24,36,12,32,48,12,900,36,36,12,8,12,6,4,14,24,297,4].entries()) {
+  const id = "F" + String(index + 1).padStart(2, "0");
+  const request = { ...numeralRequest, canonicalProblemId: "PUN-001-CP015-" + id,
+    count: Math.min(capacity, 50) };
+  const direct = await languageV1Pun001QuestionStudioAdapterV1.generate(request);
+  const keys: string[] = [];
+  while (keys.length < capacity) {
+    const count = Math.min(50, capacity - keys.length);
+    const batch = await languageV1QuestionStudioAdapter.generate({ ...request, count, punExcludedKeys: [...keys] });
+    assert.equal(batch.questions.length, count);
+    if (!keys.length) assert.deepEqual(batch.questions, direct.questions);
+    for (const q of batch.questions) {
+      assert.equal(q.familyId, id);
+      assert.equal(q.testEligible, false);
+      assert.equal(q.publiclyPublishable, false);
+      assert.equal(q.humanReviewApproved, false);
+      const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+      assert(!numeralKeys.has(key), id + " duplicate Studio key");
+      numeralKeys.add(key);
+      keys.push(key);
+    }
+  }
+  const last = await languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys.slice(0, -1),
+  });
+  const q = last.questions[0]!;
+  assert.equal(punKey(q.stem, q.options, q.questionId, q.correctIndex), keys.at(-1));
+  await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys,
+  }), { statusCode: 409, message: /No unused CP015/ });
+}
+assert.equal(numeralKeys.size, 1841);
+assert.deepEqual((await languageV1QuestionStudioAdapter.generate(numeralRequest)).questions, mixedNumeral.questions);
+console.log("CP015 Studio: 1841 questions passed");
