@@ -52,15 +52,15 @@ test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
  assert.equal(m.questionFamilyCount,490);
  assert.equal(m.atomicAuthorityCount,12189);
- assert.equal(m.aggregateSemanticCapacity,7976108290089);
+ assert.equal(m.aggregateSemanticCapacity,7976108288901);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
-  // CP006, CP007, CP008, CP009, CP010 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+  // CP006, CP007, CP008, CP009, CP010, CP011 and CP003 F13 reject over-capacity requests instead of recycling tasks.
+  if (set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
     req.count=Math.min(50,set.rows.length);
     if(set.rows.length<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});

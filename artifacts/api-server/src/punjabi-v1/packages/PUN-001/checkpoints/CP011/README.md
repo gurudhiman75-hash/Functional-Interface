@@ -7,8 +7,8 @@ The earlier forward-port intentionally retained 64 idiom authorities. The histor
 
 ## Final audited surface
 - **204 distinct idiom concepts**
-- **40,636 semantically safe ordered pairs**
-- **244,836 governed semantic combinations**
+- **40,438 semantically safe ordered pairs**
+- **243,648 governed semantic combinations**
 - all 64 previously approved idioms retained
 
 Seven spelling/inflection duplicates were collapsed, including nukta, ਆਸਮਾਨ/ਅਸਮਾਨ, ਦਿਖਾਉਣਾ/ਵਿਖਾਉਣਾ, ਚੱਟਣੀ/ਚੱਟਣਾ and ਪੀਹਣਾ/ਪੀਸਣਾ variants.
@@ -37,3 +37,5 @@ Approval of the earlier corpus: PR #2009 chapter integration on 2026-09-20. Runt
 
 ## Lifecycle
 This retrofit was subsequently included in owner-approved chapter integration PR #2009 on 2026-09-20.
+
+The [source review](CP011-SOURCES.md) records eight retained or revised readings and ten replacements. The 204 active entries remain in review. Studio adds eight F09 exercises to the core count for a total of 243,656. Historical approval does not cover this revision.

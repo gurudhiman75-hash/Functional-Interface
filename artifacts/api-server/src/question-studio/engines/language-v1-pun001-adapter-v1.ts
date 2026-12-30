@@ -429,8 +429,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = batchLimits.get(selector);
-      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009" || cp.cpId === "PUN-001-CP010") {
-        const poolReport = cp.cpId === "PUN-001-CP010" ? phrases : cp.cpId === "PUN-001-CP009" ? vocabulary : affixes;
+      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009" || cp.cpId === "PUN-001-CP010" || cp.cpId === "PUN-001-CP011") {
+        const poolReport = cp.cpId === "PUN-001-CP011" ? idioms : cp.cpId === "PUN-001-CP010" ? phrases : cp.cpId === "PUN-001-CP009" ? vocabulary : affixes;
         const mixed=requestedDifficulty==="Mixed" && !!selection.cpId && !selection.familyId;
         const pool=selection.familyId?[family]:cp.families.filter(f=>mixed||f.targetDifficulties.includes(difficulty));
         const order=pool.map((_,i)=>at(pool,pool.indexOf(family)+i));
@@ -439,12 +439,13 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         for(const candidate of order){
           const id=candidate.familyId;
           const slot=cp.cpId+"-"+id;
-          const size=poolReport.capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
+          const size = poolReport.capacities[id] ?? batchLimits.get(slot);
+          if (!size) throw new Error("Missing family capacity for " + slot);
           const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
           const level=candidate.targetDifficulties[0]!;
           let offset=rankCursors.get(slot)??0;
           while(offset<size){
-            // 1009 is prime and coprime to each CP009 and CP010 capacity, including F09.
+            // 1009 is prime and coprime to each CP009–CP011 capacity, including F09.
             const rank=poolReport!==affixes ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
             rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);
