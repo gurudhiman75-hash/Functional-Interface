@@ -1,28 +1,359 @@
-# CP013 Source and Donor Boundary
+# CP013 · Sentence grammar evidence and decisions
 
-## Donor reference
-- Legacy Punjabi CP013 authority corpus
-- merged semantic V2 PR #1645
+Reviewed against [the input corpus](https://github.com/gurudhiman75-hash/Functional-Interface/tree/3fedfa8d72d8b232f295a44cd6ea1fa4efad14f8/artifacts/api-server/src/punjabi-v1/packages/PUN-001/checkpoints/CP013) on 30 December 2026. Legacy sources include PR #1645. The original audit selected 89 of 90 classifications, 63 of 75 transformations and 71 of 80 corrections. The previous approval belongs to the earlier revision only.
 
-## Exhaustive donor audit
-Raw donor inventory:
-- 90 classification records
-- 75 transformation records
-- 80 correction records
-- 245 total
+The references document grammar rules. The 223 examples and eight shared tasks are applications of those rules. Their sentences, alternative answers and reconstructed examples are editorial material. No claim is made that they appeared in an exam. The practice paper shows the exercise format only. Secondary teaching notes and dictionary entries are identified separately. No human approval has been assigned by this audit.
 
-Retained after semantic/editorial audit:
-- 89 classification
-- 63 transformation
-- 71 correction
-- 223 total
+The ledger records the tested result and reference for each ID. Quoted clues and explanations live alongside the examples in [the authority bank](CP013-authorities.ts). The last table records replaced IDs. Changes to an existing example within the same exercise can update its wording and choices.
 
-Duplicate/near-duplicate donor records are collapsed instead of inflating authority count. Debatable “wrong → right” correction claims are excluded rather than treated as exam authority. Meaning-shifting transformation pairs are also excluded rather than counted as valid grammar transformations.
+## Reference key
 
-## Learner-surface cleanup
-- city-specific examples were generalized;
-- “ਟਕਸਾਲੀ” wording was replaced with simpler “ਮਿਆਰੀ” wording;
-- COR-048 was repaired so correction changes only the grammatical error, not the underlying meaning;
-- learner-facing English is blocked.
+- [S] PSEB · ਵਾਕ ਦੀ ਬਣਤਰ
+- [J] IGNOU Unit 2 · clause structure
+- [F] PSEB Solutions · ਵਾਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ (secondary)
+- [T] Delhi DoE · practice paper Q4, ਵਾਕ-ਵਟਾਂਦਰਾ
+- [V] LearnPunjabi · verb agreement
+- [B] MSU Basic Punjabi §6.5 · habitual and auxiliaries
+- [O] Punjabi grammar · postpositions and ਘੋੜੇ ਨੂੰ
+- [A] Columbia · Simple Sentence Structure, adjectives
+- [G] MSU §3.5 · possessives
+- [P] MSU §7.6 · transitive and intransitive verbs
+- [N] Butt · Case and Agreement, p.3
+- [H] MSU §2.4 · honorifics
+- [Y] MSU §7.5 · formal futures
+- [M] MSU §5.7 · need and necessity
+- [I] Lesson 10 §10.1 · imperatives
+- [R] PSEB · ਕਰਮ ਕਾਰਕ, p.34
+- [D] CivilGyan · ਵਾਕ ਸ਼ੁੱਧੀ (secondary editing guidance)
+- [Z] Shabdkosh · twelve, ਦਰਜਨ
+- [C] PSEB Solutions · ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ (secondary)
+- [Q] Punjabipedia · ਪ੍ਰਸ਼ਨ-ਸੂਚਕ ਸ਼ਬਦ / ਵਾਕ
+- [L] Punjabipedia · ਨਾਂਹ ਪੱਖ
+- [W] Punjabi University · A Reference Grammar of Punjabi §8.5, concord
+- [U] MSU §4.6 · simple postpositions
+- [K] MockSutra · direct address (secondary)
+- [E] Noun inflection §2.4.4.1
 
-Additional transformation exclusions after full semantic review: TRF-009, TRF-010, TRF-023, TRF-030, TRF-037, TRF-060, TRF-063, TRF-066, TRF-074, TRF-075.\n\nNo fixed numerical cap is used. The retained count is the result of the exhaustive content audit.
+## Classification · F01, F02, F08 and the first part of F11
+
+Count the independent and dependent clauses before classifying the speech act. Within statements, distinguish assertion from denial. A direct prohibition remains an instruction. A negative inside a subordinate clause does not automatically negate a main assertion. The paired exercises use the same readings in each position.
+
+| ID | Sentence | Structure and function | Rules |
+|---|---|---|---|
+| CLS-001 | ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਾ ਰਹੇ ਹਨ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-002 | ਸੂਰਜ ਚੜ੍ਹਿਆ ਅਤੇ ਪੰਛੀ ਆਕਾਸ਼ ਵਿੱਚ ਚਹਿਚਹਾਉਣ ਲੱਗੇ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-003 | ਜਦੋਂ ਘੰਟੀ ਵੱਜੀ ਤਾਂ ਸਾਰੇ ਬੱਚੇ ਕਮਰਿਆਂ ਵਿੱਚੋਂ ਬਾਹਰ ਆ ਗਏ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-004 | ਕੀ ਤੁਸੀਂ ਕੱਲ੍ਹ ਸ਼ਹਿਰ ਦੇ ਇਤਿਹਾਸਕ ਸਮਾਰਕ ਦੇਖਣ ਜਾ ਰਹੇ ਹੋ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-005 | ਸਦਾ ਸੱਚ ਬੋਲੋ ਅਤੇ ਦੂਜਿਆਂ ਦਾ ਆਦਰ-ਸਤਿਕਾਰ ਕਰੋ। | ਸੰਯੁਕਤ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-006 | ਵਾਹ! ਕੁਦਰਤ ਦਾ ਇਹ ਦ੍ਰਿਸ਼ ਕਿੰਨਾ ਸੋਹਣਾ ਹੈ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-007 | ਕਿਸਾਨ ਦਿਨ-ਰਾਤ ਖੇਤਾਂ ਵਿੱਚ ਸਖ਼ਤ ਮਿਹਨਤ ਕਰਦਾ ਹੈ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-008 | ਉਹ ਘਰੋਂ ਨਾ ਨਿਕਲਿਆ ਅਤੇ ਉਹ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਵੀ ਹਾਜ਼ਰ ਨਾ ਹੋ ਸਕਿਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-009 | ਜਿਸ ਮਨੁੱਖ ਨੇ ਸੱਚੀ ਲਗਨ ਨਾਲ ਮਿਹਨਤ ਕੀਤੀ, ਉਸ ਨੇ ਹੀ ਸਫਲਤਾ ਦਾ ਮਿੱਠਾ ਫਲ ਚੱਖਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-010 | ਉਸ ਨੇ ਕਦੇ ਕਿਸੇ ਨਿਤਾਣੇ ਦਾ ਦਿਲ ਨਹੀਂ ਦੁਖਾਇਆ। | ਸਧਾਰਨ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-011 | ਨਾ ਦਵਾਈ ਨੇ ਅਸਰ ਕੀਤਾ ਤੇ ਨਾ ਮਰੀਜ਼ ਨੂੰ ਆਰਾਮ ਆਇਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-012 | ਜੇਕਰ ਸਮੇਂ ਸਿਰ ਵਰਖਾ ਹੁੰਦੀ ਤਾਂ ਫ਼ਸਲਾਂ ਸੁੱਕਣ ਤੋਂ ਬਚ ਜਾਂਦੀਆਂ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-013 | ਕੀ ਤੁਸੀਂ ਦੁੱਧ ਪੀਓਗੇ ਜਾਂ ਤੁਸੀਂ ਫਲਾਂ ਦਾ ਰਸ ਲਓਗੇ? | ਸੰਯੁਕਤ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-014 | ਉਹ ਚੰਗੀ ਤਰ੍ਹਾਂ ਜਾਣਦਾ ਸੀ ਕਿ ਝੂਠ ਦੇ ਪੈਰ ਨਹੀਂ ਹੁੰਦੇ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-015 | ਜੇਕਰ ਤੁਸੀਂ ਸਮੇਂ ਦੀ ਕਦਰ ਕਰੋਗੇ ਤਾਂ ਸਮਾਂ ਤੁਹਾਡੀ ਕਦਰ ਕਰੇਗਾ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-016 | ਗੁਰਜੀਤ ਨੇ ਪੁਸਤਕ ਪੜ੍ਹੀ ਅਤੇ ਆਪਣੀ ਕਾਪੀ ਵਿੱਚ ਨੋਟ ਲਿਖੇ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-017 | ਬੱਚਿਓ! ਕਦੇ ਕਿਸੇ ਨਾਲ ਝੂਠ ਨਾ ਬੋਲੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-018 | ਹਾਏ ਰੱਬਾ! ਇਹ ਕਿੰਨਾ ਮਾੜਾ ਹੋਇਆ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-019 | ਕੀ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਪੰਜਾਬੀ ਸੂਬਾ ਕਦੋਂ ਹੋਂਦ ਵਿੱਚ ਆਇਆ ਸੀ? | ਮਿਸ਼ਰਤ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-020 | ਉਹ ਨਾ ਕੇਵਲ ਆਪ ਚੰਗਾ ਪੜ੍ਹਦਾ ਹੈ ਸਗੋਂ ਉਹ ਹੋਰਨਾਂ ਨੂੰ ਵੀ ਪੜ੍ਹਾਉਂਦਾ ਹੈ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-021 | ਜਿਹੜੇ ਮਨੁੱਖ ਪਰਉਪਕਾਰੀ ਹੁੰਦੇ ਹਨ, ਉਹ ਸਭ ਦਾ ਭਲਾ ਲੋਚਦੇ ਹਨ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-022 | ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਨਾ ਮਜ਼ਦੂਰੀ ਮਿਲੀ ਤੇ ਨਾ ਉਨ੍ਹਾਂ ਦਾ ਕਿਰਾਇਆ ਮੁੜਿਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-023 | ਤੁਹਾਡੇ ਸਕੂਲ ਦਾ ਮੁੱਖ ਅਧਿਆਪਕ ਕੌਣ ਹੈ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-024 | ਵਿਦਿਆਰਥੀਓ, ਚੁੱਪ ਕਰ ਕੇ ਆਪਣਾ ਕੰਮ ਕਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-025 | ਧੰਨ ਭਾਗ! ਤੁਸੀਂ ਸਾਡੇ ਘਰ ਆਏ। | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-026 | ਭਾਵੇਂ ਉਸ ਨੇ ਬਹੁਤ ਯਤਨ ਕੀਤਾ, ਫਿਰ ਵੀ ਉਹ ਪਹਿਲਾ ਸਥਾਨ ਪ੍ਰਾਪਤ ਨਾ ਕਰ ਸਕਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-027 | ਸੰਧਿਆ ਸਮੇਂ ਪੰਛੀ ਆਪਣੇ ਆਲ੍ਹਣਿਆਂ ਵੱਲ ਪਰਤ ਰਹੇ ਹਨ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-028 | ਕੀ ਉਸ ਨੇ ਅੱਜ ਦਾ ਜ਼ਰੂਰੀ ਕੰਮ ਮੁਕੰਮਲ ਕਰ ਲਿਆ ਹੈ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-029 | ਜਿਉਂ ਹੀ ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਆਏ, ਤਿਉਂ ਹੀ ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਸਤਿਕਾਰ ਨਾਲ ਖੜ੍ਹੇ ਹੋ ਗਏ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-030 | ਉਸ ਕੋਲ ਪੈਸੇ ਨਹੀਂ ਸਨ ਪਰ ਉਸ ਨੇ ਹੌਸਲਾ ਨਾ ਛੱਡਿਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-031 | ਆਪਣੇ ਬਜ਼ੁਰਗਾਂ ਅਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-032 | ਓਹੋ! ਅੱਜ ਤਾਂ ਆਖ਼ਰੀ ਰੇਲਗੱਡੀ ਵੀ ਖੁੰਝ ਗਈ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-033 | ਜਿਹੜੇ ਬੱਦਲ ਗਰਜਦੇ ਹਨ, ਉਹ ਵਰ੍ਹਦੇ ਨਹੀਂ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-034 | ਹਰਜੀਤ ਲਾਇਬ੍ਰੇਰੀ ਗਿਆ ਅਤੇ ਉਸ ਨੇ ਨਵੀਆਂ ਕਿਤਾਬਾਂ ਪੜ੍ਹੀਆਂ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-035 | ਈਮਾਨਦਾਰੀ ਸਭ ਤੋਂ ਉੱਤਮ ਅਤੇ ਸੱਚੀ ਨੀਤੀ ਹੈ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-036 | ਜਦੋਂ ਵਰਖਾ ਸ਼ੁਰੂ ਹੋਈ ਤਾਂ ਕਿਸਾਨ ਖ਼ੁਸ਼ੀ ਨਾਲ ਝੂਮ ਉੱਠੇ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-037 | ਕੀ ਤੁਸੀਂ ਅੱਜ ਸ਼ਾਮ ਨੂੰ ਖੇਡ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਆਵੋਗੇ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-038 | ਵਾਹ! ਪੰਜਾਬ ਦੇ ਖੇਤ ਕਿੰਨੇ ਹਰੇ-ਭਰੇ ਲੱਗ ਰਹੇ ਹਨ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-039 | ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਕਿਤਾਬ ਖੋਲ੍ਹੋ ਅਤੇ ਪਾਠ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ। | ਸੰਯੁਕਤ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-040 | ਉਹ ਤੇਜ਼ ਨਹੀਂ ਚੱਲ ਸਕਦਾ ਕਿਉਂਕਿ ਉਸ ਦੇ ਪੈਰ ਵਿੱਚ ਸੱਟ ਲੱਗੀ ਹੈ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-041 | ਸੂਰਜ ਡੁੱਬ ਗਿਆ ਅਤੇ ਆਕਾਸ਼ ਵਿੱਚ ਤਾਰੇ ਚਮਕਣ ਲੱਗੇ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-042 | ਬੱਚਿਓ! ਕਦੇ ਵੀ ਕਿਸੇ ਕਮਜ਼ੋਰ ਜਾਂ ਬੇਸਹਾਰਾ ਦਾ ਮਜ਼ਾਕ ਨਾ ਉਡਾਓ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-043 | ਜਿਹੜੇ ਮਿਹਨਤ ਕਰਦੇ ਹਨ, ਸਫਲਤਾ ਉਹਨਾਂ ਦੇ ਕਦਮ ਚੁੰਮਦੀ ਹੈ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-044 | ਅਸੀਂ ਰਾਹ ਵਿੱਚ ਕਿਤੇ ਨਾ ਰੁਕੇ ਪਰ ਅਸੀਂ ਸਮੇਂ ਸਿਰ ਵੀ ਨਾ ਪਹੁੰਚੇ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-045 | ਹਰੇਕ ਵਿਅਕਤੀ ਨੂੰ ਵਾਤਾਵਰਨ ਦੀ ਸੁਰੱਖਿਆ ਲਈ ਰੁੱਖ ਲਗਾਉਣੇ ਚਾਹੀਦੇ ਹਨ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-046 | ਕੀ ਕੋਈ ਅਜਿਹਾ ਮਨੁੱਖ ਹੈ ਜੋ ਕਦੇ ਵੀ ਦੁਖੀ ਨਾ ਹੋਇਆ ਹੋਵੇ? | ਮਿਸ਼ਰਤ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-047 | ਹਾਏ! ਹੜ੍ਹ ਨੇ ਗ਼ਰੀਬ ਕਿਸਾਨਾਂ ਦੇ ਘਰ-ਬਾਰ ਤਬਾਹ ਕਰ ਦਿੱਤੇ। | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-048 | ਉਹ ਨਾ ਸਿਰਫ਼ ਪੜ੍ਹਾਈ ਵਿੱਚ ਹੁਸ਼ਿਆਰ ਹੈ ਸਗੋਂ ਉਹ ਖੇਡਾਂ ਵਿੱਚ ਵੀ ਮੋਹਰੀ ਹੈ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-049 | ਜੇਕਰ ਸਮੇਂ ਸਿਰ ਇਲਾਜ ਮਿਲਦਾ ਤਾਂ ਮਰੀਜ਼ ਛੇਤੀ ਠੀਕ ਹੋ ਜਾਂਦਾ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-050 | ਸੱਚ ਦੇ ਰਾਹ ਉੱਤੇ ਚੱਲਣ ਵਾਲੇ ਕਦੇ ਭਟਕਦੇ ਨਹੀਂ ਹਨ। | ਸਧਾਰਨ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-051 | ਜੇ ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਸਟੇਸ਼ਨ ਪਹੁੰਚਦੇ ਤਾਂ ਗੱਡੀ ਨਾ ਖੁੰਝਦੀ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-091 | ਵਾਹ! ਇਸ ਬੱਚੀ ਨੇ ਕਿੰਨੀ ਸੋਹਣੀ ਤਸਵੀਰ ਬਣਾਈ ਹੈ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-053 | ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਜੁੱਤੇ ਦਫ਼ਤਰ ਤੋਂ ਬਾਹਰ ਉਤਾਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-054 | ਨਾ ਤਾਂ ਉਸ ਨੇ ਖ਼ੁਦ ਪੜ੍ਹਾਈ ਕੀਤੀ ਅਤੇ ਨਾ ਹੀ ਦੂਜਿਆਂ ਨੂੰ ਪੜ੍ਹਨ ਦਿੱਤਾ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-055 | ਉਸ ਨੇ ਕੋਈ ਕਸਰ ਨਾ ਛੱਡੀ ਪਰ ਉਸ ਨੂੰ ਪਹਿਲਾ ਸਥਾਨ ਨਾ ਮਿਲਿਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-056 | ਜੋ ਮਨੁੱਖ ਸੱਚ ਬੋਲਦਾ ਹੈ, ਉਸ ਦਾ ਸਾਰੇ ਆਦਰ ਕਰਦੇ ਹਨ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-057 | ਕੀ ਅੱਜ ਸ਼ਾਮ ਨੂੰ ਮੀਂਹ ਪੈਣ ਦੀ ਕੋਈ ਸੰਭਾਵਨਾ ਹੈ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-092 | ਆਪਣੇ ਘਰ ਦਾ ਪਤਾ ਸਾਫ਼ ਅੱਖਰਾਂ ਵਿੱਚ ਲਿਖੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-059 | ਹਾਏ! ਗ਼ਰੀਬ ਮਜ਼ਦੂਰ ਦਾ ਸਾਰਾ ਆਲ੍ਹਣਾ ਹੀ ਉੱਜੜ ਗਿਆ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-093 | ਜਿਉਂ ਹੀ ਬੱਤੀ ਆਈ, ਪੱਖਾ ਚੱਲ ਪਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-061 | ਬੱਦਲ ਗਰਜੇ ਅਤੇ ਮੋਹਲੇਧਾਰ ਮੀਂਹ ਪੈਣ ਲੱਗਾ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-062 | ਜੇਕਰ ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਮਿਹਨਤ ਕਰਦੇ ਤਾਂ ਅੱਜ ਪਛਤਾਉਣਾ ਨਾ ਪੈਂਦਾ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-063 | ਕੀ ਕਿਸੇ ਨੇ ਮੇਰੀ ਗੁਆਚੀ ਹੋਈ ਕਲਮ ਦੇਖੀ ਹੈ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-064 | ਆਪਣੇ ਤੋਂ ਵੱਡਿਆਂ ਦੀ ਗੱਲ ਹਮੇਸ਼ਾ ਧਿਆਨ ਨਾਲ ਸੁਣੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-065 | ਸ਼ਾਬਾਸ਼! ਤੁਸੀਂ ਖੇਡਾਂ ਵਿੱਚ ਸਕੂਲ ਦਾ ਨਾਂ ਰੌਸ਼ਨ ਕੀਤਾ ਹੈ। | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-066 | ਡਾਕਟਰ ਨੇ ਮਰੀਜ਼ ਦੀ ਜਾਂਚ ਕੀਤੀ ਅਤੇ ਉਸ ਨੂੰ ਲੋੜੀਂਦੀ ਦਵਾਈ ਦਿੱਤੀ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-067 | ਜਿਹੜਾ ਵਿਅਕਤੀ ਸੱਚ ਬੋਲਦਾ ਹੈ, ਉਹ ਕਦੇ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਡਰਦਾ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-068 | ਉਹ ਕਦੇ ਸਕੂਲੋਂ ਗ਼ੈਰਹਾਜ਼ਰ ਨਹੀਂ ਹੁੰਦਾ ਤੇ ਉਹ ਘਰ ਦਾ ਕੰਮ ਵੀ ਨਹੀਂ ਭੁੱਲਦਾ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-069 | ਜਿਉਂ ਹੀ ਮਾਲੀ ਨੇ ਟੂਟੀ ਖੋਲ੍ਹੀ, ਕਿਆਰੀਆਂ ਵਿੱਚ ਪਾਣੀ ਵਗਣ ਲੱਗ ਪਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-070 | ਕੀ ਤੁਸੀਂ ਸ਼ਾਮ ਦੀ ਵਿਸ਼ੇਸ਼ ਸਭਾ ਵਿੱਚ ਭਾਗ ਲੈਣ ਆ ਰਹੇ ਹੋ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-071 | ਬੱਚਿਓ! ਕਦੇ ਕਿਸੇ ਬੇਜ਼ੁਬਾਨ ਜੀਵ ਨੂੰ ਤੰਗ ਨਾ ਕਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-094 | ਓਹੋ! ਮੇਰੀ ਨਵੀਂ ਕਲਮ ਵੀ ਗੁਆਚ ਗਈ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-095 | ਨਾ ਬੱਸ ਆਈ ਤੇ ਨਾ ਸਾਨੂੰ ਕੋਈ ਹੋਰ ਸਵਾਰੀ ਮਿਲੀ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-074 | ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ ਕਿ ਈਮਾਨਦਾਰੀ ਸਭ ਤੋਂ ਉੱਤਮ ਗੁਣ ਹੈ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-075 | ਰਾਤ ਦੇ ਹਨੇਰੇ ਵਿੱਚ ਅਣਗਿਣਤ ਤਾਰੇ ਚਮਕ ਰਹੇ ਸਨ। | ਸਧਾਰਨ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-076 | ਨਾ ਤਾਂ ਉਸ ਨੇ ਖ਼ੁਦ ਚਾਹ ਪੀਤੀ ਅਤੇ ਨਾ ਹੀ ਮਹਿਮਾਨਾਂ ਨੂੰ ਪੁੱਛਿਆ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-077 | ਜਿੱਥੇ ਚਾਹ ਹੁੰਦੀ ਹੈ, ਉੱਥੇ ਹੀ ਸਫਲਤਾ ਦਾ ਰਾਹ ਨਿਕਲਦਾ ਹੈ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-078 | ਕੀ ਤੁਸੀਂ ਅੱਜ ਦੀ ਮੁੱਖ ਖ਼ਬਰ ਅਖ਼ਬਾਰ ਵਿੱਚ ਪੜ੍ਹੀ ਹੈ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-079 | ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਕਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-080 | ਵਾਹ-ਵਾਹ! ਕਵੀ ਦਰਬਾਰ ਵਿੱਚ ਕਿੰਨਾ ਰੰਗ ਬੱਝਿਆ ਹੈ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-081 | ਸਵੇਰ ਵੇਲੇ ਠੰਢੀ ਹਵਾ ਚੱਲ ਰਹੀ ਸੀ ਅਤੇ ਪੰਛੀ ਗਾ ਰਹੇ ਸਨ। | ਸੰਯੁਕਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-082 | ਜਿਉਂ ਹੀ ਮੁੱਖ ਮਹਿਮਾਨ ਪਹੁੰਚੇ, ਸਾਰਿਆਂ ਨੇ ਤਾਲੀਆਂ ਵਜਾਈਆਂ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-084 | ਕਦੇ ਕਿਸੇ ਲੋੜਵੰਦ ਦਾ ਹੱਕ ਨਾ ਮਾਰੋ। | ਸਧਾਰਨ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-085 | ਹਾਏ! ਹਾਦਸੇ ਵਿੱਚ ਗ਼ਰੀਬ ਦਾ ਬਹੁਤ ਨੁਕਸਾਨ ਹੋ ਗਿਆ। | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+| CLS-096 | ਉਸ ਨੇ ਦਰਵਾਜ਼ਾ ਨਾ ਖੋਲ੍ਹਿਆ ਅਤੇ ਉਸ ਨੇ ਮੇਰੀ ਆਵਾਜ਼ ਦਾ ਜਵਾਬ ਵੀ ਨਾ ਦਿੱਤਾ। | ਸੰਯੁਕਤ ਵਾਕ · ਨਾਂਹ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [L] |
+| CLS-087 | ਜਿਹੜੇ ਮਨੁੱਖ ਸੰਤੋਖੀ ਹੁੰਦੇ ਹਨ, ਉਹ ਹਮੇਸ਼ਾ ਖ਼ੁਸ਼ ਰਹਿੰਦੇ ਹਨ। | ਮਿਸ਼ਰਤ ਵਾਕ · ਹਾਂ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] |
+| CLS-088 | ਤੁਹਾਡੇ ਪਿਤਾ ਜੀ ਕਿਸ ਸਰਕਾਰੀ ਮਹਿਕਮੇ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹਨ? | ਸਧਾਰਨ ਵਾਕ · ਪ੍ਰਸ਼ਨ-ਵਾਚਕ ਵਾਕ | [S] [J] [F] [Q] |
+| CLS-089 | ਸਵੇਰੇ ਜਲਦੀ ਉੱਠੋ ਅਤੇ ਕਸਰਤ ਕਰੋ। | ਸੰਯੁਕਤ ਵਾਕ · ਹੁਕਮੀ ਵਾਕ | [S] [J] [F] [I] |
+| CLS-090 | ਬੱਲੇ! ਸਾਡੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਸੂਬਾ ਪੱਧਰੀ ਮੁਕਾਬਲਾ ਜਿੱਤ ਲਿਆ! | ਸਧਾਰਨ ਵਾਕ · ਵਿਸਮਈ ਵਾਕ | [S] [J] [F] [C] |
+
+## Transformations · F03, F04 and F07
+
+Read an emphatic question with its indicated implied answer. The rewrite must keep the event order, negation, participant, degree and scope required by the task. The target form is explicit, including for the pair-selection questions. The statement about mortality in TRF-053 previously had two equivalent negative choices. Only one remains.
+
+| ID | Source | Target form | Accepted reading | Rules |
+|---|---|---|---|---|
+| TRF-001 | ਸੱਚ ਦੀ ਹਮੇਸ਼ਾ ਜਿੱਤ ਹੁੰਦੀ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਸੱਚ ਦੀ ਕਦੇ ਹਾਰ ਨਹੀਂ ਹੁੰਦੀ। | [T] [F] [L] |
+| TRF-002 | ਮਿਹਨਤ ਸਦਾ ਰੰਗ ਲਿਆਉਂਦੀ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਮਿਹਨਤ ਕਦੇ ਅਜਾਈਂ ਨਹੀਂ ਜਾਂਦੀ। | [T] [F] [L] |
+| TRF-003 | ਕੋਈ ਵੀ ਮਨੁੱਖ ਸਦਾ ਜਿਊਂਦਾ ਨਹੀਂ ਰਹਿ ਸਕਦਾ। | ਭਾਵ ਉੱਤੇ ਜ਼ੋਰ ਦੇਣ ਵਾਲਾ ਪ੍ਰਸ਼ਨ | ਕੀ ਕੋਈ ਮਨੁੱਖ ਸਦਾ ਜਿਊਂਦਾ ਰਹਿ ਸਕਦਾ ਹੈ? | [T] [F] [Q] [L] |
+| TRF-004 | ਸੂਰਜ ਨਿਕਲਣ ਉੱਤੇ ਸੰਘਣੀ ਧੁੰਦ ਛਟ ਗਈ। | ਸੰਯੁਕਤ ਵਾਕ | ਸੂਰਜ ਨਿਕਲਿਆ ਅਤੇ ਸੰਘਣੀ ਧੁੰਦ ਛਟ ਗਈ। | [T] [S] [J] |
+| TRF-005 | ਮਿਹਨਤੀ ਵਿਦਿਆਰਥੀ ਹਮੇਸ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਸਫਲ ਹੁੰਦੇ ਹਨ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਿਹੜੇ ਵਿਦਿਆਰਥੀ ਮਿਹਨਤ ਕਰਦੇ ਹਨ, ਉਹ ਹਮੇਸ਼ਾ ਪ੍ਰੀਖਿਆ ਵਿੱਚ ਸਫਲ ਹੁੰਦੇ ਹਨ। | [T] [S] [J] |
+| TRF-006 | ਉਸ ਦੀ ਅਦੁੱਤੀ ਕੁਰਬਾਨੀ ਨੂੰ ਕੋਈ ਭੁਲਾ ਨਹੀਂ ਸਕਦਾ। | ਹਾਂ-ਵਾਚਕ | ਉਸ ਦੀ ਅਦੁੱਤੀ ਕੁਰਬਾਨੀ ਸਭ ਨੂੰ ਸਦਾ ਯਾਦ ਰਹੇਗੀ। | [T] [F] [L] |
+| TRF-007 | ਉਸ ਨੇ ਚੋਰੀ ਕੀਤੀ ਅਤੇ ਫਿਰ ਉਹ ਫੜਿਆ ਗਿਆ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਚੋਰੀ ਕਰਨ ਪਿੱਛੋਂ ਫੜਿਆ ਗਿਆ। | [T] [S] [J] |
+| TRF-008 | ਜਿਉਂ ਹੀ ਸਵੇਰ ਹੋਈ, ਮਜ਼ਦੂਰ ਕੰਮ ਉੱਤੇ ਚਲੇ ਗਏ। | ਸਧਾਰਨ ਵਾਕ | ਸਵੇਰ ਹੁੰਦਿਆਂ ਹੀ ਮਜ਼ਦੂਰ ਕੰਮ ਉੱਤੇ ਚਲੇ ਗਏ। | [T] [S] [J] |
+| TRF-011 | ਕੀ ਕੋਈ ਸੂਰਜ ਨੂੰ ਦੀਵਾ ਦਿਖਾ ਸਕਦਾ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਸੂਰਜ ਨੂੰ ਦੀਵਾ ਨਹੀਂ ਦਿਖਾ ਸਕਦਾ। | [T] [F] [Q] [L] |
+| TRF-012 | ਕੋਈ ਵੀ ਵਿਅਕਤੀ ਮੌਤ ਤੋਂ ਬਚ ਨਹੀਂ ਸਕਦਾ। | ਭਾਵ ਉੱਤੇ ਜ਼ੋਰ ਦੇਣ ਵਾਲਾ ਪ੍ਰਸ਼ਨ | ਕੀ ਕੋਈ ਵਿਅਕਤੀ ਮੌਤ ਤੋਂ ਬਚ ਸਕਦਾ ਹੈ? | [T] [F] [Q] [L] |
+| TRF-076 | ਕਾਸ਼! ਮੈਂ ਮੁਕਾਬਲਾ ਜਿੱਤ ਸਕਾਂ! | ਬਿਆਨੀਆ ਵਾਕ | ਮੇਰੀ ਇੱਛਾ ਹੈ ਕਿ ਮੈਂ ਮੁਕਾਬਲਾ ਜਿੱਤ ਸਕਾਂ। | [T] [F] |
+| TRF-014 | ਉਹ ਰੋਟੀ ਖਾ ਕੇ ਤੁਰੰਤ ਸੌਂ ਗਿਆ। | ਸੰਯੁਕਤ ਵਾਕ | ਉਸ ਨੇ ਰੋਟੀ ਖਾਧੀ ਅਤੇ ਉਹ ਤੁਰੰਤ ਸੌਂ ਗਿਆ। | [T] [S] [J] |
+| TRF-015 | ਉਸ ਨੇ ਆਪਣੀ ਗ਼ਲਤੀ ਮੰਨੀ ਅਤੇ ਸਭ ਤੋਂ ਮੁਆਫ਼ੀ ਮੰਗੀ। | ਸਧਾਰਨ ਵਾਕ | ਉਸ ਨੇ ਆਪਣੀ ਗ਼ਲਤੀ ਮੰਨ ਕੇ ਸਭ ਤੋਂ ਮੁਆਫ਼ੀ ਮੰਗੀ। | [T] [S] [J] |
+| TRF-016 | ਮੈਂ ਇੱਕ ਜ਼ਖ਼ਮੀ ਸਿਪਾਹੀ ਦੇਖਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਮੈਂ ਇੱਕ ਸਿਪਾਹੀ ਦੇਖਿਆ ਜਿਹੜਾ ਜ਼ਖ਼ਮੀ ਸੀ। | [T] [S] [J] |
+| TRF-017 | ਜਦੋਂ ਪਿਤਾ ਜੀ ਘਰ ਆਏ ਤਾਂ ਬੱਚੇ ਖ਼ੁਸ਼ ਹੋ ਗਏ। | ਸਧਾਰਨ ਵਾਕ | ਪਿਤਾ ਜੀ ਦੇ ਘਰ ਆਉਣ ਉੱਤੇ ਬੱਚੇ ਖ਼ੁਸ਼ ਹੋ ਗਏ। | [T] [S] [J] |
+| TRF-018 | ਮੈਨੂੰ ਤੁਹਾਡੀ ਹਰੇਕ ਨਸੀਹਤ ਚੰਗੀ ਤਰ੍ਹਾਂ ਯਾਦ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਮੈਨੂੰ ਤੁਹਾਡੀ ਇੱਕ ਵੀ ਨਸੀਹਤ ਨਹੀਂ ਭੁੱਲੀ। | [T] [F] [L] |
+| TRF-019 | ਉਹ ਕਦੇ ਵੀ ਝੂਠ ਨਹੀਂ ਬੋਲਦਾ। | ਹਾਂ-ਵਾਚਕ | ਉਹ ਹਮੇਸ਼ਾ ਸੱਚ ਬੋਲਦਾ ਹੈ। | [T] [F] [L] |
+| TRF-020 | ਕੀ ਭਲਾ ਕੋਈ ਅਜਿਹਾ ਹੈ ਜੋ ਨੇਕ ਇਨਸਾਨ ਦਾ ਆਦਰ ਨਾ ਕਰਦਾ ਹੋਵੇ? | ਹਾਂ-ਵਾਚਕ ਬਿਆਨ | ਹਰੇਕ ਵਿਅਕਤੀ ਨੇਕ ਇਨਸਾਨ ਦਾ ਆਦਰ ਕਰਦਾ ਹੈ। | [T] [F] [Q] |
+| TRF-021 | ਗੁਲਾਬ ਦਾ ਇਹ ਫੁੱਲ ਕਿੰਨਾ ਸੁੰਦਰ ਤੇ ਮਨਮੋਹਕ ਹੈ! | ਬਿਆਨੀਆ ਵਾਕ | ਗੁਲਾਬ ਦਾ ਇਹ ਫੁੱਲ ਬਹੁਤ ਸੁੰਦਰ ਤੇ ਮਨਮੋਹਕ ਹੈ। | [T] [F] |
+| TRF-022 | ਸਖ਼ਤ ਬਿਮਾਰ ਹੋਣ ਕਾਰਨ ਉਹ ਦਫ਼ਤਰ ਨਾ ਜਾ ਸਕਿਆ। | ਸੰਯੁਕਤ ਵਾਕ | ਉਹ ਸਖ਼ਤ ਬਿਮਾਰ ਸੀ, ਇਸ ਲਈ ਦਫ਼ਤਰ ਨਾ ਜਾ ਸਕਿਆ। | [T] [S] [J] |
+| TRF-024 | ਸੂਰਜ ਛਿਪਣ ਸਮੇਂ ਯਾਤਰੀ ਮੰਜ਼ਿਲ ਉੱਤੇ ਪਹੁੰਚ ਗਏ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਦੋਂ ਸੂਰਜ ਛਿਪਿਆ ਤਾਂ ਯਾਤਰੀ ਮੰਜ਼ਿਲ ਉੱਤੇ ਪਹੁੰਚ ਗਏ। | [T] [S] [J] |
+| TRF-025 | ਉਹ ਸਦਾ ਦਫ਼ਤਰ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਦਾ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਉਹ ਕਦੇ ਵੀ ਦਫ਼ਤਰ ਦੇਰੀ ਨਾਲ ਨਹੀਂ ਪਹੁੰਚਦਾ। | [T] [F] [L] |
+| TRF-026 | ਸੂਰਜ ਛਿਪਿਆ ਅਤੇ ਪੰਛੀ ਆਲ੍ਹਣਿਆਂ ਵਿੱਚ ਪਰਤ ਆਏ। | ਸਧਾਰਨ ਵਾਕ | ਸੂਰਜ ਛਿਪਣ ਉੱਤੇ ਪੰਛੀ ਆਲ੍ਹਣਿਆਂ ਵਿੱਚ ਪਰਤ ਆਏ। | [T] [S] [J] |
+| TRF-027 | ਕੀ ਕੋਈ ਆਪਣੀ ਮਾਤ-ਭਾਸ਼ਾ ਨੂੰ ਭੁਲਾ ਸਕਦਾ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਆਪਣੀ ਮਾਤ-ਭਾਸ਼ਾ ਨੂੰ ਭੁਲਾ ਨਹੀਂ ਸਕਦਾ। | [T] [F] [Q] [L] |
+| TRF-028 | ਜੋ ਬੱਚੇ ਆਗਿਆਕਾਰੀ ਹੁੰਦੇ ਹਨ, ਉਹ ਸਭ ਦੇ ਪਿਆਰੇ ਹੁੰਦੇ ਹਨ। | ਸਧਾਰਨ ਵਾਕ | ਆਗਿਆਕਾਰੀ ਬੱਚੇ ਸਭ ਦੇ ਪਿਆਰੇ ਹੁੰਦੇ ਹਨ। | [T] [S] [J] |
+| TRF-029 | ਉਹ ਬਹੁਤ ਅਮੀਰ ਹੈ ਪਰ ਕੰਜੂਸ ਹੈ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਬਹੁਤ ਅਮੀਰ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਕੰਜੂਸ ਹੈ। | [T] [S] [J] |
+| TRF-031 | ਜਿਉਂ ਹੀ ਘੰਟੀ ਵੱਜੀ, ਵਿਦਿਆਰਥੀ ਜਮਾਤ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਏ। | ਸਧਾਰਨ ਵਾਕ | ਘੰਟੀ ਵੱਜਦਿਆਂ ਹੀ ਵਿਦਿਆਰਥੀ ਜਮਾਤ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਏ। | [T] [S] [J] |
+| TRF-032 | ਕੀ ਕੋਈ ਆਪਣੀ ਮਾਂ ਦਾ ਕਰਜ਼ ਚੁਕਾ ਸਕਦਾ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਆਪਣੀ ਮਾਂ ਦਾ ਕਰਜ਼ ਨਹੀਂ ਚੁਕਾ ਸਕਦਾ। | [T] [F] [Q] [L] |
+| TRF-033 | ਉਸ ਨੇ ਮਿਹਨਤ ਕੀਤੀ ਅਤੇ ਇਨਾਮ ਜਿੱਤਿਆ। | ਸਧਾਰਨ ਵਾਕ | ਉਸ ਨੇ ਮਿਹਨਤ ਕਰ ਕੇ ਇਨਾਮ ਜਿੱਤਿਆ। | [T] [S] [J] |
+| TRF-034 | ਜਿਹੜੇ ਮਿਹਨਤੀ ਲੋਕ ਹੁੰਦੇ ਹਨ, ਉਹ ਕਦੇ ਹਾਰਦੇ ਨਹੀਂ। | ਸਧਾਰਨ ਵਾਕ | ਮਿਹਨਤੀ ਲੋਕ ਕਦੇ ਹਾਰਦੇ ਨਹੀਂ। | [T] [S] [J] |
+| TRF-035 | ਉਹ ਇੰਨਾ ਬਿਮਾਰ ਹੈ ਕਿ ਬੋਲ ਨਹੀਂ ਸਕਦਾ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਬਹੁਤ ਬਿਮਾਰ ਹੋਣ ਕਾਰਨ ਬੋਲ ਨਹੀਂ ਸਕਦਾ। | [T] [S] [J] |
+| TRF-036 | ਕੀ ਕਦੇ ਝੂਠ ਦੀ ਜਿੱਤ ਹੋਈ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਝੂਠ ਦੀ ਕਦੇ ਜਿੱਤ ਨਹੀਂ ਹੋਈ। | [T] [F] [Q] [L] |
+| TRF-038 | ਉਸ ਨੇ ਚੋਰੀ ਮੰਨ ਲਈ ਅਤੇ ਮਾਫ਼ੀ ਮੰਗੀ। | ਸਧਾਰਨ ਵਾਕ | ਉਸ ਨੇ ਚੋਰੀ ਮੰਨ ਕੇ ਮਾਫ਼ੀ ਮੰਗੀ। | [T] [S] [J] |
+| TRF-039 | ਜਦੋਂ ਮੀਂਹ ਪਿਆ ਤਾਂ ਮੋਰ ਨੱਚਣ ਲੱਗੇ। | ਸਧਾਰਨ ਵਾਕ | ਮੀਂਹ ਪੈਣ ਉੱਤੇ ਮੋਰ ਨੱਚਣ ਲੱਗੇ। | [T] [S] [J] |
+| TRF-040 | ਕੀ ਕੋਈ ਸੂਰਜ ਨੂੰ ਲੁਕਾ ਸਕਦਾ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਸੂਰਜ ਨੂੰ ਲੁਕਾ ਨਹੀਂ ਸਕਦਾ। | [T] [F] [Q] [L] |
+| TRF-041 | ਸੱਚ ਬੋਲਣ ਵਾਲੇ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਡਰਦੇ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਿਹੜੇ ਸੱਚ ਬੋਲਦੇ ਹਨ, ਉਹ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਡਰਦੇ। | [T] [S] [J] |
+| TRF-077 | ਬਿਨਾਂ ਕਲਮ ਦੇ ਮੈਂ ਇਹ ਚਿੱਠੀ ਹੱਥ ਨਾਲ ਨਹੀਂ ਲਿਖ ਸਕਦਾ। | ਭਾਵ ਉੱਤੇ ਜ਼ੋਰ ਦੇਣ ਵਾਲਾ ਪ੍ਰਸ਼ਨ | ਭਲਾ ਮੈਂ ਬਿਨਾਂ ਕਲਮ ਦੇ ਇਹ ਚਿੱਠੀ ਹੱਥ ਨਾਲ ਕਿਵੇਂ ਲਿਖ ਸਕਦਾ ਹਾਂ? | [T] [F] [Q] [L] |
+| TRF-043 | ਉਹ ਬੁੱਧੀਮਾਨ ਵੀ ਹੈ ਅਤੇ ਮਿਹਨਤੀ ਵੀ ਹੈ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਬੁੱਧੀਮਾਨ ਹੋਣ ਦੇ ਨਾਲ-ਨਾਲ ਮਿਹਨਤੀ ਵੀ ਹੈ। | [T] [S] [J] |
+| TRF-045 | ਬੱਚੇ ਨੇ ਖਿਡੌਣਾ ਦੇਖਿਆ ਅਤੇ ਉਹ ਰੋਣੋਂ ਹਟ ਗਿਆ। | ਸਧਾਰਨ ਵਾਕ | ਖਿਡੌਣਾ ਦੇਖ ਕੇ ਬੱਚਾ ਰੋਣੋਂ ਹਟ ਗਿਆ। | [T] [S] [J] |
+| TRF-046 | ਉਹ ਸਦਾ ਸੱਚ ਬੋਲਦਾ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਉਹ ਕਦੇ ਝੂਠ ਨਹੀਂ ਬੋਲਦਾ। | [T] [F] [L] |
+| TRF-047 | ਸੂਰਜ ਚੜ੍ਹਨ ਉੱਤੇ ਪੰਛੀ ਉੱਡ ਗਏ। | ਸੰਯੁਕਤ ਵਾਕ | ਸੂਰਜ ਚੜ੍ਹਿਆ ਅਤੇ ਪੰਛੀ ਉੱਡ ਗਏ। | [T] [S] [J] |
+| TRF-048 | ਬਿਮਾਰ ਹੋਣ ਕਾਰਨ ਉਹ ਸਕੂਲ ਨਾ ਆ ਸਕਿਆ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਕਿਉਂਕਿ ਉਹ ਬਿਮਾਰ ਸੀ, ਇਸ ਲਈ ਉਹ ਸਕੂਲ ਨਾ ਆ ਸਕਿਆ। | [T] [S] [J] |
+| TRF-078 | ਕੋਈ ਵੀ ਸਾਰਾ ਸਮੁੰਦਰ ਇੱਕ ਘੜੇ ਵਿੱਚ ਨਹੀਂ ਭਰ ਸਕਦਾ। | ਭਾਵ ਉੱਤੇ ਜ਼ੋਰ ਦੇਣ ਵਾਲਾ ਪ੍ਰਸ਼ਨ | ਭਲਾ ਕੌਣ ਸਾਰਾ ਸਮੁੰਦਰ ਇੱਕ ਘੜੇ ਵਿੱਚ ਭਰ ਸਕਦਾ ਹੈ? | [T] [F] [Q] [L] |
+| TRF-050 | ਇਹ ਫੁੱਲ ਬਹੁਤ ਸੁੰਦਰ ਹੈ। | ਵਿਸਮਈ ਵਾਕ | ਵਾਹ! ਇਹ ਫੁੱਲ ਕਿੰਨਾ ਸੁੰਦਰ ਹੈ! | [T] [S] [J] |
+| TRF-051 | ਉਹ ਅਮੀਰ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਕੰਜੂਸ ਹੈ। | ਸੰਯੁਕਤ ਵਾਕ | ਉਹ ਅਮੀਰ ਹੈ ਪਰ ਕੰਜੂਸ ਹੈ। | [T] [S] [J] |
+| TRF-052 | ਸਿਆਣੇ ਬੱਚੇ ਮਾਪਿਆਂ ਦਾ ਆਦਰ ਕਰਦੇ ਹਨ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਿਹੜੇ ਬੱਚੇ ਸਿਆਣੇ ਹੁੰਦੇ ਹਨ, ਉਹ ਮਾਪਿਆਂ ਦਾ ਆਦਰ ਕਰਦੇ ਹਨ। | [T] [S] [J] |
+| TRF-053 | ਮਨੁੱਖ ਮਰਨਹਾਰ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਮਨੁੱਖ ਅਮਰ ਨਹੀਂ ਹੈ। | [T] [F] [L] |
+| TRF-054 | ਜਦੋਂ ਘੰਟੀ ਵੱਜੀ ਤਾਂ ਵਿਦਿਆਰਥੀ ਜਮਾਤ ਵਿੱਚ ਗਏ। | ਸਧਾਰਨ ਵਾਕ | ਘੰਟੀ ਵੱਜਣ ਉੱਤੇ ਵਿਦਿਆਰਥੀ ਜਮਾਤ ਵਿੱਚ ਗਏ। | [T] [S] [J] |
+| TRF-055 | ਉਸ ਨੇ ਸਖ਼ਤ ਮਿਹਨਤ ਕੀਤੀ ਅਤੇ ਪਹਿਲਾ ਸਥਾਨ ਪ੍ਰਾਪਤ ਕੀਤਾ। | ਸਧਾਰਨ ਵਾਕ | ਸਖ਼ਤ ਮਿਹਨਤ ਕਰ ਕੇ ਉਸ ਨੇ ਪਹਿਲਾ ਸਥਾਨ ਪ੍ਰਾਪਤ ਕੀਤਾ। | [T] [S] [J] |
+| TRF-056 | ਹਰ ਕੋਈ ਆਪਣੇ ਦੇਸ਼ ਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹੈ। | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਅਜਿਹਾ ਨਹੀਂ ਜੋ ਆਪਣੇ ਦੇਸ਼ ਨੂੰ ਪਿਆਰ ਨਾ ਕਰਦਾ ਹੋਵੇ। | [T] [F] [L] |
+| TRF-058 | ਦੁਸ਼ਮਣ ਸਾਹਮਣੇ ਆਉਣ ਉੱਤੇ ਫ਼ੌਜ ਨੇ ਹਮਲਾ ਕਰ ਦਿੱਤਾ। | ਸੰਯੁਕਤ ਵਾਕ | ਦੁਸ਼ਮਣ ਸਾਹਮਣੇ ਆਇਆ ਅਤੇ ਫ਼ੌਜ ਨੇ ਹਮਲਾ ਕਰ ਦਿੱਤਾ। | [T] [S] [J] |
+| TRF-059 | ਮਿਹਨਤ ਕਰਨ ਵਾਲੇ ਲੋਕ ਕਦੇ ਭੁੱਖੇ ਨਹੀਂ ਮਰਦੇ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਿਹੜੇ ਲੋਕ ਮਿਹਨਤ ਕਰਦੇ ਹਨ, ਉਹ ਕਦੇ ਭੁੱਖੇ ਨਹੀਂ ਮਰਦੇ। | [T] [S] [J] |
+| TRF-061 | ਉਹ ਨਾ ਕੇਵਲ ਹੁਸ਼ਿਆਰ ਹੈ ਸਗੋਂ ਮਿਹਨਤੀ ਵੀ ਹੈ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਹੁਸ਼ਿਆਰ ਹੋਣ ਦੇ ਨਾਲ-ਨਾਲ ਮਿਹਨਤੀ ਵੀ ਹੈ। | [T] [S] [J] |
+| TRF-062 | ਸੂਰਜ ਛਿਪਣ ਪਿੱਛੋਂ ਅਸੀਂ ਘਰ ਪਰਤ ਆਏ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਦੋਂ ਸੂਰਜ ਛਿਪ ਚੁੱਕਾ ਸੀ, ਉਦੋਂ ਅਸੀਂ ਘਰ ਪਰਤ ਆਏ। | [T] [S] [J] |
+| TRF-079 | ਕੀ ਭਲਾ ਇਹ ਰਾਹ ਪਿੰਡ ਤੱਕ ਨਹੀਂ ਜਾਂਦਾ? | ਹਾਂ-ਵਾਚਕ | ਇਹ ਰਾਹ ਪਿੰਡ ਤੱਕ ਜਾਂਦਾ ਹੈ। | [T] [F] [Q] |
+| TRF-065 | ਉਸ ਦੀ ਆਵਾਜ਼ ਕਿੰਨੀ ਸੁਰੀਲੀ ਹੈ! | ਬਿਆਨੀਆ ਵਾਕ | ਉਸ ਦੀ ਆਵਾਜ਼ ਬਹੁਤ ਹੀ ਸੁਰੀਲੀ ਹੈ। | [T] [F] |
+| TRF-067 | ਅਧਿਆਪਕ ਦੇ ਆਉਂਦਿਆਂ ਹੀ ਰੌਲਾ ਬੰਦ ਹੋ ਗਿਆ। | ਸੰਯੁਕਤ ਵਾਕ | ਅਧਿਆਪਕ ਆਏ ਅਤੇ ਉਸੇ ਵੇਲੇ ਰੌਲਾ ਬੰਦ ਹੋ ਗਿਆ। | [T] [S] [J] |
+| TRF-068 | ਸੰਤੋਖੀ ਮਨੁੱਖ ਸਦਾ ਸੁਖੀ ਰਹਿੰਦਾ ਹੈ। | ਮਿਸ਼ਰਤ ਵਾਕ | ਜਿਹੜਾ ਮਨੁੱਖ ਸੰਤੋਖੀ ਹੁੰਦਾ ਹੈ, ਉਹ ਸਦਾ ਸੁਖੀ ਰਹਿੰਦਾ ਹੈ। | [T] [S] [J] |
+| TRF-069 | ਕੀ ਕਿਸੇ ਨੇ ਹਵਾ ਨੂੰ ਵੇਖਿਆ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕਿਸੇ ਨੇ ਵੀ ਹਵਾ ਨੂੰ ਨਹੀਂ ਵੇਖਿਆ। | [T] [F] [Q] [L] |
+| TRF-070 | ਸ਼ਾਮ ਪਈ ਅਤੇ ਪੰਛੀ ਆਲ੍ਹਣਿਆਂ ਵੱਲ ਚੱਲ ਪਏ। | ਸਧਾਰਨ ਵਾਕ | ਸ਼ਾਮ ਪੈਣ ਉੱਤੇ ਪੰਛੀ ਆਲ੍ਹਣਿਆਂ ਵੱਲ ਚੱਲ ਪਏ। | [T] [S] [J] |
+| TRF-071 | ਜਿਹੜਾ ਵਿਅਕਤੀ ਮਿੱਠਾ ਬੋਲਦਾ ਹੈ, ਉਸ ਦਾ ਸਾਰੇ ਆਦਰ ਕਰਦੇ ਹਨ। | ਸਧਾਰਨ ਵਾਕ | ਮਿੱਠਾ ਬੋਲਣ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਸਾਰੇ ਆਦਰ ਕਰਦੇ ਹਨ। | [T] [S] [J] |
+| TRF-072 | ਕੀ ਕੋਈ ਆਪਣੀ ਮਾਂ ਦੀ ਕੁਰਬਾਨੀ ਭੁੱਲ ਸਕਦਾ ਹੈ? | ਨਾਂਹ-ਵਾਚਕ | ਕੋਈ ਵੀ ਆਪਣੀ ਮਾਂ ਦੀ ਕੁਰਬਾਨੀ ਨਹੀਂ ਭੁੱਲ ਸਕਦਾ। | [T] [F] [Q] [L] |
+| TRF-073 | ਉਹ ਬਹੁਤ ਗ਼ਰੀਬ ਹੈ ਪਰ ਬੇਈਮਾਨ ਨਹੀਂ। | ਸਧਾਰਨ ਵਾਕ | ਉਹ ਬਹੁਤ ਗ਼ਰੀਬ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਬੇਈਮਾਨ ਨਹੀਂ ਹੈ। | [T] [S] [J] |
+
+## Corrections · F05, F06, F09, F10 and the second part of F11
+
+The register is standard written Punjabi. D marks a concision decision. Regional alternatives are not universally invalid. F09 uses independent erroneous sentences and excludes redundant wording as a hidden distractor. A dash in the fill column means that row is used for full-sentence tasks only. F10 requires three alternate fills aligned to a single span, with sentence punctuation outside the blank.
+
+| ID | Standard reading | Diagnostic | Fill | Rules |
+|---|---|---|---|---|
+| COR-081 | ਮੱਝ ਦਾ ਦੁੱਧ ਗਾੜ੍ਹਾ ਹੈ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਗਾੜ੍ਹਾ | [A] [G] |
+| COR-002 | ਸਾਰੇ ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਫੁੱਟਬਾਲ ਖੇਡਦੇ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਖੇਡਦੇ ਹਨ | [V] [W] [B] |
+| COR-003 | ਸਕੂਲ ਦੀਆਂ ਲੜਕੀਆਂ ਮੰਚ ਉੱਤੇ ਗੀਤ ਗਾ ਰਹੀਆਂ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਰਹੀਆਂ ਹਨ | [V] [W] [B] |
+| COR-004 | ਉਹ ਕਾਹਲੀ ਵਿੱਚ ਇੱਕ ਘੋੜੇ ਉੱਤੇ ਸਵਾਰ ਹੋ ਗਿਆ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਘੋੜੇ | [O] [E] [U] |
+| COR-005 | ਸਭਾ ਵਿੱਚ ਸਿਰਫ਼ ਦੋ ਮੈਂਬਰ ਹਾਜ਼ਰ ਸਨ। | ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ | — | [D] |
+| COR-007 | ਮੇਰੇ ਪਿਤਾ ਜੀ ਭਲਕੇ ਸ਼ਹਿਰੋਂ ਵਾਪਸ ਆਉਣਗੇ। | ਸਤਿਕਾਰ ਲਈ ਬਹੁਵਚਨ ਦੀ ਵਰਤੋਂ | ਆਉਣਗੇ | [H] [V] |
+| COR-082 | ਮਰੀਜ਼ ਨੇ ਦੁੱਧ ਦਾ ਇੱਕ ਵੱਡਾ ਕੱਪ ਮੰਗਿਆ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਵੱਡਾ | [A] [G] |
+| COR-083 | ਉਸ ਦੀਆਂ ਦੋਵੇਂ ਅੱਖਾਂ ਕਾਲੀਆਂ ਹਨ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਕਾਲੀਆਂ | [A] [G] |
+| COR-010 | ਮੈਂ ਆਪਣਾ ਕੰਮ ਖ਼ੁਦ ਮੁਕਾਇਆ। | ‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ | ਆਪਣਾ | [A] [G] |
+| COR-013 | ਉਸ ਨੇ ਮੈਨੂੰ ਕਿਤਾਬ ਦਿੱਤੀ। | ਪੜਨਾਂਵ ਦਾ ਕਰਮ ਰੂਪ | — | [R] |
+| COR-014 | ਸਾਰੀਆਂ ਕੁੜੀਆਂ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੀਆਂ। | ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ | — | [O] [P] [W] |
+| COR-084 | ਮੈਂ ਭਲਕੇ ਸ਼ਹਿਰ ਜਾਵਾਂਗਾ ਤੇ ਸ਼ਾਮ ਨੂੰ ਘਰ ਪਰਤਾਂਗਾ। | ਭਵਿੱਖ ਦੀ ਕਿਰਿਆ ਦਾ ਪੁਰਖ | ਪਰਤਾਂਗਾ | [Y] |
+| COR-016 | ਮੇਰੇ ਮਾਮਾ ਜੀ ਪਿੰਡੋਂ ਆਏ ਸਨ। | ਸਤਿਕਾਰ ਲਈ ਬਹੁਵਚਨ ਦੀ ਵਰਤੋਂ | ਆਏ ਸਨ | [H] [V] |
+| COR-017 | ਸੜਕ ਉੱਤੇ ਲੋਕਾਂ ਦੀ ਇੱਕੋ ਭੀੜ ਇਕੱਠੀ ਹੋਈ ਸੀ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਇਕੱਠੀ ਹੋਈ ਸੀ | [V] [W] [B] |
+| COR-085 | ਉਹ ਇੱਕ ਝੂਲੇ ਤੋਂ ਥੱਲੇ ਉਤਰਿਆ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਝੂਲੇ | [O] [E] [U] |
+| COR-021 | ਉਸ ਦੀਆਂ ਅੱਖਾਂ ਵਿੱਚੋਂ ਦੋ ਹੰਝੂ ਵਹਿ ਤੁਰੇ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਤੁਰੇ | [V] [W] [B] |
+| COR-086 | ਗਾਂ ਦੀ ਵੱਛੀ ਵਿਹੜੇ ਵਿੱਚ ਖੜ੍ਹੀ ਹੈ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦੀ | [G] [U] |
+| COR-023 | ਉਸ ਨੇ ਇੱਕ ਸੁਆਦੀ ਰੋਟੀ ਖਾਧੀ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਖਾਧੀ | [N] [P] [W] |
+| COR-024 | ਅਸੀਂ ਆਪਣੇ ਦੋਵੇਂ ਕੰਮ ਮੁਕਾ ਲਏ ਹਨ। | ‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ | ਆਪਣੇ | [A] [G] |
+| COR-025 | ਮੇਰੇ ਸਿਰ ਵਿੱਚ ਪੀੜ ਹੋ ਰਹੀ ਹੈ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਮੇਰੇ | [O] [E] [U] |
+| COR-026 | ਮੈਂ ਆਪਣੀ ਕਿਤਾਬ ਪੜ੍ਹ ਰਿਹਾ ਹਾਂ। | ‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ | ਆਪਣੀ | [A] [G] |
+| COR-027 | ਕੁੜੀਆਂ ਵਿਹੜੇ ਵਿੱਚ ਗਿੱਧਾ ਪਾਉਂਦੀਆਂ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਪਾਉਂਦੀਆਂ ਹਨ | [V] [W] [B] |
+| COR-028 | ਉੱਥੇ ਬਹੁਤ ਸਾਰੇ ਲੋਕ ਇਕੱਠੇ ਸਨ। | ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ | — | [O] [P] [W] |
+| COR-029 | ਉਸ ਨੇ ਕੱਲ੍ਹ ਇੱਕ ਚਿੱਠੀ ਲਿਖੀ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਲਿਖੀ | [N] [P] [W] |
+| COR-087 | ਗਾਂ ਦਾ ਦੁੱਧ ਇਸ ਭਾਂਡੇ ਵਿੱਚ ਰੱਖੋ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦਾ | [G] [U] |
+| COR-031 | ਮੇਰੇ ਕੋਲ ਪੰਜ ਰੁਪਏ ਬਚੇ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਬਚੇ ਹਨ | [V] [W] [B] |
+| COR-032 | ਤੁਸੀਂ ਆਪਣੀਆਂ ਕਾਪੀਆਂ ਖੋਲ੍ਹੋ। | ‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ | ਆਪਣੀਆਂ | [A] [G] |
+| COR-033 | ਰਾਮ ਨੇ ਦੋ ਰੋਟੀਆਂ ਖਾਧੀਆਂ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਖਾਧੀਆਂ | [N] [P] [W] |
+| COR-034 | ਦੋਵੇਂ ਘੋੜੇ ਬਹੁਤ ਤੇਜ਼ ਦੌੜਦੇ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਦੌੜਦੇ ਹਨ | [V] [W] [B] |
+| COR-088 | ਮੈਨੂੰ ਚਾਹ ਦੀ ਇੱਕ ਛੋਟੀ ਪਿਆਲੀ ਦਿਓ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਛੋਟੀ | [A] [G] |
+| COR-036 | ਮਾਸਟਰ ਜੀ ਜਮਾਤ ਵਿੱਚ ਆਏ ਹਨ। | ਸਤਿਕਾਰ ਲਈ ਬਹੁਵਚਨ ਦੀ ਵਰਤੋਂ | ਆਏ ਹਨ | [H] [V] |
+| COR-037 | ਮੀਨਾ ਦੀਆਂ ਅੱਖਾਂ ਵਿੱਚ ਦਰਦ ਹੈ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦੀਆਂ | [G] [U] |
+| COR-038 | ਉਹ ਆਪਣੇ ਭਰਾ ਨਾਲ ਗਿਆ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਆਪਣੇ | [O] [E] [U] |
+| COR-089 | ਮੈਂ ਅਗਲੇ ਹਫ਼ਤੇ ਸ਼ਹਿਰ ਜਾਵਾਂਗਾ ਤੇ ਉੱਥੇ ਰਹਾਂਗਾ। | ਭਵਿੱਖ ਦੀ ਕਿਰਿਆ ਦਾ ਪੁਰਖ | ਜਾਵਾਂਗਾ | [Y] |
+| COR-040 | ਮੁੰਡਿਆਂ ਨੇ ਇੱਕ ਗੀਤ ਗਾਇਆ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਗਾਇਆ | [N] [P] [W] |
+| COR-041 | ਮੇਰੇ ਕੋਲ ਦੋ ਦਰਜਨ ਕੇਲੇ ਹਨ। | ਸ਼ਬਦ ਦੇ ਜੋੜ | — | [Z] |
+| COR-090 | ਉਸ ਦੀ ਘੜੀ ਅਚਾਨਕ ਰੁਕ ਗਈ ਸੀ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਗਈ ਸੀ | [V] [W] [B] |
+| COR-043 | ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਘਰਾਂ ਨੂੰ ਚਲੇ ਗਏ। | ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ | — | [O] [P] [W] |
+| COR-091 | ਇਹ ਗੱਲ ਮੈਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਯਾਦ ਹੈ। | ਸਹਾਇਕ ਕਿਰਿਆ ਦੀ ਚੋਣ | ਹੈ | [B] [V] |
+| COR-045 | ਬੱਚਿਆਂ ਨੇ ਸਾਰਾ ਦੁੱਧ ਪੀਤਾ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਪੀਤਾ | [N] [P] [W] |
+| COR-092 | ਉਸ ਨੇ ਠੰਢੇ ਪਾਣੀ ਦਾ ਗਲਾਸ ਮੰਗਿਆ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਠੰਢੇ | [O] [E] [U] |
+| COR-048 | ਉਸ ਦੀ ਅੱਖ ਵਿੱਚੋਂ ਕਈ ਹੰਝੂ ਵਗ ਰਹੇ ਸਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਰਹੇ ਸਨ | [V] [W] [B] |
+| COR-093 | ਮੇਰੀ ਭੈਣ ਦਾ ਸਿਰ ਦੁਖਦਾ ਹੈ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦਾ | [G] [U] |
+| COR-094 | ਉਹ ਮੁੰਡਾ ਮੇਰਾ ਗੁਆਂਢੀ ਹੈ। | ਸਹਾਇਕ ਕਿਰਿਆ ਦੀ ਚੋਣ | ਹੈ | [B] [V] |
+| COR-051 | ਮੈਂ ਆਪਣੇ ਘਰ ਵਿੱਚ ਬੈਠਾ ਹਾਂ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਆਪਣੇ | [O] [E] [U] |
+| COR-052 | ਦੋਵੇਂ ਗਾਇਕਾਵਾਂ ਲੋਕ-ਗੀਤ ਗਾ ਰਹੀਆਂ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਰਹੀਆਂ ਹਨ | [V] [W] [B] |
+| COR-053 | ਉਸ ਨੇ ਇੱਕ ਕਿਤਾਬ ਖ਼ਰੀਦੀ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਖ਼ਰੀਦੀ | [N] [P] [W] |
+| COR-095 | ਬਰਫ਼ ਦੀ ਇਹ ਸਿੱਲ ਬਹੁਤ ਠੰਢੀ ਹੈ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਠੰਢੀ | [A] [G] |
+| COR-056 | ਸਾਡੇ ਉਸਤਾਦ ਜੀ ਕੱਲ੍ਹ ਮੁਕਾਬਲਾ ਵੇਖਣ ਗਏ ਸਨ। | ਸਤਿਕਾਰ ਲਈ ਬਹੁਵਚਨ ਦੀ ਵਰਤੋਂ | ਗਏ ਸਨ | [H] [V] |
+| COR-096 | ਬੱਚਾ ਇੱਕ ਉੱਚੇ ਕੋਠੇ ਤੋਂ ਉਤਰ ਆਇਆ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਉੱਚੇ | [O] [E] [U] |
+| COR-058 | ਤਿੰਨ ਘੋੜੇ ਮੈਦਾਨ ਵਿੱਚ ਘਾਹ ਖਾਂਦੇ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਖਾਂਦੇ ਹਨ | [V] [W] [B] |
+| COR-059 | ਅਸੀਂ ਆਪਣੀ ਮਾਂ-ਬੋਲੀ ਨੂੰ ਪਿਆਰ ਕਰਦੇ ਹਾਂ। | ‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ | ਆਪਣੀ | [A] [G] |
+| COR-060 | ਮੇਰੇ ਕਮਰੇ ਵਿੱਚ ਦੋ ਖਿੜਕੀਆਂ ਹਨ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਮੇਰੇ | [O] [E] [U] |
+| COR-097 | ਦੋਹਾਂ ਭੈਣਾਂ ਨੇ ਇੱਕ ਚਿੱਤਰ ਬਣਾਇਆ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਬਣਾਇਆ | [N] [P] [W] |
+| COR-098 | ਮੱਝ ਦੇ ਦੋ ਕੱਟੇ ਖੇਤ ਵਿੱਚ ਚਰਦੇ ਹਨ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦੇ | [G] [U] |
+| COR-099 | ਸਾਰੀਆਂ ਕੁੜੀਆਂ ਖ਼ੁਸ਼ੀ ਨਾਲ ਨੱਚ ਰਹੀਆਂ ਸਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਰਹੀਆਂ ਸਨ | [V] [W] [B] |
+| COR-100 | ਗੁਲਾਬ ਦੇ ਤਿੰਨ ਫੁੱਲ ਬਾਗ਼ ਵਿੱਚ ਖਿੜੇ ਹਨ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦੇ | [G] [U] |
+| COR-065 | ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਪਾਸ ਹੋ ਗਏ। | ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ | — | [O] [P] [W] |
+| COR-066 | ਸਾਰੇ ਬੱਚੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡਦੇ ਹਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਖੇਡਦੇ ਹਨ | [V] [W] [B] |
+| COR-101 | ਬੱਚੇ ਨੇ ਸਾਰੀ ਲੱਸੀ ਪੀਤੀ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਪੀਤੀ | [N] [P] [W] |
+| COR-102 | ਸਾਡੇ ਸਕੂਲ ਵਿੱਚ ਪੰਜ ਸੌ ਵਿਦਿਆਰਥੀ ਪੜ੍ਹਦੇ ਹਨ। | ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ | ਸਾਡੇ | [O] [E] [U] |
+| COR-069 | ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੀ ਬੇਨਤੀ ਸੁਣੋ। | ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ | — | [D] |
+| COR-071 | ਇਹ ਗੱਲਾਂ ਮੈਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਯਾਦ ਹਨ। | ਸਹਾਇਕ ਕਿਰਿਆ ਦੀ ਚੋਣ | ਹਨ | [B] [V] |
+| COR-072 | ਰਾਜੇ ਨੇ ਦੋਵੇਂ ਰਾਣੀਆਂ ਨੂੰ ਬੁਲਾਇਆ। | ਨੇ ਤੇ ਨੂੰ ਨਾਲ ਕਿਰਿਆ ਦਾ ਰੂਪ | ਬੁਲਾਇਆ | [N] [P] [W] |
+| COR-073 | ਦੋਵੇਂ ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਦੌੜ ਰਹੇ ਸਨ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਰਹੇ ਸਨ | [V] [W] [B] |
+| COR-103 | ਉਸ ਕੋਲ ਦਸ ਪੁਰਾਣੇ ਸਿੱਕੇ ਹਨ। | ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ | ਪੁਰਾਣੇ | [A] [G] |
+| COR-076 | ਸਾਨੂੰ ਸੱਚ ਦੇ ਰਾਹ ਉੱਤੇ ਚੱਲਣਾ ਚਾਹੀਦਾ ਹੈ। | ਚਾਹੀਦਾ ਦਾ ਲਿੰਗ ਤੇ ਵਚਨ | ਚਾਹੀਦਾ ਹੈ | [M] |
+| COR-077 | ਮੇਰੇ ਮਾਮਾ ਜੀ ਦੀਆਂ ਦੋ ਕੁੜੀਆਂ ਹਨ। | ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ | ਦੀਆਂ | [G] [U] |
+| COR-078 | ਉਸ ਨੇ ਦੋ ਸੁੰਦਰ ਗੀਤ ਗਾਏ। | ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ | ਗਾਏ | [N] [P] [W] |
+| COR-079 | ਚਾਰੇ ਪਾਸੇ ਘੁੱਪ ਹਨੇਰਾ ਛਾਇਆ ਹੋਇਆ ਸੀ। | ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ | ਛਾਇਆ ਹੋਇਆ ਸੀ | [V] [W] [B] |
+| COR-104 | ਮੇਰਾ ਮਿੱਤਰ ਬਹੁਤ ਗੁਣੀ ਵਿਅਕਤੀ ਹੈ। | ਸਹਾਇਕ ਕਿਰਿਆ ਦੀ ਚੋਣ | ਹੈ | [B] [V] |
+
+## Shared applications · F12
+
+| ID | Cue | Answer | Rules |
+|---|---|---|---|
+| CP013-EX-001 | ‘ਵੀਰੇ, ਤੂੰ ਕਿੱਥੇ ਜਾ ਰਿਹਾ ___?’ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ। | ਹੈਂ | [B] [K] |
+| CP013-EX-002 | ‘ਭੈਣੋ, ਤੁਸੀਂ ਕਿਹੜੀਆਂ ਕਿਤਾਬਾਂ ___?’ ਭਵਿੱਖ ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਭਰੋ। | ਪੜ੍ਹੋਗੀਆਂ | [Y] [K] |
+| CP013-EX-003 | ‘ਬੱਚਿਓ, ਆਪਣੀਆਂ ਕਿਤਾਬਾਂ ___।’ ਹੁਕਮ ਦੇਣ ਲਈ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ। | ਖੋਲ੍ਹੋ | [I] [K] |
+| CP013-EX-004 | ‘ਮੈਂ ਕੱਲ੍ਹ ਆਪਣੀ ਅਰਜ਼ੀ ਜਮ੍ਹਾਂ ___।’ ਬੋਲਣ ਵਾਲੀ ਕੁੜੀ ਹੈ। ਆਉਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਰੂਪ ਚੁਣੋ। | ਕਰਾਂਗੀ | [Y] |
+| CP013-EX-005 | ‘ਕੀ ਤੁਸੀਂ ਮੇਰੀ ਗੱਲ ਸੁਣ ਰਹੇ ___?’ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ। | ਹੋ | [B] |
+| CP013-EX-006 | ‘ਬੱਚੇ ਖੇਡ ਰਹੇ ___ ਜਦੋਂ ਮੀਂਹ ਪੈਣ ਲੱਗਾ।’ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ। | ਸਨ | [B] [W] |
+| CP013-EX-007 | ਵੱਡੇ ਭਰਾ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਵਿਰਾਮ ਚਿੰਨ੍ਹਾਂ ਦੀ ਸਹੀ ਵਰਤੋਂ ਚੁਣੋ। | ਵੀਰੇ, ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ? | [K] [C] [Q] |
+| CP013-EX-008 | ‘ਦਾਦਾ ਜੀ ਅੱਜ ਘਰ ___।’ ਆਦਰ ਦਿਖਾਉਣ ਲਈ ਢੁਕਵਾਂ ਰੂਪ ਚੁਣੋ। | ਆਏ ਹਨ | [H] |
+
+## Superseded examples
+
+These IDs are retired. The replacement points to a separate exercise in the same slot. The earlier sentences are recorded for comparison.
+
+| Former ID | Previous prompt sentence | Replacement | Reason |
+|---|---|---|---|
+| CLS-052 | ਵਾਹ! ਪੰਜਾਬ ਦੇ ਖੇਤਾਂ ਦੀ ਹਰਿਆਵਲ ਕਿੰਨੀ ਮਨਮੋਹਕ ਹੈ! | CLS-091 | Vary a repeated context. |
+| CLS-058 | ਸਦਾ ਆਪਣੇ ਮਾਤਾ-ਪਿਤਾ ਅਤੇ ਅਧਿਆਪਕਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ। | CLS-092 | Vary a repeated context. |
+| CLS-060 | ਜਿਉਂ ਹੀ ਅਧਿਆਪਕ ਜਮਾਤ ਵਿੱਚ ਆਏ, ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਖੜ੍ਹੇ ਹੋ ਗਏ। | CLS-093 | Vary a repeated context. |
+| CLS-072 | ਓਹੋ! ਸਾਡੇ ਦੇਰ ਨਾਲ ਪਹੁੰਚਣ ਕਰਕੇ ਰੇਲਗੱਡੀ ਛੁੱਟ ਗਈ! | CLS-094 | Vary a repeated context. |
+| CLS-073 | ਮਜ਼ਦੂਰਾਂ ਨੇ ਦਿਨ ਭਰ ਕੰਮ ਕੀਤਾ ਪਰ ਉਹਨਾਂ ਨੂੰ ਪੂਰੀ ਮਜ਼ਦੂਰੀ ਨਾ ਮਿਲੀ। | CLS-095 | Vary a repeated context. |
+| CLS-086 | ਉਸ ਨੇ ਸਖ਼ਤ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਪਰ ਸਫਲਤਾ ਹੱਥ ਨਾ ਲੱਗੀ। | CLS-096 | Vary a repeated context. |
+| TRF-013 | ਕਾਸ਼! ਮੈਂ ਪੰਜਾਬ ਦਾ ਮੁੱਖ ਮੰਤਰੀ ਹੁੰਦਾ। | TRF-076 | Clarify the speech act or avoid equivalent reverse choices. |
+| TRF-042 | ਕੋਈ ਵੀ ਵਿਅਕਤੀ ਅਮਰ ਹੋ ਕੇ ਨਹੀਂ ਆਇਆ। | TRF-077 | Clarify the speech act or avoid equivalent reverse choices. |
+| TRF-049 | ਕੋਈ ਵੀ ਵਿਅਕਤੀ ਅਮਰ ਨਹੀਂ ਹੈ। | TRF-078 | Clarify the speech act or avoid equivalent reverse choices. |
+| TRF-064 | ਕੀ ਧੁੱਪ ਵਿੱਚ ਖੇਡਣਾ ਸਿਹਤ ਲਈ ਹਾਨੀਕਾਰਕ ਨਹੀਂ ਹੈ? | TRF-079 | Clarify the speech act or avoid equivalent reverse choices. |
+| COR-001 | ਇੱਥੇ ਸ਼ੁੱਧ ਮੱਝ ਦਾ ਦੁੱਧ ਮਿਲਦਾ ਹੈ। | COR-081 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-008 | ਮਰੀਜ਼ ਨੇ ਇੱਕ ਗਰਮ ਕੱਪ ਦੁੱਧ ਦਾ ਪੀਤਾ। | COR-082 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-009 | ਉਹ ਅੱਖਾਂ ਨਾਲ ਅੰਨ੍ਹਾ ਅਤੇ ਕੰਨਾਂ ਨਾਲ ਬੋਲ਼ਾ ਹੈ। | COR-083 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-015 | ਮੈਂ ਕੱਲ੍ਹ ਸਵੇਰੇ ਸ਼ਹਿਰ ਉੱਤੇ ਜਾਣਾ ਹੈ। | COR-084 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-020 | ਉਹਨੇ ਘੋੜਾ ਤੋਂ ਥੱਲੇ ਡਿੱਗ ਪਿਆ। | COR-085 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-022 | ਇੱਥੇ ਤਾਜ਼ਾ ਗਾਂ ਦਾ ਦੁੱਧ ਮਿਲਦਾ ਹੈ। | COR-086 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-030 | ਇੱਥੇ ਸ਼ੁੱਧ ਗਾਂ ਦਾ ਦੁੱਧ ਮਿਲਦਾ ਹੈ। | COR-087 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-035 | ਮੈਨੂੰ ਇੱਕ ਗਰਮ ਕੱਪ ਚਾਹ ਦਾ ਦਿਓ। | COR-088 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-039 | ਕੱਲ੍ਹ ਮੈਂ ਸ਼ਹਿਰ ਜਾਵਾਂਗਾ ਸੀ। | COR-089 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-042 | ਉਸ ਦੀ ਅਕਲ ਮਾਰੀ ਗਈ ਸੀਗਾ। | COR-090 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-044 | ਇਹ ਗੱਲ ਮੈਨੂੰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਯਾਦ ਹੈਗਾ। | COR-091 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-047 | ਮੈਨੂੰ ਇੱਕ ਠੰਢਾ ਪਾਣੀ ਦਾ ਗਲਾਸ ਦਿਓ। | COR-092 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-049 | ਮੇਰੇ ਸਿਰ ਨੂੰ ਪੀੜ ਹੋ ਰਹੀ ਹੈ। | COR-093 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-050 | ਓਹ ਸਵੇਰੇ ਹੀ ਆ ਗਿਆ। | COR-094 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-054 | ਮੈਨੂੰ ਠੰਢਾ ਬਰਫ਼ ਲਿਆ ਕੇ ਦਿਓ। | COR-095 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-057 | ਬੱਚਾ ਛੱਤ ਦੇ ਉੱਤੇ ਤੋਂ ਡਿੱਗ ਪਿਆ। | COR-096 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-061 | ਓਹਨੇ ਰੋਟੀ ਖਾਧਾ। | COR-097 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-062 | ਤਾਜ਼ਾ ਗਾਂ ਦਾ ਦੁੱਧ ਪੀਣਾ ਚਾਹੀਦਾ ਹੈ। | COR-098 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-063 | ਸਾਰੀਆਂ ਕੁੜੀਆਂ ਨੇ ਨੱਚਿਆ। | COR-099 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-064 | ਮੈਨੂੰ ਇੱਕ ਗੁਲਾਬ ਦੇ ਫੁੱਲਾਂ ਦਾ ਹਾਰ ਦਿਓ। | COR-100 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-067 | ਉਹ ਰੋਜ਼ਾਨਾ ਸਵੇਰੇ ਦੁੱਧ ਨੂੰ ਪੀਂਦਾ ਹੈ। | COR-101 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-068 | ਸਾਡੇ ਸਕੂਲ ਦੇ ਵਿੱਚ ਪੰਜ ਸੌ ਵਿਦਿਆਰਥੀ ਪੜ੍ਹਦੇ ਹਨ। | COR-102 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-074 | ਉਸ ਕੋਲ ਕੇਵਲ ਮਾਤਰ ਦਸ ਰੁਪਏ ਹਨ। | COR-103 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+| COR-080 | ਮੇਰਾ ਮਿੱਤਰ ਬਹੁਤ ਗੁਣੀ ਵਿਅਕਤੀ ਹੈਗਾ। | COR-104 | Replace an ambiguous edit, dialect judgment or repeated cue with one controlled contrast. |
+
+[S]: https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=47
+[J]: https://www.egyankosh.ac.in/bitstream/123456789/76017/1/Unit-2.pdf#page=15
+[F]: https://psebsolutions.in/pseb-8th-class-punjabi-vyakaran-vakam-diam-kisamam/
+[T]: https://edustud.nic.in/edu/practicepaper_2022/12/12Punjabi_2022.pdf#page=3
+[V]: https://www.learnpunjabi.org/Verb.html
+[B]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/6-5-present-and-past-habitual/
+[O]: https://apnaorg.com/books/gurmukhi/learn-punjabi-in-a-month/learn-punjabi-in-a-month.pdf#page=119
+[A]: https://punjabi.lrc.columbia.edu/?page_id=101
+[G]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/3-5-possessives/
+[P]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/7-6-transitive-and-intransitive-verbs/
+[N]: https://ling.sprachwiss.uni-konstanz.de/pages/home/butt/main/papers/dgfs04-hnd.pdf#page=3
+[H]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/2-4-honorific-and-respectful-form/
+[Y]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/7-5-future-tense/
+[M]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/5-7-need-and-necessity/
+[I]: https://www.researchgate.net/profile/Gurinder-Mann/publication/348736219_Introduction_to_Punjabi_December_2010/links/600e0d6f45851553a06afcef/Introduction-to-Punjabi-December-2010.pdf#page=98
+[R]: https://psebfiles.s3.ap-south-1.amazonaws.com/media/1689677510_Adhunik%20Punjabi%20Vyakran%20ate%20lekh%20rachna.pdf#page=34
+[D]: https://www.civilgyantests.com/study-notes/punjabi-language/vak-shuddhi
+[Z]: https://www.shabdkosh.com/dictionary/english-punjabi/twelve/twelve-meaning-in-punjabi
+[C]: https://psebsolutions.com/pseb-6th-class-punjabi-vyakaran-vishram-chinh-1st-language/
+[Q]: https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%B6%E0%A8%A8-%E0%A8%B8%E0%A9%82%E0%A8%9A%E0%A8%95+%E0%A8%B6%E0%A8%AC%E0%A8%A6%5C%E0%A8%B5%E0%A8%BE%E0%A8%95
+[L]: https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%82%E0%A8%B9+%E0%A8%AA%E0%A9%B1%E0%A8%96
+[W]: https://pt.learnpunjabi.org/assets/A%20Reference%20Grammar_Final.pdf#page=152
+[U]: https://openbooks.lib.msu.edu/basicpunjabi/chapter/4-6-postpositions/
+[K]: https://www.mocksutra.com/courses/punjab-police-asi/notes/punjabi-grammar/sambandhak-yojak-vismik
+[E]: https://www.cle.org.pk/Publication/theses/2020/Final_Thesis_Modi_25-2-18.pdf#page=94

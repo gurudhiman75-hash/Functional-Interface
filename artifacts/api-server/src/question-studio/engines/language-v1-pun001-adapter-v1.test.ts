@@ -34,7 +34,7 @@ assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_024_EDITORIAL_REVIEW_PENDING");
 assert.equal(metadata.atomicAuthorityCount, 12189);
 assert.equal(metadata.questionFamilyCount, 490);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108288901);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108288956);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()

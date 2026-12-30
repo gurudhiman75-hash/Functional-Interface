@@ -10,7 +10,7 @@ assert.equal(CP013_CLASSIFICATION_ITEMS.length,89);
 assert.equal(CP013_TRANSFORMATION_ITEMS.length,63);
 assert.equal(CP013_CORRECTION_ITEMS.length,71);
 assert.equal(CP013_FAMILIES.length,11);
-assert(CP013_BLANK_SURFACES.length>=8,"CP013 requires at least eight controlled grammatical-blank surfaces");
+assert.equal(CP013_BLANK_SURFACES.length,63);
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 const city=/(ਦਿੱਲੀ|ਚੰਡੀਗੜ੍ਹ|ਲੁਧਿਆਣਾ|ਅੰਮ੍ਰਿਤਸਰ|ਪਟਿਆਲਾ|ਜਲੰਧਰ|ਮੋਹਾਲੀ|ਬਠਿੰਡਾ|ਮਾਨਸਾ)/u;
@@ -69,6 +69,31 @@ for(const excluded of ["CLS-083","TRF-044","TRF-057","COR-006","COR-011","COR-01
  assert(!clsIds.has(excluded)&&!trfIds.has(excluded)&&!corIds.has(excluded),excluded+": excluded donor authority leaked back in");
 }
 
+const classes=new Map(CP013_CLASSIFICATION_ITEMS.map(a=>[a.id,a]));
+const changes=new Map(CP013_TRANSFORMATION_ITEMS.map(a=>[a.id,a]));
+const corrections=new Map(CP013_CORRECTION_ITEMS.map(a=>[a.id,a]));
+const label=(a:typeof CP013_CLASSIFICATION_ITEMS[number])=>a.structureType+" — "+a.functionType;
+const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"];
+const distribution=[0,0,0,0];
+const pairs=new Set<string>();
+const mixed=new Set<string>();
+for(const a of corrections.values()){
+ const variants=[a.incorrectSentence,...a.distractors];
+ assert.equal(new Set(variants).size,4,a.id);
+ for(const option of variants)assert(!corrects.has(option),a.id);
+}
+for(const a of CP013_BLANK_SURFACES){
+ assert.equal(a.template.split("____").length,2);
+ assert(a.explanation.includes(a.correct),a.authorityId);
+ const source=corrections.get(a.authorityId)!;
+ assert.equal(a.template.replace("____",a.correct),source.correctSentence);
+ for(const fill of a.distractors){
+  assert(!/[।?!]/u.test(fill));
+  assert([source.incorrectSentence,...source.distractors].includes(a.template.replace("____",fill)));
+ }
+}
+
+
 const breadth=getCP013BreadthReport();
 assert.equal(breadth.classificationAuthorities,89);
 assert.equal(breadth.transformationAuthorities,63);
@@ -98,13 +123,79 @@ for(const family of CP013_FAMILIES){
    assert(!city.test(q.stem+" "+q.explanation),q.id+": city-specific wording");
    assert(!local.has(q.metadata.fingerprint),q.id+": duplicate family fingerprint");local.add(q.metadata.fingerprint);
    assert(!global.has(q.metadata.fingerprint),q.id+": cross-family fingerprint collision");global.add(q.metadata.fingerprint);
+   const [id,other]=q.metadata.authorityIds;
+   const answer=q.options[q.correctIndex]!;
+   const c=classes.get(id!)!,t=changes.get(id!)!,a=corrections.get(id!)!;
+   assert.deepEqual(family.generate(seed,difficulty),q);
+   for(const text of [q.stem,q.explanation,...q.options]){
+    assert.equal(text,text.normalize("NFC"));
+    assert(!/[A-Za-z]/.test(text),q.id);
+   }
+   switch(family.familyId){
+    case "F01":case "F02":
+     assert(q.stem.includes(c.sentencePa));
+     assert.equal(answer,family.familyId==="F01"?label(c):c.functionType);
+     assert(q.explanation.includes(c.functionReasonPa));
+     break;
+    case "F03":case "F07":{
+     const prefix=family.familyId==="F07"?t.originalSentence+" → ":"";
+     assert.equal(answer,prefix+t.correctSentence);
+     assert.deepEqual(new Set(q.options),new Set([t.correctSentence,...t.distractors].map(x=>prefix+x)));
+     assert(q.stem.includes(t.targetCategory));
+     break;
+    }
+    case "F04":
+     assert(q.stem.includes(t.correctSentence));
+     assert.equal(answer,t.originalSentence);
+     assert.deepEqual(new Set(q.options),new Set(q.metadata.authorityIds.map(key=>changes.get(key)!.originalSentence)));
+     break;
+    case "F05":case "F09":
+     assert.equal(answer,a.correctSentence);
+     assert.deepEqual(q.options.filter(opt=>corrects.has(opt)),[answer]);
+     if(family.familyId==="F09"){
+      assert.deepEqual(new Set(q.options),new Set([answer,...q.metadata.authorityIds.slice(1).map(key=>corrections.get(key)!.incorrectSentence)]));
+     }else assert(q.stem.includes(a.incorrectSentence));
+     break;
+    case "F06":
+     assert(q.stem.includes(a.incorrectSentence));
+     assert.equal(answer,a.errorType);
+     assert(q.explanation.includes(a.correctSentence));
+     break;
+    case "F08":{
+     const second=classes.get(other!)!;
+     assert.notEqual(c,second);
+     assert(q.stem.includes("1. "+c.sentencePa+"\n2. "+second.sentencePa));
+     pairs.add(c.id+second.id);
+     assert.equal(answer,label(c)+" | "+label(second));
+     assert.equal(q.options.filter(x=>x.startsWith(label(c)+" | ")).length,2);
+     assert.equal(q.options.filter(x=>x.endsWith(" | "+label(second))).length,2);
+     break;
+    }
+    case "F10":{
+     const blank=CP013_BLANK_SURFACES[seed-1]!;
+     assert(q.stem.includes(blank.template));
+     assert.equal(blank.template.replace("____",answer),a.correctSentence);
+     break;
+    }
+    case "F11":{
+     const second=corrections.get(other!)!;
+     assert(q.stem.includes("“"+c.sentencePa+"”"));
+     assert(q.stem.includes("“"+second.incorrectSentence+"”"));
+     const lines=q.stem.split("\n");
+     const score=(lines[0]!.includes("‘"+label(c)+"’")?0:2)+(lines[1]!.includes("“"+second.correctSentence+"”")?0:1);
+     assert.equal(answer,verdicts[score],q.id);
+     mixed.add(c.id+second.id+score);
+     distribution[score]!++;
+     break;
+    }
+   }
    targetCoverage.add(q.metadata.authorityIds[0]!);
    if(family.familyId==="F08")secondCoverage.add(q.metadata.authorityIds[1]!);
    if(family.familyId==="F11"){secondCoverage.add(q.metadata.authorityIds[1]!);f11Outcomes.add(q.options[q.correctIndex]!);}
   }
  }
  assert.equal(local.size,family.semanticCapacity,family.familyId+": semantic capacity mismatch");
- const expected=(family.familyId==="F01"||family.familyId==="F02"||family.familyId==="F08"||family.familyId==="F11")
+ const expected:number=(family.familyId==="F01"||family.familyId==="F02"||family.familyId==="F08"||family.familyId==="F11")
   ?89
   :(family.familyId==="F03"||family.familyId==="F04"||family.familyId==="F07")
    ?63
@@ -113,6 +204,9 @@ for(const family of CP013_FAMILIES){
  if(family.familyId==="F08")assert.equal(secondCoverage.size,89,"F08 must exercise every classification authority in second position");
  if(family.familyId==="F11")assert.equal(secondCoverage.size,71,"F11 must exercise every correction authority in second position");
 }
+assert.equal(pairs.size,7832);
+assert.equal(mixed.size,25276);
+assert.deepEqual(distribution,[6319,6319,6319,6319]);
 assert.equal(global.size,breadth.totalSemanticCapacity);
 assert.equal(f11Outcomes.size,4,"F11 must expose all four truth outcomes");
 

@@ -11,14 +11,15 @@ const strides:Record<string,number>={F01:7,F02:11,F03:13,F04:17,F05:19,F06:23,F0
 const out:string[]=[
  "# PUN-001 CP013 Review — ਵਾਕ-ਵਟਾਂਦਰਾ ਅਤੇ ਸ਼ੁੱਧੀ",
  "",
- "Status: HUMAN APPROVED",
+ "Status: AWAITING HUMAN REVIEW",
  "",
- "Authority inventory: 89 sentence-classification + 63 transformation + 71 correction = 223 exhaustive high-confidence authorities.",
+ "Authority inventory: 89 sentence-classification + 63 transformation + 71 correction = 223 audited examples.",
  "",
  "Easy tests direct function, forward transformation, correction, no-error selection and grammatical blanks. Medium tests combined classification, reverse transformation and error diagnosis. Hard tests transformation validity, dual structural analysis and mixed-rule verification.",
  ""
 ];
 const fingerprints=new Set<string>();
+const verdicts=new Set<string>();
 const familyCounts=new Map<string,number>();
 
 for(const difficulty of ["Easy","Medium","Hard"] as PunjabiDifficulty[]){
@@ -31,6 +32,7 @@ for(const difficulty of ["Easy","Medium","Hard"] as PunjabiDifficulty[]){
    const seed=1+((i*strides[familyId]!)%family.semanticCapacity);
    const q=family.generate(seed,difficulty);
    if(fingerprints.has(q.metadata.fingerprint))throw new Error("Duplicate review fingerprint "+q.metadata.fingerprint);
+   if(familyId==="F11")verdicts.add(q.options[q.correctIndex]!);
    fingerprints.add(q.metadata.fingerprint);
    familyCounts.set(familyId,(familyCounts.get(familyId)??0)+1);
    out.push(
@@ -43,6 +45,7 @@ for(const difficulty of ["Easy","Medium","Hard"] as PunjabiDifficulty[]){
   }
  }
 }
+if(verdicts.size!==4)throw new Error("CP013 review requires all four F11 outcomes");
 if(fingerprints.size!==120)throw new Error("Expected 120 unique review questions, got "+fingerprints.size);
 for(const family of CP013_FAMILIES)if((familyCounts.get(family.familyId)??0)===0)throw new Error(family.familyId+" missing from review pack");
 writeFileSync("PUN-001-CP013-REVIEW.md",out.join("\n"),"utf8");

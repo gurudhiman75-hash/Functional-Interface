@@ -19,7 +19,7 @@ import { CP009_FAMILIES, getCP009BreadthReport } from "../../punjabi-v1/packages
 import { CP010_FAMILIES, getCP010BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
 import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
 import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
-import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
+import { CP013_FAMILIES, getCP013BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
 import { CP014_BATCH_LIMITS, CP014_FAMILIES, getCP014BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
 import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP015";
 import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
@@ -84,6 +84,7 @@ export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
 );
 
 const idioms = getCP011BreadthReport();
+const syntax = getCP013BreadthReport();
 const proverbs = getCP012BreadthReport();
 const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
@@ -95,8 +96,13 @@ const relations = getCP007BreadthReport();
 const phrases = getCP010BreadthReport();
 const vocabulary = getCP009BreadthReport();
 const affixes = getCP008BreadthReport();
+const finitePools = new Map<string,{capacities: Record<string,number>}>([
+  ["PUN-001-CP008", affixes], ["PUN-001-CP009", vocabulary],
+  ["PUN-001-CP010", phrases], ["PUN-001-CP011", idioms],
+  ["PUN-001-CP012", proverbs], ["PUN-001-CP013", syntax],
+]);
 const FIXED_AUTHORITIES = phrases.totalAtomicAuthorities - 177 + vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
-const FIXED_CAPACITY = phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
+const FIXED_CAPACITY = syntax.totalSemanticCapacity - 33696 + phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
@@ -429,8 +435,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = batchLimits.get(selector);
-      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009" || cp.cpId === "PUN-001-CP010" || cp.cpId === "PUN-001-CP011" || cp.cpId === "PUN-001-CP012") {
-        const poolReport = cp.cpId === "PUN-001-CP012" ? proverbs : cp.cpId === "PUN-001-CP011" ? idioms : cp.cpId === "PUN-001-CP010" ? phrases : cp.cpId === "PUN-001-CP009" ? vocabulary : affixes;
+      const poolReport = finitePools.get(cp.cpId);
+      if (poolReport) {
         const mixed=requestedDifficulty==="Mixed" && !!selection.cpId && !selection.familyId;
         const pool=selection.familyId?[family]:cp.families.filter(f=>mixed||f.targetDifficulties.includes(difficulty));
         const order=pool.map((_,i)=>at(pool,pool.indexOf(family)+i));
@@ -445,7 +451,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           const level=candidate.targetDifficulties[0]!;
           let offset=rankCursors.get(slot)??0;
           while(offset<size){
-            // 1009 is prime and coprime to each CP009–CP012 capacity, including F09.
+            // 1009 is prime and coprime to each CP009–CP013 capacity, including F09.
             const rank=poolReport!==affixes ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
             rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);
