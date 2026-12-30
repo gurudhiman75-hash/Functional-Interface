@@ -26,10 +26,12 @@ const byId=new Map(CP011_AUTHORITIES.map(a=>[a.id,a]));
 for(const a of CP011_AUTHORITIES)for(const id of a.nearIds??[])assert(byId.has(id)&&id!==a.id,a.id+": unknown near id "+id);
 assert.deepEqual(Object.keys(situations).sort(),[...ids].sort());
 assert.equal(new Set(Object.values(situations)).size,204);
+assert.match(byId.get("IDM-R088")!.meaningPa,/ਗੁਜ਼ਾਰਾ/u);
+assert.equal(byId.get("IDM-R105")!.meaningPa,"ਅਣਹੋਣਾ ਕੰਮ ਕਰ ਵਿਖਾਉਣਾ");
 const byIdiom=new Map(CP011_AUTHORITIES.map(a=>[a.idiomPa,a]));
 const byMeaning=new Map(CP011_AUTHORITIES.map(a=>[a.meaningPa,a]));
 const synonyms = [
- [1,12,168],[16,65,113,166,178],[17,39,92],[21,22],[49,83],
+ [1,12,168],[16,65,113,166,178],[17,39,92],[19,88],[21,22],[49,83],
  [55,72,140,143,170],[62,202],[89,103],[145,146],[158,159]
 ].map(group=>new Set(group.map(n=>"IDM-R"+String(n).padStart(3,"0"))));
 function assertContrast(a:string,b:string){
@@ -41,9 +43,9 @@ const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕ�
 const distribution=[0,0,0,0];
 const breadth=getCP011BreadthReport();
 assert.equal(breadth.totalAtomicAuthorities,204);
-assert.equal(breadth.safeOrderedPairs,40512);
-assert.equal(breadth.totalSemanticCapacity,244092);
-const expected:Record<string,number>={F01:204,F02:204,F03:204,F04:204,F05:204,F06:40512,F07:40512,F08:162048};
+assert.equal(breadth.safeOrderedPairs,40510);
+assert.equal(breadth.totalSemanticCapacity,244080);
+const expected:Record<string,number>={F01:204,F02:204,F03:204,F04:204,F05:204,F06:40510,F07:40510,F08:162040};
 const global=new Set<string>(),outcomes=new Set<string>();
 for(const family of CP011_FAMILIES){
  assert.equal(family.semanticCapacity,expected[family.familyId]);
@@ -105,8 +107,8 @@ for(const family of CP011_FAMILIES){
  assert.equal(first.size,204,family.familyId+": primary authority coverage required");
  if(["F06","F07","F08"].includes(family.familyId))assert.equal(second.size,204,family.familyId+": second-position coverage required");
 }
-assert.equal(global.size,244092);
+assert.equal(global.size,244080);
 assert.equal(outcomes.size,4);
 console.log("CP011 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...outcomes]},null,2));
-assert.deepEqual(distribution,[40512,40512,40512,40512]);
+assert.deepEqual(distribution,[40510,40510,40510,40510]);
