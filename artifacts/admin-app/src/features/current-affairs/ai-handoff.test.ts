@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { buildOneRoundRequest, buildPickRequest, buildWriteRequest, extractJson, permutationFor, readHandoff, readOneRoundReply, readPicks, shuffleMcq } from './ai-handoff';
+import { buildOneRoundRequest, buildPickRequest, buildWriteRequest, extractJson, permutationFor, pictureIdeaOf, readHandoff, readOneRoundReply, readPicks, shuffleMcq, UNCHECKED_NOTE } from './ai-handoff';
 
 const headlines = [
   { id: 'h1', title: 'Cabinet approves scheme', url: 'https://a.example/1', sourceName: 'PIB', summary: 'The Union Cabinet approved X.' },
@@ -277,5 +277,25 @@ describe('one round: choose and write in the same chat', () => {
     expect(picks?.picks).toEqual([]);
     expect(stories.stories).toEqual([]);
     expect(stories.skipped[0]).toMatch(/already on the desk/);
+  });
+
+  it('asks Gemini to say whether it read each article, and flags the stories it did not', () => {
+    const text = buildOneRoundRequest('2026-12-30', headlines);
+    expect(text).toContain('"articleRead": true only if you opened the link');
+    expect(text).toContain('"articleRead":<true or false>');
+    expect(buildWriteRequest('2026-12-30', [{ id: 'h1', title: 'x', sourceName: 'PIB', text: 'y' }])).not.toContain('articleRead');
+
+    const { stories } = readOneRoundReply(JSON.stringify({ stories: [
+      { id: 'h1', articleRead: false, headline: 'Scheme', summary: 'Approved.', keyPoints: ['A'], pictureIdea: 'Parliament House' },
+      { id: 'h2', articleRead: true, headline: 'Repo', summary: 'Held.', keyPoints: ['B'] },
+      { id: 'h3', articleRead: 'false', headline: 'Cheetahs', summary: 'Rose.', keyPoints: ['C'] },
+    ] }), headlines);
+    expect(stories.stories[0]!.editorNote).toBe(`Picture idea: Parliament House\n${UNCHECKED_NOTE}`);
+    expect(pictureIdeaOf(stories.stories[0]!.editorNote)).toBe('Parliament House');
+    expect(stories.stories[1]!.editorNote).toBe('');
+    expect(stories.stories[2]!.editorNote).toBe(UNCHECKED_NOTE);
+    expect(pictureIdeaOf(stories.stories[2]!.editorNote)).toBe('');
+    expect(stories.warnings.filter((note) => /could not open the article/.test(note))).toHaveLength(2);
+    expect(pictureIdeaOf('Use the dam photo')).toBe('Use the dam photo');
   });
 });

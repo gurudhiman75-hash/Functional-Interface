@@ -52,6 +52,15 @@ ${lines.join('\n')}
 `;
 }
 
+/** Starts the internal note on a story that Gemini wrote without reading its article (one round only). */
+export const UNCHECKED_NOTE = 'Not checked against the article: Gemini could not open its link and wrote from the summary only. Check the facts before publishing.';
+
+/** The picture idea in a story's internal note, which may hold other lines too. */
+export function pictureIdeaOf(note: string) {
+  const line = /^Picture idea:\s*(.*)$/im.exec(note);
+  return line ? line[1]!.trim() : note.includes(UNCHECKED_NOTE) ? '' : note.trim();
+}
+
 export type WriteItem = { id: string; title: string; sourceName: string; text: string };
 const MAX_TEXT = 3500;
 
@@ -128,6 +137,7 @@ Always include headlines marked editorInclude.
 
 PART 2. WRITE A STORY FOR EACH PICK
 1. Facts about the event come ONLY from that headline's summary and the article at its link. Open the link and read the article whenever you can. If you cannot open it, write from the summary only and write less. Never invent names, dates, figures or reasons. If the sources do not say something, leave it out.
+1b. "articleRead": true only if you opened the link and checked the story against the article; false if you could not open it and wrote from the summary only. Be honest: the editor checks every story marked false before publishing.
 ${writingRules(withTranslations)}
 
 ${storyFormat(withTranslations)}
@@ -136,7 +146,7 @@ REPLY FORMAT: one JSON object only, in a code block, and if you can also offer i
 - "picks" lists EVERY headline you chose, highest score first.
 - "stories" holds the finished stories for the first ${batch} picks only, in the same order, so the reply is not cut off.
 - If you chose more than ${batch}, end the reply with the line: MORE STORIES: type next. Each time I type next, reply with the next ${batch} stories in the same format, {"stories":[…]} only, until every pick has a story.
-{"picks":[{"id":"<id from the list, copied exactly>","headline":"<the headline, copied exactly>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}],"stories":[${storyTemplate(withTranslations)}]}
+{"picks":[{"id":"<id from the list, copied exactly>","headline":"<the headline, copied exactly>","score":<1-10, how likely to be asked>,"reason":"<at most 12 words>","alsoSee":["<id>"]}],"stories":[${storyTemplate(withTranslations).replace('{"id":"<id from the list>",', '{"id":"<id from the list>","articleRead":<true or false>,')}]}
 
 HEADLINES (${lines.length}):
 ${lines.join('\n')}
@@ -334,7 +344,11 @@ export function readHandoff(text: string, headlines: HandoffHeadline[], existing
     const pictureUrl = asText(item.pictureUrl);
     const image = /^https:\/\/[^\s"<>]+$/i.test(pictureUrl)
       ? { url: pictureUrl, caption: '', credit: '' } : undefined;
-    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(idea ? { editorNote: `Picture idea: ${idea}` } : {}), ...(image ? { image } : {}) }));
+    // Only a one-round reply carries articleRead; false means Gemini never saw the article, so the editor is told on the story itself.
+    const unchecked = item.articleRead === false || asText(item.articleRead).toLowerCase() === 'false';
+    if (unchecked) notes.push('Gemini could not open the article and wrote from the summary only, so check the facts before publishing');
+    const editorNote = [idea ? `Picture idea: ${idea}` : '', unchecked ? UNCHECKED_NOTE : ''].filter(Boolean).join('\n');
+    stories.push(emptyStory({ ...text, url: source.url, sourceName: source.sourceName, categories, translations, ...(editorNote ? { editorNote } : {}), ...(image ? { image } : {}) }));
     for (const note of [...new Set(notes)]) warnings.push(`${text.title.slice(0, 60)}: ${note}`);
   });
   return { stories, skipped, warnings };
