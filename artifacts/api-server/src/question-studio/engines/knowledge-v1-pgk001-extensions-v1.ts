@@ -1,3 +1,4 @@
+import guruExtensions from "../../knowledge-v1/punjab-gk/pgk-cp012-extensions-v2.json";
 import { hasPgkExtensionSeed, pgkExtensionKind as kindOf } from "../pgk-extension-identity";
 import {
   generatePgkSyllabusGapReviewV1,
@@ -86,6 +87,12 @@ export function pgkMedievalGapQl(id: string) {
   return medievalGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
 }
 
+const guruLanes: Readonly<Record<string, number>> = guruExtensions;
+export function pgkGuruExtensionQl(id: string) {
+  const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
+  return lane ? "PGK-001-QL-" + String(lane).padStart(3, "0") : undefined;
+}
+
 const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
 function gapRows(language: PgkGapLocaleV1) {
   let index = gapIndex.get(language);
@@ -115,6 +122,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const kind = kindOf(questionId);
   if (!kind) throw new Error(`Not a PGK-001 extension question: ${questionId}`);
   const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;
+  const guruQl = pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -126,11 +134,19 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     sourceFactIds: [] as string[],
     frozenCoreModified: false,
     extensionKind: kind,
+    ...(guruQl ? {
+      qlId: guruQl, sourceQlIds: [guruQl],
+      sourceIds: ["PGK-GURUS-" + kind],
+      sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
+    } : {}),
   };
   if (kind === "MTF") {
     const q = generatePgkMatchFollowingReviewV1(language as PgkMatchingLocaleV1).find((x) => x.questionId === questionId);
     if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
-    return { ...pgk001MatchFollowingPayloadV1(q, language as PgkMatchingLocaleV1, "PGK-001"), ...common };
+    return {
+      ...pgk001MatchFollowingPayloadV1(q, language as PgkMatchingLocaleV1, "PGK-001"), ...common,
+      sourceQlIds: [...q.sourceQlIds],
+    };
   }
   const q = gapRows(language as PgkGapLocaleV1).get(questionId);
   if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
