@@ -87,6 +87,11 @@ export function pgkMedievalGapQl(id: string) {
   return medievalGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
 }
 
+// Only the saved Lohgarh question remains in the gap collection for fresh CP013 draws.
+export function pgkBandaExtensionQl(id: string) {
+  return id.replace(/-(EN|HI|PA)$/, "") === "PGK-001-GAP-318" ? "PGK-001-QL-087" : undefined;
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -122,7 +127,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const kind = kindOf(questionId);
   if (!kind) throw new Error(`Not a PGK-001 extension question: ${questionId}`);
   const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;
-  const guruQl = pgkGuruExtensionQl(questionId);
+  const bandaQl = pgkBandaExtensionQl(questionId);
+  const mappedQl = bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -134,9 +140,9 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     sourceFactIds: [] as string[],
     frozenCoreModified: false,
     extensionKind: kind,
-    ...(guruQl ? {
-      qlId: guruQl, sourceQlIds: [guruQl],
-      sourceIds: ["PGK-GURUS-" + kind],
+    ...(mappedQl ? {
+      qlId: mappedQl, sourceQlIds: [mappedQl],
+      sourceIds: [(bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
