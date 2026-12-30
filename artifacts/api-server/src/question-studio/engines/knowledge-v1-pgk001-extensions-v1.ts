@@ -48,6 +48,16 @@ export function pgkRiverGapQl(id: string) {
   return riverGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
 }
 
+// Preserve banked extension IDs and native replay for the two CP007 wetlands.
+const wildlifeGaps = new Map<string, [string, string]>([
+  ["PGK-001-GAP-047", ["PGK-001-QL-044", "list"]],
+  ["PGK-001-GAP-050", ["PGK-001-QL-045", "rop"]],
+]);
+
+export function pgkWildlifeGapQl(id: string) {
+  return wildlifeGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
+}
+
 const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
 function gapRows(language: PgkGapLocaleV1) {
   let index = gapIndex.get(language);
@@ -98,6 +108,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
   const canonicalProblemId = q.questionId.replace(/-(EN|HI|PA)$/, "");
   const river = riverGaps.get(canonicalProblemId);
+  const gap = river ?? wildlifeGaps.get(canonicalProblemId);
   const answer = q.options[q.correctIndex];
   return {
     ...lifecycle,
@@ -133,9 +144,9 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     readOnly: false,
     productionReleased: true,
     ...common,
-    ...(river ? {
-      qlId: river[0], sourceQlIds: [river[0]],
-      sourceIds: ["PGK-RIVER-" + river[1]], sourceFactIds: [canonicalProblemId],
+    ...(gap ? {
+      qlId: gap[0], sourceQlIds: [gap[0]],
+      sourceIds: [(river ? "PGK-RIVER-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
     } : {}),
   };
 }

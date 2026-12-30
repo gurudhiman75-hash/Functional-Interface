@@ -1,0 +1,3269 @@
+[
+  {
+    "id": 101,
+    "ql": 42,
+    "difficulty": "Easy",
+    "sources": [
+      "fo2"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "en": {
+      "stem": "Which two climatic groups account for most of Punjab’s forests?",
+      "options": [
+        "Subtropical and Temperate",
+        "Tropical and Subtropical",
+        "Temperate and Alpine",
+        "Tropical and Alpine"
+      ],
+      "explanation": "Punjab’s forests extend from warm plains into the lower Shivaliks. Tropical and subtropical conditions prevail across this belt."
+    },
+    "hi": {
+      "stem": "पंजाब के अधिकांश वन जलवायु के अनुसार किन दो वर्गों में आते हैं?",
+      "options": [
+        "उपोष्णकटिबंधीय और शीतोष्ण",
+        "उष्णकटिबंधीय और उपोष्णकटिबंधीय",
+        "शीतोष्ण और अल्पाइन",
+        "उष्णकटिबंधीय और अल्पाइन"
+      ],
+      "explanation": "पंजाब के वन गर्म मैदानों से निचली शिवालिक पहाड़ियों तक फैले हैं। इस पट्टी में उष्ण और उपोष्ण जलवायु प्रमुख है।"
+    },
+    "pa": {
+      "stem": "ਜਲਵਾਯੂ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਬਹੁਤੇ ਜੰਗਲ ਕਿਹੜੇ ਦੋ ਵਰਗਾਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਉਪ-ਗਰਮ ਖੰਡੀ ਤੇ ਸ਼ੀਤੋਸ਼ਣ",
+        "ਗਰਮ ਖੰਡੀ ਤੇ ਉਪ-ਗਰਮ ਖੰਡੀ",
+        "ਸ਼ੀਤੋਸ਼ਣ ਤੇ ਐਲਪਾਈਨ",
+        "ਗਰਮ ਖੰਡੀ ਤੇ ਐਲਪਾਈਨ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ ਜੰਗਲ ਗਰਮ ਮੈਦਾਨਾਂ ਤੋਂ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਨੀਵੀਆਂ ਪਹਾੜੀਆਂ ਤੱਕ ਹਨ। ਇੱਥੇ ਗਰਮ ਤੇ ਉਪ-ਗਰਮ ਖੰਡੀ ਜਲਵਾਯੂ ਪ੍ਰਮੁੱਖ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 102,
+    "ql": 42,
+    "difficulty": "Medium",
+    "sources": [
+      "tree"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "en": {
+      "stem": "Which set of districts contains the chir pine forests identified in Punjab’s climate action plan?",
+      "options": [
+        "Hoshiarpur, Rupnagar and Patiala",
+        "Pathankot, Ludhiana and Malerkotla",
+        "Gurdaspur, Kapurthala and Jalandhar",
+        "Pathankot, Gurdaspur and Hoshiarpur"
+      ],
+      "explanation": "The plan locates chir in Pathankot and parts of Gurdaspur and Hoshiarpur at elevations of about 500–800 m."
+    },
+    "hi": {
+      "stem": "पंजाब की जलवायु कार्ययोजना में चीड़ के वन किन ज़िलों में बताए गए हैं?",
+      "options": [
+        "होशियारपुर, रूपनगर और पटियाला",
+        "पठानकोट, लुधियाना और मलेरकोटला",
+        "गुरदासपुर, कपूरथला और जालंधर",
+        "पठानकोट, गुरदासपुर और होशियारपुर"
+      ],
+      "explanation": "योजना के अनुसार पठानकोट और गुरदासपुर व होशियारपुर के कुछ हिस्सों में लगभग 500–800 मीटर की ऊँचाई पर चीड़ मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਜਲਵਾਯੂ ਕਾਰਜ ਯੋਜਨਾ ਵਿੱਚ ਚੀਲ ਦੇ ਜੰਗਲ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਦੱਸੇ ਗਏ ਹਨ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ, ਰੂਪਨਗਰ ਤੇ ਪਟਿਆਲਾ",
+        "ਪਠਾਨਕੋਟ, ਲੁਧਿਆਣਾ ਤੇ ਮਾਲੇਰਕੋਟਲਾ",
+        "ਗੁਰਦਾਸਪੁਰ, ਕਪੂਰਥਲਾ ਤੇ ਜਲੰਧਰ",
+        "ਪਠਾਨਕੋਟ, ਗੁਰਦਾਸਪੁਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਅਨੁਸਾਰ ਪਠਾਨਕੋਟ ਅਤੇ ਗੁਰਦਾਸਪੁਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਲਗਭਗ 500–800 ਮੀਟਰ ਦੀ ਉਚਾਈ ’ਤੇ ਚੀਲ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 103,
+    "ql": 42,
+    "difficulty": "Easy",
+    "sources": [
+      "tree"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "en": {
+      "stem": "In which part of Punjab do natural bamboo thickets occur in deciduous woodland?",
+      "options": [
+        "Shivaliks",
+        "Central plain",
+        "Sand dunes",
+        "Floodplain"
+      ],
+      "explanation": "The Shivaliks support patches of bamboo among deciduous trees such as khair and shisham."
+    },
+    "hi": {
+      "stem": "पंजाब के किस भाग के पर्णपाती वनों में बाँस के प्राकृतिक झुरमुट मिलते हैं?",
+      "options": [
+        "शिवालिक",
+        "मध्य मैदान",
+        "रेत के टीले",
+        "बाढ़ का मैदान"
+      ],
+      "explanation": "शिवालिक में खैर और शीशम जैसे पर्णपाती पेड़ों के बीच बाँस के झुरमुट मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਦੇ ਪੱਤਝੜੀ ਜੰਗਲਾਂ ਵਿੱਚ ਬਾਂਸ ਦੇ ਕੁਦਰਤੀ ਝੁੰਡ ਮਿਲਦੇ ਹਨ?",
+      "options": [
+        "ਸ਼ਿਵਾਲਿਕ",
+        "ਕੇਂਦਰੀ ਮੈਦਾਨ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਵਿੱਚ ਖੈਰ ਤੇ ਟਾਹਲੀ ਵਰਗੇ ਪੱਤਝੜੀ ਰੁੱਖਾਂ ਵਿਚਕਾਰ ਬਾਂਸ ਦੇ ਝੁੰਡ ਮਿਲਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 104,
+    "ql": 42,
+    "difficulty": "Easy",
+    "sources": [
+      "fo2",
+      "s3"
+    ],
+    "aliases": [
+      "004",
+      "038",
+      "GAP-1143"
+    ],
+    "en": {
+      "stem": "Which term describes the woodland blocks of the former Patiala princely state?",
+      "options": [
+        "Chir pine forest",
+        "Mand forest",
+        "Bir forest",
+        "Strip forest"
+      ],
+      "explanation": "A bir occupies a block of land. A strip forest follows a linear feature such as a road or canal."
+    },
+    "hi": {
+      "stem": "पुरानी पटियाला रियासत के वनखंडों को किस नाम से जाना जाता है?",
+      "options": [
+        "चीड़ का वन",
+        "मंड वन",
+        "बीड़ वन",
+        "पट्टी वन"
+      ],
+      "explanation": "बीड़ एक पूरे भूखंड पर फैली होती है। पट्टी वन सड़क या नहर के साथ लंबाई में फैला होता है।"
+    },
+    "pa": {
+      "stem": "ਪੁਰਾਣੀ ਪਟਿਆਲਾ ਰਿਆਸਤ ਦੇ ਜੰਗਲੀ ਰਕਬਿਆਂ ਨੂੰ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਚੀਲ ਦਾ ਜੰਗਲ",
+        "ਮੰਡ ਦਾ ਜੰਗਲ",
+        "ਬੀੜ",
+        "ਪੱਟੀਦਾਰ ਜੰਗਲ"
+      ],
+      "explanation": "ਬੀੜ ਜ਼ਮੀਨ ਦੇ ਇੱਕ ਟੁਕੜੇ ਉੱਤੇ ਫੈਲੀ ਹੁੰਦੀ ਹੈ। ਪੱਟੀਦਾਰ ਜੰਗਲ ਸੜਕ ਜਾਂ ਨਹਿਰ ਦੇ ਨਾਲ ਲੰਮਾ ਚੱਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 105,
+    "ql": 42,
+    "difficulty": "Easy",
+    "sources": [
+      "fo2"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "en": {
+      "stem": "Which forest formation takes its name from Punjab’s low-lying riverine tracts?",
+      "options": [
+        "Strip forest",
+        "Bir forest",
+        "Chir pine forest",
+        "Mand forest"
+      ],
+      "explanation": "Mand refers to low land along rivers. The state plan lists mand forests in Amritsar, Tarn Taran and Kapurthala."
+    },
+    "hi": {
+      "stem": "पंजाब में नदी किनारे के निचले इलाकों के नाम पर किस वन प्रकार का नाम पड़ा है?",
+      "options": [
+        "पट्टी वन",
+        "बीड़ वन",
+        "चीड़ का वन",
+        "मंड वन"
+      ],
+      "explanation": "मंड नदी किनारे की नीची भूमि है। राज्य की योजना में अमृतसर, तरनतारन और कपूरथला के मंड वन दर्ज हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਦਰਿਆਵਾਂ ਕੰਢੇ ਨੀਵੇਂ ਇਲਾਕਿਆਂ ਦੇ ਨਾਂ ਤੋਂ ਕਿਹੜੇ ਜੰਗਲ ਦਾ ਨਾਂ ਪਿਆ ਹੈ?",
+      "options": [
+        "ਪੱਟੀਦਾਰ ਜੰਗਲ",
+        "ਬੀੜ",
+        "ਚੀਲ ਦਾ ਜੰਗਲ",
+        "ਮੰਡ ਦਾ ਜੰਗਲ"
+      ],
+      "explanation": "ਮੰਡ ਦਰਿਆ ਕੰਢੇ ਦੀ ਨੀਵੀਂ ਜ਼ਮੀਨ ਹੈ। ਸੂਬੇ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ ਤੇ ਕਪੂਰਥਲਾ ਦੇ ਮੰਡ ਜੰਗਲ ਦਰਜ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 106,
+    "ql": 42,
+    "difficulty": "Medium",
+    "sources": [
+      "fsi"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "en": {
+      "stem": "According to the India State of Forest Report 2023, what percentage of Punjab’s geographical area was under forest cover?",
+      "options": [
+        "3.67%",
+        "3.75%",
+        "2.09%",
+        "1.56%"
+      ],
+      "explanation": "Very dense, moderately dense and open forests accounted for 0.02%, 1.56% and 2.09%. Together they covered 3.67%. Scrub is counted separately."
+    },
+    "hi": {
+      "stem": "भारत वन स्थिति रिपोर्ट 2023 के अनुसार पंजाब के भौगोलिक क्षेत्र का कितना प्रतिशत वनावरण के अंतर्गत था?",
+      "options": [
+        "3.67%",
+        "3.75%",
+        "2.09%",
+        "1.56%"
+      ],
+      "explanation": "अति सघन, मध्यम सघन और खुले वनों का हिस्सा 0.02%, 1.56% और 2.09% था। कुल 3.67% बना। झाड़ियाँ अलग गिनी जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੀ ਜੰਗਲਾਤ ਸਥਿਤੀ ਰਿਪੋਰਟ 2023 ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਭੂਗੋਲਿਕ ਰਕਬੇ ਦਾ ਕਿੰਨਾ ਫ਼ੀਸਦੀ ਹਿੱਸਾ ਜੰਗਲਾਂ ਹੇਠ ਸੀ?",
+      "options": [
+        "3.67%",
+        "3.75%",
+        "2.09%",
+        "1.56%"
+      ],
+      "explanation": "ਬਹੁਤ ਸੰਘਣੇ, ਦਰਮਿਆਨੇ ਸੰਘਣੇ ਤੇ ਖੁੱਲ੍ਹੇ ਜੰਗਲਾਂ ਦਾ ਹਿੱਸਾ 0.02%, 1.56% ਤੇ 2.09% ਸੀ। ਕੁੱਲ 3.67% ਬਣਦਾ ਹੈ। ਝਾੜੀਆਂ ਵੱਖ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 107,
+    "ql": 42,
+    "difficulty": "Medium",
+    "sources": [
+      "strip"
+    ],
+    "aliases": [
+      "GAP-1141"
+    ],
+    "en": {
+      "stem": "How are narrow belts of trees along Punjab’s roads, canals and railway lines classified by their layout?",
+      "options": [
+        "Mand forest",
+        "Strip forest",
+        "Chir pine forest",
+        "Bir forest"
+      ],
+      "explanation": "Strip forests extend lengthwise along transport or irrigation routes, making use of land beside them."
+    },
+    "hi": {
+      "stem": "पंजाब में सड़कों, नहरों और रेलमार्गों के किनारे पेड़ों की संकरी कतारों को बनावट के आधार पर क्या कहते हैं?",
+      "options": [
+        "मंड वन",
+        "पट्टी वन",
+        "चीड़ का वन",
+        "बीड़ वन"
+      ],
+      "explanation": "पट्टी वन यातायात मार्गों और नहरों के साथ खाली ज़मीन पर लंबाई में लगाए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੜਕਾਂ, ਨਹਿਰਾਂ ਤੇ ਰੇਲ ਲਾਈਨਾਂ ਨਾਲ ਲੱਗੀਆਂ ਰੁੱਖਾਂ ਦੀਆਂ ਤੰਗ ਪੱਟੀਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਮੰਡ ਦਾ ਜੰਗਲ",
+        "ਪੱਟੀਦਾਰ ਜੰਗਲ",
+        "ਚੀਲ ਦਾ ਜੰਗਲ",
+        "ਬੀੜ"
+      ],
+      "explanation": "ਪੱਟੀਦਾਰ ਜੰਗਲ ਰਾਹਾਂ ਤੇ ਨਹਿਰਾਂ ਦੇ ਨਾਲ ਖਾਲੀ ਜ਼ਮੀਨ ਉੱਤੇ ਲੰਮੀਆਂ ਕਤਾਰਾਂ ਵਿੱਚ ਲਾਏ ਜਾਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 108,
+    "ql": 42,
+    "difficulty": "Medium",
+    "sources": [
+      "tree"
+    ],
+    "aliases": [
+      "GAP-1142"
+    ],
+    "en": {
+      "stem": "Which pair is typical of the deciduous forests of Punjab’s Shivaliks?",
+      "options": [
+        "Deodar and Fir",
+        "Oak and Deodar",
+        "Khair and Shisham",
+        "Fir and Oak"
+      ],
+      "explanation": "Khair and shisham grow in the foothills. Shisham is particularly common along seasonal stream beds."
+    },
+    "hi": {
+      "stem": "पंजाब के शिवालिक क्षेत्र के पर्णपाती वनों में कौन-सी जोड़ी सामान्य है?",
+      "options": [
+        "देवदार और फ़र",
+        "बाँज और देवदार",
+        "खैर और शीशम",
+        "फ़र और बाँज"
+      ],
+      "explanation": "खैर और शीशम तलहटी में उगते हैं। बरसाती नालों के किनारे शीशम विशेष रूप से मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸ਼ਿਵਾਲਿਕ ਖੇਤਰ ਦੇ ਪੱਤਝੜੀ ਜੰਗਲਾਂ ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਰੁੱਖ ਆਮ ਮਿਲਦੇ ਹਨ?",
+      "options": [
+        "ਦਿਆਰ ਤੇ ਫ਼ਰ",
+        "ਬਾਂਜ ਤੇ ਦਿਆਰ",
+        "ਖੈਰ ਤੇ ਟਾਹਲੀ",
+        "ਫ਼ਰ ਤੇ ਬਾਂਜ"
+      ],
+      "explanation": "ਖੈਰ ਤੇ ਟਾਹਲੀ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਉੱਗਦੇ ਹਨ। ਚੋਆਂ ਕੰਢੇ ਟਾਹਲੀ ਖ਼ਾਸ ਤੌਰ ’ਤੇ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 109,
+    "ql": 42,
+    "difficulty": "Hard",
+    "sources": [
+      "dist"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "en": {
+      "stem": "Which Punjab district recorded 697.31 km² of forest cover in the India State of Forest Report 2023?",
+      "options": [
+        "Pathankot",
+        "Gurdaspur",
+        "Rupnagar",
+        "Hoshiarpur"
+      ],
+      "explanation": "Hoshiarpur had 368.14 km² of moderately dense forest and 329.17 km² of open forest. Together they made up 20.59% of the district."
+    },
+    "hi": {
+      "stem": "भारत वन स्थिति रिपोर्ट 2023 में पंजाब के किस ज़िले का वनावरण 697.31 वर्ग किमी था?",
+      "options": [
+        "पठानकोट",
+        "गुरदासपुर",
+        "रूपनगर",
+        "होशियारपुर"
+      ],
+      "explanation": "होशियारपुर में 368.14 वर्ग किमी मध्यम सघन और 329.17 वर्ग किमी खुला वन था। कुल मिलाकर यह ज़िले का 20.59% था।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੀ ਜੰਗਲਾਤ ਸਥਿਤੀ ਰਿਪੋਰਟ 2023 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਜੰਗਲੀ ਰਕਬਾ 697.31 ਵਰਗ ਕਿਲੋਮੀਟਰ ਸੀ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ 368.14 ਵਰਗ ਕਿਲੋਮੀਟਰ ਦਰਮਿਆਨਾ ਸੰਘਣਾ ਤੇ 329.17 ਵਰਗ ਕਿਲੋਮੀਟਰ ਖੁੱਲ੍ਹਾ ਜੰਗਲ ਸੀ। ਦੋਵੇਂ ਮਿਲ ਕੇ ਜ਼ਿਲ੍ਹੇ ਦਾ 20.59% ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 110,
+    "ql": 42,
+    "difficulty": "Hard",
+    "sources": [
+      "grp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A mapped forest patch in Punjab has a canopy density of 55%. How would the Forest Survey of India classify it?",
+      "options": [
+        "Scrub",
+        "Moderately dense forest",
+        "Very dense forest",
+        "Open forest"
+      ],
+      "explanation": "55% lies in the moderately dense range of 40% to below 70%. Very dense forest starts at 70%."
+    },
+    "hi": {
+      "stem": "पंजाब के एक वनखंड में वृक्ष छत्र घनत्व 55% है। भारतीय वन सर्वेक्षण इसे किस वर्ग में रखेगा?",
+      "options": [
+        "झाड़-झंखाड़",
+        "मध्यम सघन वन",
+        "अति सघन वन",
+        "खुला वन"
+      ],
+      "explanation": "55% मध्यम सघन वर्ग में है जिसकी सीमा 40% से 70% से कम तक है। 70% से अति सघन वर्ग शुरू होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਜੰਗਲੀ ਰਕਬੇ ਵਿੱਚ ਰੁੱਖਾਂ ਦੀ ਛਤਰੀ ਦਾ ਘਣਾਪਣ 55% ਹੈ। ਭਾਰਤੀ ਜੰਗਲਾਤ ਸਰਵੇਖਣ ਅਨੁਸਾਰ ਇਹ ਕਿਹੜਾ ਵਰਗ ਹੈ?",
+      "options": [
+        "ਝਾੜੀਆਂ",
+        "ਦਰਮਿਆਨਾ ਸੰਘਣਾ ਜੰਗਲ",
+        "ਬਹੁਤ ਸੰਘਣਾ ਜੰਗਲ",
+        "ਖੁੱਲ੍ਹਾ ਜੰਗਲ"
+      ],
+      "explanation": "55% ਦਰਮਿਆਨੇ ਸੰਘਣੇ ਵਰਗ ਵਿੱਚ ਹੈ। ਇਹ 40% ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਤੇ 70% ਉੱਤੇ ਬਹੁਤ ਸੰਘਣਾ ਵਰਗ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 111,
+    "ql": 42,
+    "difficulty": "Hard",
+    "sources": [
+      "tree"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tree gives the lower Shivaliks their coniferous forest type in Punjab’s climate action plan?",
+      "options": [
+        "Chir pine",
+        "Khair",
+        "Shisham",
+        "Bamboo"
+      ],
+      "explanation": "Chir pine is the conifer Pinus roxburghii. Khair and shisham are broad-leaved trees."
+    },
+    "hi": {
+      "stem": "पंजाब की जलवायु कार्ययोजना में निचली शिवालिक के शंकुधारी वनों की पहचान किस वृक्ष से है?",
+      "options": [
+        "चीड़",
+        "खैर",
+        "शीशम",
+        "बाँस"
+      ],
+      "explanation": "चीड़ का वैज्ञानिक नाम पाइनस रॉक्सबर्गी है। खैर और शीशम चौड़ी पत्ती वाले पेड़ हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਜਲਵਾਯੂ ਕਾਰਜ ਯੋਜਨਾ ਵਿੱਚ ਹੇਠਲੇ ਸ਼ਿਵਾਲਿਕ ਦੇ ਸ਼ੰਕੂਧਾਰੀ ਜੰਗਲਾਂ ਦੀ ਪਛਾਣ ਕਿਹੜੇ ਰੁੱਖ ਤੋਂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਚੀਲ",
+        "ਖੈਰ",
+        "ਟਾਹਲੀ",
+        "ਬਾਂਸ"
+      ],
+      "explanation": "ਚੀਲ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਪਾਈਨਸ ਰੌਕਸਬਰਗੀ ਹੈ। ਖੈਰ ਤੇ ਟਾਹਲੀ ਚੌੜੇ ਪੱਤਿਆਂ ਵਾਲੇ ਰੁੱਖ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 112,
+    "ql": 42,
+    "difficulty": "Hard",
+    "sources": [
+      "tree",
+      "ab2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the trees of Punjab with their scientific names.\nA. Chir pine\nB. Shisham\nC. Khair\nD. Neem\n\n1. Dalbergia sissoo\n2. Azadirachta indica\n3. Pinus roxburghii\n4. Acacia catechu",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "The correct matches are Chir pine — Pinus roxburghii, Shisham — Dalbergia sissoo, Khair — Acacia catechu, Neem — Azadirachta indica."
+    },
+    "hi": {
+      "stem": "पंजाब के पेड़ों को उनके वैज्ञानिक नामों से मिलाइए।\nA. चीड़\nB. शीशम\nC. खैर\nD. नीम\n\n1. Dalbergia sissoo\n2. Azadirachta indica\n3. Pinus roxburghii\n4. Acacia catechu",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं चीड़ — Pinus roxburghii, शीशम — Dalbergia sissoo, खैर — Acacia catechu, नीम — Azadirachta indica।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰੁੱਖਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਵਿਗਿਆਨਕ ਨਾਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਚੀਲ\nB. ਟਾਹਲੀ\nC. ਖੈਰ\nD. ਨਿੰਮ\n\n1. Dalbergia sissoo\n2. Azadirachta indica\n3. Pinus roxburghii\n4. Acacia catechu",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਚੀਲ — Pinus roxburghii, ਟਾਹਲੀ — Dalbergia sissoo, ਖੈਰ — Acacia catechu, ਨਿੰਮ — Azadirachta indica।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 201,
+    "ql": 43,
+    "difficulty": "Easy",
+    "sources": [
+      "s2"
+    ],
+    "aliases": [
+      "008",
+      "036"
+    ],
+    "en": {
+      "stem": "Which district contains Bir Moti Bagh Wildlife Sanctuary, once a hunting ground of the royal family?",
+      "options": [
+        "Patiala",
+        "Sangrur",
+        "Rupnagar",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "The sanctuary lies about five kilometres from Patiala city, within Patiala district."
+    },
+    "hi": {
+      "stem": "कभी शाही परिवार का शिकारगाह रहा बीड़ मोती बाग वन्यजीव अभयारण्य किस ज़िले में है?",
+      "options": [
+        "पटियाला",
+        "संगरूर",
+        "रूपनगर",
+        "फ़तेहगढ़ साहिब"
+      ],
+      "explanation": "यह अभयारण्य पटियाला ज़िले में पटियाला शहर से लगभग पाँच किमी दूर है।"
+    },
+    "pa": {
+      "stem": "ਕਦੇ ਸ਼ਾਹੀ ਪਰਿਵਾਰ ਦੀ ਸ਼ਿਕਾਰਗਾਹ ਰਹੀ ਬੀੜ ਮੋਤੀ ਬਾਗ਼ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਰੂਪਨਗਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਇਹ ਰੱਖ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪਟਿਆਲਾ ਸ਼ਹਿਰ ਤੋਂ ਲਗਭਗ ਪੰਜ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 202,
+    "ql": 43,
+    "difficulty": "Easy",
+    "sources": [
+      "s4"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "en": {
+      "stem": "Which district is home to the sanctuary named after the villages of Takhni and Rehmapur?",
+      "options": [
+        "Kapurthala",
+        "Hoshiarpur",
+        "Pathankot",
+        "Gurdaspur"
+      ],
+      "explanation": "The sanctuary is about 20 km from Hoshiarpur city. Its land is shared almost equally between the two villages."
+    },
+    "hi": {
+      "stem": "तखनी और रहिमापुर गाँवों के नाम पर बना अभयारण्य किस ज़िले में है?",
+      "options": [
+        "कपूरथला",
+        "होशियारपुर",
+        "पठानकोट",
+        "गुरदासपुर"
+      ],
+      "explanation": "यह होशियारपुर शहर से लगभग 20 किमी दूर है। दोनों गाँवों का लगभग बराबर रकबा इसमें शामिल है।"
+    },
+    "pa": {
+      "stem": "ਤੱਖਣੀ ਤੇ ਰਹਿਮਾਪੁਰ ਪਿੰਡਾਂ ਦੇ ਨਾਂ ਵਾਲੀ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਇਹ ਰੱਖ ਹੁਸ਼ਿਆਰਪੁਰ ਸ਼ਹਿਰ ਤੋਂ ਲਗਭਗ 20 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ। ਇਸ ਵਿੱਚ ਦੋਵਾਂ ਪਿੰਡਾਂ ਦਾ ਲਗਭਗ ਬਰਾਬਰ ਰਕਬਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 203,
+    "ql": 43,
+    "difficulty": "Medium",
+    "sources": [
+      "p4"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "en": {
+      "stem": "In which district is the 116-hectare Jhajjar–Bachauli Wildlife Sanctuary?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar",
+        "Shaheed Bhagat Singh Nagar",
+        "Hoshiarpur",
+        "Rupnagar"
+      ],
+      "explanation": "Jhajjar–Bachauli lies near Anandpur Sahib in Rupnagar district. Its woodland supports sambar and barking deer."
+    },
+    "hi": {
+      "stem": "116 हेक्टेयर में फैला झज्जर–बछौली वन्यजीव अभयारण्य किस ज़िले में है?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर",
+        "शहीद भगत सिंह नगर",
+        "होशियारपुर",
+        "रूपनगर"
+      ],
+      "explanation": "झज्जर–बछौली रूपनगर ज़िले में आनंदपुर साहिब के पास है। यहाँ सांभर और काकड़ पाए जाते हैं।"
+    },
+    "pa": {
+      "stem": "116 ਹੈਕਟੇਅਰ ਵਿੱਚ ਫੈਲੀ ਝੱਜਰ–ਬਛੌਲੀ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਝੱਜਰ–ਬਛੌਲੀ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਨੇੜੇ ਹੈ। ਇੱਥੇ ਸਾਂਬਰ ਤੇ ਭੌਂਕਣ ਵਾਲੇ ਹਿਰਨ ਮਿਲਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 204,
+    "ql": 43,
+    "difficulty": "Medium",
+    "sources": [
+      "kt"
+    ],
+    "aliases": [
+      "GAP-1145"
+    ],
+    "en": {
+      "stem": "In which district is Kathlaur–Kushlian Wildlife Sanctuary on the banks of the Ravi?",
+      "options": [
+        "Gurdaspur",
+        "Hoshiarpur",
+        "Pathankot",
+        "Amritsar"
+      ],
+      "explanation": "Kathlaur–Kushlian is in Pathankot district, about 25 km from Pathankot city. The riverbank attracts waterbirds."
+    },
+    "hi": {
+      "stem": "रावी के किनारे कथलौर–कुशलियां वन्यजीव अभयारण्य किस ज़िले में है?",
+      "options": [
+        "गुरदासपुर",
+        "होशियारपुर",
+        "पठानकोट",
+        "अमृतसर"
+      ],
+      "explanation": "यह पठानकोट ज़िले में शहर से लगभग 25 किमी दूर है। नदी का किनारा जलपक्षियों को आकर्षित करता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਵੀ ਕੰਢੇ ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਇਹ ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਹਿਰ ਤੋਂ ਲਗਭਗ 25 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ। ਦਰਿਆ ਕੰਢੇ ਜਲ ਪੰਛੀ ਆਉਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 205,
+    "ql": 43,
+    "difficulty": "Medium",
+    "sources": [
+      "pd"
+    ],
+    "aliases": [
+      "GAP-1146"
+    ],
+    "en": {
+      "stem": "On which road is Bir Dosanjh Wildlife Sanctuary situated?",
+      "options": [
+        "Nabha → Bhadson",
+        "Rajpura → Sirhind",
+        "Nabha → Samana",
+        "Bhawanigarh → Samana"
+      ],
+      "explanation": "The notification places this 518-hectare sanctuary on the Nabha–Bhadson road. The road passes through the woodland."
+    },
+    "hi": {
+      "stem": "बीड़ दोसांझ वन्यजीव अभयारण्य किस सड़क पर है?",
+      "options": [
+        "नाभा → भादसों",
+        "राजपुरा → सरहिंद",
+        "नाभा → समाना",
+        "भवानीगढ़ → समाना"
+      ],
+      "explanation": "अधिसूचना में 518 हेक्टेयर की यह बीड़ नाभा–भादसों सड़क पर दर्ज है। सड़क इस वनखंड से होकर गुज़रती है।"
+    },
+    "pa": {
+      "stem": "ਬੀੜ ਦੋਸਾਂਝ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਹੜੀ ਸੜਕ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਨਾਭਾ → ਭਾਦਸੋਂ",
+        "ਰਾਜਪੁਰਾ → ਸਰਹਿੰਦ",
+        "ਨਾਭਾ → ਸਮਾਣਾ",
+        "ਭਵਾਨੀਗੜ੍ਹ → ਸਮਾਣਾ"
+      ],
+      "explanation": "ਨੋਟੀਫਿਕੇਸ਼ਨ ਅਨੁਸਾਰ 518 ਹੈਕਟੇਅਰ ਦੀ ਇਹ ਬੀੜ ਨਾਭਾ–ਭਾਦਸੋਂ ਸੜਕ ਉੱਤੇ ਹੈ। ਸੜਕ ਇਸ ਬੀੜ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 206,
+    "ql": 43,
+    "difficulty": "Easy",
+    "sources": [
+      "s3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Bir Aishvan Wildlife Sanctuary belongs to which district of Punjab?",
+      "options": [
+        "Patiala",
+        "Sangrur",
+        "Bathinda",
+        "Mansa"
+      ],
+      "explanation": "The Wildlife Institute of India lists Bir Aishvan in Sangrur. Bir Bhadson is in neighbouring Patiala."
+    },
+    "hi": {
+      "stem": "बीड़ ऐशवन वन्यजीव अभयारण्य पंजाब के किस ज़िले में है?",
+      "options": [
+        "पटियाला",
+        "संगरूर",
+        "बठिंडा",
+        "मानसा"
+      ],
+      "explanation": "भारतीय वन्यजीव संस्थान की सूची में बीड़ ऐशवन संगरूर में है। बीड़ भादसों पड़ोसी पटियाला में है।"
+    },
+    "pa": {
+      "stem": "ਬੀੜ ਐਸ਼ਵਨ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਠਿੰਡਾ",
+        "ਮਾਨਸਾ"
+      ],
+      "explanation": "ਭਾਰਤੀ ਜੰਗਲੀ ਜੀਵ ਸੰਸਥਾ ਦੀ ਸੂਚੀ ਵਿੱਚ ਬੀੜ ਐਸ਼ਵਨ ਸੰਗਰੂਰ ਵਿੱਚ ਹੈ। ਬੀੜ ਭਾਦਸੋਂ ਨਾਲ ਲੱਗਦੇ ਪਟਿਆਲਾ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 207,
+    "ql": 43,
+    "difficulty": "Hard",
+    "sources": [
+      "s3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which of these bir sanctuaries has 1977 as its establishment year in the Wildlife Institute of India’s Punjab inventory?",
+      "options": [
+        "Bir Aishvan",
+        "Bir Dosanjh",
+        "Bir Bhadson",
+        "Bir Gurdialpura"
+      ],
+      "explanation": "Bir Gurdialpura is listed under 1977. Bhadson, Dosanjh and Aishvan are all listed under 1952."
+    },
+    "hi": {
+      "stem": "भारतीय वन्यजीव संस्थान की पंजाब सूची में किस बीड़ अभयारण्य का स्थापना वर्ष 1977 है?",
+      "options": [
+        "बीड़ ऐशवन",
+        "बीड़ दोसांझ",
+        "बीड़ भादसों",
+        "बीड़ गुरदयालपुरा"
+      ],
+      "explanation": "बीड़ गुरदयालपुरा के लिए 1977 दर्ज है। भादसों, दोसांझ और ऐशवन तीनों के लिए 1952 दर्ज है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਜੰਗਲੀ ਜੀਵ ਸੰਸਥਾ ਦੀ ਪੰਜਾਬ ਸੂਚੀ ਵਿੱਚ ਕਿਹੜੀ ਬੀੜ ਦੀ ਸਥਾਪਨਾ ਦਾ ਸਾਲ 1977 ਹੈ?",
+      "options": [
+        "ਬੀੜ ਐਸ਼ਵਨ",
+        "ਬੀੜ ਦੋਸਾਂਝ",
+        "ਬੀੜ ਭਾਦਸੋਂ",
+        "ਬੀੜ ਗੁਰਦਿਆਲਪੁਰਾ"
+      ],
+      "explanation": "ਬੀੜ ਗੁਰਦਿਆਲਪੁਰਾ ਲਈ 1977 ਦਰਜ ਹੈ। ਭਾਦਸੋਂ, ਦੋਸਾਂਝ ਤੇ ਐਸ਼ਵਨ ਤਿੰਨਾਂ ਲਈ 1952 ਦਰਜ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 208,
+    "ql": 43,
+    "difficulty": "Hard",
+    "sources": [
+      "s3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which bir sanctuary covers just over 10 km² according to the Wildlife Institute of India?",
+      "options": [
+        "Bir Dosanjh",
+        "Bir Aishvan",
+        "Bir Bhadson",
+        "Bir Gurdialpura"
+      ],
+      "explanation": "Bir Bhadson covers 10.23 km², equivalent to 1,023 hectares. The other three each cover less than 7 km²."
+    },
+    "hi": {
+      "stem": "भारतीय वन्यजीव संस्थान के अनुसार किस बीड़ अभयारण्य का क्षेत्रफल 10 वर्ग किमी से थोड़ा अधिक है?",
+      "options": [
+        "बीड़ दोसांझ",
+        "बीड़ ऐशवन",
+        "बीड़ भादसों",
+        "बीड़ गुरदयालपुरा"
+      ],
+      "explanation": "बीड़ भादसों का क्षेत्रफल 10.23 वर्ग किमी यानी 1,023 हेक्टेयर है। बाकी तीनों का अलग-अलग क्षेत्रफल 7 वर्ग किमी से कम है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਜੰਗਲੀ ਜੀਵ ਸੰਸਥਾ ਅਨੁਸਾਰ ਕਿਹੜੀ ਬੀੜ ਦਾ ਰਕਬਾ 10 ਵਰਗ ਕਿਲੋਮੀਟਰ ਤੋਂ ਥੋੜ੍ਹਾ ਵੱਧ ਹੈ?",
+      "options": [
+        "ਬੀੜ ਦੋਸਾਂਝ",
+        "ਬੀੜ ਐਸ਼ਵਨ",
+        "ਬੀੜ ਭਾਦਸੋਂ",
+        "ਬੀੜ ਗੁਰਦਿਆਲਪੁਰਾ"
+      ],
+      "explanation": "ਬੀੜ ਭਾਦਸੋਂ ਦਾ ਰਕਬਾ 10.23 ਵਰਗ ਕਿਲੋਮੀਟਰ ਯਾਨੀ 1,023 ਹੈਕਟੇਅਰ ਹੈ। ਬਾਕੀ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਦਾ ਰਕਬਾ 7 ਵਰਗ ਕਿਲੋਮੀਟਰ ਤੋਂ ਘੱਟ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 209,
+    "ql": 43,
+    "difficulty": "Easy",
+    "sources": [
+      "ab2",
+      "p1"
+    ],
+    "aliases": [
+      "007",
+      "GAP-1144"
+    ],
+    "en": {
+      "stem": "Which Punjab sanctuary protects wildlife across a farmed landscape near the Rajasthan border?",
+      "options": [
+        "Takhni–Rehmapur",
+        "Abohar",
+        "Kathlaur–Kushlian",
+        "Jhajjar–Bachauli"
+      ],
+      "explanation": "Abohar Wildlife Sanctuary includes cultivated village lands. Local residents protect animals that move freely across the fields."
+    },
+    "hi": {
+      "stem": "राजस्थान की सीमा के पास पंजाब का कौन-सा अभयारण्य खेती वाले इलाके में वन्यजीवों की रक्षा करता है?",
+      "options": [
+        "तखनी–रहिमापुर",
+        "अबोहर",
+        "कथलौर–कुशलियां",
+        "झज्जर–बछौली"
+      ],
+      "explanation": "अबोहर अभयारण्य में गाँवों की खेती वाली ज़मीन भी है। खेतों में खुले घूमने वाले जीवों की रक्षा स्थानीय लोग करते हैं।"
+    },
+    "pa": {
+      "stem": "ਰਾਜਸਥਾਨ ਦੀ ਹੱਦ ਨੇੜੇ ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਰੱਖ ਵਿੱਚ ਖੇਤੀ ਵਾਲੇ ਇਲਾਕੇ ਦੇ ਜੰਗਲੀ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਤੱਖਣੀ–ਰਹਿਮਾਪੁਰ",
+        "ਅਬੋਹਰ",
+        "ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ",
+        "ਝੱਜਰ–ਬਛੌਲੀ"
+      ],
+      "explanation": "ਅਬੋਹਰ ਦੀ ਰੱਖ ਵਿੱਚ ਪਿੰਡਾਂ ਦੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਵੀ ਹੈ। ਖੇਤਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਫਿਰਦੇ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਸਥਾਨਕ ਲੋਕ ਕਰਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 210,
+    "ql": 43,
+    "difficulty": "Medium",
+    "sources": [
+      "pd"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Into how many patches does the road network divide Bir Dosanjh according to its eco-sensitive zone notification?",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "The notification describes four patches within a single sanctuary. This is an example of habitat fragmentation."
+    },
+    "hi": {
+      "stem": "पर्यावरण संवेदनशील क्षेत्र की अधिसूचना के अनुसार सड़क मार्ग बीड़ दोसांझ को कितने हिस्सों में बाँटता है?",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "अधिसूचना में एक ही अभयारण्य के चार हिस्से दर्ज हैं। यह प्राकृतिक आवास के विखंडन का उदाहरण है।"
+    },
+    "pa": {
+      "stem": "ਵਾਤਾਵਰਨ ਪੱਖੋਂ ਸੰਵੇਦਨਸ਼ੀਲ ਖੇਤਰ ਦੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਅਨੁਸਾਰ ਸੜਕ ਬੀੜ ਦੋਸਾਂਝ ਨੂੰ ਕਿੰਨੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ?",
+      "options": [
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "explanation": "ਨੋਟੀਫਿਕੇਸ਼ਨ ਵਿੱਚ ਇੱਕੋ ਰੱਖ ਦੇ ਚਾਰ ਹਿੱਸੇ ਦਰਜ ਹਨ। ਇਹ ਕੁਦਰਤੀ ਵਾਸ ਦੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਵੰਡੇ ਜਾਣ ਦੀ ਮਿਸਾਲ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 211,
+    "ql": 43,
+    "difficulty": "Hard",
+    "sources": [
+      "s3",
+      "s4",
+      "p4",
+      "kt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each wildlife sanctuary with its district.\nA. Jhajjar–Bachauli\nB. Kathlaur–Kushlian\nC. Takhni–Rehmapur\nD. Bir Aishvan\n\n1. Hoshiarpur\n2. Rupnagar\n3. Sangrur\n4. Pathankot",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "The correct matches are Jhajjar–Bachauli — Rupnagar, Kathlaur–Kushlian — Pathankot, Takhni–Rehmapur — Hoshiarpur, Bir Aishvan — Sangrur."
+    },
+    "hi": {
+      "stem": "हर वन्यजीव अभयारण्य को उसके ज़िले से मिलाइए।\nA. झज्जर–बछौली\nB. कथलौर–कुशलियां\nC. तखनी–रहिमापुर\nD. बीड़ ऐशवन\n\n1. होशियारपुर\n2. रूपनगर\n3. संगरूर\n4. पठानकोट",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं झज्जर–बछौली — रूपनगर, कथलौर–कुशलियां — पठानकोट, तखनी–रहिमापुर — होशियारपुर, बीड़ ऐशवन — संगरूर।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਨੂੰ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਝੱਜਰ–ਬਛੌਲੀ\nB. ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ\nC. ਤੱਖਣੀ–ਰਹਿਮਾਪੁਰ\nD. ਬੀੜ ਐਸ਼ਵਨ\n\n1. ਹੁਸ਼ਿਆਰਪੁਰ\n2. ਰੂਪਨਗਰ\n3. ਸੰਗਰੂਰ\n4. ਪਠਾਨਕੋਟ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਝੱਜਰ–ਬਛੌਲੀ — ਰੂਪਨਗਰ, ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ — ਪਠਾਨਕੋਟ, ਤੱਖਣੀ–ਰਹਿਮਾਪੁਰ — ਹੁਸ਼ਿਆਰਪੁਰ, ਬੀੜ ਐਸ਼ਵਨ — ਸੰਗਰੂਰ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 301,
+    "ql": 44,
+    "difficulty": "Easy",
+    "sources": [
+      "list"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "en": {
+      "stem": "How many Ramsar sites did Punjab have on 30 January 2026?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "explanation": "Harike, Kanjli and Ropar were joined by the Beas reserve, Keshopur–Miani and Nangal, bringing the total to six."
+    },
+    "hi": {
+      "stem": "30 जनवरी 2026 को पंजाब में कितने रामसर स्थल थे?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "explanation": "हरिके, कांजली और रोपड़ के बाद ब्यास रिज़र्व, केशोपुर–मियानी और नंगल जुड़ने से कुल छह स्थल हुए।"
+    },
+    "pa": {
+      "stem": "30 ਜਨਵਰੀ 2026 ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਕਿੰਨੀਆਂ ਰਾਮਸਰ ਥਾਵਾਂ ਸਨ?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "explanation": "ਹਰੀਕੇ, ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ ਤੋਂ ਬਾਅਦ ਬਿਆਸ ਰਿਜ਼ਰਵ, ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਤੇ ਨੰਗਲ ਜੁੜਨ ਨਾਲ ਕੁੱਲ ਛੇ ਥਾਵਾਂ ਹੋ ਗਈਆਂ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 302,
+    "ql": 44,
+    "difficulty": "Easy",
+    "sources": [
+      "list"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "Which of these protected areas in Punjab appears on the Ramsar List of Wetlands of International Importance?",
+      "options": [
+        "Harike",
+        "Abohar",
+        "Lalwan",
+        "Bir Moti Bagh"
+      ],
+      "explanation": "Harike Lake is a Ramsar wetland. Wildlife protection by itself does not confer Ramsar status."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन-सा संरक्षित क्षेत्र अंतरराष्ट्रीय महत्त्व की आर्द्रभूमियों की रामसर सूची में है?",
+      "options": [
+        "हरिके",
+        "अबोहर",
+        "लालवान",
+        "बीड़ मोती बाग"
+      ],
+      "explanation": "हरिके झील रामसर स्थल है। वन्यजीव संरक्षण का दर्जा मिलने से कोई क्षेत्र अपने आप रामसर स्थल नहीं बनता।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸੁਰੱਖਿਅਤ ਇਲਾਕਾ ਕੌਮਾਂਤਰੀ ਮਹੱਤਤਾ ਵਾਲੀਆਂ ਜਲਗਾਹਾਂ ਦੀ ਰਾਮਸਰ ਸੂਚੀ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹਰੀਕੇ",
+        "ਅਬੋਹਰ",
+        "ਲਾਲਵਾਨ",
+        "ਬੀੜ ਮੋਤੀ ਬਾਗ਼"
+      ],
+      "explanation": "ਹਰੀਕੇ ਝੀਲ ਰਾਮਸਰ ਜਲਗਾਹ ਹੈ। ਜੰਗਲੀ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਦਾ ਦਰਜਾ ਮਿਲਣ ਨਾਲ ਕੋਈ ਥਾਂ ਆਪਣੇ ਆਪ ਰਾਮਸਰ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 303,
+    "ql": 44,
+    "difficulty": "Medium",
+    "sources": [
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which Punjab wetlands share the Ramsar designation date of 22 January 2002?",
+      "options": [
+        "Harike and Kanjli",
+        "Ropar and Nangal",
+        "Keshopur–Miani and Harike",
+        "Kanjli and Ropar"
+      ],
+      "explanation": "Kanjli and Ropar were designated together. They followed Harike, which was listed in 1990."
+    },
+    "hi": {
+      "stem": "पंजाब की किन दो आर्द्रभूमियों को 22 जनवरी 2002 को रामसर दर्जा मिला?",
+      "options": [
+        "हरिके और कांजली",
+        "रोपड़ और नंगल",
+        "केशोपुर–मियानी और हरिके",
+        "कांजली और रोपड़"
+      ],
+      "explanation": "कांजली और रोपड़ को एक साथ दर्जा मिला। इससे पहले 1990 में हरिके सूची में आया था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਜਲਗਾਹਾਂ ਨੂੰ 22 ਜਨਵਰੀ 2002 ਨੂੰ ਰਾਮਸਰ ਦਰਜਾ ਮਿਲਿਆ?",
+      "options": [
+        "ਹਰੀਕੇ ਤੇ ਕਾਂਜਲੀ",
+        "ਰੋਪੜ ਤੇ ਨੰਗਲ",
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਤੇ ਹਰੀਕੇ",
+        "ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ"
+      ],
+      "explanation": "ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ ਨੂੰ ਇਕੱਠਿਆਂ ਦਰਜਾ ਮਿਲਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ 1990 ਵਿੱਚ ਹਰੀਕੇ ਸੂਚੀ ਵਿੱਚ ਆਇਆ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 304,
+    "ql": 44,
+    "difficulty": "Hard",
+    "sources": [
+      "list"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "en": {
+      "stem": "Which three Punjab sites have 26 September 2019 as their Ramsar designation date?",
+      "options": [
+        "Keshopur–Miani, Nangal and Beas Conservation Reserve",
+        "Keshopur–Miani, Harike and Beas Conservation Reserve",
+        "Kanjli, Nangal and Ropar",
+        "Harike, Kanjli and Ropar"
+      ],
+      "explanation": "Keshopur–Miani, Nangal and Beas were designated in September 2019. Their public announcement followed in January 2020."
+    },
+    "hi": {
+      "stem": "पंजाब के किन तीन स्थलों की रामसर नामांकन तिथि 26 सितंबर 2019 है?",
+      "options": [
+        "केशोपुर–मियानी, नंगल और ब्यास संरक्षण रिज़र्व",
+        "केशोपुर–मियानी, हरिके और ब्यास संरक्षण रिज़र्व",
+        "कांजली, नंगल और रोपड़",
+        "हरिके, कांजली और रोपड़"
+      ],
+      "explanation": "केशोपुर–मियानी, नंगल और ब्यास की नामांकन तिथि सितंबर 2019 की है। सार्वजनिक घोषणा जनवरी 2020 में हुई।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਕਿਹੜੀਆਂ ਤਿੰਨ ਥਾਵਾਂ ਲਈ ਰਾਮਸਰ ਦਰਜੇ ਦੀ ਤਾਰੀਖ਼ 26 ਸਤੰਬਰ 2019 ਹੈ?",
+      "options": [
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ, ਨੰਗਲ ਤੇ ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ, ਹਰੀਕੇ ਤੇ ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਕਾਂਜਲੀ, ਨੰਗਲ ਤੇ ਰੋਪੜ",
+        "ਹਰੀਕੇ, ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ"
+      ],
+      "explanation": "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ, ਨੰਗਲ ਤੇ ਬਿਆਸ ਨੂੰ ਸਤੰਬਰ 2019 ਵਿੱਚ ਦਰਜਾ ਮਿਲਿਆ। ਜਨਤਕ ਐਲਾਨ ਜਨਵਰੀ 2020 ਵਿੱਚ ਹੋਇਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 305,
+    "ql": 44,
+    "difficulty": "Medium",
+    "sources": [
+      "list"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "en": {
+      "stem": "Which Punjab Ramsar site has the largest designated area in the Ministry’s January 2026 list?",
+      "options": [
+        "Harike",
+        "Beas Conservation Reserve",
+        "Keshopur–Miani",
+        "Ropar"
+      ],
+      "explanation": "Beas Conservation Reserve covers 6,429 ha on the Ramsar list. Harike Lake covers 4,100 ha. The comparison includes river stretches as well as lakes."
+    },
+    "hi": {
+      "stem": "मंत्रालय की जनवरी 2026 की सूची में पंजाब के किस रामसर स्थल का नामित क्षेत्रफल सबसे अधिक है?",
+      "options": [
+        "हरिके",
+        "ब्यास संरक्षण रिज़र्व",
+        "केशोपुर–मियानी",
+        "रोपड़"
+      ],
+      "explanation": "रामसर सूची में ब्यास संरक्षण रिज़र्व का क्षेत्रफल 6,429 और हरिके झील का 4,100 हेक्टेयर है। इसमें नदी के हिस्से भी शामिल हैं।"
+    },
+    "pa": {
+      "stem": "ਮੰਤਰਾਲੇ ਦੀ ਜਨਵਰੀ 2026 ਦੀ ਸੂਚੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਰਾਮਸਰ ਥਾਂ ਦਾ ਦਰਜ ਰਕਬਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+      "options": [
+        "ਹਰੀਕੇ",
+        "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ",
+        "ਰੋਪੜ"
+      ],
+      "explanation": "ਰਾਮਸਰ ਸੂਚੀ ਵਿੱਚ ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦਾ ਰਕਬਾ 6,429 ਤੇ ਹਰੀਕੇ ਝੀਲ ਦਾ 4,100 ਹੈਕਟੇਅਰ ਹੈ। ਇਸ ਵਿੱਚ ਦਰਿਆ ਦੇ ਹਿੱਸੇ ਵੀ ਸ਼ਾਮਲ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 306,
+    "ql": 44,
+    "difficulty": "Medium",
+    "sources": [
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which Punjab Ramsar site has a designated area of just 116 hectares?",
+      "options": [
+        "Kanjli",
+        "Keshopur–Miani",
+        "Ropar",
+        "Nangal"
+      ],
+      "explanation": "Nangal covers 116 ha. Even the next smallest site, Kanjli, covers 183 ha."
+    },
+    "hi": {
+      "stem": "पंजाब के किस रामसर स्थल का नामित क्षेत्रफल केवल 116 हेक्टेयर है?",
+      "options": [
+        "कांजली",
+        "केशोपुर–मियानी",
+        "रोपड़",
+        "नंगल"
+      ],
+      "explanation": "नंगल का क्षेत्रफल 116 हेक्टेयर है। इससे अगला छोटा स्थल कांजली 183 हेक्टेयर का है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਰਾਮਸਰ ਥਾਂ ਦਾ ਦਰਜ ਰਕਬਾ ਸਿਰਫ਼ 116 ਹੈਕਟੇਅਰ ਹੈ?",
+      "options": [
+        "ਕਾਂਜਲੀ",
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ",
+        "ਰੋਪੜ",
+        "ਨੰਗਲ"
+      ],
+      "explanation": "ਨੰਗਲ ਦਾ ਰਕਬਾ 116 ਹੈਕਟੇਅਰ ਹੈ। ਇਸ ਤੋਂ ਅਗਲੀ ਵੱਡੀ ਥਾਂ ਕਾਂਜਲੀ ਦਾ ਰਕਬਾ 183 ਹੈਕਟੇਅਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 307,
+    "ql": 44,
+    "difficulty": "Hard",
+    "sources": [
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence places these Ramsar sites in increasing order of designated area?",
+      "options": [
+        "Keshopur–Miani → Kanjli → Ropar → Harike",
+        "Kanjli → Keshopur–Miani → Harike → Ropar",
+        "Kanjli → Keshopur–Miani → Ropar → Harike",
+        "Kanjli → Ropar → Keshopur–Miani → Harike"
+      ],
+      "explanation": "The areas in hectares are Kanjli 183, Keshopur–Miani 344, Ropar 1,365 and Harike 4,100."
+    },
+    "hi": {
+      "stem": "नामित क्षेत्रफल के बढ़ते क्रम में इन रामसर स्थलों का सही क्रम क्या है?",
+      "options": [
+        "केशोपुर–मियानी → कांजली → रोपड़ → हरिके",
+        "कांजली → केशोपुर–मियानी → हरिके → रोपड़",
+        "कांजली → केशोपुर–मियानी → रोपड़ → हरिके",
+        "कांजली → रोपड़ → केशोपुर–मियानी → हरिके"
+      ],
+      "explanation": "हेक्टेयर में क्षेत्रफल हैं कांजली 183, केशोपुर–मियानी 344, रोपड़ 1,365 और हरिके 4,100।"
+    },
+    "pa": {
+      "stem": "ਦਰਜ ਰਕਬੇ ਅਨੁਸਾਰ ਛੋਟੇ ਤੋਂ ਵੱਡੇ ਰਾਮਸਰ ਸਥਾਨਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ → ਕਾਂਜਲੀ → ਰੋਪੜ → ਹਰੀਕੇ",
+        "ਕਾਂਜਲੀ → ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ → ਹਰੀਕੇ → ਰੋਪੜ",
+        "ਕਾਂਜਲੀ → ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ → ਰੋਪੜ → ਹਰੀਕੇ",
+        "ਕਾਂਜਲੀ → ਰੋਪੜ → ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ → ਹਰੀਕੇ"
+      ],
+      "explanation": "ਹੈਕਟੇਅਰਾਂ ਵਿੱਚ ਰਕਬਾ ਕਾਂਜਲੀ 183, ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ 344, ਰੋਪੜ 1,365 ਤੇ ਹਰੀਕੇ 4,100 ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 308,
+    "ql": 44,
+    "difficulty": "Medium",
+    "sources": [
+      "be",
+      "ke",
+      "ng"
+    ],
+    "aliases": [
+      "GAP-973"
+    ],
+    "en": {
+      "stem": "Which Punjab Ramsar site consists of a long river reach with islands, sandbars and braided channels?",
+      "options": [
+        "Keshopur–Miani",
+        "Nangal",
+        "Kanjli",
+        "Beas Conservation Reserve"
+      ],
+      "explanation": "The Beas reserve follows a flowing river. Nangal is a reservoir and Keshopur–Miani includes marshes and ponds."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन-सा रामसर स्थल द्वीपों, रेत के टापुओं और कई धाराओं वाले लंबे नदी खंड में फैला है?",
+      "options": [
+        "केशोपुर–मियानी",
+        "नंगल",
+        "कांजली",
+        "ब्यास संरक्षण रिज़र्व"
+      ],
+      "explanation": "ब्यास रिज़र्व बहती नदी के साथ फैला है। नंगल एक जलाशय है और केशोपुर–मियानी में दलदल व तालाब हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਰਾਮਸਰ ਥਾਂ ਟਾਪੂਆਂ, ਰੇਤ ਦੇ ਬੇਲਿਆਂ ਤੇ ਕਈ ਧਾਰਾਵਾਂ ਵਾਲੇ ਦਰਿਆ ਦੇ ਲੰਮੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
+      "options": [
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ",
+        "ਨੰਗਲ",
+        "ਕਾਂਜਲੀ",
+        "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ"
+      ],
+      "explanation": "ਬਿਆਸ ਰਿਜ਼ਰਵ ਵਗਦੇ ਦਰਿਆ ਦੇ ਨਾਲ ਫੈਲਿਆ ਹੈ। ਨੰਗਲ ਇੱਕ ਜਲ ਭੰਡਾਰ ਹੈ ਤੇ ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਵਿੱਚ ਦਲਦਲ ਤੇ ਛੱਪੜ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 309,
+    "ql": 44,
+    "difficulty": "Hard",
+    "sources": [
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the combined area in hectares of Punjab’s two Ramsar sites designated in 2002?",
+      "options": [
+        "1481",
+        "1709",
+        "1548",
+        "1727"
+      ],
+      "explanation": "Kanjli covers 183 ha and Ropar covers 1,365 ha. Their combined area is 183 + 1,365 = 1,548 ha."
+    },
+    "hi": {
+      "stem": "2002 में रामसर दर्जा पाने वाले पंजाब के दोनों स्थलों का कुल क्षेत्रफल कितने हेक्टेयर है?",
+      "options": [
+        "1481",
+        "1709",
+        "1548",
+        "1727"
+      ],
+      "explanation": "कांजली का क्षेत्रफल 183 हेक्टेयर और रोपड़ का 1,365 हेक्टेयर है। कुल क्षेत्रफल 183 + 1,365 = 1,548 हेक्टेयर है।"
+    },
+    "pa": {
+      "stem": "2002 ਵਿੱਚ ਰਾਮਸਰ ਦਰਜਾ ਹਾਸਲ ਕਰਨ ਵਾਲੀਆਂ ਪੰਜਾਬ ਦੀਆਂ ਦੋਵਾਂ ਥਾਵਾਂ ਦਾ ਕੁੱਲ ਰਕਬਾ ਕਿੰਨੇ ਹੈਕਟੇਅਰ ਹੈ?",
+      "options": [
+        "1481",
+        "1709",
+        "1548",
+        "1727"
+      ],
+      "explanation": "ਕਾਂਜਲੀ ਦਾ ਰਕਬਾ 183 ਹੈਕਟੇਅਰ ਤੇ ਰੋਪੜ ਦਾ 1,365 ਹੈਕਟੇਅਰ ਹੈ। ਕੁੱਲ ਰਕਬਾ 183 + 1,365 = 1,548 ਹੈਕਟੇਅਰ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 310,
+    "ql": 44,
+    "difficulty": "Hard",
+    "sources": [
+      "list",
+      "ng"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. All Punjab wetlands listed in 2019 were natural lakes.\nII. A human-made reservoir can qualify for Ramsar designation.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "Neither I nor II",
+        "I only",
+        "Both I and II"
+      ],
+      "explanation": "Nangal is a reservoir built for a river project. Its inclusion in 2019 shows that artificial wetlands can also qualify."
+    },
+    "hi": {
+      "stem": "I. 2019 में सूचीबद्ध पंजाब की सभी आर्द्रभूमियाँ प्राकृतिक झीलें थीं।\nII. मानव निर्मित जलाशय को रामसर दर्जा मिल सकता है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "न I, न II",
+        "केवल I",
+        "I और II दोनों"
+      ],
+      "explanation": "नंगल नदी परियोजना के लिए बना जलाशय है। 2019 में इसका चयन बताता है कि कृत्रिम आर्द्रभूमि भी पात्र है।"
+    },
+    "pa": {
+      "stem": "I. 2019 ਵਿੱਚ ਸੂਚੀਬੱਧ ਪੰਜਾਬ ਦੀਆਂ ਸਾਰੀਆਂ ਜਲਗਾਹਾਂ ਕੁਦਰਤੀ ਝੀਲਾਂ ਸਨ।\nII. ਮਨੁੱਖ ਵੱਲੋਂ ਬਣੇ ਜਲ ਭੰਡਾਰ ਨੂੰ ਰਾਮਸਰ ਦਰਜਾ ਮਿਲ ਸਕਦਾ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਨੰਗਲ ਦਰਿਆਈ ਪ੍ਰਾਜੈਕਟ ਲਈ ਬਣਿਆ ਜਲ ਭੰਡਾਰ ਹੈ। 2019 ਵਿੱਚ ਇਸ ਦੀ ਚੋਣ ਦੱਸਦੀ ਹੈ ਕਿ ਬਣਾਉਟੀ ਜਲਗਾਹ ਵੀ ਯੋਗ ਹੋ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 311,
+    "ql": 44,
+    "difficulty": "Hard",
+    "sources": [
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Ramsar site with its area in hectares.\nA. Keshopur–Miani\nB. Kanjli\nC. Ropar\nD. Nangal\n\n1. 116\n2. 1365\n3. 344\n4. 183",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "The correct matches are Keshopur–Miani — 344, Kanjli — 183, Ropar — 1365, Nangal — 116."
+    },
+    "hi": {
+      "stem": "रामसर स्थलों का हेक्टेयर में उनके क्षेत्रफल से मिलान कीजिए।\nA. केशोपुर–मियानी\nB. कांजली\nC. रोपड़\nD. नंगल\n\n1. 116\n2. 1365\n3. 344\n4. 183",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं केशोपुर–मियानी — 344, कांजली — 183, रोपड़ — 1365, नंगल — 116।"
+    },
+    "pa": {
+      "stem": "ਰਾਮਸਰ ਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਹੈਕਟੇਅਰਾਂ ਵਿੱਚ ਰਕਬੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ\nB. ਕਾਂਜਲੀ\nC. ਰੋਪੜ\nD. ਨੰਗਲ\n\n1. 116\n2. 1365\n3. 344\n4. 183",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ — 344, ਕਾਂਜਲੀ — 183, ਰੋਪੜ — 1365, ਨੰਗਲ — 116।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 401,
+    "ql": 45,
+    "difficulty": "Easy",
+    "sources": [
+      "har",
+      "ha"
+    ],
+    "aliases": [
+      "019",
+      "039",
+      "042"
+    ],
+    "en": {
+      "stem": "The barrage that created Harike Lake lies immediately below the confluence of which rivers?",
+      "options": [
+        "Ravi and Beas",
+        "Beas and Sutlej",
+        "Sutlej and Ghaggar",
+        "Ravi and Chenab"
+      ],
+      "explanation": "The Beas joins the Sutlej at Harike. The barrage impounds their combined flow to form the shallow lake."
+    },
+    "hi": {
+      "stem": "हरिके झील बनाने वाला बैराज किन नदियों के संगम से ठीक नीचे है?",
+      "options": [
+        "रावी और ब्यास",
+        "ब्यास और सतलुज",
+        "सतलुज और घग्गर",
+        "रावी और चिनाब"
+      ],
+      "explanation": "हरिके में ब्यास सतलुज से मिलती है। बैराज दोनों के मिले हुए पानी को रोकता है, जिससे उथली झील बनी है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਝੀਲ ਬਣਾਉਣ ਵਾਲਾ ਬੈਰਾਜ ਕਿਹੜੇ ਦਰਿਆਵਾਂ ਦੇ ਸੰਗਮ ਤੋਂ ਠੀਕ ਹੇਠਾਂ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਸਤਲੁਜ ਤੇ ਘੱਗਰ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਬੈਰਾਜ ਦੋਵਾਂ ਦਾ ਪਾਣੀ ਰੋਕਦਾ ਹੈ ਜਿਸ ਨਾਲ ਘੱਟ ਡੂੰਘੀ ਝੀਲ ਬਣੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 402,
+    "ql": 45,
+    "difficulty": "Easy",
+    "sources": [
+      "ki"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "en": {
+      "stem": "In which district does Kanjli Wetland lie?",
+      "options": [
+        "Jalandhar",
+        "Hoshiarpur",
+        "Shaheed Bhagat Singh Nagar",
+        "Kapurthala"
+      ],
+      "explanation": "Kanjli lies about four kilometres from Kapurthala town, within Kapurthala district."
+    },
+    "hi": {
+      "stem": "कांजली आर्द्रभूमि किस ज़िले में है?",
+      "options": [
+        "जालंधर",
+        "होशियारपुर",
+        "शहीद भगत सिंह नगर",
+        "कपूरथला"
+      ],
+      "explanation": "कांजली कपूरथला ज़िले में कपूरथला शहर से लगभग चार किमी दूर है।"
+    },
+    "pa": {
+      "stem": "ਕਾਂਜਲੀ ਜਲਗਾਹ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਕਾਂਜਲੀ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਪੂਰਥਲਾ ਸ਼ਹਿਰ ਤੋਂ ਲਗਭਗ ਚਾਰ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 403,
+    "ql": 45,
+    "difficulty": "Easy",
+    "sources": [
+      "ki"
+    ],
+    "aliases": [
+      "020"
+    ],
+    "en": {
+      "stem": "Which stream supplies water to Kanjli Wetland?",
+      "options": [
+        "Kali Bein",
+        "Chakki",
+        "Buddha Nullah",
+        "Chitti Bein"
+      ],
+      "explanation": "Kanjli was formed by regulating the Kali Bein, also called the West Bein."
+    },
+    "hi": {
+      "stem": "कांजली आर्द्रभूमि को किस धारा से पानी मिलता है?",
+      "options": [
+        "काली बेईं",
+        "चक्की",
+        "बुड्ढा नाला",
+        "चिट्टी बेईं"
+      ],
+      "explanation": "काली बेईं का बहाव रोकने से कांजली बनी। इस धारा को पश्चिमी बेईं भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਕਾਂਜਲੀ ਜਲਗਾਹ ਨੂੰ ਕਿਹੜੀ ਧਾਰਾ ਤੋਂ ਪਾਣੀ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਕਾਲੀ ਵੇਈਂ",
+        "ਚੱਕੀ",
+        "ਬੁੱਢਾ ਨਾਲਾ",
+        "ਚਿੱਟੀ ਵੇਈਂ"
+      ],
+      "explanation": "ਕਾਲੀ ਵੇਈਂ ਦਾ ਵਹਾਅ ਰੋਕਣ ਨਾਲ ਕਾਂਜਲੀ ਬਣੀ। ਇਸ ਨੂੰ ਪੱਛਮੀ ਵੇਈਂ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 404,
+    "ql": 45,
+    "difficulty": "Medium",
+    "sources": [
+      "ka"
+    ],
+    "aliases": [
+      "GAP-048"
+    ],
+    "en": {
+      "stem": "What was the original purpose of the small barrage built on the Kali Bein in 1870?",
+      "options": [
+        "Flood control",
+        "Navigation",
+        "Irrigation",
+        "Hydropower generation"
+      ],
+      "explanation": "The barrage stored water for nearby farmland. The resulting storage area developed into Kanjli Wetland."
+    },
+    "hi": {
+      "stem": "1870 में काली बेईं पर छोटा बैराज बनाने का मूल उद्देश्य क्या था?",
+      "options": [
+        "बाढ़ नियंत्रण",
+        "नौपरिवहन",
+        "सिंचाई",
+        "पनबिजली उत्पादन"
+      ],
+      "explanation": "बैराज ने आसपास के खेतों की सिंचाई के लिए पानी जमा किया। इसी जलक्षेत्र में कांजली आर्द्रभूमि बनी।"
+    },
+    "pa": {
+      "stem": "1870 ਵਿੱਚ ਕਾਲੀ ਵੇਈਂ ਉੱਤੇ ਛੋਟਾ ਬੈਰਾਜ ਬਣਾਉਣ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਸੀ?",
+      "options": [
+        "ਹੜ੍ਹਾਂ ਦੀ ਰੋਕਥਾਮ",
+        "ਕਿਸ਼ਤੀਆਂ ਦੀ ਆਵਾਜਾਈ",
+        "ਸਿੰਜਾਈ",
+        "ਪਣਬਿਜਲੀ ਉਤਪਾਦਨ"
+      ],
+      "explanation": "ਬੈਰਾਜ ਨੇ ਨੇੜਲੇ ਖੇਤਾਂ ਦੀ ਸਿੰਜਾਈ ਲਈ ਪਾਣੀ ਜਮ੍ਹਾਂ ਕੀਤਾ। ਇਸੇ ਥਾਂ ਕਾਂਜਲੀ ਜਲਗਾਹ ਬਣੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 405,
+    "ql": 45,
+    "difficulty": "Medium",
+    "sources": [
+      "ng"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "en": {
+      "stem": "The reservoir within Nangal Wildlife Sanctuary was built as part of which project?",
+      "options": [
+        "Pong",
+        "Bhakra–Nangal",
+        "Ranjit Sagar",
+        "Beas–Sutlej Link"
+      ],
+      "explanation": "Nangal is a human-made wetland in the Bhakra–Nangal system on the Sutlej. Pong is on the Beas."
+    },
+    "hi": {
+      "stem": "नंगल वन्यजीव अभयारण्य का जलाशय किस परियोजना के अंतर्गत बनाया गया था?",
+      "options": [
+        "पौंग",
+        "भाखड़ा–नंगल",
+        "रणजीत सागर",
+        "ब्यास–सतलुज लिंक"
+      ],
+      "explanation": "नंगल सतलुज पर भाखड़ा–नंगल परियोजना की मानव निर्मित आर्द्रभूमि है। पौंग ब्यास पर है।"
+    },
+    "pa": {
+      "stem": "ਨੰਗਲ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਦਾ ਜਲ ਭੰਡਾਰ ਕਿਹੜੇ ਪ੍ਰਾਜੈਕਟ ਅਧੀਨ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "ਪੌਂਗ",
+        "ਭਾਖੜਾ–ਨੰਗਲ",
+        "ਰਣਜੀਤ ਸਾਗਰ",
+        "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ"
+      ],
+      "explanation": "ਨੰਗਲ ਸਤਲੁਜ ਉੱਤੇ ਭਾਖੜਾ–ਨੰਗਲ ਪ੍ਰਾਜੈਕਟ ਦੀ ਮਨੁੱਖ ਵੱਲੋਂ ਬਣਾਈ ਜਲਗਾਹ ਹੈ। ਪੌਂਗ ਬਿਆਸ ਉੱਤੇ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 406,
+    "ql": 45,
+    "difficulty": "Medium",
+    "sources": [
+      "ke"
+    ],
+    "aliases": [
+      "GAP-968",
+      "CP003-Q605"
+    ],
+    "en": {
+      "stem": "Which district includes the community-managed marshes of Keshopur–Miani?",
+      "options": [
+        "Tarn Taran",
+        "Pathankot",
+        "Amritsar",
+        "Gurdaspur"
+      ],
+      "explanation": "The wetland lies along the road from Gurdaspur towards Behrampur. Five villages share this landscape."
+    },
+    "hi": {
+      "stem": "केशोपुर–मियानी के सामुदायिक प्रबंधन वाले दलदली क्षेत्र किस ज़िले में हैं?",
+      "options": [
+        "तरनतारन",
+        "पठानकोट",
+        "अमृतसर",
+        "गुरदासपुर"
+      ],
+      "explanation": "यह आर्द्रभूमि गुरदासपुर से बहरामपुर जाने वाली सड़क पर है। इसमें पाँच गाँवों का रकबा है।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਦੀਆਂ ਸਾਂਝੀ ਸੰਭਾਲ ਹੇਠਲੀਆਂ ਦਲਦਲੀ ਜ਼ਮੀਨਾਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ",
+        "ਪਠਾਨਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਇਹ ਜਲਗਾਹ ਗੁਰਦਾਸਪੁਰ ਤੋਂ ਬਹਿਰਾਮਪੁਰ ਜਾਣ ਵਾਲੀ ਸੜਕ ਉੱਤੇ ਹੈ। ਇਸ ਵਿੱਚ ਪੰਜ ਪਿੰਡਾਂ ਦਾ ਰਕਬਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 407,
+    "ql": 45,
+    "difficulty": "Hard",
+    "sources": [
+      "ke"
+    ],
+    "aliases": [
+      "GAP-969"
+    ],
+    "en": {
+      "stem": "Which rivers shaped the former floodplains occupied by Keshopur–Miani?",
+      "options": [
+        "Ravi and Beas",
+        "Ravi and Chenab",
+        "Beas and Sutlej",
+        "Chenab and Jhelum"
+      ],
+      "explanation": "These are the former floodplains of the Ravi and Beas. Rain and surface runoff now help sustain the marshes."
+    },
+    "hi": {
+      "stem": "केशोपुर–मियानी किन नदियों के पुराने बाढ़ के मैदानों में है?",
+      "options": [
+        "रावी और ब्यास",
+        "रावी और चिनाब",
+        "ब्यास और सतलुज",
+        "चिनाब और झेलम"
+      ],
+      "explanation": "ये रावी और ब्यास के पुराने बाढ़ क्षेत्र हैं। अब बारिश और सतही बहाव दलदलों में पानी बनाए रखते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਕਿਹੜੇ ਦਰਿਆਵਾਂ ਦੇ ਪੁਰਾਣੇ ਹੜ੍ਹ ਵਾਲੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ"
+      ],
+      "explanation": "ਇਹ ਰਾਵੀ ਤੇ ਬਿਆਸ ਦੇ ਪੁਰਾਣੇ ਹੜ੍ਹ ਵਾਲੇ ਮੈਦਾਨ ਹਨ। ਹੁਣ ਮੀਂਹ ਤੇ ਸਤ੍ਹਾ ਉੱਤੇ ਵਗਦਾ ਪਾਣੀ ਦਲਦਲਾਂ ਨੂੰ ਭਰਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 408,
+    "ql": 45,
+    "difficulty": "Hard",
+    "sources": [
+      "be"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which upstream and downstream locations mark the limits of the Beas Conservation Reserve?",
+      "options": [
+        "Talwara → Ropar",
+        "Ropar → Hussainiwala",
+        "Talwara → Harike",
+        "Madhopur → Harike"
+      ],
+      "explanation": "The Ramsar information sheet traces the reserve from 52 Headworks at Talwara downstream to Harike Headworks."
+    },
+    "hi": {
+      "stem": "ब्यास संरक्षण रिज़र्व के ऊपरी और निचले छोर किन स्थानों पर हैं?",
+      "options": [
+        "तलवाड़ा → रोपड़",
+        "रोपड़ → हुसैनीवाला",
+        "तलवाड़ा → हरिके",
+        "माधोपुर → हरिके"
+      ],
+      "explanation": "रामसर विवरण के अनुसार रिज़र्व तलवाड़ा के 52 हेडवर्क्स से बहाव की दिशा में हरिके हेडवर्क्स तक है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦੇ ਉੱਪਰਲੇ ਤੇ ਹੇਠਲੇ ਸਿਰੇ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਹਨ?",
+      "options": [
+        "ਤਲਵਾੜਾ → ਰੋਪੜ",
+        "ਰੋਪੜ → ਹੁਸੈਨੀਵਾਲਾ",
+        "ਤਲਵਾੜਾ → ਹਰੀਕੇ",
+        "ਮਾਧੋਪੁਰ → ਹਰੀਕੇ"
+      ],
+      "explanation": "ਰਾਮਸਰ ਵੇਰਵੇ ਅਨੁਸਾਰ ਰਿਜ਼ਰਵ ਤਲਵਾੜਾ ਦੇ 52 ਹੈੱਡਵਰਕਸ ਤੋਂ ਵਹਾਅ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਹਰੀਕੇ ਹੈੱਡਵਰਕਸ ਤੱਕ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 409,
+    "ql": 45,
+    "difficulty": "Medium",
+    "sources": [
+      "be"
+    ],
+    "aliases": [
+      "024",
+      "GAP-972"
+    ],
+    "en": {
+      "stem": "How many kilometres of the Beas are included in the conservation reserve according to its Ramsar information sheet?",
+      "options": [
+        "215",
+        "185",
+        "116",
+        "145"
+      ],
+      "explanation": "The designated reach extends for 185 km. This is the length along the river, whereas the site area is measured in hectares."
+    },
+    "hi": {
+      "stem": "रामसर विवरण के अनुसार ब्यास नदी के कितने किलोमीटर लंबे हिस्से को संरक्षण रिज़र्व में शामिल किया गया है?",
+      "options": [
+        "215",
+        "185",
+        "116",
+        "145"
+      ],
+      "explanation": "संरक्षित नदी खंड 185 किमी लंबा है। यह नदी के साथ मापी गई लंबाई है। क्षेत्रफल हेक्टेयर में मापा जाता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਮਸਰ ਵੇਰਵੇ ਅਨੁਸਾਰ ਬਿਆਸ ਦਰਿਆ ਦਾ ਕਿੰਨੇ ਕਿਲੋਮੀਟਰ ਲੰਮਾ ਹਿੱਸਾ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "215",
+        "185",
+        "116",
+        "145"
+      ],
+      "explanation": "ਸੁਰੱਖਿਅਤ ਹਿੱਸਾ 185 ਕਿਲੋਮੀਟਰ ਲੰਮਾ ਹੈ। ਇਹ ਦਰਿਆ ਦੇ ਨਾਲ ਮਾਪੀ ਲੰਬਾਈ ਹੈ। ਰਕਬਾ ਹੈਕਟੇਅਰਾਂ ਵਿੱਚ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 410,
+    "ql": 45,
+    "difficulty": "Medium",
+    "sources": [
+      "ng",
+      "rop",
+      "list"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "en": {
+      "stem": "Which district–wetland pair identifies a second Ramsar site in the same district as Ropar Wetland?",
+      "options": [
+        "Kapurthala — Nangal",
+        "Kapurthala — Keshopur–Miani",
+        "Rupnagar — Kanjli",
+        "Rupnagar — Nangal"
+      ],
+      "explanation": "Both Ropar and Nangal lie in Rupnagar district. Their Ramsar designation years are 2002 and 2019 respectively."
+    },
+    "hi": {
+      "stem": "रोपड़ आर्द्रभूमि वाले ज़िले में ही स्थित दूसरे रामसर स्थल का सही ज़िला–स्थल युग्म कौन-सा है?",
+      "options": [
+        "कपूरथला — नंगल",
+        "कपूरथला — केशोपुर–मियानी",
+        "रूपनगर — कांजली",
+        "रूपनगर — नंगल"
+      ],
+      "explanation": "रोपड़ और नंगल दोनों रूपनगर ज़िले में हैं। इन्हें क्रमशः 2002 और 2019 में रामसर दर्जा मिला।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਜਲਗਾਹ ਵਾਲੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੀ ਪੈਂਦੀ ਦੂਜੀ ਰਾਮਸਰ ਥਾਂ ਲਈ ਜ਼ਿਲ੍ਹੇ ਤੇ ਜਲਗਾਹ ਦੀ ਸਹੀ ਜੋੜੀ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ — ਨੰਗਲ",
+        "ਕਪੂਰਥਲਾ — ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ",
+        "ਰੂਪਨਗਰ — ਕਾਂਜਲੀ",
+        "ਰੂਪਨਗਰ — ਨੰਗਲ"
+      ],
+      "explanation": "ਰੋਪੜ ਤੇ ਨੰਗਲ ਦੋਵੇਂ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਕ੍ਰਮਵਾਰ 2002 ਤੇ 2019 ਵਿੱਚ ਰਾਮਸਰ ਦਰਜਾ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 411,
+    "ql": 45,
+    "difficulty": "Hard",
+    "sources": [
+      "p5",
+      "rop"
+    ],
+    "aliases": [
+      "022",
+      "GAP-050",
+      "CP005-Q014"
+    ],
+    "en": {
+      "stem": "Which river was regulated to form the wetland near the site of the 1831 Ropar meeting?",
+      "options": [
+        "Sutlej",
+        "Beas",
+        "Ravi",
+        "Ghaggar"
+      ],
+      "explanation": "The Ropar headworks regulate the Sutlej. The upstream reservoir supports the wetland."
+    },
+    "hi": {
+      "stem": "1831 की रोपड़ भेंट के स्थान के पास किस नदी का प्रवाह नियंत्रित करने से आर्द्रभूमि बनी?",
+      "options": [
+        "सतलुज",
+        "ब्यास",
+        "रावी",
+        "घग्गर"
+      ],
+      "explanation": "रोपड़ हेडवर्क्स सतलुज का प्रवाह नियंत्रित करते हैं। ऊपर जमा पानी आर्द्रभूमि को बनाए रखता है।"
+    },
+    "pa": {
+      "stem": "1831 ਦੀ ਰੋਪੜ ਮੁਲਾਕਾਤ ਵਾਲੀ ਥਾਂ ਨੇੜੇ ਕਿਹੜੇ ਦਰਿਆ ਦਾ ਵਹਾਅ ਰੋਕਣ ਨਾਲ ਜਲਗਾਹ ਬਣੀ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਰਾਵੀ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਹੈੱਡਵਰਕਸ ਸਤਲੁਜ ਦਾ ਵਹਾਅ ਕਾਬੂ ਕਰਦੇ ਹਨ। ਉੱਪਰ ਜਮ੍ਹਾਂ ਪਾਣੀ ਨਾਲ ਜਲਗਾਹ ਬਣੀ ਰਹਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 412,
+    "ql": 45,
+    "difficulty": "Hard",
+    "sources": [
+      "ki",
+      "ke",
+      "kt",
+      "har"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each site with its stream, riverbank, former floodplain or confluence.\nA. Kanjli\nB. Keshopur–Miani\nC. Kathlaur–Kushlian\nD. Harike\n\n1. Ravi and Beas\n2. Kali Bein\n3. Beas and Sutlej\n4. Ravi",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "The correct matches are Kanjli — Kali Bein, Keshopur–Miani — Ravi and Beas, Kathlaur–Kushlian — Ravi, Harike — Beas and Sutlej."
+    },
+    "hi": {
+      "stem": "हर स्थल का उसकी धारा, नदी तट, पुराने बाढ़ क्षेत्र या संगम से मिलान कीजिए।\nA. कांजली\nB. केशोपुर–मियानी\nC. कथलौर–कुशलियां\nD. हरिके\n\n1. रावी और ब्यास\n2. काली बेईं\n3. ब्यास और सतलुज\n4. रावी",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं कांजली — काली बेईं, केशोपुर–मियानी — रावी और ब्यास, कथलौर–कुशलियां — रावी, हरिके — ब्यास और सतलुज।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਦੀ ਧਾਰਾ, ਦਰਿਆ ਦੇ ਕੰਢੇ, ਪੁਰਾਣੇ ਹੜ੍ਹ ਵਾਲੇ ਮੈਦਾਨ ਜਾਂ ਸੰਗਮ ਨਾਲ ਮਿਲਾਓ।\nA. ਕਾਂਜਲੀ\nB. ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ\nC. ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ\nD. ਹਰੀਕੇ\n\n1. ਰਾਵੀ ਤੇ ਬਿਆਸ\n2. ਕਾਲੀ ਵੇਈਂ\n3. ਬਿਆਸ ਤੇ ਸਤਲੁਜ\n4. ਰਾਵੀ",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕਾਂਜਲੀ — ਕਾਲੀ ਵੇਈਂ, ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ — ਰਾਵੀ ਤੇ ਬਿਆਸ, ਕਥਲੌਰ–ਕੁਸ਼ਲੀਆਂ — ਰਾਵੀ, ਹਰੀਕੇ — ਬਿਆਸ ਤੇ ਸਤਲੁਜ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 501,
+    "ql": 46,
+    "difficulty": "Easy",
+    "sources": [
+      "ke",
+      "la2",
+      "list"
+    ],
+    "aliases": [
+      "017",
+      "025"
+    ],
+    "en": {
+      "stem": "Under which protected-area category was Keshopur–Miani notified in 2007?",
+      "options": [
+        "Conservation reserve",
+        "Wildlife sanctuary",
+        "Community reserve",
+        "National park"
+      ],
+      "explanation": "It became a community reserve to protect biodiversity on village lands. Its Ramsar designation came later, in 2019."
+    },
+    "hi": {
+      "stem": "2007 में केशोपुर–मियानी को किस श्रेणी का संरक्षित क्षेत्र घोषित किया गया?",
+      "options": [
+        "संरक्षण रिज़र्व",
+        "वन्यजीव अभयारण्य",
+        "सामुदायिक रिज़र्व",
+        "राष्ट्रीय उद्यान"
+      ],
+      "explanation": "गाँवों की भूमि पर जैव विविधता की रक्षा के लिए इसे सामुदायिक रिज़र्व बनाया गया। रामसर दर्जा 2019 में मिला।"
+    },
+    "pa": {
+      "stem": "2007 ਵਿੱਚ ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਨੂੰ ਸੁਰੱਖਿਅਤ ਇਲਾਕੇ ਦੀ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਐਲਾਨਿਆ ਗਿਆ?",
+      "options": [
+        "ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਜੰਗਲੀ ਜੀਵ ਰੱਖ",
+        "ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ",
+        "ਕੌਮੀ ਪਾਰਕ"
+      ],
+      "explanation": "ਪਿੰਡਾਂ ਦੀ ਜ਼ਮੀਨ ਉੱਤੇ ਜੈਵ ਵਿਭਿੰਨਤਾ ਬਚਾਉਣ ਲਈ ਇਸ ਨੂੰ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਬਣਾਇਆ ਗਿਆ। ਰਾਮਸਰ ਦਰਜਾ 2019 ਵਿੱਚ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 46,
+    "difficulty": "Easy",
+    "sources": [
+      "be",
+      "list"
+    ],
+    "aliases": [
+      "016",
+      "026"
+    ],
+    "en": {
+      "stem": "Which protected-area category applies to the stretch of the Beas notified on 29 August 2017?",
+      "options": [
+        "National park",
+        "Wildlife sanctuary",
+        "Community reserve",
+        "Conservation reserve"
+      ],
+      "explanation": "The river stretch was notified as a conservation reserve under the Wild Life (Protection) Act. The Ramsar designation followed in 2019."
+    },
+    "hi": {
+      "stem": "29 अगस्त 2017 को अधिसूचित ब्यास नदी के हिस्से को किस श्रेणी में संरक्षण मिला?",
+      "options": [
+        "राष्ट्रीय उद्यान",
+        "वन्यजीव अभयारण्य",
+        "सामुदायिक रिज़र्व",
+        "संरक्षण रिज़र्व"
+      ],
+      "explanation": "वन्यजीव संरक्षण अधिनियम के तहत नदी खंड को संरक्षण रिज़र्व बनाया गया। 2019 में इसे रामसर दर्जा मिला।"
+    },
+    "pa": {
+      "stem": "29 ਅਗਸਤ 2017 ਨੂੰ ਬਿਆਸ ਦਰਿਆ ਦੇ ਹਿੱਸੇ ਨੂੰ ਕਿਸ ਸ਼੍ਰੇਣੀ ਹੇਠ ਸੁਰੱਖਿਆ ਮਿਲੀ?",
+      "options": [
+        "ਕੌਮੀ ਪਾਰਕ",
+        "ਜੰਗਲੀ ਜੀਵ ਰੱਖ",
+        "ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ",
+        "ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ"
+      ],
+      "explanation": "ਜੰਗਲੀ ਜੀਵ ਸੁਰੱਖਿਆ ਕਾਨੂੰਨ ਹੇਠ ਦਰਿਆ ਦਾ ਇਹ ਹਿੱਸਾ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਬਣਿਆ। 2019 ਵਿੱਚ ਇਸ ਨੂੰ ਰਾਮਸਰ ਦਰਜਾ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 503,
+    "ql": 46,
+    "difficulty": "Easy",
+    "sources": [
+      "ng"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "en": {
+      "stem": "What is Nangal’s protected-area designation in addition to its Ramsar status?",
+      "options": [
+        "Wildlife sanctuary",
+        "Community reserve",
+        "Conservation reserve",
+        "National park"
+      ],
+      "explanation": "Nangal is a wildlife sanctuary. Ramsar recognition relates to the international importance of its wetland."
+    },
+    "hi": {
+      "stem": "रामसर स्थल होने के अलावा नंगल किस श्रेणी का संरक्षित क्षेत्र है?",
+      "options": [
+        "वन्यजीव अभयारण्य",
+        "सामुदायिक रिज़र्व",
+        "संरक्षण रिज़र्व",
+        "राष्ट्रीय उद्यान"
+      ],
+      "explanation": "नंगल वन्यजीव अभयारण्य है। रामसर दर्जा इसकी आर्द्रभूमि के अंतरराष्ट्रीय महत्त्व के कारण है।"
+    },
+    "pa": {
+      "stem": "ਰਾਮਸਰ ਥਾਂ ਹੋਣ ਤੋਂ ਇਲਾਵਾ ਨੰਗਲ ਸੁਰੱਖਿਅਤ ਇਲਾਕੇ ਦੀ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜੰਗਲੀ ਜੀਵ ਰੱਖ",
+        "ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ",
+        "ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਕੌਮੀ ਪਾਰਕ"
+      ],
+      "explanation": "ਨੰਗਲ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਹੈ। ਰਾਮਸਰ ਦਰਜਾ ਇਸ ਦੀ ਜਲਗਾਹ ਦੀ ਕੌਮਾਂਤਰੀ ਮਹੱਤਤਾ ਕਰਕੇ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 504,
+    "ql": 46,
+    "difficulty": "Medium",
+    "sources": [
+      "la2"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "In which district was Punjab’s Lalwan Community Reserve notified?",
+      "options": [
+        "Pathankot",
+        "Hoshiarpur",
+        "Gurdaspur",
+        "Rupnagar"
+      ],
+      "explanation": "Lalwan is in Hoshiarpur. The other early community reserve, Keshopur Chhamb, is in Gurdaspur."
+    },
+    "hi": {
+      "stem": "पंजाब का लालवान सामुदायिक रिज़र्व किस ज़िले में है?",
+      "options": [
+        "पठानकोट",
+        "होशियारपुर",
+        "गुरदासपुर",
+        "रूपनगर"
+      ],
+      "explanation": "लालवान होशियारपुर में है। दूसरा शुरुआती सामुदायिक रिज़र्व केशोपुर छंब गुरदासपुर में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਲਾਲਵਾਨ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਲਾਲਵਾਨ ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਬਣਿਆ ਦੂਜਾ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਕੇਸ਼ੋਪੁਰ ਛੰਭ ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 46,
+    "difficulty": "Medium",
+    "sources": [
+      "zoo"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "en": {
+      "stem": "Which town is closest to Chhatbir Zoo among the following?",
+      "options": [
+        "Nabha",
+        "Rajpura",
+        "Anandpur Sahib",
+        "Zirakpur"
+      ],
+      "explanation": "Chhatbir Zoo is near Zirakpur, about 17 km from Chandigarh. Its official name is Mahendra Chaudhary Zoological Park."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सा कस्बा छतबीड़ चिड़ियाघर के सबसे निकट है?",
+      "options": [
+        "नाभा",
+        "राजपुरा",
+        "आनंदपुर साहिब",
+        "ज़ीरकपुर"
+      ],
+      "explanation": "छतबीड़ चिड़ियाघर ज़ीरकपुर के पास चंडीगढ़ से लगभग 17 किमी दूर है। इसका आधिकारिक नाम महेंद्र चौधरी प्राणी उद्यान है।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸ਼ਹਿਰ ਛੱਤਬੀੜ ਚਿੜੀਆਘਰ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੈ?",
+      "options": [
+        "ਨਾਭਾ",
+        "ਰਾਜਪੁਰਾ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਜ਼ੀਰਕਪੁਰ"
+      ],
+      "explanation": "ਛੱਤਬੀੜ ਚਿੜੀਆਘਰ ਜ਼ੀਰਕਪੁਰ ਨੇੜੇ ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਲਗਭਗ 17 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ। ਇਸ ਦਾ ਸਰਕਾਰੀ ਨਾਂ ਮਹਿੰਦਰ ਚੌਧਰੀ ਜ਼ੂਲੋਜੀਕਲ ਪਾਰਕ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 46,
+    "difficulty": "Medium",
+    "sources": [
+      "gov"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which section of the Wild Life (Protection) Act, 1972 permits a state to declare a government-owned corridor linking protected areas a conservation reserve?",
+      "options": [
+        "36A",
+        "36D",
+        "36B",
+        "36C"
+      ],
+      "explanation": "Section 36A provides for the declaration after consultation with local communities. Section 36B concerns the management committee."
+    },
+    "hi": {
+      "stem": "वन्यजीव संरक्षण अधिनियम, 1972 की किस धारा के तहत राज्य संरक्षित क्षेत्रों को जोड़ने वाली सरकारी भूमि को संरक्षण रिज़र्व घोषित कर सकता है?",
+      "options": [
+        "36A",
+        "36D",
+        "36B",
+        "36C"
+      ],
+      "explanation": "धारा 36A में स्थानीय समुदायों से परामर्श के बाद घोषणा का प्रावधान है। धारा 36B प्रबंधन समिति से संबंधित है।"
+    },
+    "pa": {
+      "stem": "ਜੰਗਲੀ ਜੀਵ ਸੁਰੱਖਿਆ ਕਾਨੂੰਨ, 1972 ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਹੇਠ ਸੂਬਾ ਸੁਰੱਖਿਅਤ ਇਲਾਕਿਆਂ ਨੂੰ ਜੋੜਦੀ ਸਰਕਾਰੀ ਜ਼ਮੀਨ ਨੂੰ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਐਲਾਨ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "36A",
+        "36D",
+        "36B",
+        "36C"
+      ],
+      "explanation": "ਧਾਰਾ 36A ਹੇਠ ਸਥਾਨਕ ਲੋਕਾਂ ਨਾਲ ਸਲਾਹ ਮਗਰੋਂ ਐਲਾਨ ਹੋ ਸਕਦਾ ਹੈ। ਧਾਰਾ 36B ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਬਾਰੇ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 46,
+    "difficulty": "Hard",
+    "sources": [
+      "gov"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A proposed conservation reserve includes land owned by the Union. Whose prior concurrence must Punjab obtain under Section 36A?",
+      "options": [
+        "National Board for Wild Life",
+        "Central Government",
+        "District Collector",
+        "Gram Panchayat"
+      ],
+      "explanation": "The proviso requires prior concurrence of the Central Government when it owns any of the land included."
+    },
+    "hi": {
+      "stem": "प्रस्तावित संरक्षण रिज़र्व में केंद्र की ज़मीन शामिल है। धारा 36A के तहत पंजाब को पहले किसकी सहमति लेनी होगी?",
+      "options": [
+        "राष्ट्रीय वन्यजीव बोर्ड",
+        "केंद्र सरकार",
+        "ज़िला कलेक्टर",
+        "ग्राम पंचायत"
+      ],
+      "explanation": "यदि शामिल भूमि का कोई भी भाग केंद्र का है तो इस प्रावधान के अनुसार केंद्र सरकार की पहले से सहमति चाहिए।"
+    },
+    "pa": {
+      "stem": "ਤਜਵੀਜ਼ ਕੀਤੇ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਵਿੱਚ ਕੇਂਦਰ ਦੀ ਜ਼ਮੀਨ ਆਉਂਦੀ ਹੈ। ਧਾਰਾ 36A ਹੇਠ ਪੰਜਾਬ ਨੂੰ ਪਹਿਲਾਂ ਕਿਸ ਦੀ ਸਹਿਮਤੀ ਲੈਣੀ ਪਵੇਗੀ?",
+      "options": [
+        "ਕੌਮੀ ਜੰਗਲੀ ਜੀਵ ਬੋਰਡ",
+        "ਕੇਂਦਰ ਸਰਕਾਰ",
+        "ਜ਼ਿਲ੍ਹਾ ਕੁਲੈਕਟਰ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ"
+      ],
+      "explanation": "ਜੇ ਸ਼ਾਮਲ ਜ਼ਮੀਨ ਦਾ ਕੋਈ ਵੀ ਹਿੱਸਾ ਕੇਂਦਰ ਦਾ ਹੈ ਤਾਂ ਇਸ ਧਾਰਾ ਅਨੁਸਾਰ ਕੇਂਦਰ ਸਰਕਾਰ ਦੀ ਅਗਾਊਂ ਸਹਿਮਤੀ ਲਾਜ਼ਮੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 46,
+    "difficulty": "Hard",
+    "sources": [
+      "gov"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Whom does a conservation reserve management committee advise under Section 36B?",
+      "options": [
+        "National Board for Wild Life",
+        "District Collector",
+        "Chief Wild Life Warden",
+        "Gram Panchayat"
+      ],
+      "explanation": "The state forms the committee to advise the Chief Wild Life Warden on conservation, management and maintenance of the reserve."
+    },
+    "hi": {
+      "stem": "धारा 36B के तहत संरक्षण रिज़र्व की प्रबंधन समिति किसे सलाह देती है?",
+      "options": [
+        "राष्ट्रीय वन्यजीव बोर्ड",
+        "ज़िला कलेक्टर",
+        "मुख्य वन्यजीव प्रतिपालक",
+        "ग्राम पंचायत"
+      ],
+      "explanation": "राज्य यह समिति मुख्य वन्यजीव प्रतिपालक को रिज़र्व के संरक्षण, प्रबंधन और रखरखाव पर सलाह देने के लिए बनाता है।"
+    },
+    "pa": {
+      "stem": "ਧਾਰਾ 36B ਹੇਠ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦੀ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਕਿਸ ਨੂੰ ਸਲਾਹ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਕੌਮੀ ਜੰਗਲੀ ਜੀਵ ਬੋਰਡ",
+        "ਜ਼ਿਲ੍ਹਾ ਕੁਲੈਕਟਰ",
+        "ਮੁੱਖ ਜੰਗਲੀ ਜੀਵ ਵਾਰਡਨ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ"
+      ],
+      "explanation": "ਸੂਬਾ ਇਹ ਕਮੇਟੀ ਮੁੱਖ ਜੰਗਲੀ ਜੀਵ ਵਾਰਡਨ ਨੂੰ ਰਿਜ਼ਰਵ ਦੀ ਰਾਖੀ, ਪ੍ਰਬੰਧ ਤੇ ਸਾਂਭ-ਸੰਭਾਲ ਬਾਰੇ ਸਲਾਹ ਦੇਣ ਲਈ ਬਣਾਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 46,
+    "difficulty": "Hard",
+    "sources": [
+      "cr"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Under Section 36C, whose approval is required after a community reserve committee resolves to change the land use?",
+      "options": [
+        "Central Government",
+        "National Board for Wild Life",
+        "Gram Panchayat",
+        "State Government"
+      ],
+      "explanation": "The committee passes a resolution and the state government must approve it. The resolution alone cannot change land use."
+    },
+    "hi": {
+      "stem": "धारा 36C के अनुसार सामुदायिक रिज़र्व की समिति का भूमि उपयोग बदलने का प्रस्ताव पारित होने के बाद किसकी मंज़ूरी चाहिए?",
+      "options": [
+        "केंद्र सरकार",
+        "राष्ट्रीय वन्यजीव बोर्ड",
+        "ग्राम पंचायत",
+        "राज्य सरकार"
+      ],
+      "explanation": "समिति प्रस्ताव पारित करती है और राज्य सरकार उसे मंज़ूरी देती है। अकेले प्रस्ताव से भूमि उपयोग नहीं बदलता।"
+    },
+    "pa": {
+      "stem": "ਧਾਰਾ 36C ਅਨੁਸਾਰ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਦੀ ਕਮੇਟੀ ਵੱਲੋਂ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਬਦਲਣ ਦਾ ਮਤਾ ਪਾਸ ਕਰਨ ਮਗਰੋਂ ਕਿਸ ਦੀ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ?",
+      "options": [
+        "ਕੇਂਦਰ ਸਰਕਾਰ",
+        "ਕੌਮੀ ਜੰਗਲੀ ਜੀਵ ਬੋਰਡ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਸੂਬਾ ਸਰਕਾਰ"
+      ],
+      "explanation": "ਕਮੇਟੀ ਮਤਾ ਪਾਸ ਕਰਦੀ ਹੈ ਤੇ ਸੂਬਾ ਸਰਕਾਰ ਇਸ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੰਦੀ ਹੈ। ਇਕੱਲੇ ਮਤੇ ਨਾਲ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਬਦਲ ਸਕਦੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 510,
+    "ql": 46,
+    "difficulty": "Hard",
+    "sources": [
+      "cr",
+      "gov"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Section 36C applies only to government forests.\nII. Private owners can volunteer eligible land for a community reserve.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ],
+      "explanation": "Section 36C covers voluntary conservation on eligible private or community land. Section 36A concerns government land."
+    },
+    "hi": {
+      "stem": "I. धारा 36C केवल सरकारी वनों पर लागू होती है।\nII. निजी मालिक पात्र भूमि सामुदायिक रिज़र्व के लिए स्वेच्छा से दे सकते हैं।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न I, न II"
+      ],
+      "explanation": "धारा 36C पात्र निजी या सामुदायिक भूमि पर स्वैच्छिक संरक्षण के लिए है। सरकारी भूमि धारा 36A में आती है।"
+    },
+    "pa": {
+      "stem": "I. ਧਾਰਾ 36C ਸਿਰਫ਼ ਸਰਕਾਰੀ ਜੰਗਲਾਂ ’ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ।\nII. ਨਿੱਜੀ ਮਾਲਕ ਯੋਗ ਜ਼ਮੀਨ ਨੂੰ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਬਣਾਉਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰ ਸਕਦੇ ਹਨ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਧਾਰਾ 36C ਯੋਗ ਨਿੱਜੀ ਜਾਂ ਸਾਂਝੀ ਜ਼ਮੀਨ ਦੀ ਸਵੈਇੱਛਾ ਨਾਲ ਰਾਖੀ ਬਾਰੇ ਹੈ। ਸਰਕਾਰੀ ਜ਼ਮੀਨ ਧਾਰਾ 36A ਹੇਠ ਆਉਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 511,
+    "ql": 46,
+    "difficulty": "Hard",
+    "sources": [
+      "gov",
+      "cr"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. A state can declare a conservation reserve without consulting local communities.\nII. Land already inside a national park is eligible for notification as a community reserve under Section 36C.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "I only",
+        "II only",
+        "Both I and II"
+      ],
+      "explanation": "Section 36A requires consultation. Section 36C excludes land within a national park, sanctuary or conservation reserve."
+    },
+    "hi": {
+      "stem": "I. राज्य स्थानीय समुदायों से परामर्श किए बिना संरक्षण रिज़र्व घोषित कर सकता है।\nII. राष्ट्रीय उद्यान के भीतर की भूमि धारा 36C के तहत सामुदायिक रिज़र्व बन सकती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "केवल I",
+        "केवल II",
+        "I और II दोनों"
+      ],
+      "explanation": "धारा 36A में परामर्श ज़रूरी है। धारा 36C राष्ट्रीय उद्यान, अभयारण्य और संरक्षण रिज़र्व की भूमि को बाहर रखती है।"
+    },
+    "pa": {
+      "stem": "I. ਸੂਬਾ ਸਥਾਨਕ ਲੋਕਾਂ ਨਾਲ ਸਲਾਹ ਕੀਤੇ ਬਿਨਾਂ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਐਲਾਨ ਸਕਦਾ ਹੈ।\nII. ਕੌਮੀ ਪਾਰਕ ਅੰਦਰਲੀ ਜ਼ਮੀਨ ਧਾਰਾ 36C ਹੇਠ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਬਣ ਸਕਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਧਾਰਾ 36A ਵਿੱਚ ਸਲਾਹ ਲਾਜ਼ਮੀ ਹੈ। ਧਾਰਾ 36C ਵਿੱਚ ਕੌਮੀ ਪਾਰਕ, ਰੱਖ ਤੇ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦੀ ਜ਼ਮੀਨ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 601,
+    "ql": 47,
+    "difficulty": "Easy",
+    "sources": [
+      "be"
+    ],
+    "aliases": [
+      "031",
+      "034"
+    ],
+    "en": {
+      "stem": "Which Punjab Ramsar site protects the river habitat of the Indus river dolphin?",
+      "options": [
+        "Kanjli",
+        "Ropar",
+        "Beas Conservation Reserve",
+        "Nangal"
+      ],
+      "explanation": "A population of this freshwater mammal lives in the Beas. The reserve protects the river channel and adjoining habitats."
+    },
+    "hi": {
+      "stem": "पंजाब का कौन-सा रामसर स्थल सिंधु नदी डॉल्फ़िन के नदी आवास की रक्षा करता है?",
+      "options": [
+        "कांजली",
+        "रोपड़",
+        "ब्यास संरक्षण रिज़र्व",
+        "नंगल"
+      ],
+      "explanation": "इस मीठे पानी के स्तनधारी की एक आबादी ब्यास में रहती है। रिज़र्व नदी की धारा और उसके आस-पास के आवासों को बचाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਰਾਮਸਰ ਥਾਂ ਸਿੰਧ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਦੇ ਕੁਦਰਤੀ ਦਰਿਆਈ ਵਾਸ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਕਾਂਜਲੀ",
+        "ਰੋਪੜ",
+        "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਨੰਗਲ"
+      ],
+      "explanation": "ਮਿੱਠੇ ਪਾਣੀ ਵਿੱਚ ਰਹਿਣ ਵਾਲੇ ਇਸ ਥਣਧਾਰੀ ਜੀਵ ਦੀ ਇੱਕ ਆਬਾਦੀ ਬਿਆਸ ਵਿੱਚ ਹੈ। ਰਿਜ਼ਰਵ ਦਰਿਆ ਤੇ ਨਾਲ ਲੱਗਦੇ ਕੁਦਰਤੀ ਵਾਸਾਂ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 602,
+    "ql": 47,
+    "difficulty": "Easy",
+    "sources": [
+      "ab2",
+      "p1"
+    ],
+    "aliases": [
+      "032",
+      "035"
+    ],
+    "en": {
+      "stem": "Which animal is the main focus of community protection in the fields of Abohar Wildlife Sanctuary?",
+      "options": [
+        "Hog deer",
+        "Barking deer",
+        "Sambar",
+        "Blackbuck"
+      ],
+      "explanation": "Blackbuck roam freely across the cultivated, semi-arid landscape. Village communities help prevent poaching."
+    },
+    "hi": {
+      "stem": "अबोहर अभयारण्य के खेतों में स्थानीय लोग विशेष रूप से किस वन्यजीव की रक्षा करते हैं?",
+      "options": [
+        "पाढ़ा",
+        "काकड़",
+        "सांभर",
+        "काला हिरण"
+      ],
+      "explanation": "काले हिरण इस अर्धशुष्क इलाके के खेतों में खुले घूमते हैं। गाँव के लोग अवैध शिकार रोकने में मदद करते हैं।"
+    },
+    "pa": {
+      "stem": "ਅਬੋਹਰ ਦੀ ਰੱਖ ਦੇ ਖੇਤਾਂ ਵਿੱਚ ਸਥਾਨਕ ਲੋਕ ਖ਼ਾਸ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਜੰਗਲੀ ਜੀਵ ਦੀ ਰਾਖੀ ਕਰਦੇ ਹਨ?",
+      "options": [
+        "ਪਾੜ੍ਹਾ",
+        "ਕੱਕੜ",
+        "ਸਾਂਬਰ",
+        "ਕਾਲਾ ਹਿਰਨ"
+      ],
+      "explanation": "ਕਾਲੇ ਹਿਰਨ ਇਸ ਅਰਧ-ਖ਼ੁਸ਼ਕ ਇਲਾਕੇ ਦੇ ਖੇਤਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਫਿਰਦੇ ਹਨ। ਪਿੰਡਾਂ ਦੇ ਲੋਕ ਗ਼ੈਰਕਾਨੂੰਨੀ ਸ਼ਿਕਾਰ ਰੋਕਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 603,
+    "ql": 47,
+    "difficulty": "Easy",
+    "sources": [
+      "p1"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "en": {
+      "stem": "Which community’s conservation traditions have helped blackbuck survive around Abohar?",
+      "options": [
+        "Bishnoi",
+        "Gujjar",
+        "Bazigar",
+        "Gaddi"
+      ],
+      "explanation": "Bishnoi families protect wildlife on their farmland. Their participation makes conservation possible across village boundaries."
+    },
+    "hi": {
+      "stem": "किस समुदाय की संरक्षण परंपराओं से अबोहर के आसपास काले हिरणों को सुरक्षा मिली है?",
+      "options": [
+        "बिश्नोई",
+        "गुज्जर",
+        "बाज़ीगर",
+        "गद्दी"
+      ],
+      "explanation": "बिश्नोई परिवार अपने खेतों में वन्यजीवों की रक्षा करते हैं। इस सहयोग से कई गाँवों में हिरणों को सुरक्षा मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਭਾਈਚਾਰੇ ਦੀਆਂ ਰਵਾਇਤਾਂ ਕਰਕੇ ਅਬੋਹਰ ਨੇੜੇ ਕਾਲੇ ਹਿਰਨਾਂ ਨੂੰ ਸੁਰੱਖਿਆ ਮਿਲੀ ਹੈ?",
+      "options": [
+        "ਬਿਸ਼ਨੋਈ",
+        "ਗੁੱਜਰ",
+        "ਬਾਜ਼ੀਗਰ",
+        "ਗੱਦੀ"
+      ],
+      "explanation": "ਬਿਸ਼ਨੋਈ ਪਰਿਵਾਰ ਆਪਣੇ ਖੇਤਾਂ ਵਿੱਚ ਜੰਗਲੀ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਕਰਦੇ ਹਨ। ਇਸ ਸਹਿਯੋਗ ਨਾਲ ਕਈ ਪਿੰਡਾਂ ਵਿੱਚ ਹਿਰਨ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 604,
+    "ql": 47,
+    "difficulty": "Medium",
+    "sources": [
+      "be",
+      "ot"
+    ],
+    "aliases": [
+      "GAP-049",
+      "GAP-971"
+    ],
+    "en": {
+      "stem": "Which species did the programme launched in 2017 reintroduce into the Beas near Gagdewal?",
+      "options": [
+        "Smooth-coated otter",
+        "Gharial",
+        "Mugger crocodile",
+        "Indus river dolphin"
+      ],
+      "explanation": "The programme released gharials to restore a population that had disappeared from the river more than three decades earlier."
+    },
+    "hi": {
+      "stem": "गगड़ेवाल के पास ब्यास में 2017 में शुरू हुए पुनर्स्थापना कार्यक्रम के तहत किस प्रजाति को फिर बसाया गया?",
+      "options": [
+        "चिकने बालों वाला ऊदबिलाव",
+        "घड़ियाल",
+        "मगरमच्छ",
+        "सिंधु नदी डॉल्फ़िन"
+      ],
+      "explanation": "तीन दशक से भी पहले नदी से लुप्त हो चुकी घड़ियाल की आबादी फिर बसाने के लिए घड़ियाल छोड़े गए।"
+    },
+    "pa": {
+      "stem": "ਗਗੜੇਵਾਲ ਨੇੜੇ ਬਿਆਸ ਵਿੱਚ 2017 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਏ ਪ੍ਰੋਗਰਾਮ ਤਹਿਤ ਕਿਹੜੀ ਪ੍ਰਜਾਤੀ ਨੂੰ ਮੁੜ ਵਸਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲਾ ਊਦਬਿਲਾਵ",
+        "ਘੜਿਆਲ",
+        "ਮਗਰਮੱਛ",
+        "ਸਿੰਧ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ"
+      ],
+      "explanation": "ਤਿੰਨ ਦਹਾਕਿਆਂ ਤੋਂ ਵੀ ਪਹਿਲਾਂ ਦਰਿਆ ਵਿੱਚੋਂ ਅਲੋਪ ਹੋਏ ਘੜਿਆਲਾਂ ਨੂੰ ਮੁੜ ਵਸਾਉਣ ਲਈ ਦਰਿਆ ਵਿੱਚ ਛੱਡਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 605,
+    "ql": 47,
+    "difficulty": "Medium",
+    "sources": [
+      "ot"
+    ],
+    "aliases": [
+      "GAP-1337"
+    ],
+    "en": {
+      "stem": "Which otter is listed as Lutrogale perspicillata in the Beas Conservation Reserve information sheet?",
+      "options": [
+        "Asian small-clawed otter",
+        "Hairy-nosed otter",
+        "Smooth-coated otter",
+        "Eurasian otter"
+      ],
+      "explanation": "The name identifies the smooth-coated otter, a semi-aquatic mammal recorded in the waters of the Beas."
+    },
+    "hi": {
+      "stem": "ब्यास संरक्षण रिज़र्व के विवरण में लुट्रोगेल पर्सपिसिलाटा किस ऊदबिलाव का वैज्ञानिक नाम है?",
+      "options": [
+        "एशियाई छोटे पंजों वाला ऊदबिलाव",
+        "बालदार नाक वाला ऊदबिलाव",
+        "चिकने बालों वाला ऊदबिलाव",
+        "यूरेशियाई ऊदबिलाव"
+      ],
+      "explanation": "यह चिकने बालों वाले ऊदबिलाव का नाम है। यह अर्धजलीय स्तनधारी ब्यास में दर्ज किया गया है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਲੂਟਰੋਗੇਲ ਪਰਸਪਿਸਿਲਾਟਾ ਕਿਹੜੇ ਊਦਬਿਲਾਵ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਹੈ?",
+      "options": [
+        "ਏਸ਼ਿਆਈ ਛੋਟੇ ਪੰਜਿਆਂ ਵਾਲਾ ਊਦਬਿਲਾਵ",
+        "ਵਾਲਾਂ ਵਾਲੇ ਨੱਕ ਵਾਲਾ ਊਦਬਿਲਾਵ",
+        "ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲਾ ਊਦਬਿਲਾਵ",
+        "ਯੂਰੇਸ਼ੀਆਈ ਊਦਬਿਲਾਵ"
+      ],
+      "explanation": "ਇਹ ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲੇ ਊਦਬਿਲਾਵ ਦਾ ਨਾਂ ਹੈ। ਪਾਣੀ ਤੇ ਧਰਤੀ ਦੋਵਾਂ ਉੱਤੇ ਰਹਿਣ ਵਾਲਾ ਇਹ ਥਣਧਾਰੀ ਜੀਵ ਬਿਆਸ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 606,
+    "ql": 47,
+    "difficulty": "Easy",
+    "sources": [
+      "ha",
+      "har"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "In which season do flocks of visiting waterbirds from colder regions gather at Harike Lake?",
+      "options": [
+        "Winter",
+        "Monsoon",
+        "Spring",
+        "Summer"
+      ],
+      "explanation": "Harike provides winter feeding and resting grounds. Migrants join resident birds from November onwards."
+    },
+    "hi": {
+      "stem": "ठंडे क्षेत्रों से आने वाले प्रवासी जलपक्षी किस ऋतु में हरिके झील पर इकट्ठे होते हैं?",
+      "options": [
+        "शीत ऋतु",
+        "वर्षा ऋतु",
+        "वसंत",
+        "ग्रीष्म ऋतु"
+      ],
+      "explanation": "हरिके सर्दियों में भोजन और विश्राम की जगह देता है। नवंबर से स्थानीय पक्षियों के साथ प्रवासी पक्षी भी दिखते हैं।"
+    },
+    "pa": {
+      "stem": "ਠੰਢੇ ਇਲਾਕਿਆਂ ਤੋਂ ਆਉਣ ਵਾਲੇ ਪਰਵਾਸੀ ਜਲ ਪੰਛੀ ਕਿਹੜੀ ਰੁੱਤ ਵਿੱਚ ਹਰੀਕੇ ਝੀਲ ਉੱਤੇ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ?",
+      "options": [
+        "ਸਰਦੀ",
+        "ਬਰਸਾਤ",
+        "ਬਸੰਤ",
+        "ਗਰਮੀ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਸਰਦੀਆਂ ਵਿੱਚ ਖੁਰਾਕ ਤੇ ਆਰਾਮ ਦੀ ਥਾਂ ਹੈ। ਨਵੰਬਰ ਤੋਂ ਸਥਾਨਕ ਪੰਛੀਆਂ ਨਾਲ ਪਰਵਾਸੀ ਪੰਛੀ ਵੀ ਦਿਸਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 607,
+    "ql": 47,
+    "difficulty": "Medium",
+    "sources": [
+      "ke"
+    ],
+    "aliases": [
+      "GAP-970"
+    ],
+    "en": {
+      "stem": "Which two crops are cultivated in the aquatic parts of Keshopur–Miani alongside fish farming?",
+      "options": [
+        "Wheat and Sugarcane",
+        "Lotus and Water chestnut",
+        "Sugarcane and Lotus",
+        "Paddy and Wheat"
+      ],
+      "explanation": "Lotus and water chestnut grow in the wetland. Wheat, paddy and sugarcane are grown in the surrounding fields."
+    },
+    "hi": {
+      "stem": "केशोपुर–मियानी के जलक्षेत्र में मछली पालन के साथ कौन-सी दो फ़सलें उगाई जाती हैं?",
+      "options": [
+        "गेहूँ और गन्ना",
+        "कमल और सिंघाड़ा",
+        "गन्ना और कमल",
+        "धान और गेहूँ"
+      ],
+      "explanation": "जलक्षेत्र में कमल और सिंघाड़ा उगते हैं। गेहूँ, धान और गन्ना आसपास के खेतों में उगाए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਦੇ ਛੱਪੜਾਂ ਵਿੱਚ ਮੱਛੀ ਪਾਲਣ ਦੇ ਨਾਲ ਕਿਹੜੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਉਗਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਕਣਕ ਤੇ ਗੰਨਾ",
+        "ਕਮਲ ਤੇ ਸਿੰਘਾੜਾ",
+        "ਗੰਨਾ ਤੇ ਕਮਲ",
+        "ਝੋਨਾ ਤੇ ਕਣਕ"
+      ],
+      "explanation": "ਜਲਗਾਹ ਵਿੱਚ ਕਮਲ ਤੇ ਸਿੰਘਾੜੇ ਉੱਗਦੇ ਹਨ। ਕਣਕ, ਝੋਨਾ ਤੇ ਗੰਨਾ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਖੇਤਾਂ ਵਿੱਚ ਉਗਾਏ ਜਾਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 608,
+    "ql": 47,
+    "difficulty": "Hard",
+    "sources": [
+      "ke3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which bird–reptile pair is specifically highlighted in the Ramsar summary for Keshopur–Miani?",
+      "options": [
+        "Egyptian vulture and Gharial",
+        "Mallard and Indian softshell turtle",
+        "Sarus crane and Mugger crocodile",
+        "Common pochard and Spotted pond turtle"
+      ],
+      "explanation": "The common pochard is a diving duck. The spotted pond turtle is the threatened reptile listed alongside it."
+    },
+    "hi": {
+      "stem": "केशोपुर–मियानी के रामसर सारांश में किस पक्षी और सरीसृप की जोड़ी का विशेष उल्लेख है?",
+      "options": [
+        "मिस्री गिद्ध और घड़ियाल",
+        "मल्लार्ड बत्तख और भारतीय नरम खोल वाला कछुआ",
+        "सारस और मगरमच्छ",
+        "कॉमन पोचार्ड और चित्तीदार तालाबी कछुआ"
+      ],
+      "explanation": "कॉमन पोचार्ड गोता लगाने वाली बत्तख है। इसके साथ चित्तीदार तालाबी कछुए का उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਦੇ ਰਾਮਸਰ ਸਾਰ ਵਿੱਚ ਕਿਹੜੇ ਪੰਛੀ ਤੇ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ ਦੀ ਜੋੜੀ ਦਾ ਖ਼ਾਸ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਮਿਸਰੀ ਗਿਰਝ ਤੇ ਘੜਿਆਲ",
+        "ਮਲਾਰਡ ਬੱਤਖ ਤੇ ਨਰਮ ਖੋਲ ਵਾਲਾ ਭਾਰਤੀ ਕੱਛੂ",
+        "ਸਾਰਸ ਤੇ ਮਗਰਮੱਛ",
+        "ਕਾਮਨ ਪੋਚਾਰਡ ਤੇ ਚਿਤਕਬਰਾ ਤਲਾਬੀ ਕੱਛੂ"
+      ],
+      "explanation": "ਕਾਮਨ ਪੋਚਾਰਡ ਚੁੱਭੀ ਲਾਉਣ ਵਾਲੀ ਬੱਤਖ ਹੈ। ਇਸ ਦੇ ਨਾਲ ਚਿਤਕਬਰੇ ਤਲਾਬੀ ਕੱਛੂ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 609,
+    "ql": 47,
+    "difficulty": "Hard",
+    "sources": [
+      "ng"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two threatened species are named together in the Ramsar description of Nangal Wildlife Sanctuary?",
+      "options": [
+        "Common pochard and Spotted pond turtle",
+        "Gharial and Indus river dolphin",
+        "Indian pangolin and Egyptian vulture",
+        "Smooth-coated otter and Gharial"
+      ],
+      "explanation": "The Nangal summary lists the Indian pangolin and the Egyptian vulture. The foothill sanctuary also supports leopards."
+    },
+    "hi": {
+      "stem": "नंगल अभयारण्य के रामसर विवरण में किन दो संकटग्रस्त प्रजातियों का एक साथ उल्लेख है?",
+      "options": [
+        "कॉमन पोचार्ड और चित्तीदार तालाबी कछुआ",
+        "घड़ियाल और सिंधु नदी डॉल्फ़िन",
+        "भारतीय पैंगोलिन और मिस्री गिद्ध",
+        "चिकने बालों वाला ऊदबिलाव और घड़ियाल"
+      ],
+      "explanation": "नंगल के विवरण में भारतीय पैंगोलिन और मिस्री गिद्ध का ज़िक्र है। तलहटी की इस रक्षित भूमि में तेंदुए भी मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਨੰਗਲ ਰੱਖ ਦੇ ਰਾਮਸਰ ਵੇਰਵੇ ਵਿੱਚ ਖ਼ਤਰੇ ਹੇਠਲੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਪ੍ਰਜਾਤੀਆਂ ਦਾ ਇਕੱਠਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਕਾਮਨ ਪੋਚਾਰਡ ਤੇ ਚਿਤਕਬਰਾ ਤਲਾਬੀ ਕੱਛੂ",
+        "ਘੜਿਆਲ ਤੇ ਸਿੰਧ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ",
+        "ਭਾਰਤੀ ਪੈਂਗੋਲਿਨ ਤੇ ਮਿਸਰੀ ਗਿਰਝ",
+        "ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲਾ ਊਦਬਿਲਾਵ ਤੇ ਘੜਿਆਲ"
+      ],
+      "explanation": "ਨੰਗਲ ਦੇ ਵੇਰਵੇ ਵਿੱਚ ਭਾਰਤੀ ਪੈਂਗੋਲਿਨ ਤੇ ਮਿਸਰੀ ਗਿਰਝ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਇਸ ਰੱਖ ਵਿੱਚ ਤੇਂਦੂਏ ਵੀ ਮਿਲਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 610,
+    "ql": 47,
+    "difficulty": "Hard",
+    "sources": [
+      "ot"
+    ],
+    "aliases": [
+      "604"
+    ],
+    "en": {
+      "stem": "How many gharials had been released near Gagdewal according to the Beas Ramsar information sheet?",
+      "options": [
+        "37",
+        "47",
+        "57",
+        "27"
+      ],
+      "explanation": "The sheet records 47 releases near Gagdewal. It records releases at the time of the report."
+    },
+    "hi": {
+      "stem": "ब्यास की रामसर सूचना पत्रिका के अनुसार गगड़ेवाल के पास कितने घड़ियाल छोड़े गए थे?",
+      "options": [
+        "37",
+        "47",
+        "57",
+        "27"
+      ],
+      "explanation": "पत्रिका में गगड़ेवाल के पास छोड़े गए 47 घड़ियाल दर्ज हैं। यह उस समय छोड़े गए जीवों की गिनती है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਦੀ ਰਾਮਸਰ ਜਾਣਕਾਰੀ ਪੱਤਰੀ ਅਨੁਸਾਰ ਗਗੜੇਵਾਲ ਨੇੜੇ ਕਿੰਨੇ ਘੜਿਆਲ ਛੱਡੇ ਗਏ ਸਨ?",
+      "options": [
+        "37",
+        "47",
+        "57",
+        "27"
+      ],
+      "explanation": "ਪੱਤਰੀ ਵਿੱਚ ਗਗੜੇਵਾਲ ਨੇੜੇ ਛੱਡੇ 47 ਘੜਿਆਲ ਦਰਜ ਹਨ। ਇਹ ਉਸ ਸਮੇਂ ਛੱਡੇ ਜੀਵਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 611,
+    "ql": 47,
+    "difficulty": "Hard",
+    "sources": [
+      "ot",
+      "ng",
+      "ke3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the species in Punjab’s Ramsar records with their scientific names.\nA. Smooth-coated otter\nB. Indian pangolin\nC. Spotted pond turtle\nD. Common pochard\n\n1. Aythya ferina\n2. Manis crassicaudata\n3. Geoclemys hamiltonii\n4. Lutrogale perspicillata",
+      "options": [
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "The correct matches are Smooth-coated otter — Lutrogale perspicillata, Indian pangolin — Manis crassicaudata, Spotted pond turtle — Geoclemys hamiltonii, Common pochard — Aythya ferina."
+    },
+    "hi": {
+      "stem": "पंजाब के रामसर अभिलेखों में दर्ज जीवों को उनके वैज्ञानिक नामों से मिलाइए।\nA. चिकने बालों वाला ऊदबिलाव\nB. भारतीय पैंगोलिन\nC. चित्तीदार तालाबी कछुआ\nD. कॉमन पोचार्ड\n\n1. Aythya ferina\n2. Manis crassicaudata\n3. Geoclemys hamiltonii\n4. Lutrogale perspicillata",
+      "options": [
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं चिकने बालों वाला ऊदबिलाव — Lutrogale perspicillata, भारतीय पैंगोलिन — Manis crassicaudata, चित्तीदार तालाबी कछुआ — Geoclemys hamiltonii, कॉमन पोचार्ड — Aythya ferina।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਮਸਰ ਰਿਕਾਰਡ ਵਿੱਚ ਦਰਜ ਜੀਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਵਿਗਿਆਨਕ ਨਾਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲਾ ਊਦਬਿਲਾਵ\nB. ਭਾਰਤੀ ਪੈਂਗੋਲਿਨ\nC. ਚਿਤਕਬਰਾ ਤਲਾਬੀ ਕੱਛੂ\nD. ਕਾਮਨ ਪੋਚਾਰਡ\n\n1. Aythya ferina\n2. Manis crassicaudata\n3. Geoclemys hamiltonii\n4. Lutrogale perspicillata",
+      "options": [
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮੁਲਾਇਮ ਵਾਲਾਂ ਵਾਲਾ ਊਦਬਿਲਾਵ — Lutrogale perspicillata, ਭਾਰਤੀ ਪੈਂਗੋਲਿਨ — Manis crassicaudata, ਚਿਤਕਬਰਾ ਤਲਾਬੀ ਕੱਛੂ — Geoclemys hamiltonii, ਕਾਮਨ ਪੋਚਾਰਡ — Aythya ferina।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 701,
+    "ql": 48,
+    "difficulty": "Easy",
+    "sources": [
+      "vn"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "en": {
+      "stem": "Which annual tree-planting festival takes place in July with the arrival of monsoon rains in northern India?",
+      "options": [
+        "Wildlife Week",
+        "World Wetlands Day",
+        "Van Mahotsav",
+        "World Environment Day"
+      ],
+      "explanation": "Van Mahotsav is a week-long planting campaign. The moisture supplied by monsoon rains helps saplings take root."
+    },
+    "hi": {
+      "stem": "उत्तर भारत में मानसूनी वर्षा के आगमन पर जुलाई में कौन-सा वार्षिक वृक्षारोपण उत्सव मनाया जाता है?",
+      "options": [
+        "वन्यजीव सप्ताह",
+        "विश्व आर्द्रभूमि दिवस",
+        "वन महोत्सव",
+        "विश्व पर्यावरण दिवस"
+      ],
+      "explanation": "वन महोत्सव एक सप्ताह का पौधरोपण अभियान है। मानसून की नमी पौधों को जड़ पकड़ने में मदद करती है।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰੀ ਭਾਰਤ ਵਿੱਚ ਮੌਨਸੂਨ ਦੇ ਮੀਂਹ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਜੁਲਾਈ ਵਿੱਚ ਰੁੱਖ ਲਾਉਣ ਦਾ ਕਿਹੜਾ ਸਾਲਾਨਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਜੰਗਲੀ ਜੀਵ ਹਫ਼ਤਾ",
+        "ਵਿਸ਼ਵ ਜਲਗਾਹ ਦਿਵਸ",
+        "ਵਣ ਮਹਾਂਉਤਸਵ",
+        "ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ"
+      ],
+      "explanation": "ਵਣ ਮਹਾਂਉਤਸਵ ਇੱਕ ਹਫ਼ਤੇ ਦੀ ਬੂਟੇ ਲਾਉਣ ਦੀ ਮੁਹਿੰਮ ਹੈ। ਮੌਨਸੂਨ ਦੀ ਨਮੀ ਨਾਲ ਬੂਟਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਲੱਗਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 702,
+    "ql": 48,
+    "difficulty": "Medium",
+    "sources": [
+      "vn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who launched Van Mahotsav as a national tree-planting campaign in 1950?",
+      "options": [
+        "Rafi Ahmed Kidwai",
+        "Rajendra Prasad",
+        "Vallabhbhai Patel",
+        "K. M. Munshi"
+      ],
+      "explanation": "K. M. Munshi launched the campaign to involve the public in planting trees across the country."
+    },
+    "hi": {
+      "stem": "1950 में वन महोत्सव को राष्ट्रीय वृक्षारोपण अभियान के रूप में किसने शुरू किया?",
+      "options": [
+        "रफ़ी अहमद किदवई",
+        "राजेंद्र प्रसाद",
+        "वल्लभभाई पटेल",
+        "के. एम. मुंशी"
+      ],
+      "explanation": "के. एम. मुंशी ने देशभर के लोगों को पौधरोपण में शामिल करने के लिए यह अभियान शुरू किया।"
+    },
+    "pa": {
+      "stem": "1950 ਵਿੱਚ ਵਣ ਮਹਾਂਉਤਸਵ ਨੂੰ ਰੁੱਖ ਲਾਉਣ ਦੀ ਕੌਮੀ ਮੁਹਿੰਮ ਵਜੋਂ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "options": [
+        "ਰਫ਼ੀ ਅਹਿਮਦ ਕਿਦਵਈ",
+        "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ",
+        "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+        "ਕੇ. ਐੱਮ. ਮੁਨਸ਼ੀ"
+      ],
+      "explanation": "ਕੇ. ਐੱਮ. ਮੁਨਸ਼ੀ ਨੇ ਦੇਸ਼ ਭਰ ਦੇ ਲੋਕਾਂ ਨੂੰ ਰੁੱਖ ਲਾਉਣ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਨ ਲਈ ਇਹ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 703,
+    "ql": 48,
+    "difficulty": "Easy",
+    "sources": [
+      "p2",
+      "tr"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "en": {
+      "stem": "Which fast-growing tree is widely cultivated with wheat in Punjab to supply the plywood industry?",
+      "options": [
+        "Fir",
+        "Poplar",
+        "Deodar",
+        "Chir pine"
+      ],
+      "explanation": "Poplar provides plywood timber. It sheds its leaves in winter, allowing light to reach the wheat crop below."
+    },
+    "hi": {
+      "stem": "पंजाब में प्लाईवुड उद्योग के लिए गेहूँ के साथ तेज़ी से बढ़ने वाला कौन-सा पेड़ व्यापक रूप से लगाया जाता है?",
+      "options": [
+        "फ़र",
+        "पॉपलर",
+        "देवदार",
+        "चीड़"
+      ],
+      "explanation": "पॉपलर की लकड़ी प्लाईवुड में काम आती है। सर्दियों में पत्ते झड़ने से नीचे गेहूँ को धूप मिलती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪਲਾਈਵੁੱਡ ਉਦਯੋਗ ਲਈ ਕਣਕ ਨਾਲ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਵਾਲਾ ਕਿਹੜਾ ਰੁੱਖ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਫ਼ਰ",
+        "ਪਾਪਲਰ",
+        "ਦਿਆਰ",
+        "ਚੀਲ"
+      ],
+      "explanation": "ਪਾਪਲਰ ਦੀ ਲੱਕੜ ਪਲਾਈਵੁੱਡ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਸਰਦੀਆਂ ਵਿੱਚ ਪੱਤੇ ਝੜਨ ਨਾਲ ਹੇਠਾਂ ਕਣਕ ਨੂੰ ਧੁੱਪ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 704,
+    "ql": 48,
+    "difficulty": "Medium",
+    "sources": [
+      "p5"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which Governor-General met Maharaja Ranjit Singh in October 1831 on the bank of the Sutlej near present-day Ropar Wetland?",
+      "options": [
+        "Lord William Bentinck",
+        "Lord Auckland",
+        "Lord Canning",
+        "Lord Dalhousie"
+      ],
+      "explanation": "Lord William Bentinck met the Maharaja at Ropar. The Ramsar record mentions an old fig tree at the meeting site."
+    },
+    "hi": {
+      "stem": "अक्तूबर 1831 में आज की रोपड़ आर्द्रभूमि के पास सतलुज किनारे महाराजा रणजीत सिंह से कौन-सा गवर्नर जनरल मिला था?",
+      "options": [
+        "लॉर्ड विलियम बेंटिंक",
+        "लॉर्ड ऑकलैंड",
+        "लॉर्ड कैनिंग",
+        "लॉर्ड डलहौज़ी"
+      ],
+      "explanation": "लॉर्ड विलियम बेंटिंक रोपड़ में महाराजा से मिले थे। रामसर विवरण में मुलाकात की जगह पर फ़ाइकस के एक पुराने पेड़ का उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਅਕਤੂਬਰ 1831 ਵਿੱਚ ਅੱਜ ਦੀ ਰੋਪੜ ਜਲਗਾਹ ਨੇੜੇ ਸਤਲੁਜ ਕੰਢੇ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਕਿਹੜਾ ਗਵਰਨਰ ਜਨਰਲ ਮਿਲਿਆ ਸੀ?",
+      "options": [
+        "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ",
+        "ਲਾਰਡ ਆਕਲੈਂਡ",
+        "ਲਾਰਡ ਕੈਨਿੰਗ",
+        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ"
+      ],
+      "explanation": "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ ਰੋਪੜ ਵਿੱਚ ਮਹਾਰਾਜੇ ਨੂੰ ਮਿਲਿਆ ਸੀ। ਰਾਮਸਰ ਵੇਰਵੇ ਵਿੱਚ ਮੁਲਾਕਾਤ ਵਾਲੀ ਥਾਂ ’ਤੇ ਫਾਈਕਸ ਦੇ ਇੱਕ ਪੁਰਾਣੇ ਰੁੱਖ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 705,
+    "ql": 48,
+    "difficulty": "Medium",
+    "sources": [
+      "s3",
+      "har",
+      "list"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which year marks the establishment of Harike Lake Wildlife Sanctuary in the Wildlife Institute of India inventory?",
+      "options": [
+        "2019",
+        "1990",
+        "1982",
+        "2002"
+      ],
+      "explanation": "Harike was listed as a wildlife sanctuary in 1982. Its international Ramsar designation followed eight years later in 1990."
+    },
+    "hi": {
+      "stem": "भारतीय वन्यजीव संस्थान की सूची में हरिके झील अभयारण्य का स्थापना वर्ष क्या है?",
+      "options": [
+        "2019",
+        "1990",
+        "1982",
+        "2002"
+      ],
+      "explanation": "हरिके 1982 में अभयारण्य बना। आठ साल बाद 1990 में इसे रामसर दर्जा मिला।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਜੰਗਲੀ ਜੀਵ ਸੰਸਥਾ ਦੀ ਸੂਚੀ ਵਿੱਚ ਹਰੀਕੇ ਝੀਲ ਰੱਖ ਦੀ ਸਥਾਪਨਾ ਦਾ ਸਾਲ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "2019",
+        "1990",
+        "1982",
+        "2002"
+      ],
+      "explanation": "ਹਰੀਕੇ 1982 ਵਿੱਚ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਬਣੀ। ਅੱਠ ਸਾਲ ਬਾਅਦ 1990 ਵਿੱਚ ਇਸ ਨੂੰ ਰਾਮਸਰ ਦਰਜਾ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 706,
+    "ql": 48,
+    "difficulty": "Hard",
+    "sources": [
+      "ke",
+      "ke3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Keshopur–Miani combines natural marshes with managed fish ponds.\nII. Its wetland management supports local livelihoods.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "explanation": "The ponds and aquatic crops provide food and income while the marshes maintain habitats for wildlife."
+    },
+    "hi": {
+      "stem": "I. केशोपुर–मियानी में प्राकृतिक दलदल और मछली पालन के तालाब दोनों हैं।\nII. इस आर्द्रभूमि के प्रबंधन से स्थानीय लोगों को आजीविका मिलती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "न I, न II",
+        "I और II दोनों"
+      ],
+      "explanation": "तालाब और जलीय फ़सलें भोजन और आय देते हैं। दलदल वन्यजीवों को आवास देते हैं।"
+    },
+    "pa": {
+      "stem": "I. ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ ਵਿੱਚ ਕੁਦਰਤੀ ਦਲਦਲ ਤੇ ਮੱਛੀ ਪਾਲਣ ਦੇ ਛੱਪੜ ਦੋਵੇਂ ਹਨ।\nII. ਇਸ ਜਲਗਾਹ ਦੀ ਸਾਂਭ-ਸੰਭਾਲ ਨਾਲ ਸਥਾਨਕ ਲੋਕਾਂ ਨੂੰ ਰੁਜ਼ਗਾਰ ਮਿਲਦਾ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਛੱਪੜਾਂ ਤੇ ਪਾਣੀ ਵਿੱਚ ਉੱਗਦੀਆਂ ਫ਼ਸਲਾਂ ਤੋਂ ਖੁਰਾਕ ਤੇ ਆਮਦਨ ਮਿਲਦੀ ਹੈ। ਦਲਦਲ ਜੰਗਲੀ ਜੀਵਾਂ ਨੂੰ ਵਾਸ ਦਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 707,
+    "ql": 48,
+    "difficulty": "Hard",
+    "sources": [
+      "gov",
+      "cr",
+      "list"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "I. A conservation reserve may link two protected areas.\nII. Every Ramsar site in Punjab is a community reserve.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "explanation": "Section 36A allows protected corridors. Punjab’s Ramsar list also includes wildlife sanctuaries such as Nangal."
+    },
+    "hi": {
+      "stem": "I. संरक्षण रिज़र्व दो संरक्षित क्षेत्रों को जोड़ सकता है।\nII. पंजाब का हर रामसर स्थल सामुदायिक रिज़र्व है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "न I, न II",
+        "I और II दोनों"
+      ],
+      "explanation": "धारा 36A में संरक्षित गलियारों का प्रावधान है। पंजाब की रामसर सूची में नंगल जैसे अभयारण्य भी हैं।"
+    },
+    "pa": {
+      "stem": "I. ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਦੋ ਸੁਰੱਖਿਅਤ ਇਲਾਕਿਆਂ ਨੂੰ ਜੋੜ ਸਕਦਾ ਹੈ।\nII. ਪੰਜਾਬ ਦੀ ਹਰ ਰਾਮਸਰ ਥਾਂ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਧਾਰਾ 36A ਹੇਠ ਸੁਰੱਖਿਅਤ ਲਾਂਘੇ ਬਣ ਸਕਦੇ ਹਨ। ਪੰਜਾਬ ਦੀ ਰਾਮਸਰ ਸੂਚੀ ਵਿੱਚ ਨੰਗਲ ਵਰਗੀਆਂ ਜੰਗਲੀ ਜੀਵ ਰੱਖਾਂ ਵੀ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 708,
+    "ql": 48,
+    "difficulty": "Medium",
+    "sources": [
+      "zoo",
+      "ab2",
+      "be",
+      "ke"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which of these centres conserves threatened animals through captive breeding outside their natural habitats?",
+      "options": [
+        "Beas Conservation Reserve",
+        "Chhatbir Zoo",
+        "Abohar",
+        "Keshopur–Miani"
+      ],
+      "explanation": "Chhatbir Zoo uses captive breeding, an example of ex situ conservation. The other sites protect animals in their habitats."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सा केंद्र संकटग्रस्त जीवों को उनके प्राकृतिक आवास से बाहर नियंत्रित प्रजनन द्वारा संरक्षित करता है?",
+      "options": [
+        "ब्यास संरक्षण रिज़र्व",
+        "छतबीड़ चिड़ियाघर",
+        "अबोहर",
+        "केशोपुर–मियानी"
+      ],
+      "explanation": "छतबीड़ चिड़ियाघर में नियंत्रित प्रजनन बाह्यस्थ संरक्षण का उदाहरण है। अन्य स्थलों पर जीवों को उनके आवास में सुरक्षा मिलती है।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕੇਂਦਰ ਖ਼ਤਰੇ ਹੇਠਲੇ ਜੀਵਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਕੁਦਰਤੀ ਵਾਸ ਤੋਂ ਬਾਹਰ ਨਿਗਰਾਨੀ ਹੇਠ ਪ੍ਰਜਨਨ ਕਰਵਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+        "ਛੱਤਬੀੜ ਚਿੜੀਆਘਰ",
+        "ਅਬੋਹਰ",
+        "ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ"
+      ],
+      "explanation": "ਛੱਤਬੀੜ ਚਿੜੀਆਘਰ ਵਿੱਚ ਨਿਗਰਾਨੀ ਹੇਠ ਪ੍ਰਜਨਨ ਕੁਦਰਤੀ ਵਾਸ ਤੋਂ ਬਾਹਰ ਰਾਖੀ ਦੀ ਮਿਸਾਲ ਹੈ। ਬਾਕੀ ਥਾਵਾਂ ਉੱਤੇ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਉਨ੍ਹਾਂ ਦੇ ਵਾਸ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 709,
+    "ql": 48,
+    "difficulty": "Hard",
+    "sources": [
+      "fo2",
+      "strip",
+      "tree"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each forest formation with the feature that identifies it.\nA. Bir forest\nB. Strip forest\nC. Mand forest\nD. Chir pine forest\n\n1. Railway margins\n2. Riverine lowlands\n3. Patiala woodland blocks\n4. Shivalik conifers",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "The correct matches are Bir forest — Patiala woodland blocks, Strip forest — Railway margins, Mand forest — Riverine lowlands, Chir pine forest — Shivalik conifers."
+    },
+    "hi": {
+      "stem": "वनों के प्रकारों को उनकी पहचान से मिलाइए।\nA. बीड़ वन\nB. पट्टी वन\nC. मंड वन\nD. चीड़ का वन\n\n1. रेलमार्गों के किनारे\n2. नदी किनारे की निचली भूमि\n3. पटियाला के वनखंड\n4. शिवालिक के शंकुधारी वृक्ष",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं बीड़ वन — पटियाला के वनखंड, पट्टी वन — रेलमार्गों के किनारे, मंड वन — नदी किनारे की निचली भूमि, चीड़ का वन — शिवालिक के शंकुधारी वृक्ष।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਕਿਸਮ ਦੇ ਜੰਗਲ ਨੂੰ ਉਸ ਦੀ ਪਛਾਣ ਨਾਲ ਮਿਲਾਓ।\nA. ਬੀੜ\nB. ਪੱਟੀਦਾਰ ਜੰਗਲ\nC. ਮੰਡ ਦਾ ਜੰਗਲ\nD. ਚੀਲ ਦਾ ਜੰਗਲ\n\n1. ਰੇਲ ਲਾਈਨਾਂ ਦੇ ਕਿਨਾਰੇ\n2. ਦਰਿਆ ਕੰਢੇ ਨੀਵੀਆਂ ਜ਼ਮੀਨਾਂ\n3. ਪਟਿਆਲੇ ਦੇ ਜੰਗਲੀ ਰਕਬੇ\n4. ਸ਼ਿਵਾਲਿਕ ਦੇ ਸ਼ੰਕੂਧਾਰੀ ਰੁੱਖ",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਬੀੜ — ਪਟਿਆਲੇ ਦੇ ਜੰਗਲੀ ਰਕਬੇ, ਪੱਟੀਦਾਰ ਜੰਗਲ — ਰੇਲ ਲਾਈਨਾਂ ਦੇ ਕਿਨਾਰੇ, ਮੰਡ ਦਾ ਜੰਗਲ — ਦਰਿਆ ਕੰਢੇ ਨੀਵੀਆਂ ਜ਼ਮੀਨਾਂ, ਚੀਲ ਦਾ ਜੰਗਲ — ਸ਼ਿਵਾਲਿਕ ਦੇ ਸ਼ੰਕੂਧਾਰੀ ਰੁੱਖ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 710,
+    "ql": 48,
+    "difficulty": "Hard",
+    "sources": [
+      "ke",
+      "ng",
+      "ka",
+      "be"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the wetland with its characteristic landscape or origin.\nA. Nangal\nB. Beas Conservation Reserve\nC. Keshopur–Miani\nD. Kanjli\n\n1. Irrigation barrage of 1870\n2. Natural marshes and fish ponds\n3. Reservoir of the Bhakra project\n4. River channels and sandbars",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "The correct matches are Nangal — Reservoir of the Bhakra project, Beas Conservation Reserve — River channels and sandbars, Keshopur–Miani — Natural marshes and fish ponds, Kanjli — Irrigation barrage of 1870."
+    },
+    "hi": {
+      "stem": "आर्द्रभूमि को उसके भूदृश्य या उत्पत्ति से मिलाइए।\nA. नंगल\nB. ब्यास संरक्षण रिज़र्व\nC. केशोपुर–मियानी\nD. कांजली\n\n1. 1870 का सिंचाई बैराज\n2. प्राकृतिक दलदल और मछली तालाब\n3. भाखड़ा परियोजना का जलाशय\n4. नदी की धाराएँ और रेतीले टापू",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं नंगल — भाखड़ा परियोजना का जलाशय, ब्यास संरक्षण रिज़र्व — नदी की धाराएँ और रेतीले टापू, केशोपुर–मियानी — प्राकृतिक दलदल और मछली तालाब, कांजली — 1870 का सिंचाई बैराज।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਜਲਗਾਹ ਨੂੰ ਉਸ ਦੀ ਬਣਤਰ ਜਾਂ ਮੁੱਢ ਨਾਲ ਮਿਲਾਓ।\nA. ਨੰਗਲ\nB. ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ\nC. ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ\nD. ਕਾਂਜਲੀ\n\n1. 1870 ਦਾ ਸਿੰਜਾਈ ਬੈਰਾਜ\n2. ਕੁਦਰਤੀ ਦਲਦਲ ਤੇ ਮੱਛੀ ਪਾਲਣ ਦੇ ਛੱਪੜ\n3. ਭਾਖੜਾ ਪ੍ਰਾਜੈਕਟ ਦਾ ਜਲ ਭੰਡਾਰ\n4. ਦਰਿਆ ਦੀਆਂ ਧਾਰਾਵਾਂ ਤੇ ਰੇਤ ਦੇ ਬੇਲੇ",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਨੰਗਲ — ਭਾਖੜਾ ਪ੍ਰਾਜੈਕਟ ਦਾ ਜਲ ਭੰਡਾਰ, ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ — ਦਰਿਆ ਦੀਆਂ ਧਾਰਾਵਾਂ ਤੇ ਰੇਤ ਦੇ ਬੇਲੇ, ਕੇਸ਼ੋਪੁਰ–ਮਿਆਣੀ — ਕੁਦਰਤੀ ਦਲਦਲ ਤੇ ਮੱਛੀ ਪਾਲਣ ਦੇ ਛੱਪੜ, ਕਾਂਜਲੀ — 1870 ਦਾ ਸਿੰਜਾਈ ਬੈਰਾਜ।"
+    },
+    "correctIndex": 3
+  }
+]
