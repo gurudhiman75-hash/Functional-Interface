@@ -1,0 +1,3665 @@
+[
+ {
+  "questionId": "UPSC-SCI-CP001-001",
+  "cpId": "UPSC-SCI-CP-001",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Astronauts in the International Space Station float.\nStatement-II: The station and the astronauts are falling freely around the Earth together.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Gravity at that height is still about nine-tenths of its value on the ground. They float because nothing holds them up, not because gravity is absent."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: अंतर्राष्ट्रीय अंतरिक्ष स्टेशन में अंतरिक्ष यात्री तैरते हैं।\nकथन-II: स्टेशन और अंतरिक्ष यात्री साथ-साथ पृथ्वी के चारों ओर मुक्त रूप से गिर रहे होते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "उस ऊँचाई पर भी गुरुत्व धरातल के मान का लगभग नौ-दसवाँ भाग होता है। वे इसलिए तैरते हैं कि उन्हें कोई सहारा नहीं मिलता, इसलिए नहीं कि वहाँ गुरुत्व नहीं है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਕੌਮਾਂਤਰੀ ਪੁਲਾੜ ਸਟੇਸ਼ਨ ਵਿੱਚ ਪੁਲਾੜ ਯਾਤਰੀ ਤੈਰਦੇ ਹਨ।\nਬਿਆਨ-II: ਸਟੇਸ਼ਨ ਅਤੇ ਪੁਲਾੜ ਯਾਤਰੀ ਇਕੱਠੇ ਧਰਤੀ ਦੁਆਲੇ ਸੁਤੰਤਰ ਰੂਪ ਵਿੱਚ ਡਿੱਗ ਰਹੇ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉਸ ਉਚਾਈ ਉੱਤੇ ਵੀ ਗੁਰੂਤਾ ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ ਦੇ ਮੁੱਲ ਦਾ ਲਗਭਗ ਨੌਂ-ਦਸਵਾਂ ਹਿੱਸਾ ਹੁੰਦੀ ਹੈ। ਉਹ ਇਸ ਲਈ ਤੈਰਦੇ ਹਨ ਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਕੋਈ ਸਹਾਰਾ ਨਹੀਂ ਮਿਲਦਾ, ਇਸ ਲਈ ਨਹੀਂ ਕਿ ਉੱਥੇ ਗੁਰੂਤਾ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP001-002",
+  "cpId": "UPSC-SCI-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to life inside an orbiting spacecraft, consider the following statements:\n1. A candle flame there is nearly round.\n2. A simple pendulum there swings faster than on the Earth.\n3. Long stays there weaken the bones and muscles.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A pendulum does not swing at all in free fall. Hot gas does not rise there, so the flame spreads evenly on all sides."
+  },
+  "hi": {
+   "stem": "कक्षा में घूमते अंतरिक्ष यान के भीतर की दशाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वहाँ मोमबत्ती की लौ लगभग गोल होती है।\n2. वहाँ सरल लोलक पृथ्वी की तुलना में तेज़ झूलता है।\n3. वहाँ लंबे समय तक रहने से हड्डियाँ और पेशियाँ कमज़ोर होती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "मुक्त पतन में लोलक झूलता ही नहीं है। वहाँ गर्म गैस ऊपर नहीं उठती, इसलिए लौ सभी ओर समान रूप से फैलती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਧ ਵਿੱਚ ਘੁੰਮਦੇ ਪੁਲਾੜ ਯਾਨ ਦੇ ਅੰਦਰਲੇ ਹਾਲਾਤ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉੱਥੇ ਮੋਮਬੱਤੀ ਦੀ ਲਾਟ ਲਗਭਗ ਗੋਲ ਹੁੰਦੀ ਹੈ।\n2. ਉੱਥੇ ਸਰਲ ਲੋਲਕ ਧਰਤੀ ਦੇ ਮੁਕਾਬਲੇ ਤੇਜ਼ ਝੂਲਦਾ ਹੈ।\n3. ਉੱਥੇ ਲੰਮਾ ਸਮਾਂ ਰਹਿਣ ਨਾਲ ਹੱਡੀਆਂ ਅਤੇ ਮਾਸਪੇਸ਼ੀਆਂ ਕਮਜ਼ੋਰ ਹੁੰਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸੁਤੰਤਰ ਡਿੱਗਣ ਦੀ ਹਾਲਤ ਵਿੱਚ ਲੋਲਕ ਝੂਲਦਾ ਹੀ ਨਹੀਂ। ਉੱਥੇ ਗਰਮ ਗੈਸ ਉੱਪਰ ਨਹੀਂ ਉੱਠਦੀ, ਇਸ ਲਈ ਲਾਟ ਸਾਰੇ ਪਾਸੇ ਇੱਕੋ ਜਿਹੀ ਫੈਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP001-003",
+  "cpId": "UPSC-SCI-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Everyday fact and the principle behind it):\n1. Lift of an aircraft wing – Bernoulli's principle\n2. Hydraulic brake – Pascal's law\n3. Curved flight of a spinning ball – Magnus effect\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A spinning ball has faster air on one side, so the pressure there falls and the ball curves in the air."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (दैनिक जीवन का तथ्य और उसका सिद्धांत):\n1. विमान के पंख का उत्थापन – बर्नूली का सिद्धांत\n2. हाइड्रोलिक ब्रेक – पास्कल का नियम\n3. घूमती गेंद का हवा में मुड़ना – मैग्नस प्रभाव\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "घूमती गेंद के एक ओर वायु तेज़ चलती है, इसलिए वहाँ दाब घटता है और गेंद हवा में मुड़ती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਦਾ ਤੱਥ ਅਤੇ ਉਸ ਪਿਛਲਾ ਸਿਧਾਂਤ):\n1. ਹਵਾਈ ਜਹਾਜ਼ ਦੇ ਖੰਭ ਦਾ ਉੱਪਰ ਉੱਠਣਾ – ਬਰਨੌਲੀ ਦਾ ਸਿਧਾਂਤ\n2. ਹਾਈਡ੍ਰੌਲਿਕ ਬ੍ਰੇਕ – ਪਾਸਕਲ ਦਾ ਨਿਯਮ\n3. ਘੁੰਮਦੀ ਗੇਂਦ ਦਾ ਹਵਾ ਵਿੱਚ ਮੁੜਨਾ – ਮੈਗਨਸ ਪ੍ਰਭਾਵ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਘੁੰਮਦੀ ਗੇਂਦ ਦੇ ਇੱਕ ਪਾਸੇ ਹਵਾ ਤੇਜ਼ ਵਗਦੀ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ ਦਬਾਅ ਘਟਦਾ ਹੈ ਅਤੇ ਗੇਂਦ ਹਵਾ ਵਿੱਚ ਮੁੜ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP001-004",
+  "cpId": "UPSC-SCI-CP-001",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Food cooks faster in a pressure cooker than in an open pan.\nStatement-II: Higher pressure raises the boiling point of water.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Water in the cooker boils near 120 °C. On high mountains the opposite happens: low pressure lowers the boiling point and food takes longer."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: खुले बर्तन की तुलना में प्रेशर कुकर में भोजन जल्दी पकता है।\nकथन-II: अधिक दाब पानी का क्वथनांक बढ़ा देता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "कुकर में पानी लगभग 120 °C पर उबलता है। ऊँचे पर्वतों पर उलटा होता है: कम दाब से क्वथनांक घटता है और भोजन पकने में अधिक समय लगता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਖੁੱਲ੍ਹੇ ਭਾਂਡੇ ਦੇ ਮੁਕਾਬਲੇ ਪ੍ਰੈਸ਼ਰ ਕੁੱਕਰ ਵਿੱਚ ਭੋਜਨ ਛੇਤੀ ਪੱਕਦਾ ਹੈ।\nਬਿਆਨ-II: ਵੱਧ ਦਬਾਅ ਪਾਣੀ ਦਾ ਉਬਾਲ ਦਰਜਾ ਵਧਾ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਕੁੱਕਰ ਵਿੱਚ ਪਾਣੀ ਲਗਭਗ 120 °C ਉੱਤੇ ਉਬਲਦਾ ਹੈ। ਉੱਚੇ ਪਹਾੜਾਂ ਉੱਤੇ ਉਲਟ ਹੁੰਦਾ ਹੈ: ਘੱਟ ਦਬਾਅ ਨਾਲ ਉਬਾਲ ਦਰਜਾ ਘਟਦਾ ਹੈ ਅਤੇ ਭੋਜਨ ਪੱਕਣ ਨੂੰ ਵੱਧ ਸਮਾਂ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP002-001",
+  "cpId": "UPSC-SCI-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Doppler effect, consider the following statements:\n1. It is used in radar guns that check the speed of vehicles.\n2. It helps doctors study the flow of blood.\n3. It shows that distant galaxies are moving away from us.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The frequency of a wave seems to change when the source and the observer move relative to each other. Light from receding galaxies shifts towards red."
+  },
+  "hi": {
+   "stem": "डॉप्लर प्रभाव के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वाहनों की गति जाँचने वाली रडार गन में इसका प्रयोग होता है।\n2. इससे चिकित्सकों को रक्त प्रवाह के अध्ययन में सहायता मिलती है।\n3. यह बताता है कि दूर की आकाशगंगाएँ हमसे दूर जा रही हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "स्रोत और प्रेक्षक की सापेक्ष गति से तरंग की आवृत्ति बदली हुई लगती है। दूर जाती आकाशगंगाओं का प्रकाश लाल रंग की ओर खिसकता है।"
+  },
+  "pa": {
+   "stem": "ਡਾਪਲਰ ਪ੍ਰਭਾਵ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਾਹਨਾਂ ਦੀ ਗਤੀ ਜਾਂਚਣ ਵਾਲੀ ਰਾਡਾਰ ਗੰਨ ਵਿੱਚ ਇਸ ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ।\n2. ਇਸ ਨਾਲ ਡਾਕਟਰਾਂ ਨੂੰ ਖ਼ੂਨ ਦੇ ਵਹਾਅ ਦੀ ਜਾਂਚ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।\n3. ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਦੂਰ ਦੀਆਂ ਗਲੈਕਸੀਆਂ ਸਾਡੇ ਤੋਂ ਪਰ੍ਹਾਂ ਜਾ ਰਹੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਰੋਤ ਅਤੇ ਵੇਖਣ ਵਾਲੇ ਦੀ ਆਪਸੀ ਗਤੀ ਨਾਲ ਤਰੰਗ ਦੀ ਆਵ੍ਰਿਤੀ ਬਦਲੀ ਹੋਈ ਜਾਪਦੀ ਹੈ। ਪਰ੍ਹਾਂ ਜਾਂਦੀਆਂ ਗਲੈਕਸੀਆਂ ਦਾ ਪ੍ਰਕਾਸ਼ ਲਾਲ ਰੰਗ ਵੱਲ ਖਿਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP002-002",
+  "cpId": "UPSC-SCI-CP-002",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange the following waves in increasing order of wavelength.\n1. Ultraviolet rays\n2. Microwaves\n3. Gamma rays\n4. Infrared rays\nSelect the correct order.",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "Shorter waves carry more energy, so gamma rays are the most energetic of the four."
+  },
+  "hi": {
+   "stem": "निम्न तरंगों को तरंगदैर्घ्य के बढ़ते क्रम में लगाइए।\n1. पराबैंगनी किरणें\n2. सूक्ष्म तरंगें\n3. गामा किरणें\n4. अवरक्त किरणें\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "छोटी तरंगों में ऊर्जा अधिक होती है, इसलिए चारों में गामा किरणें सबसे ऊर्जावान हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੀਆਂ ਤਰੰਗਾਂ ਨੂੰ ਤਰੰਗ ਲੰਬਾਈ ਦੇ ਵਧਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।\n1. ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ\n2. ਮਾਈਕ੍ਰੋਵੇਵ ਤਰੰਗਾਂ\n3. ਗਾਮਾ ਕਿਰਨਾਂ\n4. ਇਨਫਰਾਰੈੱਡ ਕਿਰਨਾਂ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "3 → 1 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "ਛੋਟੀਆਂ ਤਰੰਗਾਂ ਵਿੱਚ ਊਰਜਾ ਵੱਧ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਚਾਰਾਂ ਵਿੱਚੋਂ ਗਾਮਾ ਕਿਰਨਾਂ ਸਭ ਤੋਂ ਵੱਧ ਊਰਜਾ ਵਾਲੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP002-003",
+  "cpId": "UPSC-SCI-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to laser light, consider the following statements:\n1. All its waves move in step with one another.\n2. It is a mixture of all colours, like sunlight.\n3. LiDAR uses it to map land and forests.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "A laser gives light of nearly one colour in a narrow beam. LiDAR measures distance from the time a pulse takes to return."
+  },
+  "hi": {
+   "stem": "लेज़र प्रकाश के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसकी सभी तरंगें एक ही कला में चलती हैं।\n2. यह सूर्य के प्रकाश की तरह सभी रंगों का मिश्रण है।\n3. लिडार भूमि और वनों के मानचित्रण में इसका प्रयोग करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "लेज़र लगभग एक ही रंग का प्रकाश पतली किरण में देता है। लिडार स्पंद के लौटने के समय से दूरी मापता है।"
+  },
+  "pa": {
+   "stem": "ਲੇਜ਼ਰ ਪ੍ਰਕਾਸ਼ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀਆਂ ਸਾਰੀਆਂ ਤਰੰਗਾਂ ਇੱਕੋ ਤਾਲ ਵਿੱਚ ਚੱਲਦੀਆਂ ਹਨ।\n2. ਇਹ ਸੂਰਜ ਦੇ ਪ੍ਰਕਾਸ਼ ਵਾਂਗ ਸਾਰੇ ਰੰਗਾਂ ਦਾ ਮਿਸ਼ਰਣ ਹੈ।\n3. ਲਾਈਡਾਰ ਜ਼ਮੀਨ ਅਤੇ ਜੰਗਲਾਂ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਣ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਲੇਜ਼ਰ ਲਗਭਗ ਇੱਕੋ ਰੰਗ ਦਾ ਪ੍ਰਕਾਸ਼ ਪਤਲੀ ਕਿਰਨ ਵਿੱਚ ਦਿੰਦਾ ਹੈ। ਲਾਈਡਾਰ ਪ੍ਰਕਾਸ਼ ਦੀ ਝਲਕ ਦੇ ਮੁੜਨ ਦੇ ਸਮੇਂ ਤੋਂ ਦੂਰੀ ਮਾਪਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP002-004",
+  "cpId": "UPSC-SCI-CP-002",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Sight in nature and its cause):\n1. Twinkling of stars – scattering of light\n2. Colours of a soap bubble – total internal reflection\n3. Mirage on a hot road – refraction in layers of air\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Stars twinkle because moving air bends their light, which is refraction. Soap bubble colours come from interference of light."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्राकृतिक दृश्य और उसका कारण):\n1. तारों का टिमटिमाना – प्रकाश का प्रकीर्णन\n2. साबुन के बुलबुले के रंग – पूर्ण आंतरिक परावर्तन\n3. गर्म सड़क पर मरीचिका – वायु की परतों में अपवर्तन\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तारे इसलिए टिमटिमाते हैं कि गतिशील वायु उनके प्रकाश को मोड़ती है, जो अपवर्तन है। साबुन के बुलबुले के रंग प्रकाश के व्यतिकरण से बनते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਕੁਦਰਤੀ ਦ੍ਰਿਸ਼ ਅਤੇ ਉਸ ਦਾ ਕਾਰਨ):\n1. ਤਾਰਿਆਂ ਦਾ ਟਿਮਟਿਮਾਉਣਾ – ਪ੍ਰਕਾਸ਼ ਦਾ ਖਿੰਡਣਾ\n2. ਸਾਬਣ ਦੇ ਬੁਲਬੁਲੇ ਦੇ ਰੰਗ – ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ\n3. ਗਰਮ ਸੜਕ ਉੱਤੇ ਮ੍ਰਿਗ-ਤ੍ਰਿਸ਼ਨਾ – ਹਵਾ ਦੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਅਪਵਰਤਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਾਰੇ ਇਸ ਲਈ ਟਿਮਟਿਮਾਉਂਦੇ ਹਨ ਕਿ ਚੱਲਦੀ ਹਵਾ ਉਨ੍ਹਾਂ ਦੇ ਪ੍ਰਕਾਸ਼ ਨੂੰ ਮੋੜਦੀ ਹੈ, ਜੋ ਅਪਵਰਤਨ ਹੈ। ਸਾਬਣ ਦੇ ਬੁਲਬੁਲੇ ਦੇ ਰੰਗ ਪ੍ਰਕਾਸ਼ ਦੀਆਂ ਤਰੰਗਾਂ ਦੇ ਆਪਸ ਵਿੱਚ ਰਲਣ (ਇੰਟਰਫੇਰੈਂਸ) ਨਾਲ ਬਣਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-001",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Prototype Fast Breeder Reactor at Kalpakkam, consider the following statements:\n1. It uses heavy water as its coolant.\n2. It can produce more fuel than it consumes.\n3. It belongs to the second stage of India's nuclear programme.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is cooled by liquid sodium and burns mixed oxide of uranium and plutonium. It first reached criticality in April 2026."
+  },
+  "hi": {
+   "stem": "कलपक्कम के प्रोटोटाइप फास्ट ब्रीडर रिएक्टर के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें शीतलक के रूप में भारी जल का प्रयोग होता है।\n2. यह जितना ईंधन खर्च करता है उससे अधिक बना सकता है।\n3. यह भारत के परमाणु कार्यक्रम के दूसरे चरण का भाग है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसे द्रव सोडियम से ठंडा किया जाता है और इसमें यूरेनियम-प्लूटोनियम का मिश्रित ऑक्साइड ईंधन होता है। यह अप्रैल 2026 में पहली बार क्रांतिक हुआ।"
+  },
+  "pa": {
+   "stem": "ਕਲਪੱਕਮ ਦੇ ਪ੍ਰੋਟੋਟਾਈਪ ਫਾਸਟ ਬ੍ਰੀਡਰ ਰਿਐਕਟਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਠੰਢਾ ਰੱਖਣ ਲਈ ਭਾਰੀ ਪਾਣੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।\n2. ਇਹ ਜਿੰਨਾ ਬਾਲਣ ਖਪਤ ਕਰਦਾ ਹੈ ਉਸ ਤੋਂ ਵੱਧ ਬਣਾ ਸਕਦਾ ਹੈ।\n3. ਇਹ ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਪ੍ਰੋਗਰਾਮ ਦੇ ਦੂਜੇ ਪੜਾਅ ਦਾ ਹਿੱਸਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਤਰਲ ਸੋਡੀਅਮ ਨਾਲ ਠੰਢਾ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇਸ ਦਾ ਬਾਲਣ ਯੂਰੇਨੀਅਮ-ਪਲੂਟੋਨੀਅਮ ਦਾ ਮਿਲਵਾਂ ਆਕਸਾਈਡ ਹੈ। ਇਸ ਵਿੱਚ ਲਗਾਤਾਰ ਚੱਲਣ ਵਾਲੀ ਵਿਖੰਡਨ ਲੜੀ ਪਹਿਲੀ ਵਾਰ ਅਪ੍ਰੈਲ 2026 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-002",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Stage of India's nuclear programme and its fuel):\n1. First stage – natural uranium\n2. Second stage – plutonium-based fuel\n3. Third stage – uranium-233 made from thorium\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Homi Bhabha planned the three stages because India has little uranium but large thorium reserves, mostly in beach sands."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भारत के परमाणु कार्यक्रम का चरण और उसका ईंधन):\n1. पहला चरण – प्राकृतिक यूरेनियम\n2. दूसरा चरण – प्लूटोनियम आधारित ईंधन\n3. तीसरा चरण – थोरियम से बना यूरेनियम-233\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "होमी भाभा ने तीन चरणों की योजना इसलिए बनाई कि भारत में यूरेनियम कम है, पर थोरियम के बड़े भंडार हैं, जो अधिकतर तटीय रेत में हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਪ੍ਰੋਗਰਾਮ ਦਾ ਪੜਾਅ ਅਤੇ ਉਸ ਦਾ ਬਾਲਣ):\n1. ਪਹਿਲਾ ਪੜਾਅ – ਕੁਦਰਤੀ ਯੂਰੇਨੀਅਮ\n2. ਦੂਜਾ ਪੜਾਅ – ਪਲੂਟੋਨੀਅਮ ਆਧਾਰਿਤ ਬਾਲਣ\n3. ਤੀਜਾ ਪੜਾਅ – ਥੋਰੀਅਮ ਤੋਂ ਬਣਿਆ ਯੂਰੇਨੀਅਮ-233\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹੋਮੀ ਭਾਭਾ ਨੇ ਤਿੰਨ ਪੜਾਵਾਂ ਦੀ ਯੋਜਨਾ ਇਸ ਲਈ ਬਣਾਈ ਕਿ ਭਾਰਤ ਵਿੱਚ ਯੂਰੇਨੀਅਮ ਘੱਟ ਹੈ, ਪਰ ਥੋਰੀਅਮ ਦੇ ਵੱਡੇ ਭੰਡਾਰ ਹਨ, ਜੋ ਜ਼ਿਆਦਾਤਰ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੀ ਰੇਤ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-003",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to heavy water in a nuclear reactor, consider the following statements:\n1. It contains tritium in place of ordinary hydrogen.\n2. It speeds up the neutrons.\n3. It allows natural uranium to be used as fuel.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Heavy water has deuterium. It slows neutrons but absorbs very few, so enriched uranium is not needed."
+  },
+  "hi": {
+   "stem": "परमाणु रिएक्टर में भारी जल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें साधारण हाइड्रोजन के स्थान पर ट्रिटियम होता है।\n2. यह न्यूट्रॉनों की गति बढ़ाता है।\n3. इससे प्राकृतिक यूरेनियम को ईंधन के रूप में प्रयोग किया जा सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "भारी जल में ड्यूटेरियम होता है। यह न्यूट्रॉनों को धीमा करता है पर बहुत कम सोखता है, इसलिए संवर्धित यूरेनियम की आवश्यकता नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਾਣੂ ਰਿਐਕਟਰ ਵਿੱਚ ਭਾਰੀ ਪਾਣੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਆਮ ਹਾਈਡ੍ਰੋਜਨ ਦੀ ਥਾਂ ਟ੍ਰੀਟੀਅਮ ਹੁੰਦਾ ਹੈ।\n2. ਇਹ ਨਿਊਟ੍ਰਾਨਾਂ ਦੀ ਗਤੀ ਵਧਾਉਂਦਾ ਹੈ।\n3. ਇਸ ਨਾਲ ਕੁਦਰਤੀ ਯੂਰੇਨੀਅਮ ਨੂੰ ਬਾਲਣ ਵਜੋਂ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਰੀ ਪਾਣੀ ਵਿੱਚ ਡਿਊਟੀਰੀਅਮ ਹੁੰਦਾ ਹੈ। ਇਹ ਨਿਊਟ੍ਰਾਨਾਂ ਨੂੰ ਹੌਲੀ ਕਰਦਾ ਹੈ ਪਰ ਬਹੁਤ ਘੱਟ ਸੋਖਦਾ ਹੈ, ਇਸ ਲਈ ਸੋਧੇ ਹੋਏ (ਐਨਰਿਚਡ) ਯੂਰੇਨੀਅਮ ਦੀ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-004",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to nuclear fusion, consider the following statements:\n1. A tokamak holds the hot plasma with magnetic fields.\n2. India is a member of the ITER project in France.\n3. It splits heavy nuclei into lighter ones.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Fusion joins light nuclei such as deuterium and tritium; splitting is fission. India's own tokamaks are at the Institute for Plasma Research, Gandhinagar."
+  },
+  "hi": {
+   "stem": "नाभिकीय संलयन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. टोकामक गर्म प्लाज़्मा को चुंबकीय क्षेत्र से रोके रखता है।\n2. भारत फ्रांस की ITER परियोजना का सदस्य है।\n3. इसमें भारी नाभिक हल्के नाभिकों में टूटते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "संलयन में ड्यूटेरियम और ट्रिटियम जैसे हल्के नाभिक जुड़ते हैं; टूटना विखंडन है। भारत के अपने टोकामक गांधीनगर के प्लाज़्मा अनुसंधान संस्थान में हैं।"
+  },
+  "pa": {
+   "stem": "ਨਾਭਿਕੀ ਸੰਲਯਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਟੋਕਾਮਕ ਗਰਮ ਪਲਾਜ਼ਮਾ ਨੂੰ ਚੁੰਬਕੀ ਖੇਤਰ ਨਾਲ ਰੋਕ ਕੇ ਰੱਖਦਾ ਹੈ।\n2. ਭਾਰਤ ਫਰਾਂਸ ਦੇ ITER ਪ੍ਰੋਜੈਕਟ ਦਾ ਮੈਂਬਰ ਹੈ।\n3. ਇਸ ਵਿੱਚ ਭਾਰੇ ਨਾਭਿਕ ਹਲਕੇ ਨਾਭਿਕਾਂ ਵਿੱਚ ਟੁੱਟਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸੰਲਯਨ ਵਿੱਚ ਡਿਊਟੀਰੀਅਮ ਅਤੇ ਟ੍ਰੀਟੀਅਮ ਵਰਗੇ ਹਲਕੇ ਨਾਭਿਕ ਜੁੜਦੇ ਹਨ; ਟੁੱਟਣਾ ਵਿਖੰਡਨ ਹੈ। ਭਾਰਤ ਦੇ ਆਪਣੇ ਟੋਕਾਮਕ ਗਾਂਧੀਨਗਰ ਦੀ ਪਲਾਜ਼ਮਾ ਖੋਜ ਸੰਸਥਾ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-005",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the SHANTI Act, 2025 on nuclear energy, consider the following statements:\n1. It allows private Indian companies to build and run nuclear plants under licence.\n2. It gives statutory status to the Atomic Energy Regulatory Board.\n3. It keeps the Atomic Energy Act, 1962 in force alongside it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It repealed both the 1962 Act and the nuclear liability Act of 2010. Companies registered outside India cannot hold a licence."
+  },
+  "hi": {
+   "stem": "परमाणु ऊर्जा से संबंधित शांति अधिनियम, 2025 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह निजी भारतीय कंपनियों को लाइसेंस के अधीन परमाणु संयंत्र बनाने और चलाने की अनुमति देता है।\n2. यह परमाणु ऊर्जा नियामक बोर्ड को सांविधिक दर्जा देता है।\n3. यह परमाणु ऊर्जा अधिनियम, 1962 को भी साथ-साथ लागू रखता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसने 1962 के अधिनियम और 2010 के परमाणु दायित्व अधिनियम दोनों को निरस्त किया। भारत के बाहर पंजीकृत कंपनियों को लाइसेंस नहीं मिल सकता।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਾਣੂ ਊਰਜਾ ਨਾਲ ਸੰਬੰਧਿਤ ਸ਼ਾਂਤੀ ਐਕਟ, 2025 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਨਿੱਜੀ ਭਾਰਤੀ ਕੰਪਨੀਆਂ ਨੂੰ ਲਾਇਸੈਂਸ ਅਧੀਨ ਪਰਮਾਣੂ ਪਲਾਂਟ ਬਣਾਉਣ ਅਤੇ ਚਲਾਉਣ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ।\n2. ਇਹ ਪਰਮਾਣੂ ਊਰਜਾ ਰੈਗੂਲੇਟਰੀ ਬੋਰਡ ਨੂੰ ਵਿਧਾਨਕ ਦਰਜਾ ਦਿੰਦਾ ਹੈ।\n3. ਇਹ ਪਰਮਾਣੂ ਊਰਜਾ ਐਕਟ, 1962 ਨੂੰ ਵੀ ਨਾਲ-ਨਾਲ ਲਾਗੂ ਰੱਖਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨੇ 1962 ਦੇ ਐਕਟ ਅਤੇ 2010 ਦੇ ਪਰਮਾਣੂ ਦੇਣਦਾਰੀ ਐਕਟ ਦੋਵਾਂ ਨੂੰ ਰੱਦ ਕਰ ਦਿੱਤਾ। ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਰਜਿਸਟਰ ਹੋਈਆਂ ਕੰਪਨੀਆਂ ਨੂੰ ਲਾਇਸੈਂਸ ਨਹੀਂ ਮਿਲ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-006",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Isotope and its use):\n1. Carbon-14 – age of old wood and bones\n2. Iodine-131 – age of rocks\n3. Cobalt-60 – treatment of cancer\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Iodine-131 has a half-life of about eight days and is used for the thyroid gland. The age of rocks is found with uranium or potassium isotopes."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (समस्थानिक और उसका उपयोग):\n1. कार्बन-14 – पुरानी लकड़ी और हड्डियों की आयु\n2. आयोडीन-131 – चट्टानों की आयु\n3. कोबाल्ट-60 – कैंसर का उपचार\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "आयोडीन-131 की अर्ध-आयु लगभग आठ दिन है और इसका प्रयोग थायरॉइड ग्रंथि के लिए होता है। चट्टानों की आयु यूरेनियम या पोटैशियम के समस्थानिकों से ज्ञात होती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਮਸਥਾਨਕ ਅਤੇ ਉਸ ਦੀ ਵਰਤੋਂ):\n1. ਕਾਰਬਨ-14 – ਪੁਰਾਣੀ ਲੱਕੜ ਅਤੇ ਹੱਡੀਆਂ ਦੀ ਉਮਰ\n2. ਆਇਓਡੀਨ-131 – ਚਟਾਨਾਂ ਦੀ ਉਮਰ\n3. ਕੋਬਾਲਟ-60 – ਕੈਂਸਰ ਦਾ ਇਲਾਜ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਆਇਓਡੀਨ-131 ਦੀ ਅਰਧ-ਆਯੂ ਲਗਭਗ ਅੱਠ ਦਿਨ ਹੈ ਅਤੇ ਇਹ ਥਾਇਰਾਇਡ ਗ੍ਰੰਥੀ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਚਟਾਨਾਂ ਦੀ ਉਮਰ ਯੂਰੇਨੀਅਮ ਜਾਂ ਪੋਟਾਸ਼ੀਅਮ ਦੇ ਸਮਸਥਾਨਕਾਂ ਤੋਂ ਪਤਾ ਲੱਗਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP003-007",
+  "cpId": "UPSC-SCI-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to small modular reactors, consider the following statements:\n1. Each gives up to about 300 megawatts of electricity.\n2. Their parts can be made in a factory and joined at the site.\n3. They run on nuclear fusion.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are fission reactors. India's Nuclear Energy Mission has set aside ₹20,000 crore to develop them."
+  },
+  "hi": {
+   "stem": "लघु मॉड्यूलर रिएक्टरों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. प्रत्येक लगभग 300 मेगावाट तक बिजली देता है।\n2. इनके भाग कारखाने में बनाकर स्थल पर जोड़े जा सकते हैं।\n3. ये नाभिकीय संलयन पर चलते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये विखंडन रिएक्टर हैं। भारत के परमाणु ऊर्जा मिशन ने इनके विकास के लिए ₹20,000 करोड़ रखे हैं।"
+  },
+  "pa": {
+   "stem": "ਛੋਟੇ ਮੋਡੀਊਲਰ ਰਿਐਕਟਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਰੇਕ ਲਗਭਗ 300 ਮੈਗਾਵਾਟ ਤੱਕ ਬਿਜਲੀ ਦਿੰਦਾ ਹੈ।\n2. ਇਨ੍ਹਾਂ ਦੇ ਹਿੱਸੇ ਕਾਰਖ਼ਾਨੇ ਵਿੱਚ ਬਣਾ ਕੇ ਪਲਾਂਟ ਵਾਲੀ ਥਾਂ ਜੋੜੇ ਜਾ ਸਕਦੇ ਹਨ।\n3. ਇਹ ਨਾਭਿਕੀ ਸੰਲਯਨ ਉੱਤੇ ਚੱਲਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਵਿਖੰਡਨ ਰਿਐਕਟਰ ਹਨ। ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਊਰਜਾ ਮਿਸ਼ਨ ਨੇ ਇਨ੍ਹਾਂ ਦੇ ਵਿਕਾਸ ਲਈ ₹20,000 ਕਰੋੜ ਰੱਖੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP004-001",
+  "cpId": "UPSC-SCI-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to neutrinos, consider the following statements:\n1. They carry no electric charge.\n2. They pass through the Earth almost without being stopped.\n3. They are heavier than protons.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "Their mass is extremely small. The IceCube detector in the Antarctic ice studies them, and its work won the 2026 Nobel Prize in Physics."
+  },
+  "hi": {
+   "stem": "न्यूट्रिनो के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन पर कोई विद्युत आवेश नहीं होता।\n2. ये पृथ्वी के आर-पार लगभग बिना रुके निकल जाते हैं।\n3. ये प्रोटॉन से भारी होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "इनका द्रव्यमान अत्यंत कम है। अंटार्कटिका की बर्फ़ में लगा आइसक्यूब संसूचक इनका अध्ययन करता है और उसके कार्य को भौतिकी का 2026 का नोबेल पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਨਿਊਟ੍ਰੀਨੋ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਉੱਤੇ ਕੋਈ ਬਿਜਲਈ ਚਾਰਜ ਨਹੀਂ ਹੁੰਦਾ।\n2. ਇਹ ਧਰਤੀ ਦੇ ਆਰ-ਪਾਰ ਲਗਭਗ ਬਿਨਾਂ ਰੁਕੇ ਲੰਘ ਜਾਂਦੇ ਹਨ।\n3. ਇਹ ਪ੍ਰੋਟਾਨ ਤੋਂ ਭਾਰੇ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦਾ ਪੁੰਜ ਬਹੁਤ ਹੀ ਘੱਟ ਹੈ। ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ ਵਿੱਚ ਲੱਗਾ ਆਈਸਕਿਊਬ ਯੰਤਰ ਇਨ੍ਹਾਂ ਦਾ ਅਧਿਐਨ ਕਰਦਾ ਹੈ ਅਤੇ ਇਸ ਕੰਮ ਨੂੰ ਭੌਤਿਕ ਵਿਗਿਆਨ ਦਾ 2026 ਦਾ ਨੋਬਲ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP004-002",
+  "cpId": "UPSC-SCI-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to gravitational waves, consider the following statements:\n1. Einstein predicted them.\n2. The merger of two black holes can produce them.\n3. LIGO-India is being built in Maharashtra to detect them.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are ripples in space-time, first detected in 2015. LIGO-India is in Hingoli district."
+  },
+  "hi": {
+   "stem": "गुरुत्वीय तरंगों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. आइंस्टीन ने इनकी भविष्यवाणी की थी।\n2. दो कृष्ण विवरों के विलय से ये उत्पन्न हो सकती हैं।\n3. इन्हें पकड़ने के लिए महाराष्ट्र में लाइगो-इंडिया बनाया जा रहा है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये दिक्-काल की लहरें हैं, जिन्हें पहली बार 2015 में पकड़ा गया। लाइगो-इंडिया हिंगोली ज़िले में है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂਤਾ ਤਰੰਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਆਈਨਸਟਾਈਨ ਨੇ ਇਨ੍ਹਾਂ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕੀਤੀ ਸੀ।\n2. ਦੋ ਬਲੈਕ ਹੋਲਾਂ ਦੇ ਰਲੇਵੇਂ ਨਾਲ ਇਹ ਪੈਦਾ ਹੋ ਸਕਦੀਆਂ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਨੂੰ ਫੜਨ ਲਈ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਲਾਈਗੋ-ਇੰਡੀਆ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਪੁਲਾੜ ਅਤੇ ਸਮੇਂ ਵਿੱਚ ਉੱਠਦੀਆਂ ਲਹਿਰਾਂ ਹਨ, ਜੋ ਪਹਿਲੀ ਵਾਰ 2015 ਵਿੱਚ ਫੜੀਆਂ ਗਈਆਂ। ਲਾਈਗੋ-ਇੰਡੀਆ ਹਿੰਗੋਲੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP004-003",
+  "cpId": "UPSC-SCI-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to a qubit in quantum computing, consider the following statements:\n1. It can be in a mix of 0 and 1 at the same time.\n2. Heat and noise have no effect on it.\n3. Superconducting circuits can be used to make it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Qubits lose their state easily, so many machines are kept close to absolute zero. Correcting errors is the main challenge."
+  },
+  "hi": {
+   "stem": "क्वांटम कंप्यूटिंग में क्यूबिट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह एक साथ 0 और 1 की मिश्रित अवस्था में हो सकता है।\n2. ऊष्मा और बाहरी विक्षोभ का इस पर कोई प्रभाव नहीं पड़ता।\n3. इसे बनाने में अतिचालक परिपथों का प्रयोग हो सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "क्यूबिट अपनी अवस्था आसानी से खो देते हैं, इसलिए अनेक मशीनें परम शून्य के निकट रखी जाती हैं। त्रुटियाँ सुधारना मुख्य चुनौती है।"
+  },
+  "pa": {
+   "stem": "ਕੁਆਂਟਮ ਕੰਪਿਊਟਿੰਗ ਵਿੱਚ ਕਿਊਬਿਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਇੱਕੋ ਸਮੇਂ 0 ਅਤੇ 1 ਦੀ ਰਲਵੀਂ ਹਾਲਤ ਵਿੱਚ ਹੋ ਸਕਦਾ ਹੈ।\n2. ਗਰਮੀ ਅਤੇ ਬਾਹਰੀ ਖ਼ਲਲ ਦਾ ਇਸ ਉੱਤੇ ਕੋਈ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।\n3. ਇਸ ਨੂੰ ਬਣਾਉਣ ਲਈ ਸੁਪਰਕੰਡਕਟਰ ਸਰਕਟ ਵਰਤੇ ਜਾ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਿਊਬਿਟ ਆਪਣੀ ਹਾਲਤ ਸੌਖਿਆਂ ਹੀ ਗੁਆ ਬੈਠਦੇ ਹਨ, ਇਸ ਲਈ ਕਈ ਮਸ਼ੀਨਾਂ ਪਰਮ ਸਿਫ਼ਰ ਤਾਪਮਾਨ ਦੇ ਨੇੜੇ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਗ਼ਲਤੀਆਂ ਠੀਕ ਕਰਨਾ ਮੁੱਖ ਚੁਣੌਤੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP004-004",
+  "cpId": "UPSC-SCI-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Quantum key distribution can reveal that someone is listening in.\nStatement-II: Measuring a quantum particle disturbs its state.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "A listener must measure the particles, and this leaves errors that the two users can notice. They then throw the key away."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: क्वांटम कुंजी वितरण से पता चल सकता है कि कोई संदेश सुन रहा है।\nकथन-II: क्वांटम कण को मापने से उसकी अवस्था बदल जाती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "सुनने वाले को कणों को मापना पड़ता है, जिससे त्रुटियाँ आती हैं और दोनों उपयोगकर्ता उन्हें पहचान लेते हैं। तब वे उस कुंजी को छोड़ देते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਕੁਆਂਟਮ ਕੁੰਜੀ ਵੰਡ ਤੋਂ ਪਤਾ ਲੱਗ ਸਕਦਾ ਹੈ ਕਿ ਕੋਈ ਚੋਰੀ-ਛਿਪੇ ਸੁਣ ਰਿਹਾ ਹੈ।\nਬਿਆਨ-II: ਕੁਆਂਟਮ ਕਣ ਨੂੰ ਮਾਪਣ ਨਾਲ ਉਸ ਦੀ ਹਾਲਤ ਬਦਲ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਕਣ ਮਾਪਣੇ ਪੈਂਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਗ਼ਲਤੀਆਂ ਆਉਂਦੀਆਂ ਹਨ ਅਤੇ ਦੋਵੇਂ ਵਰਤੋਂਕਾਰ ਉਨ੍ਹਾਂ ਨੂੰ ਪਛਾਣ ਲੈਂਦੇ ਹਨ। ਫਿਰ ਉਹ ਉਸ ਕੁੰਜੀ ਨੂੰ ਛੱਡ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP004-005",
+  "cpId": "UPSC-SCI-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Higgs boson, consider the following statements:\n1. It is the particle that carries light.\n2. It was found at the Large Hadron Collider near Geneva.\n3. It was named after Satyendra Nath Bose alone.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is linked to the field that gives mass to other particles and was found in 2012. Peter Higgs was a British physicist; bosons as a class are named after Bose. Light is carried by photons."
+  },
+  "hi": {
+   "stem": "हिग्स बोसॉन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह प्रकाश का वाहक कण है।\n2. इसे जिनेवा के निकट लार्ज हैड्रॉन कोलाइडर में खोजा गया।\n3. इसका नाम केवल सत्येंद्र नाथ बोस पर रखा गया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह उस क्षेत्र से जुड़ा है जो अन्य कणों को द्रव्यमान देता है और 2012 में खोजा गया। हिग्स ब्रिटिश भौतिकविद् थे; बोसॉन वर्ग का नाम बोस पर है। प्रकाश का वाहक फोटॉन है।"
+  },
+  "pa": {
+   "stem": "ਹਿਗਜ਼ ਬੋਸੋਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਪ੍ਰਕਾਸ਼ ਦਾ ਵਾਹਕ ਕਣ ਹੈ।\n2. ਇਸ ਦੀ ਖੋਜ ਜਨੇਵਾ ਨੇੜੇ ਲਾਰਜ ਹੈਡਰਾਨ ਕੋਲਾਈਡਰ ਵਿੱਚ ਹੋਈ।\n3. ਇਸ ਦਾ ਨਾਂ ਸਿਰਫ਼ ਸਤੇਂਦਰ ਨਾਥ ਬੋਸ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਉਸ ਖੇਤਰ ਨਾਲ ਜੁੜਿਆ ਹੈ ਜੋ ਹੋਰ ਕਣਾਂ ਨੂੰ ਪੁੰਜ ਦਿੰਦਾ ਹੈ ਅਤੇ 2012 ਵਿੱਚ ਲੱਭਿਆ ਗਿਆ। ਹਿਗਜ਼ ਬਰਤਾਨਵੀ ਭੌਤਿਕ ਵਿਗਿਆਨੀ ਸਨ; ਬੋਸੋਨ ਵਰਗ ਦਾ ਨਾਂ ਬੋਸ ਉੱਤੇ ਹੈ। ਪ੍ਰਕਾਸ਼ ਦਾ ਵਾਹਕ ਫੋਟਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-001",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to superconductors, consider the following statements:\n1. They carry current without resistance below a certain temperature.\n2. They pull a magnetic field into themselves.\n3. MRI machines use magnets made from them.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "They push the magnetic field out, which is called the Meissner effect. This is why a magnet can float above one."
+  },
+  "hi": {
+   "stem": "अतिचालकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. एक निश्चित ताप से नीचे इनमें धारा बिना प्रतिरोध के बहती है।\n2. ये चुंबकीय क्षेत्र को अपने भीतर खींचते हैं।\n3. MRI मशीनों में इनसे बने चुंबक लगते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ये चुंबकीय क्षेत्र को बाहर धकेलते हैं, जिसे माइस्नर प्रभाव कहते हैं। इसीलिए इनके ऊपर चुंबक हवा में टिक सकता है।"
+  },
+  "pa": {
+   "stem": "ਸੁਪਰਕੰਡਕਟਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੱਕ ਖ਼ਾਸ ਤਾਪਮਾਨ ਤੋਂ ਹੇਠਾਂ ਇਨ੍ਹਾਂ ਵਿੱਚ ਕਰੰਟ ਬਿਨਾਂ ਰੁਕਾਵਟ ਵਗਦਾ ਹੈ।\n2. ਇਹ ਚੁੰਬਕੀ ਖੇਤਰ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਖਿੱਚਦੇ ਹਨ।\n3. MRI ਮਸ਼ੀਨਾਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੇ ਬਣੇ ਚੁੰਬਕ ਲੱਗਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਚੁੰਬਕੀ ਖੇਤਰ ਨੂੰ ਬਾਹਰ ਧੱਕਦੇ ਹਨ, ਜਿਸ ਨੂੰ ਮਾਈਸਨਰ ਪ੍ਰਭਾਵ ਕਹਿੰਦੇ ਹਨ। ਇਸੇ ਲਈ ਇਨ੍ਹਾਂ ਦੇ ਉੱਪਰ ਚੁੰਬਕ ਹਵਾ ਵਿੱਚ ਟਿਕ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-002",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to graphene, consider the following statements:\n1. It is a single layer of carbon atoms.\n2. It conducts electricity very well.\n3. It is stronger than steel of the same thickness.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Its atoms form a honeycomb pattern. Rolled into a tube it becomes a carbon nanotube, and many layers stacked together make graphite."
+  },
+  "hi": {
+   "stem": "ग्राफीन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह कार्बन परमाणुओं की एक परत है।\n2. यह विद्युत का बहुत अच्छा चालक है।\n3. यह समान मोटाई के इस्पात से अधिक मज़बूत है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इसके परमाणु मधुमक्खी के छत्ते जैसा ढाँचा बनाते हैं। इसे नली के रूप में मोड़ने पर कार्बन नैनोट्यूब और अनेक परतें जमने पर ग्रेफाइट बनता है।"
+  },
+  "pa": {
+   "stem": "ਗ੍ਰਾਫੀਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਕਾਰਬਨ ਦੇ ਪਰਮਾਣੂਆਂ ਦੀ ਇੱਕੋ ਪਰਤ ਹੈ।\n2. ਇਹ ਬਿਜਲੀ ਦਾ ਬਹੁਤ ਵਧੀਆ ਚਾਲਕ ਹੈ।\n3. ਇਹ ਬਰਾਬਰ ਮੋਟਾਈ ਦੇ ਸਟੀਲ ਨਾਲੋਂ ਵੱਧ ਮਜ਼ਬੂਤ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਪਰਮਾਣੂ ਸ਼ਹਿਦ ਦੇ ਛੱਤੇ ਵਰਗਾ ਢਾਂਚਾ ਬਣਾਉਂਦੇ ਹਨ। ਇਸ ਨੂੰ ਨਲੀ ਵਾਂਗ ਮੋੜਨ ਉੱਤੇ ਕਾਰਬਨ ਨੈਨੋਟਿਊਬ ਅਤੇ ਕਈ ਪਰਤਾਂ ਜੁੜਨ ਉੱਤੇ ਗ੍ਰੇਫਾਈਟ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-003",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Material and its special property):\n1. Aerogel – very light and a good heat insulator\n2. Nitinol – returns to its old shape when heated\n3. Quartz crystal – magnetic when cooled\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Quartz is piezoelectric: pressing it produces a voltage. This is used in watches and gas lighters. Nitinol is used in heart stents."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (पदार्थ और उसका विशेष गुण):\n1. एरोजेल – बहुत हल्का और अच्छा ऊष्मारोधी\n2. निटिनॉल – गर्म करने पर पुराने आकार में लौटता है\n3. क्वार्ट्ज़ क्रिस्टल – ठंडा होने पर चुंबकीय\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "क्वार्ट्ज़ पीज़ोइलेक्ट्रिक है: इसे दबाने पर वोल्टता पैदा होती है। इसका प्रयोग घड़ियों और गैस लाइटर में होता है। निटिनॉल हृदय के स्टेंट में लगता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਦਾਰਥ ਅਤੇ ਉਸ ਦਾ ਖ਼ਾਸ ਗੁਣ):\n1. ਐਰੋਜੈੱਲ – ਬਹੁਤ ਹਲਕਾ ਅਤੇ ਗਰਮੀ ਰੋਕਣ ਵਾਲਾ\n2. ਨਿਟੀਨੋਲ – ਗਰਮ ਕਰਨ ਉੱਤੇ ਪੁਰਾਣੀ ਸ਼ਕਲ ਵਿੱਚ ਮੁੜ ਆਉਂਦਾ\n3. ਕੁਆਰਟਜ਼ ਕ੍ਰਿਸਟਲ – ਠੰਢਾ ਹੋਣ ਉੱਤੇ ਚੁੰਬਕੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੁਆਰਟਜ਼ ਪੀਜ਼ੋਇਲੈਕਟ੍ਰਿਕ ਹੈ: ਇਸ ਨੂੰ ਦਬਾਉਣ ਨਾਲ ਵੋਲਟੇਜ ਪੈਦਾ ਹੁੰਦੀ ਹੈ। ਇਹ ਘੜੀਆਂ ਅਤੇ ਗੈਸ ਲਾਈਟਰਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਨਿਟੀਨੋਲ ਦਿਲ ਦੇ ਸਟੈਂਟ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-004",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to quantum dots, consider the following statements:\n1. They are tiny semiconductor crystals.\n2. Their colour depends on their size.\n3. They are used in television screens.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Smaller dots glow blue and larger ones glow red. Their discovery won the 2023 Nobel Prize in Chemistry."
+  },
+  "hi": {
+   "stem": "क्वांटम डॉट्स के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये अर्धचालक के अत्यंत सूक्ष्म क्रिस्टल हैं।\n2. इनका रंग इनके आकार पर निर्भर करता है।\n3. इनका प्रयोग टेलीविज़न स्क्रीन में होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "छोटे डॉट नीले और बड़े लाल चमकते हैं। इनकी खोज को रसायन का 2023 का नोबेल पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਕੁਆਂਟਮ ਡੌਟਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਅਰਧਚਾਲਕ ਦੇ ਬਹੁਤ ਹੀ ਛੋਟੇ ਕ੍ਰਿਸਟਲ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਦਾ ਰੰਗ ਇਨ੍ਹਾਂ ਦੇ ਆਕਾਰ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।\n3. ਇਹ ਟੈਲੀਵਿਜ਼ਨ ਦੀਆਂ ਸਕਰੀਨਾਂ ਵਿੱਚ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਛੋਟੇ ਡੌਟ ਨੀਲੇ ਅਤੇ ਵੱਡੇ ਲਾਲ ਚਮਕਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਦੀ ਖੋਜ ਨੂੰ ਰਸਾਇਣ ਵਿਗਿਆਨ ਦਾ 2023 ਦਾ ਨੋਬਲ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-005",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to solar cells, consider the following statements:\n1. Silicon cells turn almost all sunlight into electricity.\n2. Perovskite cells can be made as thin films.\n3. Moisture damages perovskite cells.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Common silicon panels convert only about a fifth of sunlight. Tandem cells place perovskite over silicon to capture more of it."
+  },
+  "hi": {
+   "stem": "सौर सेलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सिलिकॉन सेल लगभग सारे सूर्य प्रकाश को बिजली में बदलते हैं।\n2. पेरोव्स्काइट सेल पतली फिल्म के रूप में बनाए जा सकते हैं।\n3. नमी पेरोव्स्काइट सेलों को नुकसान पहुँचाती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "सामान्य सिलिकॉन पैनल प्रकाश का लगभग पाँचवाँ भाग ही बदलते हैं। टैंडम सेल में सिलिकॉन पर पेरोव्स्काइट की परत रखकर अधिक प्रकाश पकड़ा जाता है।"
+  },
+  "pa": {
+   "stem": "ਸੂਰਜੀ ਸੈੱਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਿਲੀਕਾਨ ਸੈੱਲ ਲਗਭਗ ਸਾਰੀ ਧੁੱਪ ਨੂੰ ਬਿਜਲੀ ਵਿੱਚ ਬਦਲ ਦਿੰਦੇ ਹਨ।\n2. ਪੇਰੋਵਸਕਾਈਟ ਸੈੱਲ ਪਤਲੀ ਪਰਤ ਦੇ ਰੂਪ ਵਿੱਚ ਬਣਾਏ ਜਾ ਸਕਦੇ ਹਨ।\n3. ਨਮੀ ਪੇਰੋਵਸਕਾਈਟ ਸੈੱਲਾਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਆਮ ਸਿਲੀਕਾਨ ਪੈਨਲ ਧੁੱਪ ਦਾ ਲਗਭਗ ਪੰਜਵਾਂ ਹਿੱਸਾ ਹੀ ਬਦਲਦੇ ਹਨ। ਟੈਂਡਮ ਸੈੱਲ ਵਿੱਚ ਸਿਲੀਕਾਨ ਉੱਤੇ ਪੇਰੋਵਸਕਾਈਟ ਦੀ ਪਰਤ ਰੱਖ ਕੇ ਵੱਧ ਪ੍ਰਕਾਸ਼ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP005-006",
+  "cpId": "UPSC-SCI-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to rare earth elements, consider the following statements:\n1. There are seventeen of them.\n2. All of them are rarer than gold in the Earth's crust.\n3. Neodymium is used in strong permanent magnets.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are fairly common but seldom found in rich deposits, so mining them is hard. In India monazite sand is the main source."
+  },
+  "hi": {
+   "stem": "दुर्लभ मृदा तत्वों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनकी संख्या सत्रह है।\n2. भूपर्पटी में ये सभी सोने से भी कम मिलते हैं।\n3. नियोडिमियम का प्रयोग शक्तिशाली स्थायी चुंबकों में होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये काफी मात्रा में मिलते हैं, पर समृद्ध निक्षेप कम हैं, इसलिए खनन कठिन है। भारत में मोनाज़ाइट रेत इनका मुख्य स्रोत है।"
+  },
+  "pa": {
+   "stem": "ਦੁਰਲੱਭ ਮਿੱਟੀ ਤੱਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਸਤਾਰਾਂ ਹੈ।\n2. ਧਰਤੀ ਦੀ ਪੇਪੜੀ ਵਿੱਚ ਇਹ ਸਾਰੇ ਸੋਨੇ ਤੋਂ ਵੀ ਘੱਟ ਮਿਲਦੇ ਹਨ।\n3. ਨਿਓਡੀਮੀਅਮ ਤਾਕਤਵਰ ਸਥਾਈ ਚੁੰਬਕਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਕਾਫ਼ੀ ਮਾਤਰਾ ਵਿੱਚ ਮਿਲਦੇ ਹਨ, ਪਰ ਭਰਪੂਰ ਭੰਡਾਰ ਘੱਟ ਹਨ, ਇਸ ਲਈ ਖੁਦਾਈ ਔਖੀ ਹੈ। ਭਾਰਤ ਵਿੱਚ ਮੋਨਾਜ਼ਾਈਟ ਰੇਤ ਇਨ੍ਹਾਂ ਦਾ ਮੁੱਖ ਸਰੋਤ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP006-001",
+  "cpId": "UPSC-SCI-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to metal-organic frameworks, consider the following statements:\n1. They have large empty spaces inside.\n2. They can collect water from dry desert air.\n3. They cannot hold gases such as carbon dioxide.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Metal ions act as corners and carbon-based molecules join them. They can trap or store gases, and their makers won the 2025 Nobel Prize in Chemistry."
+  },
+  "hi": {
+   "stem": "धातु-कार्बनिक ढाँचों (MOF) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनके भीतर बड़े रिक्त स्थान होते हैं।\n2. ये मरुस्थल की सूखी वायु से पानी एकत्र कर सकते हैं।\n3. ये कार्बन डाइऑक्साइड जैसी गैसों को नहीं रोक सकते।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "धातु आयन कोनों का काम करते हैं और कार्बनिक अणु उन्हें जोड़ते हैं। ये गैसों को पकड़ या संचित कर सकते हैं और इनके विकास को रसायन का 2025 का नोबेल मिला।"
+  },
+  "pa": {
+   "stem": "ਧਾਤ-ਕਾਰਬਨਿਕ ਢਾਂਚਿਆਂ (MOF) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੇ ਅੰਦਰ ਵੱਡੀਆਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ।\n2. ਇਹ ਮਾਰੂਥਲ ਦੀ ਸੁੱਕੀ ਹਵਾ ਵਿੱਚੋਂ ਪਾਣੀ ਇਕੱਠਾ ਕਰ ਸਕਦੇ ਹਨ।\n3. ਇਹ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਵਰਗੀਆਂ ਗੈਸਾਂ ਨੂੰ ਨਹੀਂ ਸਾਂਭ ਸਕਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਧਾਤ ਦੇ ਆਇਨ ਕੋਨਿਆਂ ਦਾ ਕੰਮ ਕਰਦੇ ਹਨ ਅਤੇ ਕਾਰਬਨਿਕ ਅਣੂ ਉਨ੍ਹਾਂ ਨੂੰ ਜੋੜਦੇ ਹਨ। ਇਹ ਗੈਸਾਂ ਨੂੰ ਫੜ ਜਾਂ ਸਾਂਭ ਸਕਦੇ ਹਨ ਅਤੇ ਇਨ੍ਹਾਂ ਦੇ ਵਿਕਾਸ ਨੂੰ ਰਸਾਇਣ ਵਿਗਿਆਨ ਦਾ 2025 ਦਾ ਨੋਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP006-002",
+  "cpId": "UPSC-SCI-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to reverse osmosis water purifiers, consider the following statements:\n1. Pressure pushes water through a membrane.\n2. They remove useful minerals as well as harmful salts.\n3. They waste no water.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A large share of the water leaves as salty waste. These purifiers suit water with many dissolved salts, not water that is already low in them."
+  },
+  "hi": {
+   "stem": "रिवर्स ऑस्मोसिस जल शोधकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दाब पानी को झिल्ली के पार धकेलता है।\n2. ये हानिकारक लवणों के साथ उपयोगी खनिज भी निकाल देते हैं।\n3. इनमें पानी बिल्कुल बर्बाद नहीं होता।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "पानी का बड़ा भाग खारे अपशिष्ट के रूप में निकलता है। ये अधिक घुलित लवण वाले पानी के लिए उपयुक्त हैं, कम लवण वाले पानी के लिए नहीं।"
+  },
+  "pa": {
+   "stem": "ਰਿਵਰਸ ਓਸਮੋਸਿਸ (RO) ਵਾਲੇ ਪਾਣੀ ਸ਼ੁੱਧ ਕਰਨ ਦੇ ਯੰਤਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਦਬਾਅ ਪਾਣੀ ਨੂੰ ਝਿੱਲੀ ਵਿੱਚੋਂ ਲੰਘਾਉਂਦਾ ਹੈ।\n2. ਇਹ ਨੁਕਸਾਨਦੇਹ ਲੂਣਾਂ ਦੇ ਨਾਲ ਲਾਭਦਾਇਕ ਖਣਿਜ ਵੀ ਕੱਢ ਦਿੰਦੇ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਵਿੱਚ ਪਾਣੀ ਬਿਲਕੁਲ ਬਰਬਾਦ ਨਹੀਂ ਹੁੰਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪਾਣੀ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਖਾਰੇ ਫਾਲਤੂ ਪਾਣੀ ਵਜੋਂ ਨਿਕਲ ਜਾਂਦਾ ਹੈ। ਇਹ ਵੱਧ ਘੁਲੇ ਲੂਣਾਂ ਵਾਲੇ ਪਾਣੀ ਲਈ ਢੁਕਵੇਂ ਹਨ, ਘੱਟ ਲੂਣਾਂ ਵਾਲੇ ਪਾਣੀ ਲਈ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP006-003",
+  "cpId": "UPSC-SCI-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to PFAS or 'forever chemicals', consider the following statements:\n1. They contain very strong carbon-fluorine bonds.\n2. Sunlight breaks them down within weeks.\n3. They have been used in non-stick and waterproof products.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They stay in soil, water and the body for years because the bonds hardly break in nature."
+  },
+  "hi": {
+   "stem": "PFAS अर्थात 'फॉरएवर केमिकल्स' के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनमें कार्बन-फ्लोरीन के बहुत मज़बूत बंध होते हैं।\n2. सूर्य का प्रकाश इन्हें कुछ सप्ताह में तोड़ देता है।\n3. इनका प्रयोग नॉन-स्टिक और जलरोधी वस्तुओं में होता रहा है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये मिट्टी, पानी और शरीर में वर्षों तक बने रहते हैं, क्योंकि प्रकृति में ये बंध मुश्किल से टूटते हैं।"
+  },
+  "pa": {
+   "stem": "PFAS ਭਾਵ 'ਸਦਾ ਰਹਿਣ ਵਾਲੇ ਰਸਾਇਣਾਂ' ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਵਿੱਚ ਕਾਰਬਨ-ਫਲੋਰੀਨ ਦੇ ਬਹੁਤ ਮਜ਼ਬੂਤ ਬੰਧਨ ਹੁੰਦੇ ਹਨ।\n2. ਧੁੱਪ ਇਨ੍ਹਾਂ ਨੂੰ ਕੁਝ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਤੋੜ ਦਿੰਦੀ ਹੈ।\n3. ਇਹ ਨਾਨ-ਸਟਿੱਕ ਅਤੇ ਪਾਣੀ ਰੋਕਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਵਿੱਚ ਵਰਤੇ ਜਾਂਦੇ ਰਹੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਮਿੱਟੀ, ਪਾਣੀ ਅਤੇ ਸਰੀਰ ਵਿੱਚ ਸਾਲਾਂ ਤੱਕ ਟਿਕੇ ਰਹਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ ਕੁਦਰਤ ਵਿੱਚ ਇਹ ਬੰਧਨ ਮੁਸ਼ਕਲ ਨਾਲ ਟੁੱਟਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP006-004",
+  "cpId": "UPSC-SCI-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Substance and its common use):\n1. Silver iodide – cloud seeding\n2. Zeolite – artificial sweetener\n3. Calcium carbide – fire extinguisher\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Zeolites soften water and act as catalysts. Calcium carbide gives acetylene; its use for ripening fruit is banned in India."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (पदार्थ और उसका सामान्य उपयोग):\n1. सिल्वर आयोडाइड – कृत्रिम वर्षा\n2. ज़ियोलाइट – कृत्रिम मिठास\n3. कैल्शियम कार्बाइड – अग्निशामक\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ज़ियोलाइट जल को मृदु करता है और उत्प्रेरक का काम करता है। कैल्शियम कार्बाइड से एसिटिलीन बनती है; फल पकाने में इसका प्रयोग भारत में प्रतिबंधित है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਦਾਰਥ ਅਤੇ ਉਸ ਦੀ ਆਮ ਵਰਤੋਂ):\n1. ਸਿਲਵਰ ਆਇਓਡਾਈਡ – ਬਨਾਉਟੀ ਮੀਂਹ\n2. ਜ਼ੀਓਲਾਈਟ – ਬਨਾਉਟੀ ਮਿਠਾਸ\n3. ਕੈਲਸ਼ੀਅਮ ਕਾਰਬਾਈਡ – ਅੱਗ ਬੁਝਾਊ ਯੰਤਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜ਼ੀਓਲਾਈਟ ਪਾਣੀ ਨੂੰ ਹਲਕਾ ਕਰਦਾ ਹੈ ਅਤੇ ਉਤਪ੍ਰੇਰਕ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ। ਕੈਲਸ਼ੀਅਮ ਕਾਰਬਾਈਡ ਤੋਂ ਐਸੀਟਿਲੀਨ ਬਣਦੀ ਹੈ; ਫਲ ਪਕਾਉਣ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਭਾਰਤ ਵਿੱਚ ਪਾਬੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP007-001",
+  "cpId": "UPSC-SCI-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to sodium-ion batteries compared with lithium-ion ones, consider the following statements:\n1. Their main raw material is easier to find.\n2. They store more energy for the same weight.\n3. They cannot be recharged.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are rechargeable and cheaper to supply, but heavier for the same energy. They suit power storage and short-range vehicles."
+  },
+  "hi": {
+   "stem": "लिथियम-आयन की तुलना में सोडियम-आयन बैटरियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनका मुख्य कच्चा माल अधिक सुलभ है।\n2. समान भार में ये अधिक ऊर्जा संचित करती हैं।\n3. इन्हें पुनः चार्ज नहीं किया जा सकता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये पुनः चार्ज होती हैं और इनका कच्चा माल सस्ता है, पर समान ऊर्जा के लिए भारी होती हैं। ये बिजली भंडारण और कम दूरी के वाहनों के लिए उपयुक्त हैं।"
+  },
+  "pa": {
+   "stem": "ਲਿਥੀਅਮ-ਆਇਨ ਦੇ ਮੁਕਾਬਲੇ ਸੋਡੀਅਮ-ਆਇਨ ਬੈਟਰੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦਾ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਵੱਧ ਸੌਖਾ ਮਿਲਦਾ ਹੈ।\n2. ਬਰਾਬਰ ਭਾਰ ਵਿੱਚ ਇਹ ਵੱਧ ਊਰਜਾ ਸਾਂਭਦੀਆਂ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਨੂੰ ਮੁੜ ਚਾਰਜ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਮੁੜ ਚਾਰਜ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਇਨ੍ਹਾਂ ਦਾ ਕੱਚਾ ਮਾਲ ਸਸਤਾ ਹੈ, ਪਰ ਬਰਾਬਰ ਊਰਜਾ ਲਈ ਭਾਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਇਹ ਬਿਜਲੀ ਸਾਂਭਣ ਅਤੇ ਘੱਟ ਦੂਰੀ ਵਾਲੇ ਵਾਹਨਾਂ ਲਈ ਢੁਕਵੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP007-002",
+  "cpId": "UPSC-SCI-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to lithium-ion batteries, consider the following statements:\n1. Graphite is commonly used for the negative electrode.\n2. All of them need cobalt.\n3. Overheating can lead to a fire that feeds itself.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Lithium iron phosphate batteries have no cobalt and are safer. The self-feeding heating is called thermal runaway."
+  },
+  "hi": {
+   "stem": "लिथियम-आयन बैटरियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ऋण इलेक्ट्रोड में सामान्यतः ग्रेफाइट लगता है।\n2. इन सभी में कोबाल्ट आवश्यक है।\n3. अधिक गर्म होने पर इनमें स्वयं बढ़ने वाली आग लग सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "लिथियम आयरन फॉस्फेट बैटरियों में कोबाल्ट नहीं होता और वे अधिक सुरक्षित हैं। स्वयं बढ़ती गर्मी को थर्मल रनअवे कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਲਿਥੀਅਮ-ਆਇਨ ਬੈਟਰੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਿਣ ਇਲੈਕਟ੍ਰੋਡ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਗ੍ਰੇਫਾਈਟ ਲੱਗਦਾ ਹੈ।\n2. ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਵਿੱਚ ਕੋਬਾਲਟ ਜ਼ਰੂਰੀ ਹੈ।\n3. ਵੱਧ ਗਰਮ ਹੋਣ ਉੱਤੇ ਇਨ੍ਹਾਂ ਵਿੱਚ ਆਪੇ ਵਧਣ ਵਾਲੀ ਅੱਗ ਲੱਗ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਲਿਥੀਅਮ ਆਇਰਨ ਫਾਸਫੇਟ ਬੈਟਰੀਆਂ ਵਿੱਚ ਕੋਬਾਲਟ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਉਹ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹਨ। ਆਪੇ ਵਧਦੀ ਗਰਮੀ ਨੂੰ ਥਰਮਲ ਰਨਅਵੇ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP007-003",
+  "cpId": "UPSC-SCI-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: A supercapacitor charges much faster than an ordinary battery.\nStatement-II: A supercapacitor stores less energy than a battery of the same weight.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "It charges fast because it holds charge on the surface of its plates and needs no slow chemical reaction. It is used where short bursts of power are needed, as in buses that brake often."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: सुपरकैपेसिटर सामान्य बैटरी से बहुत तेज़ चार्ज होता है।\nकथन-II: सुपरकैपेसिटर समान भार की बैटरी से कम ऊर्जा संचित करता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह इसलिए तेज़ चार्ज होता है कि आवेश प्लेटों की सतह पर रहता है और धीमी रासायनिक क्रिया नहीं चाहिए। जहाँ थोड़ी देर के लिए अधिक शक्ति चाहिए, जैसे बार-बार रुकने वाली बसों में, वहाँ यह लगता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਸੁਪਰਕੈਪੇਸਿਟਰ ਆਮ ਬੈਟਰੀ ਨਾਲੋਂ ਬਹੁਤ ਛੇਤੀ ਚਾਰਜ ਹੁੰਦਾ ਹੈ।\nਬਿਆਨ-II: ਸੁਪਰਕੈਪੇਸਿਟਰ ਬਰਾਬਰ ਭਾਰ ਦੀ ਬੈਟਰੀ ਨਾਲੋਂ ਘੱਟ ਊਰਜਾ ਸਾਂਭਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਇਸ ਲਈ ਛੇਤੀ ਚਾਰਜ ਹੁੰਦਾ ਹੈ ਕਿ ਚਾਰਜ ਪਲੇਟਾਂ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਕਿਸੇ ਹੌਲੀ ਰਸਾਇਣਕ ਕਿਰਿਆ ਦੀ ਲੋੜ ਨਹੀਂ ਪੈਂਦੀ। ਜਿੱਥੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਵੱਧ ਤਾਕਤ ਚਾਹੀਦੀ ਹੈ, ਜਿਵੇਂ ਵਾਰ-ਵਾਰ ਰੁਕਣ ਵਾਲੀਆਂ ਬੱਸਾਂ ਵਿੱਚ, ਉੱਥੇ ਇਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP007-004",
+  "cpId": "UPSC-SCI-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to a hydrogen fuel cell, consider the following statements:\n1. It burns hydrogen in a flame to make steam.\n2. It gives direct current.\n3. It works as long as fuel is supplied.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It joins hydrogen with oxygen through a chemical reaction without burning. Unlike a battery it does not need recharging."
+  },
+  "hi": {
+   "stem": "हाइड्रोजन ईंधन सेल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह भाप बनाने के लिए हाइड्रोजन को लौ में जलाता है।\n2. यह दिष्ट धारा देता है।\n3. ईंधन मिलने तक यह काम करता रहता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह बिना दहन के रासायनिक क्रिया से हाइड्रोजन को ऑक्सीजन से जोड़ता है। बैटरी की तरह इसे चार्ज नहीं करना पड़ता।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡ੍ਰੋਜਨ ਬਾਲਣ ਸੈੱਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਭਾਫ਼ ਬਣਾਉਣ ਲਈ ਹਾਈਡ੍ਰੋਜਨ ਨੂੰ ਲਾਟ ਵਿੱਚ ਸਾੜਦਾ ਹੈ।\n2. ਇਹ ਸਿੱਧੀ ਧਾਰਾ (DC) ਦਿੰਦਾ ਹੈ।\n3. ਜਦੋਂ ਤੱਕ ਬਾਲਣ ਮਿਲਦਾ ਰਹੇ ਇਹ ਕੰਮ ਕਰਦਾ ਰਹਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਬਿਨਾਂ ਸਾੜੇ ਰਸਾਇਣਕ ਕਿਰਿਆ ਰਾਹੀਂ ਹਾਈਡ੍ਰੋਜਨ ਨੂੰ ਆਕਸੀਜਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਬੈਟਰੀ ਵਾਂਗ ਇਸ ਨੂੰ ਚਾਰਜ ਨਹੀਂ ਕਰਨਾ ਪੈਂਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP007-005",
+  "cpId": "UPSC-SCI-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Fuel and its main part):\n1. LNG – methane\n2. LPG – propane and butane\n3. Syngas – carbon monoxide and hydrogen\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Syngas is made by heating coal or farm waste with limited oxygen and steam. It can be turned into methanol, ammonia or hydrogen."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (ईंधन और उसका मुख्य घटक):\n1. LNG – मीथेन\n2. LPG – प्रोपेन और ब्यूटेन\n3. सिनगैस – कार्बन मोनोऑक्साइड और हाइड्रोजन\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सिनगैस कोयले या कृषि अपशिष्ट को सीमित ऑक्सीजन और भाप के साथ गर्म करने से बनती है। इससे मेथनॉल, अमोनिया या हाइड्रोजन बनाई जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਬਾਲਣ ਅਤੇ ਉਸ ਦਾ ਮੁੱਖ ਹਿੱਸਾ):\n1. LNG – ਮੀਥੇਨ\n2. LPG – ਪ੍ਰੋਪੇਨ ਅਤੇ ਬਿਊਟੇਨ\n3. ਸਿਨਗੈਸ – ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਅਤੇ ਹਾਈਡ੍ਰੋਜਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਿਨਗੈਸ ਕੋਲੇ ਜਾਂ ਖੇਤੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਨੂੰ ਸੀਮਤ ਆਕਸੀਜਨ ਅਤੇ ਭਾਫ਼ ਨਾਲ ਗਰਮ ਕਰਕੇ ਬਣਦੀ ਹੈ। ਇਸ ਤੋਂ ਮੀਥੇਨੌਲ, ਅਮੋਨੀਆ ਜਾਂ ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਈ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP008-001",
+  "cpId": "UPSC-SCI-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to CRISPR-Cas9 gene editing, consider the following statements:\n1. A guide RNA leads the enzyme to the chosen place.\n2. It came from a defence system found in bacteria.\n3. It always adds a gene from another species.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It can simply switch off a gene without adding foreign DNA. The first approved CRISPR treatment is for sickle cell disease and thalassaemia."
+  },
+  "hi": {
+   "stem": "CRISPR-Cas9 जीन संपादन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. गाइड RNA एंज़ाइम को चुने हुए स्थान तक ले जाता है।\n2. यह जीवाणुओं की एक रक्षा प्रणाली से निकली है।\n3. यह सदा किसी दूसरी प्रजाति का जीन जोड़ती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह बाहरी DNA जोड़े बिना केवल किसी जीन को निष्क्रिय भी कर सकती है। पहला स्वीकृत CRISPR उपचार सिकल सेल रोग और थैलेसीमिया के लिए है।"
+  },
+  "pa": {
+   "stem": "CRISPR-Cas9 ਜੀਨ ਸੋਧ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗਾਈਡ RNA ਐਂਜ਼ਾਈਮ ਨੂੰ ਚੁਣੀ ਹੋਈ ਥਾਂ ਤੱਕ ਲੈ ਜਾਂਦਾ ਹੈ।\n2. ਇਹ ਬੈਕਟੀਰੀਆ ਦੀ ਇੱਕ ਬਚਾਅ ਪ੍ਰਣਾਲੀ ਤੋਂ ਨਿਕਲੀ ਹੈ।\n3. ਇਹ ਹਮੇਸ਼ਾ ਕਿਸੇ ਹੋਰ ਪ੍ਰਜਾਤੀ ਦਾ ਜੀਨ ਜੋੜਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਬਾਹਰੀ DNA ਜੋੜੇ ਬਿਨਾਂ ਸਿਰਫ਼ ਕਿਸੇ ਜੀਨ ਨੂੰ ਬੰਦ ਵੀ ਕਰ ਸਕਦੀ ਹੈ। ਪਹਿਲਾ ਮਨਜ਼ੂਰਸ਼ੁਦਾ CRISPR ਇਲਾਜ ਸਿਕਲ ਸੈੱਲ ਰੋਗ ਅਤੇ ਥੈਲੇਸੀਮੀਆ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP008-002",
+  "cpId": "UPSC-SCI-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to mitochondrial DNA in humans, consider the following statements:\n1. It is normally passed on by the mother.\n2. It is found inside the nucleus.\n3. It carries most of our genes.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is a small ring with only 37 genes. In mitochondrial replacement, a donor egg with healthy mitochondria helps to avoid certain inherited diseases."
+  },
+  "hi": {
+   "stem": "मनुष्य के माइटोकॉन्ड्रियल DNA के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह सामान्यतः माता से मिलता है।\n2. यह केंद्रक के भीतर मिलता है।\n3. इसमें हमारे अधिकांश जीन होते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह केवल 37 जीन वाला छोटा वलय है। माइटोकॉन्ड्रिया प्रतिस्थापन में स्वस्थ माइटोकॉन्ड्रिया वाला दाता अंडाणु कुछ वंशागत रोगों से बचाता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਦੇ ਮਾਈਟੋਕਾਂਡਰੀਅਲ DNA ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਮਾਂ ਤੋਂ ਮਿਲਦਾ ਹੈ।\n2. ਇਹ ਸੈੱਲ ਦੇ ਕੇਂਦਰਕ ਦੇ ਅੰਦਰ ਮਿਲਦਾ ਹੈ।\n3. ਇਸ ਵਿੱਚ ਸਾਡੇ ਜ਼ਿਆਦਾਤਰ ਜੀਨ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ 37 ਜੀਨਾਂ ਵਾਲਾ ਛੋਟਾ ਛੱਲਾ ਹੈ। ਮਾਈਟੋਕਾਂਡਰੀਆ ਬਦਲਣ ਦੀ ਵਿਧੀ ਵਿੱਚ ਸਿਹਤਮੰਦ ਮਾਈਟੋਕਾਂਡਰੀਆ ਵਾਲਾ ਦਾਨੀ ਅੰਡਾ ਕੁਝ ਵਿਰਾਸਤੀ ਰੋਗਾਂ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP008-003",
+  "cpId": "UPSC-SCI-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Term and its meaning):\n1. Genome – all the genetic material of an organism\n2. Epigenetics – change in gene activity without a change in the DNA sequence\n3. Telomere – place where proteins are made\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Telomeres are the protective ends of chromosomes and grow shorter as cells divide. Proteins are made on ribosomes."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (शब्द और उसका अर्थ):\n1. जीनोम – किसी जीव का संपूर्ण आनुवंशिक पदार्थ\n2. एपिजेनेटिक्स – DNA क्रम बदले बिना जीन की सक्रियता में परिवर्तन\n3. टेलोमियर – प्रोटीन बनने का स्थान\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "टेलोमियर गुणसूत्रों के रक्षक सिरे हैं और कोशिका विभाजन के साथ छोटे होते जाते हैं। प्रोटीन राइबोसोम पर बनते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ):\n1. ਜੀਨੋਮ – ਕਿਸੇ ਜੀਵ ਦਾ ਸਾਰਾ ਜੈਨੇਟਿਕ ਪਦਾਰਥ\n2. ਐਪੀਜੈਨੇਟਿਕਸ – DNA ਦੀ ਤਰਤੀਬ ਬਦਲੇ ਬਿਨਾਂ ਜੀਨ ਦੇ ਕੰਮ ਵਿੱਚ ਤਬਦੀਲੀ\n3. ਟੇਲੋਮੀਅਰ – ਪ੍ਰੋਟੀਨ ਬਣਨ ਦੀ ਥਾਂ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟੇਲੋਮੀਅਰ ਗੁਣਸੂਤਰਾਂ ਦੇ ਰਾਖੇ ਸਿਰੇ ਹਨ ਅਤੇ ਸੈੱਲਾਂ ਦੇ ਵੰਡੇ ਜਾਣ ਨਾਲ ਛੋਟੇ ਹੁੰਦੇ ਜਾਂਦੇ ਹਨ। ਪ੍ਰੋਟੀਨ ਰਾਈਬੋਸੋਮ ਉੱਤੇ ਬਣਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP008-004",
+  "cpId": "UPSC-SCI-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to microRNA, consider the following statements:\n1. It carries the code for making large proteins.\n2. It controls how much protein some genes produce.\n3. It was first found in a roundworm.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is a very short RNA that does not code for protein. Its discoverers, Ambros and Ruvkun, won the 2024 Nobel Prize in Medicine."
+  },
+  "hi": {
+   "stem": "माइक्रो RNA के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें बड़े प्रोटीन बनाने का कूट होता है।\n2. यह नियंत्रित करता है कि कुछ जीन कितना प्रोटीन बनाएँ।\n3. यह सबसे पहले एक गोलकृमि में मिला।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह बहुत छोटा RNA है जिससे प्रोटीन नहीं बनता। इसके खोजकर्ता एम्ब्रोस और रुवकुन को चिकित्सा का 2024 का नोबेल मिला।"
+  },
+  "pa": {
+   "stem": "ਮਾਈਕ੍ਰੋ RNA ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਵੱਡੇ ਪ੍ਰੋਟੀਨ ਬਣਾਉਣ ਦਾ ਕੋਡ ਹੁੰਦਾ ਹੈ।\n2. ਇਹ ਕਾਬੂ ਕਰਦਾ ਹੈ ਕਿ ਕੁਝ ਜੀਨ ਕਿੰਨਾ ਪ੍ਰੋਟੀਨ ਬਣਾਉਣ।\n3. ਇਹ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਗੋਲ ਕੀੜੇ ਵਿੱਚ ਮਿਲਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਬਹੁਤ ਛੋਟਾ RNA ਹੈ ਜਿਸ ਤੋਂ ਪ੍ਰੋਟੀਨ ਨਹੀਂ ਬਣਦਾ। ਇਸ ਦੇ ਖੋਜੀ ਐਂਬਰੋਸ ਅਤੇ ਰੁਵਕੁਨ ਨੂੰ ਚਿਕਿਤਸਾ ਦਾ 2024 ਦਾ ਨੋਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP008-005",
+  "cpId": "UPSC-SCI-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to stem cells, consider the following statements:\n1. They can divide and turn into other kinds of cells.\n2. Adult bone marrow contains them.\n3. They can be obtained only from embryos.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "They are also found in cord blood, and ordinary skin cells can be changed back into stem cells. Bone marrow transplants for blood cancer depend on them."
+  },
+  "hi": {
+   "stem": "स्टेम कोशिकाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये विभाजित होकर दूसरे प्रकार की कोशिकाओं में बदल सकती हैं।\n2. वयस्क की अस्थि मज्जा में ये होती हैं।\n3. इन्हें केवल भ्रूण से प्राप्त किया जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ये गर्भनाल के रक्त में भी मिलती हैं और सामान्य त्वचा कोशिकाओं को भी स्टेम कोशिका में बदला जा सकता है। रक्त कैंसर में अस्थि मज्जा प्रत्यारोपण इन्हीं पर निर्भर है।"
+  },
+  "pa": {
+   "stem": "ਸਟੈੱਮ ਸੈੱਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਵੰਡੇ ਜਾ ਕੇ ਹੋਰ ਕਿਸਮ ਦੇ ਸੈੱਲਾਂ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹਨ।\n2. ਬਾਲਗ਼ ਦੇ ਹੱਡੀਆਂ ਦੇ ਗੁੱਦੇ ਵਿੱਚ ਇਹ ਹੁੰਦੇ ਹਨ।\n3. ਇਹ ਸਿਰਫ਼ ਭਰੂਣ ਤੋਂ ਹੀ ਲਏ ਜਾ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਗਰਭਨਾਲ ਦੇ ਖ਼ੂਨ ਵਿੱਚ ਵੀ ਮਿਲਦੇ ਹਨ ਅਤੇ ਚਮੜੀ ਦੇ ਆਮ ਸੈੱਲਾਂ ਨੂੰ ਵੀ ਸਟੈੱਮ ਸੈੱਲਾਂ ਵਿੱਚ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਖ਼ੂਨ ਦੇ ਕੈਂਸਰ ਵਿੱਚ ਹੱਡੀ ਦੇ ਗੁੱਦੇ ਦਾ ਟ੍ਰਾਂਸਪਲਾਂਟ ਇਨ੍ਹਾਂ ਉੱਤੇ ਨਿਰਭਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP009-001",
+  "cpId": "UPSC-SCI-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to India's genome-edited rice varieties announced in 2025, consider the following statements:\n1. One of them is DRR Dhan 100, also called Kamala.\n2. They contain no gene from another species.\n3. Institutes of the Indian Council of Agricultural Research developed them.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The other variety is Pusa DST Rice 1. India exempts such edited plants from the strict rules made for genetically modified crops."
+  },
+  "hi": {
+   "stem": "भारत की 2025 में घोषित जीनोम-संपादित धान किस्मों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनमें एक DRR धान 100 है, जिसे कमला भी कहते हैं।\n2. इनमें किसी दूसरी प्रजाति का जीन नहीं है।\n3. इन्हें भारतीय कृषि अनुसंधान परिषद के संस्थानों ने विकसित किया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दूसरी किस्म पूसा DST राइस 1 है। भारत ऐसे संपादित पौधों को आनुवंशिक रूप से संशोधित फसलों के कठोर नियमों से छूट देता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀਆਂ 2025 ਵਿੱਚ ਐਲਾਨੀਆਂ ਜੀਨੋਮ-ਸੋਧੀਆਂ ਝੋਨੇ ਦੀਆਂ ਕਿਸਮਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ DRR ਧਾਨ 100 ਹੈ, ਜਿਸ ਨੂੰ ਕਮਲਾ ਵੀ ਕਹਿੰਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਵਿੱਚ ਕਿਸੇ ਹੋਰ ਪ੍ਰਜਾਤੀ ਦਾ ਜੀਨ ਨਹੀਂ ਹੈ।\n3. ਇਨ੍ਹਾਂ ਨੂੰ ਭਾਰਤੀ ਖੇਤੀ ਖੋਜ ਪਰਿਸ਼ਦ (ICAR) ਦੀਆਂ ਸੰਸਥਾਵਾਂ ਨੇ ਤਿਆਰ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੂਜੀ ਕਿਸਮ ਪੂਸਾ DST ਰਾਈਸ 1 ਹੈ। ਭਾਰਤ ਅਜਿਹੇ ਸੋਧੇ ਪੌਦਿਆਂ ਨੂੰ ਜੀਨ-ਬਦਲੀਆਂ (GM) ਫ਼ਸਲਾਂ ਦੇ ਸਖ਼ਤ ਨਿਯਮਾਂ ਤੋਂ ਛੋਟ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP009-002",
+  "cpId": "UPSC-SCI-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to genetically modified crops in India, consider the following statements:\n1. Bt cotton is the only one allowed for commercial growing.\n2. The approval committee works under the Ministry of Agriculture.\n3. Bt brinjal has been on hold since 2010.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Genetic Engineering Appraisal Committee works under the Environment Ministry, using powers given by the Environment (Protection) Act, 1986."
+  },
+  "hi": {
+   "stem": "भारत में आनुवंशिक रूप से संशोधित फसलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. व्यावसायिक खेती के लिए केवल बीटी कपास की अनुमति है।\n2. स्वीकृति देने वाली समिति कृषि मंत्रालय के अधीन है।\n3. बीटी बैंगन पर 2010 से रोक है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "जेनेटिक इंजीनियरिंग मूल्यांकन समिति पर्यावरण (संरक्षण) अधिनियम, 1986 की शक्तियों से पर्यावरण मंत्रालय के अधीन काम करती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਜੀਨ-ਬਦਲੀਆਂ (GM) ਫ਼ਸਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਪਾਰਕ ਖੇਤੀ ਲਈ ਸਿਰਫ਼ ਬੀਟੀ ਕਪਾਹ ਦੀ ਆਗਿਆ ਹੈ।\n2. ਪ੍ਰਵਾਨਗੀ ਦੇਣ ਵਾਲੀ ਕਮੇਟੀ ਖੇਤੀਬਾੜੀ ਮੰਤਰਾਲੇ ਅਧੀਨ ਹੈ।\n3. ਬੀਟੀ ਬੈਂਗਣ ਉੱਤੇ 2010 ਤੋਂ ਰੋਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਜੈਨੇਟਿਕ ਇੰਜੀਨੀਅਰਿੰਗ ਮੁਲਾਂਕਣ ਕਮੇਟੀ (GEAC) ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986 ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਨਾਲ ਵਾਤਾਵਰਨ ਮੰਤਰਾਲੇ ਅਧੀਨ ਕੰਮ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP009-003",
+  "cpId": "UPSC-SCI-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Modified crop and its purpose):\n1. Golden rice – more vitamin A\n2. Bt cotton – protection from bollworm\n3. DMH-11 mustard – seeds without oil\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "DMH-11 uses two genes from a soil bacterium to make hybrid mustard possible, with the aim of higher yield."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (संशोधित फसल और उसका उद्देश्य):\n1. गोल्डन राइस – अधिक विटामिन A\n2. बीटी कपास – बॉलवर्म से रक्षा\n3. DMH-11 सरसों – तेल रहित बीज\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "DMH-11 में मिट्टी के एक जीवाणु के दो जीनों से संकर सरसों बनाना संभव हुआ, जिसका उद्देश्य अधिक उपज है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜੀਨ-ਬਦਲੀ ਫ਼ਸਲ ਅਤੇ ਉਸ ਦਾ ਮਕਸਦ):\n1. ਗੋਲਡਨ ਰਾਈਸ – ਵੱਧ ਵਿਟਾਮਿਨ A\n2. ਬੀਟੀ ਕਪਾਹ – ਟੀਂਡੇ ਦੀ ਸੁੰਡੀ ਤੋਂ ਬਚਾਅ\n3. DMH-11 ਸਰ੍ਹੋਂ – ਤੇਲ ਤੋਂ ਬਿਨਾਂ ਬੀਜ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "DMH-11 ਵਿੱਚ ਮਿੱਟੀ ਦੇ ਇੱਕ ਬੈਕਟੀਰੀਆ ਦੇ ਦੋ ਜੀਨਾਂ ਨਾਲ ਦੋਗਲੀ ਸਰ੍ਹੋਂ ਬਣਾਉਣੀ ਸੰਭਵ ਹੋਈ, ਜਿਸ ਦਾ ਮਕਸਦ ਵੱਧ ਝਾੜ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP009-004",
+  "cpId": "UPSC-SCI-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to nano urea, consider the following statements:\n1. It is sprayed on the leaves.\n2. It is sold as a liquid.\n3. It supplies phosphorus rather than nitrogen.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It supplies nitrogen in very small particles that enter through the pores of the leaf. IFFCO brought it to the market in 2021."
+  },
+  "hi": {
+   "stem": "नैनो यूरिया के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका छिड़काव पत्तियों पर किया जाता है।\n2. यह तरल रूप में बिकता है।\n3. यह नाइट्रोजन के बजाय फॉस्फोरस देता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह बहुत सूक्ष्म कणों में नाइट्रोजन देता है, जो पत्ती के रंध्रों से भीतर जाते हैं। इफको इसे 2021 में बाज़ार में लाया।"
+  },
+  "pa": {
+   "stem": "ਨੈਨੋ ਯੂਰੀਆ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਛਿੜਕਾਅ ਪੱਤਿਆਂ ਉੱਤੇ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।\n2. ਇਹ ਤਰਲ ਰੂਪ ਵਿੱਚ ਵਿਕਦਾ ਹੈ।\n3. ਇਹ ਨਾਈਟ੍ਰੋਜਨ ਦੀ ਥਾਂ ਫਾਸਫੋਰਸ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਬਹੁਤ ਬਾਰੀਕ ਕਣਾਂ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਦਿੰਦਾ ਹੈ, ਜੋ ਪੱਤੇ ਦੇ ਮੁਸਾਮਾਂ ਰਾਹੀਂ ਅੰਦਰ ਜਾਂਦੇ ਹਨ। ਇਫਕੋ ਇਸ ਨੂੰ 2021 ਵਿੱਚ ਬਾਜ਼ਾਰ ਵਿੱਚ ਲਿਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP009-005",
+  "cpId": "UPSC-SCI-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to growing plants without soil, consider the following statements:\n1. In hydroponics the roots stay in water with nutrients.\n2. In aeroponics the roots are kept in sand.\n3. In aquaponics, waste from fish feeds the plants.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "In aeroponics the roots hang in air and are sprayed with a mist of nutrients. It is used to grow clean seed potatoes."
+  },
+  "hi": {
+   "stem": "बिना मिट्टी के पौधे उगाने की विधियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हाइड्रोपोनिक्स में जड़ें पोषक तत्वों वाले पानी में रहती हैं।\n2. एरोपोनिक्स में जड़ें रेत में रखी जाती हैं।\n3. एक्वापोनिक्स में मछलियों का अपशिष्ट पौधों को पोषण देता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "एरोपोनिक्स में जड़ें हवा में लटकती हैं और उन पर पोषक तत्वों की फुहार छोड़ी जाती है। इससे रोगमुक्त बीज आलू उगाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਤੋਂ ਬਿਨਾਂ ਪੌਦੇ ਉਗਾਉਣ ਦੇ ਢੰਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਾਈਡ੍ਰੋਪੋਨਿਕਸ ਵਿੱਚ ਜੜ੍ਹਾਂ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।\n2. ਐਰੋਪੋਨਿਕਸ ਵਿੱਚ ਜੜ੍ਹਾਂ ਰੇਤ ਵਿੱਚ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।\n3. ਐਕੁਆਪੋਨਿਕਸ ਵਿੱਚ ਮੱਛੀਆਂ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਪੌਦਿਆਂ ਨੂੰ ਖ਼ੁਰਾਕ ਦਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਐਰੋਪੋਨਿਕਸ ਵਿੱਚ ਜੜ੍ਹਾਂ ਹਵਾ ਵਿੱਚ ਲਟਕਦੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਉੱਤੇ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਦੀ ਫੁਹਾਰ ਛੱਡੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਨਾਲ ਰੋਗ-ਰਹਿਤ ਬੀਜ ਆਲੂ ਉਗਾਏ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP010-001",
+  "cpId": "UPSC-SCI-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to mRNA vaccines, consider the following statements:\n1. They enter the nucleus and change our DNA.\n2. Tiny fat droplets carry them into the cell.\n3. They make our own cells produce a protein of the virus.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "mRNA works outside the nucleus and soon breaks down. The body then learns to recognise the protein."
+  },
+  "hi": {
+   "stem": "mRNA टीकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये केंद्रक में जाकर हमारा DNA बदल देते हैं।\n2. वसा की सूक्ष्म बूँदें इन्हें कोशिका में पहुँचाती हैं।\n3. ये हमारी ही कोशिकाओं से विषाणु का एक प्रोटीन बनवाते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "mRNA केंद्रक के बाहर काम करता है और शीघ्र नष्ट हो जाता है। फिर शरीर उस प्रोटीन को पहचानना सीखता है।"
+  },
+  "pa": {
+   "stem": "mRNA ਟੀਕਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਕੇਂਦਰਕ ਵਿੱਚ ਜਾ ਕੇ ਸਾਡਾ DNA ਬਦਲ ਦਿੰਦੇ ਹਨ।\n2. ਚਰਬੀ ਦੀਆਂ ਬਹੁਤ ਛੋਟੀਆਂ ਬੂੰਦਾਂ ਇਨ੍ਹਾਂ ਨੂੰ ਸੈੱਲ ਵਿੱਚ ਪਹੁੰਚਾਉਂਦੀਆਂ ਹਨ।\n3. ਇਹ ਸਾਡੇ ਆਪਣੇ ਸੈੱਲਾਂ ਤੋਂ ਵਾਇਰਸ ਦਾ ਇੱਕ ਪ੍ਰੋਟੀਨ ਬਣਵਾਉਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "mRNA ਕੇਂਦਰਕ ਤੋਂ ਬਾਹਰ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਛੇਤੀ ਹੀ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਸਰੀਰ ਉਸ ਪ੍ਰੋਟੀਨ ਨੂੰ ਪਛਾਣਨਾ ਸਿੱਖ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP010-002",
+  "cpId": "UPSC-SCI-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Vaccine and its type):\n1. BCG – live but weakened germ\n2. Covaxin – killed virus\n3. Tetanus vaccine – live virus\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The tetanus vaccine is a toxoid: a poison of the bacterium that has been made harmless."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (टीका और उसका प्रकार):\n1. BCG – जीवित पर दुर्बल किया गया रोगाणु\n2. कोवैक्सीन – मृत विषाणु\n3. टिटनेस का टीका – जीवित विषाणु\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "टिटनेस का टीका टॉक्सॉइड है: यह जीवाणु का विष है जिसे हानिरहित बना दिया गया है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਟੀਕਾ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ):\n1. BCG – ਜਿਊਂਦਾ ਪਰ ਕਮਜ਼ੋਰ ਕੀਤਾ ਰੋਗਾਣੂ\n2. ਕੋਵੈਕਸੀਨ – ਮਾਰਿਆ ਹੋਇਆ ਵਾਇਰਸ\n3. ਟੈਟਨਸ ਦਾ ਟੀਕਾ – ਜਿਊਂਦਾ ਵਾਇਰਸ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟੈਟਨਸ ਦਾ ਟੀਕਾ ਟੌਕਸੌਇਡ ਹੈ: ਇਹ ਬੈਕਟੀਰੀਆ ਦਾ ਜ਼ਹਿਰ ਹੈ ਜਿਸ ਨੂੰ ਨੁਕਸਾਨ-ਰਹਿਤ ਬਣਾ ਦਿੱਤਾ ਗਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP010-003",
+  "cpId": "UPSC-SCI-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to CAR-T cell therapy, consider the following statements:\n1. The patient's own T cells are changed in a laboratory.\n2. It is mainly used against blood cancers.\n3. India has developed one of its own, named NexCAR19.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The changed cells find and kill cancer cells. NexCAR19 came from work by IIT Bombay and Tata Memorial Centre."
+  },
+  "hi": {
+   "stem": "CAR-T कोशिका उपचार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. रोगी की अपनी T कोशिकाओं को प्रयोगशाला में बदला जाता है।\n2. इसका प्रयोग मुख्यतः रक्त कैंसर में होता है।\n3. भारत ने अपना ऐसा उपचार विकसित किया है, जिसका नाम NexCAR19 है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बदली हुई कोशिकाएँ कैंसर कोशिकाओं को खोजकर नष्ट करती हैं। NexCAR19 आईआईटी बॉम्बे और टाटा मेमोरियल सेंटर के कार्य से बना।"
+  },
+  "pa": {
+   "stem": "CAR-T ਸੈੱਲ ਇਲਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮਰੀਜ਼ ਦੇ ਆਪਣੇ T ਸੈੱਲ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਬਦਲੇ ਜਾਂਦੇ ਹਨ।\n2. ਇਸ ਦੀ ਵਰਤੋਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਖ਼ੂਨ ਦੇ ਕੈਂਸਰ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\n3. ਭਾਰਤ ਨੇ ਆਪਣਾ ਅਜਿਹਾ ਇਲਾਜ ਤਿਆਰ ਕੀਤਾ ਹੈ, ਜਿਸ ਦਾ ਨਾਂ NexCAR19 ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਦਲੇ ਹੋਏ ਸੈੱਲ ਕੈਂਸਰ ਦੇ ਸੈੱਲਾਂ ਨੂੰ ਲੱਭ ਕੇ ਮਾਰਦੇ ਹਨ। NexCAR19 ਆਈਆਈਟੀ ਬੰਬੇ ਅਤੇ ਟਾਟਾ ਮੈਮੋਰੀਅਲ ਸੈਂਟਰ ਦੇ ਕੰਮ ਤੋਂ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP010-004",
+  "cpId": "UPSC-SCI-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to autoimmune diseases, consider the following statements:\n1. The body attacks its own cells.\n2. Type 1 diabetes is one of them.\n3. AIDS is one of them.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "AIDS is caused by a virus that weakens immunity. Regulatory T cells normally stop the body from attacking itself; work on them won the 2025 Nobel Prize in Medicine."
+  },
+  "hi": {
+   "stem": "स्व-प्रतिरक्षित रोगों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. शरीर अपनी ही कोशिकाओं पर आक्रमण करता है।\n2. टाइप 1 मधुमेह इनमें से एक है।\n3. एड्स इनमें से एक है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "एड्स प्रतिरक्षा को दुर्बल करने वाले विषाणु से होता है। नियामक T कोशिकाएँ सामान्यतः शरीर को स्वयं पर आक्रमण से रोकती हैं; इन पर कार्य को चिकित्सा का 2025 का नोबेल मिला।"
+  },
+  "pa": {
+   "stem": "ਸਵੈ-ਪ੍ਰਤੀਰੋਧੀ (ਆਟੋਇਮਿਊਨ) ਰੋਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਰੀਰ ਆਪਣੇ ਹੀ ਸੈੱਲਾਂ ਉੱਤੇ ਹਮਲਾ ਕਰਦਾ ਹੈ।\n2. ਟਾਈਪ 1 ਸ਼ੂਗਰ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\n3. ਏਡਜ਼ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਏਡਜ਼ ਉਸ ਵਾਇਰਸ ਨਾਲ ਹੁੰਦਾ ਹੈ ਜੋ ਰੋਗਾਂ ਨਾਲ ਲੜਨ ਦੀ ਸ਼ਕਤੀ ਘਟਾਉਂਦਾ ਹੈ। ਰੈਗੂਲੇਟਰੀ T ਸੈੱਲ ਆਮ ਤੌਰ ਉੱਤੇ ਸਰੀਰ ਨੂੰ ਆਪਣੇ ਉੱਤੇ ਹਮਲਾ ਕਰਨ ਤੋਂ ਰੋਕਦੇ ਹਨ; ਇਨ੍ਹਾਂ ਉੱਤੇ ਹੋਏ ਕੰਮ ਨੂੰ ਚਿਕਿਤਸਾ ਦਾ 2025 ਦਾ ਨੋਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP010-005",
+  "cpId": "UPSC-SCI-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Herd immunity also protects some people who are not vaccinated.\nStatement-II: When most people are immune, the germ finds few people to pass through.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The share needed depends on how easily the disease spreads. For measles it is about 95 per cent."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: सामूहिक प्रतिरक्षा कुछ ऐसे लोगों की भी रक्षा करती है जिन्हें टीका नहीं लगा।\nकथन-II: जब अधिकांश लोग प्रतिरक्षित हों, तो रोगाणु को फैलने के लिए कम लोग मिलते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "आवश्यक अनुपात इस पर निर्भर है कि रोग कितनी आसानी से फैलता है। खसरे के लिए यह लगभग 95 प्रतिशत है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਸਮੂਹਿਕ ਪ੍ਰਤੀਰੋਧ ਸ਼ਕਤੀ ਕੁਝ ਉਨ੍ਹਾਂ ਲੋਕਾਂ ਨੂੰ ਵੀ ਬਚਾਉਂਦੀ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਟੀਕਾ ਨਹੀਂ ਲੱਗਾ।\nਬਿਆਨ-II: ਜਦੋਂ ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਵਿੱਚ ਪ੍ਰਤੀਰੋਧ ਸ਼ਕਤੀ ਹੋਵੇ, ਤਾਂ ਰੋਗਾਣੂ ਨੂੰ ਫੈਲਣ ਲਈ ਘੱਟ ਲੋਕ ਮਿਲਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਲੋੜੀਂਦਾ ਅਨੁਪਾਤ ਇਸ ਉੱਤੇ ਨਿਰਭਰ ਹੈ ਕਿ ਰੋਗ ਕਿੰਨੀ ਸੌਖ ਨਾਲ ਫੈਲਦਾ ਹੈ। ਖਸਰੇ ਲਈ ਇਹ ਲਗਭਗ 95 ਫ਼ੀਸਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP011-001",
+  "cpId": "UPSC-SCI-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to antimicrobial resistance, consider the following statements:\n1. Use of antibiotics in poultry can increase it.\n2. Bacteria can pass resistance genes to one another.\n3. Taking antibiotics for the common cold reduces it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A cold is caused by viruses, which antibiotics cannot kill. Such needless use helps resistant bacteria to spread."
+  },
+  "hi": {
+   "stem": "रोगाणुरोधी प्रतिरोध के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मुर्गी पालन में एंटीबायोटिक के प्रयोग से यह बढ़ सकता है।\n2. जीवाणु प्रतिरोध के जीन एक-दूसरे को दे सकते हैं।\n3. सर्दी-ज़ुकाम में एंटीबायोटिक लेने से यह घटता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सर्दी-ज़ुकाम विषाणुओं से होता है, जिन्हें एंटीबायोटिक नहीं मार सकते। ऐसे अनावश्यक प्रयोग से प्रतिरोधी जीवाणु फैलते हैं।"
+  },
+  "pa": {
+   "stem": "ਰੋਗਾਣੂਆਂ ਉੱਤੇ ਦਵਾਈਆਂ ਦੇ ਬੇਅਸਰ ਹੋਣ (AMR) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੁਰਗੀ ਪਾਲਣ ਵਿੱਚ ਐਂਟੀਬਾਇਓਟਿਕ ਦੀ ਵਰਤੋਂ ਨਾਲ ਇਹ ਵਧ ਸਕਦਾ ਹੈ।\n2. ਬੈਕਟੀਰੀਆ ਅਜਿਹੇ ਜੀਨ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਦੇ ਸਕਦੇ ਹਨ।\n3. ਜ਼ੁਕਾਮ ਵਿੱਚ ਐਂਟੀਬਾਇਓਟਿਕ ਲੈਣ ਨਾਲ ਇਹ ਘਟਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਜ਼ੁਕਾਮ ਵਾਇਰਸਾਂ ਨਾਲ ਹੁੰਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਐਂਟੀਬਾਇਓਟਿਕ ਨਹੀਂ ਮਾਰ ਸਕਦੇ। ਅਜਿਹੀ ਬੇਲੋੜੀ ਵਰਤੋਂ ਨਾਲ ਉਹ ਬੈਕਟੀਰੀਆ ਫੈਲਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਦਵਾਈ ਅਸਰ ਨਹੀਂ ਕਰਦੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP011-002",
+  "cpId": "UPSC-SCI-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to prions, consider the following statements:\n1. They contain RNA but no protein.\n2. They cause mad cow disease.\n3. Ordinary cooking destroys them.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Prions are wrongly folded proteins without any genetic material, and heat does not destroy them easily. Viroids, which infect plants, are the ones made only of RNA."
+  },
+  "hi": {
+   "stem": "प्रियॉन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनमें RNA होता है पर प्रोटीन नहीं।\n2. ये मैड काउ रोग का कारण हैं।\n3. सामान्य पकाने से ये नष्ट हो जाते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "प्रियॉन गलत ढंग से मुड़े प्रोटीन हैं जिनमें आनुवंशिक पदार्थ नहीं होता और ऊष्मा इन्हें आसानी से नष्ट नहीं करती। केवल RNA से बने वाइरॉइड होते हैं, जो पौधों को संक्रमित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਇਓਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਵਿੱਚ RNA ਹੁੰਦਾ ਹੈ ਪਰ ਪ੍ਰੋਟੀਨ ਨਹੀਂ।\n2. ਇਹ ਮੈਡ ਕਾਊ ਰੋਗ ਦਾ ਕਾਰਨ ਹਨ।\n3. ਆਮ ਪਕਾਉਣ ਨਾਲ ਇਹ ਖ਼ਤਮ ਹੋ ਜਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪ੍ਰਾਇਓਨ ਗ਼ਲਤ ਢੰਗ ਨਾਲ ਮੁੜੇ ਪ੍ਰੋਟੀਨ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਜੈਨੇਟਿਕ ਪਦਾਰਥ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਗਰਮੀ ਇਨ੍ਹਾਂ ਨੂੰ ਸੌਖਿਆਂ ਖ਼ਤਮ ਨਹੀਂ ਕਰਦੀ। ਸਿਰਫ਼ RNA ਦੇ ਬਣੇ ਵਾਇਰੌਇਡ ਹੁੰਦੇ ਹਨ, ਜੋ ਪੌਦਿਆਂ ਨੂੰ ਰੋਗੀ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP011-003",
+  "cpId": "UPSC-SCI-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Disease and how it spreads):\n1. Nipah – fruit bats\n2. Zika – Aedes mosquito\n3. Kala-azar – tsetse fly\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kala-azar spreads through the bite of the sandfly. The tsetse fly spreads African sleeping sickness."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (रोग और उसके फैलने का माध्यम):\n1. निपाह – फलाहारी चमगादड़\n2. ज़ीका – एडीज़ मच्छर\n3. कालाजार – सेट्सी मक्खी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कालाजार बालू मक्खी के काटने से फैलता है। सेट्सी मक्खी अफ्रीकी निद्रा रोग फैलाती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਰੋਗ ਅਤੇ ਉਸ ਦੇ ਫੈਲਣ ਦਾ ਜ਼ਰੀਆ):\n1. ਨਿਪਾਹ – ਫਲ ਖਾਣ ਵਾਲੇ ਚਮਗਿੱਦੜ\n2. ਜ਼ੀਕਾ – ਏਡੀਜ਼ ਮੱਛਰ\n3. ਕਾਲਾ-ਅਜ਼ਾਰ – ਸੈੱਟਸੀ ਮੱਖੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਾਲਾ-ਅਜ਼ਾਰ ਰੇਤ ਮੱਖੀ ਦੇ ਕੱਟਣ ਨਾਲ ਫੈਲਦਾ ਹੈ। ਸੈੱਟਸੀ ਮੱਖੀ ਅਫ਼ਰੀਕੀ ਨੀਂਦ ਰੋਗ ਫੈਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP011-004",
+  "cpId": "UPSC-SCI-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's fight against infectious diseases, consider the following statements:\n1. WHO declared India free of polio in 2014.\n2. Trachoma, an eye disease, was ended as a public health problem in 2024.\n3. No case of tuberculosis is now reported in India.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "India still has the largest number of tuberculosis patients in the world. India's polio certificate came along with the rest of WHO's South-East Asia Region."
+  },
+  "hi": {
+   "stem": "संक्रामक रोगों के विरुद्ध भारत के प्रयासों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. WHO ने 2014 में भारत को पोलियो मुक्त घोषित किया।\n2. आँख के रोग ट्रैकोमा को 2024 में जन स्वास्थ्य समस्या के रूप में समाप्त माना गया।\n3. अब भारत में क्षय रोग का कोई मामला नहीं मिलता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "भारत में अब भी संसार में सबसे अधिक क्षय रोगी हैं। पोलियो प्रमाणपत्र WHO के दक्षिण-पूर्व एशिया क्षेत्र के अन्य देशों के साथ मिला।"
+  },
+  "pa": {
+   "stem": "ਛੂਤ ਦੇ ਰੋਗਾਂ ਵਿਰੁੱਧ ਭਾਰਤ ਦੇ ਯਤਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. WHO ਨੇ 2014 ਵਿੱਚ ਭਾਰਤ ਨੂੰ ਪੋਲੀਓ ਮੁਕਤ ਐਲਾਨਿਆ।\n2. ਅੱਖਾਂ ਦੇ ਰੋਗ ਟ੍ਰੈਕੋਮਾ ਨੂੰ 2024 ਵਿੱਚ ਜਨਤਕ ਸਿਹਤ ਸਮੱਸਿਆ ਵਜੋਂ ਖ਼ਤਮ ਮੰਨਿਆ ਗਿਆ।\n3. ਹੁਣ ਭਾਰਤ ਵਿੱਚ ਤਪਦਿਕ (ਟੀਬੀ) ਦਾ ਕੋਈ ਮਰੀਜ਼ ਨਹੀਂ ਮਿਲਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਰਤ ਵਿੱਚ ਅਜੇ ਵੀ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਤਪਦਿਕ ਦੇ ਮਰੀਜ਼ ਹਨ। ਪੋਲੀਓ ਦਾ ਸਰਟੀਫ਼ਿਕੇਟ WHO ਦੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਖੇਤਰ ਦੇ ਹੋਰ ਦੇਸ਼ਾਂ ਦੇ ਨਾਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP011-005",
+  "cpId": "UPSC-SCI-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to bacteriophages, consider the following statements:\n1. They are viruses that infect bacteria.\n2. They may help when antibiotics fail.\n3. They are found in the water of rivers such as the Ganga.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Each kind attacks only certain bacteria, so useful bacteria are spared. This also means that the right one must be found for each infection."
+  },
+  "hi": {
+   "stem": "जीवाणुभोजी (बैक्टीरियोफेज) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये जीवाणुओं को संक्रमित करने वाले विषाणु हैं।\n2. जब एंटीबायोटिक असफल हों तब ये सहायक हो सकते हैं।\n3. ये गंगा जैसी नदियों के जल में मिलते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "प्रत्येक प्रकार केवल कुछ विशेष जीवाणुओं पर आक्रमण करता है, इसलिए लाभदायक जीवाणु बच जाते हैं। इसी कारण हर संक्रमण के लिए सही प्रकार खोजना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਬੈਕਟੀਰੀਓਫੇਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬੈਕਟੀਰੀਆ ਉੱਤੇ ਹਮਲਾ ਕਰਨ ਵਾਲੇ ਵਾਇਰਸ ਹਨ।\n2. ਜਦੋਂ ਐਂਟੀਬਾਇਓਟਿਕ ਕੰਮ ਨਾ ਕਰਨ ਤਾਂ ਇਹ ਮਦਦਗਾਰ ਹੋ ਸਕਦੇ ਹਨ।\n3. ਇਹ ਗੰਗਾ ਵਰਗੇ ਦਰਿਆਵਾਂ ਦੇ ਪਾਣੀ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਹਰ ਕਿਸਮ ਸਿਰਫ਼ ਕੁਝ ਖ਼ਾਸ ਬੈਕਟੀਰੀਆ ਉੱਤੇ ਹਮਲਾ ਕਰਦੀ ਹੈ, ਇਸ ਲਈ ਲਾਭਦਾਇਕ ਬੈਕਟੀਰੀਆ ਬਚ ਜਾਂਦੇ ਹਨ। ਇਸੇ ਕਾਰਨ ਹਰ ਰੋਗ ਲਈ ਸਹੀ ਕਿਸਮ ਲੱਭਣੀ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP012-001",
+  "cpId": "UPSC-SCI-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to trans fats, consider the following statements:\n1. They form when vegetable oil is partly hydrogenated.\n2. They raise the good cholesterol, HDL.\n3. Reheating oil again and again increases them.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "They raise bad cholesterol (LDL) and lower HDL. India limits them to 2 per cent of oils and fats."
+  },
+  "hi": {
+   "stem": "ट्रांस वसा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये वनस्पति तेल के आंशिक हाइड्रोजनीकरण से बनते हैं।\n2. ये अच्छे कोलेस्ट्रॉल HDL को बढ़ाते हैं।\n3. तेल को बार-बार गर्म करने से ये बढ़ते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ये बुरे कोलेस्ट्रॉल (LDL) को बढ़ाते और HDL को घटाते हैं। भारत में तेल और वसा में इनकी सीमा 2 प्रतिशत है।"
+  },
+  "pa": {
+   "stem": "ਟ੍ਰਾਂਸ ਫੈਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬਨਸਪਤੀ ਤੇਲ ਦੇ ਅੰਸ਼ਕ ਹਾਈਡ੍ਰੋਜਨੀਕਰਨ ਨਾਲ ਬਣਦੇ ਹਨ।\n2. ਇਹ ਚੰਗੇ ਕੋਲੈਸਟ੍ਰੋਲ HDL ਨੂੰ ਵਧਾਉਂਦੇ ਹਨ।\n3. ਤੇਲ ਨੂੰ ਵਾਰ-ਵਾਰ ਗਰਮ ਕਰਨ ਨਾਲ ਇਹ ਵਧਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਮਾੜੇ ਕੋਲੈਸਟ੍ਰੋਲ (LDL) ਨੂੰ ਵਧਾਉਂਦੇ ਅਤੇ HDL ਨੂੰ ਘਟਾਉਂਦੇ ਹਨ। ਭਾਰਤ ਵਿੱਚ ਤੇਲ ਅਤੇ ਚਰਬੀ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਹੱਦ 2 ਫ਼ੀਸਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP012-002",
+  "cpId": "UPSC-SCI-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to fortified rice, consider the following statements:\n1. Iron, folic acid and vitamin B12 are added to it.\n2. It is made by changing the genes of the rice plant.\n3. It is meant to replace medicine for diabetes.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kernels made of rice flour and nutrients are mixed with ordinary rice, about one in a hundred. The aim is to reduce anaemia."
+  },
+  "hi": {
+   "stem": "पोषण-संवर्धित (फोर्टिफाइड) चावल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें लोहा, फोलिक अम्ल और विटामिन B12 मिलाए जाते हैं।\n2. यह धान के पौधे के जीन बदलकर बनाया जाता है।\n3. इसका उद्देश्य मधुमेह की दवा का स्थान लेना है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चावल के आटे और पोषक तत्वों से बने दाने सामान्य चावल में लगभग सौ में एक के अनुपात से मिलाए जाते हैं। उद्देश्य रक्ताल्पता घटाना है।"
+  },
+  "pa": {
+   "stem": "ਵਾਧੂ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਵਾਲੇ (ਫੋਰਟੀਫਾਈਡ) ਚੌਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਲੋਹਾ, ਫੋਲਿਕ ਐਸਿਡ ਅਤੇ ਵਿਟਾਮਿਨ B12 ਮਿਲਾਏ ਜਾਂਦੇ ਹਨ।\n2. ਇਹ ਝੋਨੇ ਦੇ ਪੌਦੇ ਦੇ ਜੀਨ ਬਦਲ ਕੇ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।\n3. ਇਸ ਦਾ ਮਕਸਦ ਸ਼ੂਗਰ ਦੀ ਦਵਾਈ ਦੀ ਥਾਂ ਲੈਣਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚੌਲਾਂ ਦੇ ਆਟੇ ਅਤੇ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਦੇ ਬਣੇ ਦਾਣੇ ਆਮ ਚੌਲਾਂ ਵਿੱਚ ਲਗਭਗ ਸੌ ਪਿੱਛੇ ਇੱਕ ਦੇ ਹਿਸਾਬ ਨਾਲ ਮਿਲਾਏ ਜਾਂਦੇ ਹਨ। ਮਕਸਦ ਅਨੀਮੀਆ (ਖ਼ੂਨ ਦੀ ਘਾਟ) ਘਟਾਉਣਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP012-003",
+  "cpId": "UPSC-SCI-CP-012",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Hormone or messenger and its role):\n1. Melatonin – sleep and waking\n2. GLP-1 – feeling of fullness after food\n3. Oxytocin – contraction of the womb at birth\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Drugs such as semaglutide copy GLP-1. They were made for type 2 diabetes and are now also used against obesity."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (हार्मोन या संदेशवाहक और उसकी भूमिका):\n1. मेलाटोनिन – सोना और जागना\n2. GLP-1 – भोजन के बाद तृप्ति\n3. ऑक्सीटोसिन – प्रसव में गर्भाशय का संकुचन\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सेमाग्लूटाइड जैसी दवाएँ GLP-1 की नकल करती हैं। ये टाइप 2 मधुमेह के लिए बनी थीं और अब मोटापे में भी प्रयुक्त होती हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਹਾਰਮੋਨ ਜਾਂ ਸੁਨੇਹਾ-ਵਾਹਕ ਅਤੇ ਉਸ ਦਾ ਕੰਮ):\n1. ਮੇਲਾਟੋਨਿਨ – ਸੌਣਾ ਅਤੇ ਜਾਗਣਾ\n2. GLP-1 – ਖਾਣ ਤੋਂ ਬਾਅਦ ਰੱਜ ਮਹਿਸੂਸ ਹੋਣਾ\n3. ਆਕਸੀਟੋਸਿਨ – ਜਨਮ ਸਮੇਂ ਬੱਚੇਦਾਨੀ ਦਾ ਸੁੰਗੜਨਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੇਮਾਗਲੂਟਾਈਡ ਵਰਗੀਆਂ ਦਵਾਈਆਂ GLP-1 ਦੀ ਨਕਲ ਕਰਦੀਆਂ ਹਨ। ਇਹ ਟਾਈਪ 2 ਸ਼ੂਗਰ ਲਈ ਬਣੀਆਂ ਸਨ ਅਤੇ ਹੁਣ ਮੋਟਾਪੇ ਵਿੱਚ ਵੀ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP012-004",
+  "cpId": "UPSC-SCI-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the microbes in the human gut, consider the following statements:\n1. They help to make vitamin K.\n2. Antibiotics never affect them.\n3. Prebiotics are food for the useful ones.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Antibiotics kill useful bacteria too, which is why they can upset the stomach. Probiotics are the live useful bacteria themselves, as in curd."
+  },
+  "hi": {
+   "stem": "मानव आँत के सूक्ष्मजीवों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये विटामिन K बनाने में सहायता करते हैं।\n2. एंटीबायोटिक का इन पर कभी प्रभाव नहीं पड़ता।\n3. प्रीबायोटिक लाभदायक सूक्ष्मजीवों का भोजन हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "एंटीबायोटिक लाभदायक जीवाणुओं को भी मारते हैं, इसीलिए पेट खराब हो सकता है। प्रोबायोटिक स्वयं जीवित लाभदायक जीवाणु हैं, जैसे दही में।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਦੀਆਂ ਆਂਦਰਾਂ ਦੇ ਸੂਖਮਜੀਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਵਿਟਾਮਿਨ K ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।\n2. ਐਂਟੀਬਾਇਓਟਿਕ ਦਾ ਇਨ੍ਹਾਂ ਉੱਤੇ ਕਦੇ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।\n3. ਪ੍ਰੀਬਾਇਓਟਿਕ ਲਾਭਦਾਇਕ ਸੂਖਮਜੀਵਾਂ ਦਾ ਭੋਜਨ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਐਂਟੀਬਾਇਓਟਿਕ ਲਾਭਦਾਇਕ ਬੈਕਟੀਰੀਆ ਨੂੰ ਵੀ ਮਾਰਦੇ ਹਨ, ਇਸੇ ਲਈ ਪੇਟ ਖ਼ਰਾਬ ਹੋ ਸਕਦਾ ਹੈ। ਪ੍ਰੋਬਾਇਓਟਿਕ ਆਪ ਜਿਊਂਦੇ ਲਾਭਦਾਇਕ ਬੈਕਟੀਰੀਆ ਹਨ, ਜਿਵੇਂ ਦਹੀਂ ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP012-005",
+  "cpId": "UPSC-SCI-CP-012",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: People with type AB blood can usually receive red cells from any ABO group.\nStatement-II: Their plasma has neither anti-A nor anti-B antibodies.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "With no such antibodies the given cells are not attacked. The Rh factor must still be matched."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: AB रक्त समूह वाले सामान्यतः किसी भी ABO समूह की लाल कोशिकाएँ ले सकते हैं।\nकथन-II: उनके प्लाज़्मा में न एंटी-A और न एंटी-B प्रतिरक्षी होते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "ऐसे प्रतिरक्षी न होने से दी गई कोशिकाओं पर आक्रमण नहीं होता। फिर भी Rh कारक मिलाना आवश्यक है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: AB ਖ਼ੂਨ ਸਮੂਹ ਵਾਲੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸੇ ਵੀ ABO ਸਮੂਹ ਦੇ ਲਾਲ ਸੈੱਲ ਲੈ ਸਕਦੇ ਹਨ।\nਬਿਆਨ-II: ਉਨ੍ਹਾਂ ਦੇ ਪਲਾਜ਼ਮਾ ਵਿੱਚ ਨਾ ਐਂਟੀ-A ਅਤੇ ਨਾ ਐਂਟੀ-B ਐਂਟੀਬਾਡੀ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਐਂਟੀਬਾਡੀ ਨਾ ਹੋਣ ਕਾਰਨ ਦਿੱਤੇ ਗਏ ਸੈੱਲਾਂ ਉੱਤੇ ਹਮਲਾ ਨਹੀਂ ਹੁੰਦਾ। ਫਿਰ ਵੀ Rh ਕਾਰਕ ਮਿਲਾਉਣਾ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-001",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange the following stages in the life of a very massive star.\n1. Supernova\n2. Cloud of gas and dust\n3. Black hole\n4. Red supergiant\nSelect the correct order.",
+   "options": [
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "A star like the Sun ends more quietly: it becomes a red giant and then a white dwarf."
+  },
+  "hi": {
+   "stem": "किसी अति विशाल तारे के जीवन की निम्न अवस्थाओं को क्रम में लगाइए।\n1. सुपरनोवा\n2. गैस और धूल का बादल\n3. कृष्ण विवर\n4. लाल महादानव\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "सूर्य जैसा तारा शांत ढंग से समाप्त होता है: वह लाल दानव और फिर श्वेत वामन बनता है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਵੱਡੇ ਤਾਰੇ ਦੇ ਜੀਵਨ ਦੇ ਹੇਠ ਲਿਖੇ ਪੜਾਵਾਂ ਨੂੰ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।\n1. ਸੁਪਰਨੋਵਾ\n2. ਗੈਸ ਅਤੇ ਧੂੜ ਦਾ ਬੱਦਲ\n3. ਬਲੈਕ ਹੋਲ\n4. ਲਾਲ ਮਹਾਂਦੈਂਤ (ਰੈੱਡ ਸੁਪਰਜਾਇੰਟ)\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "ਸੂਰਜ ਵਰਗਾ ਤਾਰਾ ਸ਼ਾਂਤ ਢੰਗ ਨਾਲ ਖ਼ਤਮ ਹੁੰਦਾ ਹੈ: ਉਹ ਲਾਲ ਦੈਂਤ ਅਤੇ ਫਿਰ ਚਿੱਟਾ ਬੌਣਾ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-002",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Chandrasekhar limit, consider the following statements:\n1. It is the largest mass that a black hole can have.\n2. It is the largest mass of a stable white dwarf.\n3. It is about 1.4 times the mass of the Sun.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A heavier core collapses into a neutron star or a black hole. Subrahmanyan Chandrasekhar won the Nobel Prize in Physics in 1983."
+  },
+  "hi": {
+   "stem": "चंद्रशेखर सीमा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह कृष्ण विवर का अधिकतम संभव द्रव्यमान है।\n2. यह स्थिर श्वेत वामन तारे का अधिकतम द्रव्यमान है।\n3. यह सूर्य के द्रव्यमान का लगभग 1.4 गुना है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इससे भारी क्रोड सिकुड़कर न्यूट्रॉन तारा या कृष्ण विवर बन जाता है। सुब्रह्मण्यम चंद्रशेखर को 1983 में भौतिकी का नोबेल मिला।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਸ਼ੇਖਰ ਹੱਦ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬਲੈਕ ਹੋਲ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਪੁੰਜ ਹੈ।\n2. ਇਹ ਸਥਿਰ ਚਿੱਟੇ ਬੌਣੇ ਤਾਰੇ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਪੁੰਜ ਹੈ।\n3. ਇਹ ਸੂਰਜ ਦੇ ਪੁੰਜ ਦਾ ਲਗਭਗ 1.4 ਗੁਣਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਭਾਰੀ ਕੋਰ ਸੁੰਗੜ ਕੇ ਨਿਊਟ੍ਰਾਨ ਤਾਰਾ ਜਾਂ ਬਲੈਕ ਹੋਲ ਬਣ ਜਾਂਦੀ ਹੈ। ਸੁਬਰਾਮਣੀਅਨ ਚੰਦਰਸ਼ੇਖਰ ਨੂੰ 1983 ਵਿੱਚ ਭੌਤਿਕ ਵਿਗਿਆਨ ਦਾ ਨੋਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-003",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to black holes, consider the following statements:\n1. Light cannot escape from inside the event horizon.\n2. There is one at the centre of our galaxy.\n3. They are holes that contain no matter.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A huge mass is packed into a very small space. The one at the centre of the Milky Way is called Sagittarius A*."
+  },
+  "hi": {
+   "stem": "कृष्ण विवरों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. घटना क्षितिज के भीतर से प्रकाश बाहर नहीं निकल सकता।\n2. हमारी आकाशगंगा के केंद्र में एक है।\n3. ये ऐसे छिद्र हैं जिनमें पदार्थ नहीं होता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इनमें बहुत छोटे स्थान में अत्यधिक द्रव्यमान समाया होता है। आकाशगंगा के केंद्र वाले को सैजिटेरियस A* कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਲੈਕ ਹੋਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਘਟਨਾ ਖਿਤਿਜ (ਈਵੈਂਟ ਹੌਰਾਈਜ਼ਨ) ਦੇ ਅੰਦਰੋਂ ਪ੍ਰਕਾਸ਼ ਬਾਹਰ ਨਹੀਂ ਨਿਕਲ ਸਕਦਾ।\n2. ਸਾਡੀ ਗਲੈਕਸੀ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਇੱਕ ਹੈ।\n3. ਇਹ ਅਜਿਹੇ ਛੇਕ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਪਦਾਰਥ ਨਹੀਂ ਹੁੰਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਬਹੁਤ ਛੋਟੀ ਥਾਂ ਵਿੱਚ ਬਹੁਤ ਵੱਡਾ ਪੁੰਜ ਸਮਾਇਆ ਹੁੰਦਾ ਹੈ। ਆਕਾਸ਼ਗੰਗਾ ਦੇ ਕੇਂਦਰ ਵਾਲੇ ਨੂੰ ਸੈਜੀਟੇਰੀਅਸ A* ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-004",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to dark matter, consider the following statements:\n1. It does not give out light.\n2. Its presence is known from its gravity.\n3. It is another name for dark energy.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Dark matter holds galaxies together, while dark energy drives the faster growth of the universe. Ordinary matter is only about 5 per cent of the universe."
+  },
+  "hi": {
+   "stem": "डार्क मैटर के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह प्रकाश नहीं छोड़ता।\n2. इसकी उपस्थिति इसके गुरुत्व से ज्ञात होती है।\n3. यह डार्क एनर्जी का ही दूसरा नाम है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "डार्क मैटर आकाशगंगाओं को बाँधे रखता है, जबकि डार्क एनर्जी ब्रह्मांड के तेज़ होते विस्तार का कारण है। सामान्य पदार्थ ब्रह्मांड का केवल लगभग 5 प्रतिशत है।"
+  },
+  "pa": {
+   "stem": "ਡਾਰਕ ਮੈਟਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਪ੍ਰਕਾਸ਼ ਨਹੀਂ ਛੱਡਦਾ।\n2. ਇਸ ਦੀ ਹੋਂਦ ਇਸ ਦੀ ਗੁਰੂਤਾ ਤੋਂ ਪਤਾ ਲੱਗਦੀ ਹੈ।\n3. ਇਹ ਡਾਰਕ ਐਨਰਜੀ ਦਾ ਹੀ ਦੂਜਾ ਨਾਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਡਾਰਕ ਮੈਟਰ ਗਲੈਕਸੀਆਂ ਨੂੰ ਜੋੜ ਕੇ ਰੱਖਦਾ ਹੈ, ਜਦਕਿ ਡਾਰਕ ਐਨਰਜੀ ਬ੍ਰਹਿਮੰਡ ਦੇ ਤੇਜ਼ ਹੁੰਦੇ ਫੈਲਾਅ ਦਾ ਕਾਰਨ ਹੈ। ਆਮ ਪਦਾਰਥ ਬ੍ਰਹਿਮੰਡ ਦਾ ਸਿਰਫ਼ ਲਗਭਗ 5 ਫ਼ੀਸਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-005",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Small body and where it is mostly found):\n1. Asteroids – between Mars and Jupiter\n2. Pluto – Kuiper Belt\n3. Oort Cloud – between the Earth and Mars\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Oort Cloud is a very distant shell around the whole Solar System. Comets that take thousands of years to return are thought to come from it."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (छोटा पिंड और उसका मुख्य स्थान):\n1. क्षुद्रग्रह – मंगल और बृहस्पति के बीच\n2. प्लूटो – काइपर पट्टी\n3. ऊर्ट बादल – पृथ्वी और मंगल के बीच\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ऊर्ट बादल पूरे सौरमंडल को घेरने वाला अत्यंत दूरस्थ आवरण है। हज़ारों वर्षों में लौटने वाले धूमकेतु यहीं से आते माने जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਛੋਟਾ ਪਿੰਡ ਅਤੇ ਉਸ ਦੀ ਮੁੱਖ ਥਾਂ):\n1. ਐਸਟਰਾਇਡ – ਮੰਗਲ ਅਤੇ ਬ੍ਰਹਿਸਪਤੀ ਦੇ ਵਿਚਕਾਰ\n2. ਪਲੂਟੋ – ਕਾਈਪਰ ਪੱਟੀ\n3. ਊਰਟ ਬੱਦਲ – ਧਰਤੀ ਅਤੇ ਮੰਗਲ ਦੇ ਵਿਚਕਾਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਊਰਟ ਬੱਦਲ ਪੂਰੇ ਸੂਰਜ ਮੰਡਲ ਨੂੰ ਘੇਰਨ ਵਾਲਾ ਬਹੁਤ ਦੂਰ ਦਾ ਖੋਲ ਹੈ। ਹਜ਼ਾਰਾਂ ਸਾਲਾਂ ਵਿੱਚ ਮੁੜਨ ਵਾਲੇ ਪੂਛਲ ਤਾਰੇ ਇੱਥੋਂ ਆਉਂਦੇ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP013-006",
+  "cpId": "UPSC-SCI-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to solar storms, consider the following statements:\n1. They can disturb satellites and power grids.\n2. They can cause bright auroras.\n3. They are more common near the peak of an 11-year cycle.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Clouds of charged particles thrown out by the Sun disturb the Earth's magnetic field. The number of sunspots rises and falls in the same cycle."
+  },
+  "hi": {
+   "stem": "सौर तूफानों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये उपग्रहों और विद्युत ग्रिड को बाधित कर सकते हैं।\n2. इनसे चमकीला ध्रुवीय प्रकाश बन सकता है।\n3. ये 11 वर्षीय चक्र के चरम के निकट अधिक आते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सूर्य से निकले आवेशित कणों के बादल पृथ्वी के चुंबकीय क्षेत्र को विचलित करते हैं। सौर कलंकों की संख्या भी इसी चक्र में घटती-बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਸੂਰਜੀ ਤੂਫ਼ਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਉਪਗ੍ਰਹਿਆਂ ਅਤੇ ਬਿਜਲੀ ਗਰਿੱਡਾਂ ਵਿੱਚ ਖ਼ਲਲ ਪਾ ਸਕਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਨਾਲ ਚਮਕੀਲੀ ਧਰੁਵੀ ਰੌਸ਼ਨੀ (ਔਰੋਰਾ) ਬਣ ਸਕਦੀ ਹੈ।\n3. ਇਹ 11 ਸਾਲਾ ਚੱਕਰ ਦੇ ਸਿਖਰ ਨੇੜੇ ਵੱਧ ਆਉਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੂਰਜ ਵਿੱਚੋਂ ਨਿਕਲੇ ਚਾਰਜ ਵਾਲੇ ਕਣਾਂ ਦੇ ਬੱਦਲ ਧਰਤੀ ਦੇ ਚੁੰਬਕੀ ਖੇਤਰ ਵਿੱਚ ਖ਼ਲਲ ਪਾਉਂਦੇ ਹਨ। ਸੂਰਜ ਦੇ ਧੱਬਿਆਂ ਦੀ ਗਿਣਤੀ ਵੀ ਇਸੇ ਚੱਕਰ ਵਿੱਚ ਘਟਦੀ-ਵਧਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP014-001",
+  "cpId": "UPSC-SCI-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to a geostationary satellite, consider the following statements:\n1. It moves from west to east above the Equator.\n2. It gives a good view of both poles.\n3. It stays about 36,000 km above the Earth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It takes one day for one round, so it seems fixed in the sky. The poles are watched by satellites in polar orbits."
+  },
+  "hi": {
+   "stem": "भूस्थिर उपग्रह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह भूमध्य रेखा के ऊपर पश्चिम से पूर्व की ओर चलता है।\n2. इससे दोनों ध्रुव अच्छी तरह दिखाई देते हैं।\n3. यह पृथ्वी से लगभग 36,000 किमी ऊपर रहता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह एक चक्कर में एक दिन लेता है, इसलिए आकाश में स्थिर दिखता है। ध्रुवों पर ध्रुवीय कक्षा के उपग्रह नज़र रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਭੂ-ਸਥਿਰ ਉਪਗ੍ਰਹਿ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਭੂਮੱਧ ਰੇਖਾ ਦੇ ਉੱਪਰ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਚੱਲਦਾ ਹੈ।\n2. ਇਸ ਤੋਂ ਦੋਵੇਂ ਧਰੁਵ ਚੰਗੀ ਤਰ੍ਹਾਂ ਦਿਸਦੇ ਹਨ।\n3. ਇਹ ਧਰਤੀ ਤੋਂ ਲਗਭਗ 36,000 ਕਿਲੋਮੀਟਰ ਉੱਪਰ ਰਹਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਚੱਕਰ ਇੱਕ ਦਿਨ ਵਿੱਚ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਅਸਮਾਨ ਵਿੱਚ ਟਿਕਿਆ ਜਾਪਦਾ ਹੈ। ਧਰੁਵਾਂ ਉੱਤੇ ਧਰੁਵੀ ਪੰਧ ਵਾਲੇ ਉਪਗ੍ਰਹਿ ਨਜ਼ਰ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP014-002",
+  "cpId": "UPSC-SCI-CP-014",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Earth observation satellites are often placed in a sun-synchronous orbit.\nStatement-II: In this orbit a satellite passes over a place at the same local time each visit.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Pictures taken under the same sunlight are easy to compare. This helps to see changes in crops, forests and glaciers."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पृथ्वी प्रेक्षण उपग्रह प्रायः सूर्य-तुल्यकालिक कक्षा में रखे जाते हैं।\nकथन-II: इस कक्षा में उपग्रह किसी स्थान से हर बार एक ही स्थानीय समय पर गुज़रता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "समान धूप में लिए गए चित्रों की तुलना आसान होती है। इससे फसलों, वनों और हिमनदों के परिवर्तन दिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਧਰਤੀ ਦੀ ਨਿਗਰਾਨੀ ਵਾਲੇ ਉਪਗ੍ਰਹਿ ਅਕਸਰ ਸੂਰਜ-ਸਮਕਾਲੀ ਪੰਧ ਵਿੱਚ ਰੱਖੇ ਜਾਂਦੇ ਹਨ।\nਬਿਆਨ-II: ਇਸ ਪੰਧ ਵਿੱਚ ਉਪਗ੍ਰਹਿ ਕਿਸੇ ਥਾਂ ਤੋਂ ਹਰ ਵਾਰ ਇੱਕੋ ਸਥਾਨਕ ਸਮੇਂ ਲੰਘਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇੱਕੋ ਜਿਹੀ ਧੁੱਪ ਵਿੱਚ ਲਈਆਂ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਸੌਖੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਫ਼ਸਲਾਂ, ਜੰਗਲਾਂ ਅਤੇ ਗਲੇਸ਼ੀਅਰਾਂ ਵਿੱਚ ਆਈਆਂ ਤਬਦੀਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP014-003",
+  "cpId": "UPSC-SCI-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to cryogenic rocket engines, consider the following statements:\n1. They burn liquid hydrogen with liquid oxygen.\n2. PSLV uses one in its first stage.\n3. LVM3 uses one in its upper stage.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "PSLV has solid and liquid stages only. A semi-cryogenic engine uses refined kerosene in place of hydrogen."
+  },
+  "hi": {
+   "stem": "क्रायोजेनिक रॉकेट इंजनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनमें द्रव हाइड्रोजन और द्रव ऑक्सीजन जलते हैं।\n2. PSLV के पहले चरण में यह लगता है।\n3. LVM3 के ऊपरी चरण में यह लगता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "PSLV में केवल ठोस और द्रव चरण हैं। अर्ध-क्रायोजेनिक इंजन में हाइड्रोजन के स्थान पर परिष्कृत केरोसिन लगता है।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਾਇਓਜੈਨਿਕ ਰਾਕਟ ਇੰਜਣਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਵਿੱਚ ਤਰਲ ਹਾਈਡ੍ਰੋਜਨ ਤਰਲ ਆਕਸੀਜਨ ਨਾਲ ਬਲਦੀ ਹੈ।\n2. PSLV ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਵਿੱਚ ਇਹ ਲੱਗਦਾ ਹੈ।\n3. LVM3 ਦੇ ਉੱਪਰਲੇ ਪੜਾਅ ਵਿੱਚ ਇਹ ਲੱਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "PSLV ਵਿੱਚ ਸਿਰਫ਼ ਠੋਸ ਅਤੇ ਤਰਲ ਪੜਾਅ ਹਨ। ਅਰਧ-ਕ੍ਰਾਇਓਜੈਨਿਕ ਇੰਜਣ ਵਿੱਚ ਹਾਈਡ੍ਰੋਜਨ ਦੀ ਥਾਂ ਸਾਫ਼ ਕੀਤਾ ਮਿੱਟੀ ਦਾ ਤੇਲ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP014-004",
+  "cpId": "UPSC-SCI-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to scramjet engines, consider the following statements:\n1. They take oxygen from the air.\n2. They can lift a vehicle straight from rest.\n3. Air moves through them faster than sound.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "They have no turning compressor, so a rocket must first bring them to very high speed. They cannot work in space, where there is no air."
+  },
+  "hi": {
+   "stem": "स्क्रैमजेट इंजनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये वायु से ऑक्सीजन लेते हैं।\n2. ये यान को सीधे विरामावस्था से उठा सकते हैं।\n3. इनमें वायु ध्वनि से तेज़ गति से बहती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इनमें घूमने वाला संपीडक नहीं होता, इसलिए पहले रॉकेट को इन्हें बहुत तेज़ गति तक पहुँचाना पड़ता है। अंतरिक्ष में वायु न होने से ये काम नहीं कर सकते।"
+  },
+  "pa": {
+   "stem": "ਸਕ੍ਰੈਮਜੈੱਟ ਇੰਜਣਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਹਵਾ ਵਿੱਚੋਂ ਆਕਸੀਜਨ ਲੈਂਦੇ ਹਨ।\n2. ਇਹ ਵਾਹਨ ਨੂੰ ਸਿੱਧਾ ਖੜ੍ਹੀ ਹਾਲਤ ਤੋਂ ਚੁੱਕ ਸਕਦੇ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹਵਾ ਆਵਾਜ਼ ਤੋਂ ਤੇਜ਼ ਲੰਘਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਘੁੰਮਣ ਵਾਲਾ ਕੰਪ੍ਰੈਸਰ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਰਾਕਟ ਨੂੰ ਇਨ੍ਹਾਂ ਨੂੰ ਬਹੁਤ ਤੇਜ਼ ਗਤੀ ਤੱਕ ਪਹੁੰਚਾਉਣਾ ਪੈਂਦਾ ਹੈ। ਪੁਲਾੜ ਵਿੱਚ ਹਵਾ ਨਾ ਹੋਣ ਕਾਰਨ ਇਹ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP014-005",
+  "cpId": "UPSC-SCI-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Lagrange points, consider the following statements:\n1. There are five of them for the Sun and the Earth.\n2. The James Webb telescope works near L2.\n3. L1 lies on the far side of the Sun.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "L1 lies between the Sun and the Earth, about 1.5 million km from us, so the Sun is always in view. Spacecraft near these points need little fuel to stay in place."
+  },
+  "hi": {
+   "stem": "लैग्रेंज बिंदुओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सूर्य और पृथ्वी के लिए इनकी संख्या पाँच है।\n2. जेम्स वेब दूरबीन L2 के निकट काम करती है।\n3. L1 सूर्य के दूसरी ओर है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "L1 सूर्य और पृथ्वी के बीच हमसे लगभग 15 लाख किमी दूर है, इसलिए वहाँ से सूर्य सदा दिखता है। इन बिंदुओं के निकट यानों को टिके रहने के लिए कम ईंधन चाहिए।"
+  },
+  "pa": {
+   "stem": "ਲੈਗਰਾਂਜ ਬਿੰਦੂਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੂਰਜ ਅਤੇ ਧਰਤੀ ਲਈ ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਪੰਜ ਹੈ।\n2. ਜੇਮਜ਼ ਵੈੱਬ ਦੂਰਬੀਨ L2 ਦੇ ਨੇੜੇ ਕੰਮ ਕਰਦੀ ਹੈ।\n3. L1 ਸੂਰਜ ਦੇ ਦੂਜੇ ਪਾਸੇ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "L1 ਸੂਰਜ ਅਤੇ ਧਰਤੀ ਦੇ ਵਿਚਕਾਰ ਸਾਡੇ ਤੋਂ ਲਗਭਗ 15 ਲੱਖ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ, ਇਸ ਲਈ ਉੱਥੋਂ ਸੂਰਜ ਹਮੇਸ਼ਾ ਦਿਸਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬਿੰਦੂਆਂ ਨੇੜੇ ਯਾਨਾਂ ਨੂੰ ਟਿਕੇ ਰਹਿਣ ਲਈ ਘੱਟ ਬਾਲਣ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-001",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Indian mission and its purpose):\n1. Aditya-L1 – study of the Sun\n2. SpaDeX – docking of two spacecraft\n3. XPoSat – mapping of the Moon's surface\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "XPoSat studies X-rays from black holes and neutron stars. It was launched on 1 January 2024."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भारतीय मिशन और उसका उद्देश्य):\n1. आदित्य-L1 – सूर्य का अध्ययन\n2. स्पेडेक्स – दो यानों का जुड़ना\n3. एक्सपोसैट – चंद्र सतह का मानचित्रण\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "एक्सपोसैट कृष्ण विवरों और न्यूट्रॉन तारों से आने वाली एक्स-किरणों का अध्ययन करता है। इसे 1 जनवरी 2024 को प्रक्षेपित किया गया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਭਾਰਤੀ ਮਿਸ਼ਨ ਅਤੇ ਉਸ ਦਾ ਮਕਸਦ):\n1. ਆਦਿਤਿਆ-L1 – ਸੂਰਜ ਦਾ ਅਧਿਐਨ\n2. ਸਪੇਡੈਕਸ – ਦੋ ਯਾਨਾਂ ਦਾ ਜੁੜਨਾ\n3. ਐਕਸਪੋਸੈਟ – ਚੰਦ ਦੀ ਸਤ੍ਹਾ ਦਾ ਨਕਸ਼ਾ ਬਣਾਉਣਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਐਕਸਪੋਸੈਟ ਬਲੈਕ ਹੋਲਾਂ ਅਤੇ ਨਿਊਟ੍ਰਾਨ ਤਾਰਿਆਂ ਤੋਂ ਆਉਂਦੀਆਂ ਐਕਸ-ਕਿਰਨਾਂ ਦਾ ਅਧਿਐਨ ਕਰਦਾ ਹੈ। ਇਸ ਨੂੰ 1 ਜਨਵਰੀ 2024 ਨੂੰ ਛੱਡਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-002",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the NISAR satellite, consider the following statements:\n1. It is a joint mission of ISRO and NASA.\n2. It uses radar in two bands, L and S.\n3. It cannot see the ground through clouds.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Radar works through clouds and at night. NISAR can detect very small movements of land and ice; it was launched on 30 July 2025."
+  },
+  "hi": {
+   "stem": "निसार उपग्रह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह इसरो और नासा का संयुक्त मिशन है।\n2. यह L और S, दो बैंड के रडार का प्रयोग करता है।\n3. यह बादलों के पार धरातल नहीं देख सकता।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "रडार बादलों के पार और रात में भी काम करता है। निसार भूमि और बर्फ़ की बहुत छोटी गति भी पकड़ सकता है; इसे 30 जुलाई 2025 को प्रक्षेपित किया गया।"
+  },
+  "pa": {
+   "stem": "ਨਿਸਾਰ ਉਪਗ੍ਰਹਿ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਇਸਰੋ ਅਤੇ ਨਾਸਾ ਦਾ ਸਾਂਝਾ ਮਿਸ਼ਨ ਹੈ।\n2. ਇਹ L ਅਤੇ S, ਦੋ ਬੈਂਡਾਂ ਦਾ ਰਾਡਾਰ ਵਰਤਦਾ ਹੈ।\n3. ਇਹ ਬੱਦਲਾਂ ਵਿੱਚੋਂ ਜ਼ਮੀਨ ਨੂੰ ਨਹੀਂ ਵੇਖ ਸਕਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਡਾਰ ਬੱਦਲਾਂ ਵਿੱਚੋਂ ਅਤੇ ਰਾਤ ਨੂੰ ਵੀ ਕੰਮ ਕਰਦਾ ਹੈ। ਨਿਸਾਰ ਜ਼ਮੀਨ ਅਤੇ ਬਰਫ਼ ਦੀ ਬਹੁਤ ਥੋੜ੍ਹੀ ਹਿਲਜੁਲ ਵੀ ਫੜ ਸਕਦਾ ਹੈ; ਇਸ ਨੂੰ 30 ਜੁਲਾਈ 2025 ਨੂੰ ਛੱਡਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-003",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange the following Indian space events from the earliest to the latest.\n1. Chandrayaan-3 lands on the Moon\n2. Vikram-I, a private Indian rocket, reaches orbit\n3. Mangalyaan enters the orbit of Mars\n4. Shubhanshu Shukla reaches the International Space Station\nSelect the correct order.",
+   "options": [
+    "1 → 3 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "The years are 2014, 2023, 2025 and 2026. Vikram-I was built by Skyroot Aerospace of Hyderabad."
+  },
+  "hi": {
+   "stem": "भारत की निम्न अंतरिक्ष घटनाओं को सबसे पहली से सबसे बाद की ओर क्रम में लगाइए।\n1. चंद्रयान-3 का चंद्रमा पर उतरना\n2. निजी भारतीय रॉकेट विक्रम-I का कक्षा में पहुँचना\n3. मंगलयान का मंगल की कक्षा में प्रवेश\n4. शुभांशु शुक्ला का अंतर्राष्ट्रीय अंतरिक्ष स्टेशन पहुँचना\nसही क्रम चुनिए।",
+   "options": [
+    "1 → 3 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ये वर्ष क्रमशः 2014, 2023, 2025 और 2026 हैं। विक्रम-I हैदराबाद की स्काईरूट एयरोस्पेस ने बनाया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀਆਂ ਹੇਠ ਲਿਖੀਆਂ ਪੁਲਾੜ ਘਟਨਾਵਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪਹਿਲੀ ਤੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਵਾਲੀ ਵੱਲ ਲਗਾਓ।\n1. ਚੰਦਰਯਾਨ-3 ਦਾ ਚੰਦ ਉੱਤੇ ਉਤਰਨਾ\n2. ਨਿੱਜੀ ਭਾਰਤੀ ਰਾਕਟ ਵਿਕਰਮ-I ਦਾ ਪੰਧ ਵਿੱਚ ਪਹੁੰਚਣਾ\n3. ਮੰਗਲਯਾਨ ਦਾ ਮੰਗਲ ਦੇ ਪੰਧ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣਾ\n4. ਸ਼ੁਭਾਂਸ਼ੂ ਸ਼ੁਕਲਾ ਦਾ ਕੌਮਾਂਤਰੀ ਪੁਲਾੜ ਸਟੇਸ਼ਨ ਪਹੁੰਚਣਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "1 → 3 → 4 → 2",
+    "3 → 4 → 1 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ਇਹ ਸਾਲ ਕ੍ਰਮਵਾਰ 2014, 2023, 2025 ਅਤੇ 2026 ਹਨ। ਵਿਕਰਮ-I ਹੈਦਰਾਬਾਦ ਦੀ ਸਕਾਈਰੂਟ ਏਅਰੋਸਪੇਸ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-004",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the bodies of India's space sector, consider the following statements:\n1. IN-SPACe permits and promotes private space work.\n2. NSIL is the commercial arm under the Department of Space.\n3. The new launch site meant for SSLV is at Thumba.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The second launch site is at Kulasekarapattinam in Tamil Nadu. A rocket from there can fly straight south without going around Sri Lanka, which saves fuel."
+  },
+  "hi": {
+   "stem": "भारत के अंतरिक्ष क्षेत्र की संस्थाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन-स्पेस निजी अंतरिक्ष कार्यों को अनुमति और प्रोत्साहन देता है।\n2. NSIL अंतरिक्ष विभाग के अधीन वाणिज्यिक कंपनी है।\n3. SSLV के लिए निर्धारित नया प्रक्षेपण स्थल थुंबा में है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दूसरा प्रक्षेपण स्थल तमिलनाडु के कुलसेकरपट्टिनम में है। वहाँ से रॉकेट श्रीलंका का चक्कर लगाए बिना सीधे दक्षिण जा सकता है, जिससे ईंधन बचता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਪੁਲਾੜ ਖੇਤਰ ਦੀਆਂ ਸੰਸਥਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ-ਸਪੇਸ ਨਿੱਜੀ ਪੁਲਾੜ ਕੰਮਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਅਤੇ ਹੱਲਾਸ਼ੇਰੀ ਦਿੰਦਾ ਹੈ।\n2. NSIL ਪੁਲਾੜ ਵਿਭਾਗ ਅਧੀਨ ਵਪਾਰਕ ਕੰਪਨੀ ਹੈ।\n3. SSLV ਲਈ ਮਿੱਥਿਆ ਨਵਾਂ ਲਾਂਚ ਕੇਂਦਰ ਥੁੰਬਾ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੂਜਾ ਲਾਂਚ ਕੇਂਦਰ ਤਾਮਿਲਨਾਡੂ ਦੇ ਕੁਲਸੇਕਰਪੱਟੀਨਮ ਵਿੱਚ ਹੈ। ਉੱਥੋਂ ਰਾਕਟ ਸ੍ਰੀਲੰਕਾ ਦੁਆਲੇ ਘੁੰਮੇ ਬਿਨਾਂ ਸਿੱਧਾ ਦੱਖਣ ਵੱਲ ਜਾ ਸਕਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਬਾਲਣ ਬਚਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-005",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Gaganyaan programme, consider the following statements:\n1. Its launch vehicle is a human-rated form of LVM3.\n2. Vyommitra is a robot meant for its uncrewed flight.\n3. It aims to land Indians on the Moon.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It aims to take a crew to an orbit about 400 km above the Earth and bring them back safely to the sea."
+  },
+  "hi": {
+   "stem": "गगनयान कार्यक्रम के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका प्रक्षेपण यान LVM3 का मानव-योग्य रूप है।\n2. व्योममित्र इसकी मानवरहित उड़ान के लिए बनी रोबोट है।\n3. इसका लक्ष्य भारतीयों को चंद्रमा पर उतारना है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसका लक्ष्य दल को पृथ्वी से लगभग 400 किमी ऊपर की कक्षा में ले जाकर सुरक्षित समुद्र में वापस लाना है।"
+  },
+  "pa": {
+   "stem": "ਗਗਨਯਾਨ ਪ੍ਰੋਗਰਾਮ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਲਾਂਚ ਵਾਹਨ ਮਨੁੱਖੀ ਉਡਾਣ ਲਈ ਤਿਆਰ ਕੀਤਾ LVM3 ਹੈ।\n2. ਵਿਓਮਮਿੱਤਰ ਇਸ ਦੀ ਮਨੁੱਖ-ਰਹਿਤ ਉਡਾਣ ਲਈ ਬਣੀ ਰੋਬੋਟ ਹੈ।\n3. ਇਸ ਦਾ ਟੀਚਾ ਭਾਰਤੀਆਂ ਨੂੰ ਚੰਦ ਉੱਤੇ ਉਤਾਰਨਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਦਾ ਟੀਚਾ ਯਾਤਰੀਆਂ ਨੂੰ ਧਰਤੀ ਤੋਂ ਲਗਭਗ 400 ਕਿਲੋਮੀਟਰ ਉੱਪਰਲੇ ਪੰਧ ਵਿੱਚ ਲਿਜਾ ਕੇ ਸੁਰੱਖਿਅਤ ਸਮੁੰਦਰ ਵਿੱਚ ਵਾਪਸ ਲਿਆਉਣਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP015-006",
+  "cpId": "UPSC-SCI-CP-015",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Chandrayaan-4 mission, consider the following statements:\n1. It is planned to bring samples of the Moon to the Earth.\n2. Its parts are to be joined in space.\n3. A single PSLV can launch the whole of it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is too heavy for one rocket, so two LVM3 launches are planned. The docking tested by SpaDeX is needed for it."
+  },
+  "hi": {
+   "stem": "चंद्रयान-4 मिशन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इससे चंद्रमा के नमूने पृथ्वी पर लाने की योजना है।\n2. इसके भागों को अंतरिक्ष में जोड़ा जाना है।\n3. एक ही PSLV इसे पूरा प्रक्षेपित कर सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह एक रॉकेट के लिए बहुत भारी है, इसलिए LVM3 के दो प्रक्षेपणों की योजना है। स्पेडेक्स में जाँची गई डॉकिंग इसके लिए आवश्यक है।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਯਾਨ-4 ਮਿਸ਼ਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਰਾਹੀਂ ਚੰਦ ਦੇ ਨਮੂਨੇ ਧਰਤੀ ਉੱਤੇ ਲਿਆਉਣ ਦੀ ਯੋਜਨਾ ਹੈ।\n2. ਇਸ ਦੇ ਹਿੱਸੇ ਪੁਲਾੜ ਵਿੱਚ ਜੋੜੇ ਜਾਣੇ ਹਨ।\n3. ਇੱਕੋ PSLV ਇਸ ਨੂੰ ਪੂਰਾ ਛੱਡ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਰਾਕਟ ਲਈ ਬਹੁਤ ਭਾਰਾ ਹੈ, ਇਸ ਲਈ LVM3 ਦੀਆਂ ਦੋ ਉਡਾਣਾਂ ਦੀ ਯੋਜਨਾ ਹੈ। ਸਪੇਡੈਕਸ ਵਿੱਚ ਪਰਖੀ ਗਈ ਯਾਨ ਜੋੜਨ ਦੀ ਤਕਨੀਕ ਇਸ ਲਈ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP016-001",
+  "cpId": "UPSC-SCI-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to generative artificial intelligence, consider the following statements:\n1. It can create new text, pictures and sound.\n2. Its answers are always correct.\n3. It learns patterns from very large amounts of data.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It can state wrong things with confidence, which is called hallucination. Its answers must therefore be checked."
+  },
+  "hi": {
+   "stem": "जनरेटिव कृत्रिम बुद्धिमत्ता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह नया पाठ, चित्र और ध्वनि बना सकती है।\n2. इसके उत्तर सदा सही होते हैं।\n3. यह बहुत बड़ी मात्रा के डेटा से प्रतिरूप सीखती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह गलत बात भी विश्वास के साथ कह सकती है, जिसे हैलुसिनेशन कहते हैं। इसलिए इसके उत्तरों की जाँच आवश्यक है।"
+  },
+  "pa": {
+   "stem": "ਜਨਰੇਟਿਵ ਆਰਟੀਫ਼ੀਸ਼ੀਅਲ ਇੰਟੈਲੀਜੈਂਸ (AI) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਨਵੀਂ ਲਿਖਤ, ਤਸਵੀਰਾਂ ਅਤੇ ਆਵਾਜ਼ ਬਣਾ ਸਕਦੀ ਹੈ।\n2. ਇਸ ਦੇ ਜਵਾਬ ਹਮੇਸ਼ਾ ਸਹੀ ਹੁੰਦੇ ਹਨ।\n3. ਇਹ ਬਹੁਤ ਵੱਡੀ ਮਾਤਰਾ ਦੇ ਡਾਟਾ ਤੋਂ ਨਮੂਨੇ ਸਿੱਖਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਗ਼ਲਤ ਗੱਲ ਵੀ ਭਰੋਸੇ ਨਾਲ ਕਹਿ ਸਕਦੀ ਹੈ, ਜਿਸ ਨੂੰ ਹੈਲੂਸੀਨੇਸ਼ਨ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਲਈ ਇਸ ਦੇ ਜਵਾਬਾਂ ਦੀ ਜਾਂਚ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP016-002",
+  "cpId": "UPSC-SCI-CP-016",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Term and its meaning):\n1. Deepfake – false video or voice made by AI\n2. Digital twin – second copy of a password\n3. Edge computing – processing data near its source\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A digital twin is a live computer model of a real object, such as a machine or a city. It is used to test changes safely."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (शब्द और उसका अर्थ):\n1. डीपफेक – AI से बना झूठा वीडियो या स्वर\n2. डिजिटल ट्विन – पासवर्ड की दूसरी प्रति\n3. एज कंप्यूटिंग – स्रोत के निकट डेटा का संसाधन\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "डिजिटल ट्विन किसी वास्तविक वस्तु, जैसे मशीन या शहर, का सजीव कंप्यूटर मॉडल है। इससे परिवर्तनों की सुरक्षित जाँच होती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ):\n1. ਡੀਪਫੇਕ – AI ਨਾਲ ਬਣੀ ਝੂਠੀ ਵੀਡੀਓ ਜਾਂ ਆਵਾਜ਼\n2. ਡਿਜੀਟਲ ਟਵਿਨ – ਪਾਸਵਰਡ ਦੀ ਦੂਜੀ ਕਾਪੀ\n3. ਐੱਜ ਕੰਪਿਊਟਿੰਗ – ਡਾਟਾ ਦੀ ਸਰੋਤ ਦੇ ਨੇੜੇ ਹੀ ਵਰਤੋਂ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਡਿਜੀਟਲ ਟਵਿਨ ਕਿਸੇ ਅਸਲ ਚੀਜ਼, ਜਿਵੇਂ ਮਸ਼ੀਨ ਜਾਂ ਸ਼ਹਿਰ, ਦਾ ਨਾਲੋ-ਨਾਲ ਚੱਲਦਾ ਕੰਪਿਊਟਰ ਮਾਡਲ ਹੈ। ਇਸ ਨਾਲ ਤਬਦੀਲੀਆਂ ਦੀ ਸੁਰੱਖਿਅਤ ਪਰਖ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP016-003",
+  "cpId": "UPSC-SCI-CP-016",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a blockchain, consider the following statements:\n1. Many computers keep copies of the record.\n2. An old entry can be changed without anyone noticing.\n3. It can be used only for cryptocurrency.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Each block is linked to the one before it, so any change shows up at once. It is also used for land records, certificates and supply chains."
+  },
+  "hi": {
+   "stem": "ब्लॉकचेन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अनेक कंप्यूटर अभिलेख की प्रतियाँ रखते हैं।\n2. पुरानी प्रविष्टि को बिना किसी को पता चले बदला जा सकता है।\n3. इसका प्रयोग केवल क्रिप्टोकरेंसी के लिए हो सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "प्रत्येक ब्लॉक पिछले ब्लॉक से जुड़ा होता है, इसलिए कोई भी परिवर्तन तुरंत दिख जाता है। इसका प्रयोग भूमि अभिलेख, प्रमाणपत्र और आपूर्ति शृंखला में भी होता है।"
+  },
+  "pa": {
+   "stem": "ਬਲੌਕਚੇਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਈ ਕੰਪਿਊਟਰ ਰਿਕਾਰਡ ਦੀਆਂ ਕਾਪੀਆਂ ਰੱਖਦੇ ਹਨ।\n2. ਪੁਰਾਣੀ ਐਂਟਰੀ ਨੂੰ ਕਿਸੇ ਨੂੰ ਪਤਾ ਲੱਗੇ ਬਿਨਾਂ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।\n3. ਇਸ ਦੀ ਵਰਤੋਂ ਸਿਰਫ਼ ਕ੍ਰਿਪਟੋਕਰੰਸੀ ਲਈ ਹੋ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹਰ ਬਲੌਕ ਪਿਛਲੇ ਬਲੌਕ ਨਾਲ ਜੁੜਿਆ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਕੋਈ ਵੀ ਤਬਦੀਲੀ ਤੁਰੰਤ ਦਿਸ ਜਾਂਦੀ ਹੈ। ਇਹ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ, ਸਰਟੀਫ਼ਿਕੇਟਾਂ ਅਤੇ ਸਪਲਾਈ ਲੜੀ ਲਈ ਵੀ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP016-004",
+  "cpId": "UPSC-SCI-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to additive manufacturing or 3D printing, consider the following statements:\n1. An object is built layer by layer.\n2. It works only with plastic.\n3. It has been used to make rocket engines.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Metal, concrete and even living cells can be printed. Little material is wasted because nothing is cut away."
+  },
+  "hi": {
+   "stem": "योगात्मक विनिर्माण अर्थात 3D प्रिंटिंग के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वस्तु परत-दर-परत बनाई जाती है।\n2. यह केवल प्लास्टिक से हो सकती है।\n3. इससे रॉकेट इंजन बनाए गए हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "धातु, कंक्रीट और जीवित कोशिकाएँ तक छापी जा सकती हैं। काटने की आवश्यकता न होने से सामग्री कम बर्बाद होती है।"
+  },
+  "pa": {
+   "stem": "3D ਪ੍ਰਿੰਟਿੰਗ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਚੀਜ਼ ਪਰਤ-ਦਰ-ਪਰਤ ਬਣਾਈ ਜਾਂਦੀ ਹੈ।\n2. ਇਹ ਸਿਰਫ਼ ਪਲਾਸਟਿਕ ਨਾਲ ਹੋ ਸਕਦੀ ਹੈ।\n3. ਇਸ ਨਾਲ ਰਾਕਟ ਇੰਜਣ ਬਣਾਏ ਗਏ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਧਾਤ, ਕੰਕਰੀਟ ਅਤੇ ਜਿਊਂਦੇ ਸੈੱਲ ਤੱਕ ਛਾਪੇ ਜਾ ਸਕਦੇ ਹਨ। ਕੱਟਣ ਦੀ ਲੋੜ ਨਾ ਹੋਣ ਕਾਰਨ ਸਮੱਗਰੀ ਘੱਟ ਬਰਬਾਦ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP016-005",
+  "cpId": "UPSC-SCI-CP-016",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Technology and what it does):\n1. Augmented reality – adds computer images to the real view\n2. Virtual reality – puts the user in a fully artificial scene\n3. Internet of Things – links everyday devices with sensors\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A phone that shows a sofa placed in your own room uses augmented reality. A headset that shows only a computer-made world uses virtual reality."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रौद्योगिकी और उसका कार्य):\n1. संवर्धित वास्तविकता (AR) – वास्तविक दृश्य में कंप्यूटर चित्र जोड़ना\n2. आभासी वास्तविकता (VR) – उपयोगकर्ता को पूर्णतः कृत्रिम दृश्य में रखना\n3. इंटरनेट ऑफ थिंग्स (IoT) – सेंसर वाले दैनिक उपकरणों को जोड़ना\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अपने ही कमरे में रखा सोफा दिखाने वाला फ़ोन AR का उदाहरण है। केवल कंप्यूटर निर्मित संसार दिखाने वाला हेडसेट VR का उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਤਕਨੀਕ ਅਤੇ ਉਸ ਦਾ ਕੰਮ):\n1. ਔਗਮੈਂਟਿਡ ਰਿਐਲਿਟੀ (AR) – ਅਸਲ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਕੰਪਿਊਟਰ ਦੀਆਂ ਤਸਵੀਰਾਂ ਜੋੜਨਾ\n2. ਵਰਚੁਅਲ ਰਿਐਲਿਟੀ (VR) – ਵਰਤੋਂਕਾਰ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਨਾਉਟੀ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਰੱਖਣਾ\n3. ਇੰਟਰਨੈੱਟ ਆਫ਼ ਥਿੰਗਜ਼ (IoT) – ਸੈਂਸਰਾਂ ਵਾਲੇ ਰੋਜ਼ਾਨਾ ਦੇ ਯੰਤਰਾਂ ਨੂੰ ਜੋੜਨਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤੁਹਾਡੇ ਆਪਣੇ ਕਮਰੇ ਵਿੱਚ ਰੱਖਿਆ ਸੋਫ਼ਾ ਦਿਖਾਉਣ ਵਾਲਾ ਫ਼ੋਨ AR ਦੀ ਉਦਾਹਰਨ ਹੈ। ਸਿਰਫ਼ ਕੰਪਿਊਟਰ ਦੀ ਬਣਾਈ ਦੁਨੀਆ ਦਿਖਾਉਣ ਵਾਲਾ ਹੈੱਡਸੈੱਟ VR ਦੀ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP017-001",
+  "cpId": "UPSC-SCI-CP-017",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: High-band 5G needs many small towers close together.\nStatement-II: Waves of very high frequency travel short distances and are blocked by walls.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "These bands give the highest speed. Lower bands are slower but cover villages with fewer towers."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उच्च बैंड वाले 5G को पास-पास अनेक छोटे टावर चाहिए।\nकथन-II: अति उच्च आवृत्ति की तरंगें कम दूरी तय करती हैं और दीवारों से रुक जाती हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "ये बैंड सबसे अधिक गति देते हैं। निम्न बैंड धीमे होते हैं पर कम टावरों से गाँवों तक पहुँचते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਉੱਚੇ ਬੈਂਡ ਵਾਲੇ 5G ਲਈ ਨੇੜੇ-ਨੇੜੇ ਕਈ ਛੋਟੇ ਟਾਵਰ ਚਾਹੀਦੇ ਹਨ।\nਬਿਆਨ-II: ਬਹੁਤ ਉੱਚੀ ਆਵ੍ਰਿਤੀ ਵਾਲੀਆਂ ਤਰੰਗਾਂ ਘੱਟ ਦੂਰੀ ਤੱਕ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਕੰਧਾਂ ਨਾਲ ਰੁਕ ਜਾਂਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਬੈਂਡ ਸਭ ਤੋਂ ਵੱਧ ਗਤੀ ਦਿੰਦੇ ਹਨ। ਨੀਵੇਂ ਬੈਂਡ ਹੌਲੀ ਹੁੰਦੇ ਹਨ ਪਰ ਘੱਟ ਟਾਵਰਾਂ ਨਾਲ ਪਿੰਡਾਂ ਤੱਕ ਪਹੁੰਚਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP017-002",
+  "cpId": "UPSC-SCI-CP-017",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Navigation system and its owner):\n1. GLONASS – Russia\n2. Galileo – European Union\n3. BeiDou – Japan\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "BeiDou belongs to China and covers the whole world. Japan's regional system is called QZSS."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (नौवहन प्रणाली और उसका स्वामी):\n1. ग्लोनास – रूस\n2. गैलीलियो – यूरोपीय संघ\n3. बेईदोउ – जापान\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बेईदोउ चीन की है और पूरे विश्व में काम करती है। जापान की क्षेत्रीय प्रणाली QZSS कहलाती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਨੈਵੀਗੇਸ਼ਨ ਪ੍ਰਣਾਲੀ ਅਤੇ ਉਸ ਦਾ ਮਾਲਕ):\n1. ਗਲੋਨਾਸ – ਰੂਸ\n2. ਗੈਲੀਲੀਓ – ਯੂਰਪੀ ਸੰਘ\n3. ਬੇਈਦੋਊ – ਜਪਾਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬੇਈਦੋਊ ਚੀਨ ਦੀ ਹੈ ਅਤੇ ਪੂਰੀ ਦੁਨੀਆ ਵਿੱਚ ਕੰਮ ਕਰਦੀ ਹੈ। ਜਪਾਨ ਦੀ ਖੇਤਰੀ ਪ੍ਰਣਾਲੀ QZSS ਕਹਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP017-003",
+  "cpId": "UPSC-SCI-CP-017",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's NavIC system, consider the following statements:\n1. It covers the whole world equally.\n2. It serves India and about 1,500 km beyond its borders.\n3. Its newer satellites carry atomic clocks made in India.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A satellite finds position from the travel time of signals, so exact clocks are essential. The NVS series also uses the L1 band, which phones can receive easily."
+  },
+  "hi": {
+   "stem": "भारत की नाविक प्रणाली के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह पूरे विश्व में समान रूप से काम करती है।\n2. यह भारत और उसकी सीमाओं से लगभग 1,500 किमी आगे तक सेवा देती है।\n3. इसके नए उपग्रहों में भारत में बनी परमाणु घड़ियाँ हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "स्थिति संकेत के यात्रा समय से ज्ञात होती है, इसलिए सटीक घड़ियाँ आवश्यक हैं। NVS शृंखला L1 बैंड का भी प्रयोग करती है, जिसे फ़ोन आसानी से पकड़ते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਨਾਵਿਕ ਪ੍ਰਣਾਲੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਪੂਰੀ ਦੁਨੀਆ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ ਕੰਮ ਕਰਦੀ ਹੈ।\n2. ਇਹ ਭਾਰਤ ਅਤੇ ਉਸ ਦੀਆਂ ਸਰਹੱਦਾਂ ਤੋਂ ਲਗਭਗ 1,500 ਕਿਲੋਮੀਟਰ ਅੱਗੇ ਤੱਕ ਸੇਵਾ ਦਿੰਦੀ ਹੈ।\n3. ਇਸ ਦੇ ਨਵੇਂ ਉਪਗ੍ਰਹਿਆਂ ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਬਣੀਆਂ ਪਰਮਾਣੂ ਘੜੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਥਾਂ ਦਾ ਪਤਾ ਸੰਕੇਤ ਦੇ ਸਫ਼ਰ ਦੇ ਸਮੇਂ ਤੋਂ ਲੱਗਦਾ ਹੈ, ਇਸ ਲਈ ਬਿਲਕੁਲ ਸਹੀ ਘੜੀਆਂ ਜ਼ਰੂਰੀ ਹਨ। NVS ਲੜੀ L1 ਬੈਂਡ ਵੀ ਵਰਤਦੀ ਹੈ, ਜਿਸ ਨੂੰ ਫ਼ੋਨ ਸੌਖਿਆਂ ਫੜ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP017-004",
+  "cpId": "UPSC-SCI-CP-017",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to satellite internet from low orbits, consider the following statements:\n1. Signals take less time than from geostationary satellites.\n2. One satellite is enough for a whole country at all times.\n3. It can worsen the problem of space debris.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Low satellites cross the sky in minutes, so hundreds or thousands are needed. Crowded orbits raise the danger of collisions."
+  },
+  "hi": {
+   "stem": "निम्न कक्षा के उपग्रह इंटरनेट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भूस्थिर उपग्रहों की तुलना में संकेत कम समय लेते हैं।\n2. पूरे देश के लिए हर समय एक ही उपग्रह पर्याप्त है।\n3. इससे अंतरिक्ष मलबे की समस्या बढ़ सकती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "नीचे के उपग्रह कुछ मिनटों में आकाश पार कर जाते हैं, इसलिए सैकड़ों या हज़ारों चाहिए। भीड़ भरी कक्षाओं में टक्कर का खतरा बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਨੀਵੇਂ ਪੰਧਾਂ ਤੋਂ ਚੱਲਦੇ ਉਪਗ੍ਰਹਿ ਇੰਟਰਨੈੱਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭੂ-ਸਥਿਰ ਉਪਗ੍ਰਹਿਆਂ ਦੇ ਮੁਕਾਬਲੇ ਸੰਕੇਤ ਘੱਟ ਸਮਾਂ ਲੈਂਦੇ ਹਨ।\n2. ਪੂਰੇ ਦੇਸ਼ ਲਈ ਹਰ ਸਮੇਂ ਇੱਕੋ ਉਪਗ੍ਰਹਿ ਕਾਫ਼ੀ ਹੈ।\n3. ਇਸ ਨਾਲ ਪੁਲਾੜੀ ਕਚਰੇ ਦੀ ਸਮੱਸਿਆ ਵਧ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਨੀਵੇਂ ਉਪਗ੍ਰਹਿ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਅਸਮਾਨ ਪਾਰ ਕਰ ਜਾਂਦੇ ਹਨ, ਇਸ ਲਈ ਸੈਂਕੜੇ ਜਾਂ ਹਜ਼ਾਰਾਂ ਚਾਹੀਦੇ ਹਨ। ਭੀੜ ਵਾਲੇ ਪੰਧਾਂ ਵਿੱਚ ਟੱਕਰ ਦਾ ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP017-005",
+  "cpId": "UPSC-SCI-CP-017",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to RFID tags, consider the following statements:\n1. FASTag on vehicles is an example.\n2. Every tag needs its own battery.\n3. They can be read without touching them.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "A passive tag takes its power from the radio waves of the reader. NFC, used for tap payments, works on a related idea at a distance of a few centimetres."
+  },
+  "hi": {
+   "stem": "RFID टैग के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वाहनों पर लगा फास्टैग इसका उदाहरण है।\n2. प्रत्येक टैग को अपनी बैटरी चाहिए।\n3. इन्हें बिना छुए पढ़ा जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "निष्क्रिय टैग रीडर की रेडियो तरंगों से शक्ति लेता है। टैप भुगतान में लगा NFC कुछ सेंटीमीटर की दूरी पर इसी से मिलते सिद्धांत पर काम करता है।"
+  },
+  "pa": {
+   "stem": "RFID ਟੈਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਾਹਨਾਂ ਉੱਤੇ ਲੱਗਾ ਫਾਸਟੈਗ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।\n2. ਹਰ ਟੈਗ ਨੂੰ ਆਪਣੀ ਬੈਟਰੀ ਚਾਹੀਦੀ ਹੈ।\n3. ਇਨ੍ਹਾਂ ਨੂੰ ਬਿਨਾਂ ਛੂਹੇ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਬਿਨਾਂ ਬੈਟਰੀ ਵਾਲਾ ਟੈਗ ਰੀਡਰ ਦੀਆਂ ਰੇਡੀਓ ਤਰੰਗਾਂ ਤੋਂ ਤਾਕਤ ਲੈਂਦਾ ਹੈ। ਟੈਪ ਭੁਗਤਾਨ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ NFC ਕੁਝ ਸੈਂਟੀਮੀਟਰ ਦੀ ਦੂਰੀ ਉੱਤੇ ਇਸੇ ਨਾਲ ਮਿਲਦੇ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP018-001",
+  "cpId": "UPSC-SCI-CP-018",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Indian defence item and its type):\n1. Astra – air-to-air missile\n2. Pinaka – multi-barrel rocket launcher\n3. Rudram – anti-tank missile\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Rudram is fired from aircraft and homes in on enemy radars. Nag and Helina are anti-tank missiles."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भारतीय रक्षा प्रणाली और उसका प्रकार):\n1. अस्त्र – हवा से हवा में मार करने वाली मिसाइल\n2. पिनाक – बहुनाली रॉकेट प्रक्षेपक\n3. रुद्रम – टैंक रोधी मिसाइल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रुद्रम विमान से दागी जाती है और शत्रु के रडार को निशाना बनाती है। नाग और हेलिना टैंक रोधी मिसाइलें हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਭਾਰਤੀ ਰੱਖਿਆ ਪ੍ਰਣਾਲੀ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ):\n1. ਅਸਤਰ – ਹਵਾ ਤੋਂ ਹਵਾ ਵਿੱਚ ਮਾਰ ਕਰਨ ਵਾਲੀ ਮਿਜ਼ਾਈਲ\n2. ਪਿਨਾਕਾ – ਕਈ ਨਾਲੀਆਂ ਵਾਲਾ ਰਾਕਟ ਲਾਂਚਰ\n3. ਰੁਦਰਮ – ਟੈਂਕ ਵਿਰੋਧੀ ਮਿਜ਼ਾਈਲ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੁਦਰਮ ਹਵਾਈ ਜਹਾਜ਼ ਤੋਂ ਦਾਗੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਦੁਸ਼ਮਣ ਦੇ ਰਾਡਾਰਾਂ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਂਦੀ ਹੈ। ਨਾਗ ਅਤੇ ਹੈਲੀਨਾ ਟੈਂਕ ਵਿਰੋਧੀ ਮਿਜ਼ਾਈਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP018-002",
+  "cpId": "UPSC-SCI-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to ballistic and cruise missiles, consider the following statements:\n1. A cruise missile keeps its engine running through most of its flight.\n2. A long-range ballistic missile leaves the atmosphere for a time.\n3. BrahMos is a ballistic missile.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "BrahMos is a supersonic cruise missile made with Russia. Agni and Prithvi are ballistic missiles."
+  },
+  "hi": {
+   "stem": "बैलिस्टिक और क्रूज़ मिसाइलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. क्रूज़ मिसाइल का इंजन अधिकांश उड़ान में चलता रहता है।\n2. लंबी दूरी की बैलिस्टिक मिसाइल कुछ समय के लिए वायुमंडल से बाहर जाती है।\n3. ब्रह्मोस बैलिस्टिक मिसाइल है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ब्रह्मोस रूस के साथ बनी सुपरसोनिक क्रूज़ मिसाइल है। अग्नि और पृथ्वी बैलिस्टिक मिसाइलें हैं।"
+  },
+  "pa": {
+   "stem": "ਬੈਲਿਸਟਿਕ ਅਤੇ ਕਰੂਜ਼ ਮਿਜ਼ਾਈਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਰੂਜ਼ ਮਿਜ਼ਾਈਲ ਦਾ ਇੰਜਣ ਉਡਾਣ ਦੇ ਜ਼ਿਆਦਾਤਰ ਹਿੱਸੇ ਵਿੱਚ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ।\n2. ਲੰਮੀ ਦੂਰੀ ਦੀ ਬੈਲਿਸਟਿਕ ਮਿਜ਼ਾਈਲ ਕੁਝ ਸਮੇਂ ਲਈ ਵਾਯੂਮੰਡਲ ਤੋਂ ਬਾਹਰ ਜਾਂਦੀ ਹੈ।\n3. ਬ੍ਰਹਮੋਸ ਬੈਲਿਸਟਿਕ ਮਿਜ਼ਾਈਲ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਬ੍ਰਹਮੋਸ ਰੂਸ ਨਾਲ ਮਿਲ ਕੇ ਬਣਾਈ ਆਵਾਜ਼ ਤੋਂ ਤੇਜ਼ ਕਰੂਜ਼ ਮਿਜ਼ਾਈਲ ਹੈ। ਅਗਨੀ ਅਤੇ ਪ੍ਰਿਥਵੀ ਬੈਲਿਸਟਿਕ ਮਿਜ਼ਾਈਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP018-003",
+  "cpId": "UPSC-SCI-CP-018",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to hypersonic glide vehicles, consider the following statements:\n1. They move at more than five times the speed of sound.\n2. They follow a fixed curved path that is easy to predict.\n3. They carry an engine that runs throughout the glide.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A rocket lifts them, after which they glide without power and can change direction. This makes them hard to stop."
+  },
+  "hi": {
+   "stem": "हाइपरसोनिक ग्लाइड यानों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये ध्वनि की गति के पाँच गुना से अधिक तेज़ चलते हैं।\n2. ये निश्चित वक्र पथ पर चलते हैं जिसका अनुमान आसान है।\n3. इनमें ऐसा इंजन होता है जो पूरे ग्लाइड में चलता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रॉकेट इन्हें ऊपर ले जाता है, फिर ये बिना इंजन के ग्लाइड करते हैं और दिशा बदल सकते हैं। इसीलिए इन्हें रोकना कठिन है।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਪਰਸੋਨਿਕ ਗਲਾਈਡ ਵਾਹਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਆਵਾਜ਼ ਦੀ ਗਤੀ ਤੋਂ ਪੰਜ ਗੁਣਾ ਤੋਂ ਵੱਧ ਤੇਜ਼ ਚੱਲਦੇ ਹਨ।\n2. ਇਹ ਪੱਕੇ ਵਿੰਗੇ ਰਾਹ ਉੱਤੇ ਚੱਲਦੇ ਹਨ ਜਿਸ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣਾ ਸੌਖਾ ਹੈ।\n3. ਇਨ੍ਹਾਂ ਵਿੱਚ ਅਜਿਹਾ ਇੰਜਣ ਹੁੰਦਾ ਹੈ ਜੋ ਪੂਰੀ ਉਡਾਣ ਦੌਰਾਨ ਚੱਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਕਟ ਇਨ੍ਹਾਂ ਨੂੰ ਉੱਪਰ ਲੈ ਜਾਂਦਾ ਹੈ, ਫਿਰ ਇਹ ਬਿਨਾਂ ਇੰਜਣ ਦੇ ਉੱਡਦੇ ਹਨ ਅਤੇ ਦਿਸ਼ਾ ਬਦਲ ਸਕਦੇ ਹਨ। ਇਸੇ ਲਈ ਇਨ੍ਹਾਂ ਨੂੰ ਰੋਕਣਾ ਔਖਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP018-004",
+  "cpId": "UPSC-SCI-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to radar and sonar, consider the following statements:\n1. Radar uses radio waves.\n2. Sonar works well in empty space.\n3. Sonar is preferred for finding submarines.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Sound needs a medium, so sonar cannot work in a vacuum. Sea water soon absorbs radio waves but carries sound very far."
+  },
+  "hi": {
+   "stem": "रडार और सोनार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. रडार रेडियो तरंगों का प्रयोग करता है।\n2. सोनार निर्वात में अच्छा काम करता है।\n3. पनडुब्बियों को खोजने के लिए सोनार को प्राथमिकता दी जाती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ध्वनि को माध्यम चाहिए, इसलिए सोनार निर्वात में काम नहीं कर सकता। समुद्री जल रेडियो तरंगों को शीघ्र सोख लेता है पर ध्वनि को बहुत दूर ले जाता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਡਾਰ ਅਤੇ ਸੋਨਾਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਡਾਰ ਰੇਡੀਓ ਤਰੰਗਾਂ ਵਰਤਦਾ ਹੈ।\n2. ਸੋਨਾਰ ਨਿਰਵਾਤ ਵਿੱਚ ਚੰਗਾ ਕੰਮ ਕਰਦਾ ਹੈ।\n3. ਪਣਡੁੱਬੀਆਂ ਲੱਭਣ ਲਈ ਸੋਨਾਰ ਨੂੰ ਪਹਿਲ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਆਵਾਜ਼ ਨੂੰ ਮਾਧਿਅਮ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ ਸੋਨਾਰ ਨਿਰਵਾਤ ਵਿੱਚ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਸਮੁੰਦਰੀ ਪਾਣੀ ਰੇਡੀਓ ਤਰੰਗਾਂ ਨੂੰ ਛੇਤੀ ਸੋਖ ਲੈਂਦਾ ਹੈ ਪਰ ਆਵਾਜ਼ ਨੂੰ ਬਹੁਤ ਦੂਰ ਲੈ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP019-001",
+  "cpId": "UPSC-SCI-CP-019",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Medical test and what it uses):\n1. CT scan – X-rays\n2. PET scan – radioactive tracer\n3. MRI – gamma rays\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "MRI uses a strong magnet and radio waves, so it has no harmful ionising radiation. It shows soft tissue such as the brain very clearly."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (चिकित्सा जाँच और उसका आधार):\n1. सीटी स्कैन – एक्स-किरणें\n2. पेट स्कैन – रेडियोधर्मी ट्रेसर\n3. एमआरआई – गामा किरणें\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "एमआरआई में शक्तिशाली चुंबक और रेडियो तरंगें लगती हैं, इसलिए हानिकारक आयनकारी विकिरण नहीं होता। यह मस्तिष्क जैसे कोमल ऊतक स्पष्ट दिखाती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਡਾਕਟਰੀ ਜਾਂਚ ਅਤੇ ਉਸ ਦਾ ਆਧਾਰ):\n1. ਸੀਟੀ ਸਕੈਨ – ਐਕਸ-ਕਿਰਨਾਂ\n2. ਪੈੱਟ ਸਕੈਨ – ਰੇਡੀਓਐਕਟਿਵ ਟ੍ਰੇਸਰ\n3. ਐੱਮਆਰਆਈ – ਗਾਮਾ ਕਿਰਨਾਂ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਐੱਮਆਰਆਈ ਵਿੱਚ ਤਾਕਤਵਰ ਚੁੰਬਕ ਅਤੇ ਰੇਡੀਓ ਤਰੰਗਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਨੁਕਸਾਨਦੇਹ ਆਇਨਕਾਰੀ ਵਿਕਿਰਨ ਨਹੀਂ ਹੁੰਦੀ। ਇਹ ਦਿਮਾਗ਼ ਵਰਗੇ ਨਰਮ ਟਿਸ਼ੂ ਬਹੁਤ ਸਾਫ਼ ਦਿਖਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP019-002",
+  "cpId": "UPSC-SCI-CP-019",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the PCR test, consider the following statements:\n1. It makes many copies of a small piece of DNA.\n2. For RNA viruses, the RNA is first turned into DNA.\n3. It detects antibodies in the blood.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It finds the genetic material of the germ itself. Antibodies are found with tests such as ELISA."
+  },
+  "hi": {
+   "stem": "PCR जाँच के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह DNA के छोटे भाग की अनेक प्रतियाँ बनाती है।\n2. RNA विषाणुओं के लिए पहले RNA को DNA में बदला जाता है।\n3. यह रक्त में प्रतिरक्षी का पता लगाती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह स्वयं रोगाणु के आनुवंशिक पदार्थ को खोजती है। प्रतिरक्षी का पता एलाइज़ा जैसी जाँच से चलता है।"
+  },
+  "pa": {
+   "stem": "PCR ਜਾਂਚ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ DNA ਦੇ ਛੋਟੇ ਹਿੱਸੇ ਦੀਆਂ ਕਈ ਕਾਪੀਆਂ ਬਣਾਉਂਦੀ ਹੈ।\n2. RNA ਵਾਇਰਸਾਂ ਲਈ ਪਹਿਲਾਂ RNA ਨੂੰ DNA ਵਿੱਚ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ।\n3. ਇਹ ਖ਼ੂਨ ਵਿੱਚ ਐਂਟੀਬਾਡੀ ਦਾ ਪਤਾ ਲਾਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਖ਼ੁਦ ਰੋਗਾਣੂ ਦੇ ਜੈਨੇਟਿਕ ਪਦਾਰਥ ਨੂੰ ਲੱਭਦੀ ਹੈ। ਐਂਟੀਬਾਡੀ ਦਾ ਪਤਾ ਅਲਾਈਜ਼ਾ ਵਰਗੀ ਜਾਂਚ ਨਾਲ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP019-003",
+  "cpId": "UPSC-SCI-CP-019",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to optogenetics, consider the following statements:\n1. It uses light to switch chosen nerve cells on or off.\n2. It depends on light-sensitive proteins first studied in algae.\n3. It is a method of testing eyesight.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A gene for the protein is put into the nerve cells first. The work won the 2026 Nobel Prize in Medicine."
+  },
+  "hi": {
+   "stem": "ऑप्टोजेनेटिक्स के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें प्रकाश से चुनी हुई तंत्रिका कोशिकाओं को चालू या बंद किया जाता है।\n2. यह प्रकाश-संवेदी प्रोटीनों पर निर्भर है, जिनका अध्ययन पहले शैवाल में हुआ।\n3. यह दृष्टि जाँचने की विधि है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "पहले उस प्रोटीन का जीन तंत्रिका कोशिकाओं में डाला जाता है। इस कार्य को चिकित्सा का 2026 का नोबेल पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਔਪਟੋਜੈਨੇਟਿਕਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਨਾਲ ਚੁਣੇ ਹੋਏ ਨਸ ਸੈੱਲਾਂ ਨੂੰ ਚਾਲੂ ਜਾਂ ਬੰਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।\n2. ਇਹ ਪ੍ਰਕਾਸ਼ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲ ਪ੍ਰੋਟੀਨਾਂ ਉੱਤੇ ਨਿਰਭਰ ਹੈ, ਜਿਨ੍ਹਾਂ ਦਾ ਅਧਿਐਨ ਪਹਿਲਾਂ ਕਾਈ ਵਿੱਚ ਹੋਇਆ।\n3. ਇਹ ਨਜ਼ਰ ਜਾਂਚਣ ਦਾ ਢੰਗ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਉਸ ਪ੍ਰੋਟੀਨ ਦਾ ਜੀਨ ਨਸ ਸੈੱਲਾਂ ਵਿੱਚ ਪਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਕੰਮ ਨੂੰ ਚਿਕਿਤਸਾ ਦਾ 2026 ਦਾ ਨੋਬਲ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP019-004",
+  "cpId": "UPSC-SCI-CP-019",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to biosimilars and generic medicines, consider the following statements:\n1. A generic medicine has the same active ingredient as the original.\n2. A biosimilar is a close copy of a medicine made from living cells.\n3. A biosimilar is exactly the same as the original, atom for atom.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Living cells never make fully identical copies, so a biosimilar must be shown to work equally well. Insulin and cancer antibodies are examples."
+  },
+  "hi": {
+   "stem": "बायोसिमिलर और जेनेरिक दवाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जेनेरिक दवा में मूल दवा वाला ही सक्रिय घटक होता है।\n2. बायोसिमिलर जीवित कोशिकाओं से बनी दवा की निकट प्रति है।\n3. बायोसिमिलर परमाणु-दर-परमाणु मूल दवा के बिल्कुल समान होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "जीवित कोशिकाएँ बिल्कुल एक जैसी प्रतियाँ नहीं बनातीं, इसलिए सिद्ध करना पड़ता है कि बायोसिमिलर समान प्रभावी है। इंसुलिन और कैंसर के प्रतिरक्षी इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਇਓਸਿਮਿਲਰ ਅਤੇ ਜੈਨੇਰਿਕ ਦਵਾਈਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜੈਨੇਰਿਕ ਦਵਾਈ ਵਿੱਚ ਮੂਲ ਦਵਾਈ ਵਾਲਾ ਹੀ ਅਸਰਦਾਰ ਤੱਤ ਹੁੰਦਾ ਹੈ।\n2. ਬਾਇਓਸਿਮਿਲਰ ਜਿਊਂਦੇ ਸੈੱਲਾਂ ਤੋਂ ਬਣੀ ਦਵਾਈ ਦੀ ਬਹੁਤ ਮਿਲਦੀ-ਜੁਲਦੀ ਨਕਲ ਹੈ।\n3. ਬਾਇਓਸਿਮਿਲਰ ਪਰਮਾਣੂ-ਦਰ-ਪਰਮਾਣੂ ਮੂਲ ਦਵਾਈ ਵਰਗਾ ਬਿਲਕੁਲ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਜਿਊਂਦੇ ਸੈੱਲ ਬਿਲਕੁਲ ਇੱਕੋ ਜਿਹੀਆਂ ਕਾਪੀਆਂ ਨਹੀਂ ਬਣਾਉਂਦੇ, ਇਸ ਲਈ ਸਾਬਤ ਕਰਨਾ ਪੈਂਦਾ ਹੈ ਕਿ ਬਾਇਓਸਿਮਿਲਰ ਬਰਾਬਰ ਅਸਰ ਕਰਦਾ ਹੈ। ਇਨਸੁਲਿਨ ਅਤੇ ਕੈਂਸਰ ਦੇ ਐਂਟੀਬਾਡੀ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP020-001",
+  "cpId": "UPSC-SCI-CP-020",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to C4 plants such as maize and sugarcane, consider the following statements:\n1. They do well in hot and bright places.\n2. They use water more efficiently than rice does.\n3. They take in carbon dioxide only at night.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Taking in the gas at night is a feature of CAM plants such as cactus and pineapple. Rice and wheat are C3 plants."
+  },
+  "hi": {
+   "stem": "मक्का और गन्ने जैसे C4 पौधों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये गर्म और तेज़ धूप वाले स्थानों में अच्छे बढ़ते हैं।\n2. ये धान की तुलना में जल का अधिक कुशल उपयोग करते हैं।\n3. ये कार्बन डाइऑक्साइड केवल रात में लेते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "रात में यह गैस लेना कैक्टस और अनानास जैसे CAM पौधों की विशेषता है। धान और गेहूँ C3 पौधे हैं।"
+  },
+  "pa": {
+   "stem": "ਮੱਕੀ ਅਤੇ ਗੰਨੇ ਵਰਗੇ C4 ਪੌਦਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਗਰਮ ਅਤੇ ਤੇਜ਼ ਧੁੱਪ ਵਾਲੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਚੰਗੇ ਵਧਦੇ ਹਨ।\n2. ਇਹ ਝੋਨੇ ਦੇ ਮੁਕਾਬਲੇ ਪਾਣੀ ਨੂੰ ਵੱਧ ਸੁਚੱਜੇ ਢੰਗ ਨਾਲ ਵਰਤਦੇ ਹਨ।\n3. ਇਹ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਸਿਰਫ਼ ਰਾਤ ਨੂੰ ਲੈਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਤ ਨੂੰ ਇਹ ਗੈਸ ਲੈਣਾ ਕੈਕਟਸ ਅਤੇ ਅਨਾਨਾਸ ਵਰਗੇ CAM ਪੌਦਿਆਂ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਹੈ। ਝੋਨਾ ਅਤੇ ਕਣਕ C3 ਪੌਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP020-002",
+  "cpId": "UPSC-SCI-CP-020",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Animal and its special ability):\n1. Bat – finds its way by echoes\n2. Honeybee – tells others of food by a dance\n3. Tardigrade – survives extreme cold and dryness\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Tardigrades are tiny eight-legged animals, also called water bears. They have even survived in open space."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जंतु और उसकी विशेष क्षमता):\n1. चमगादड़ – प्रतिध्वनि से मार्ग खोजना\n2. मधुमक्खी – नृत्य से भोजन की सूचना देना\n3. टार्डीग्रेड – अत्यधिक ठंड और सूखे में जीवित रहना\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "टार्डीग्रेड आठ पैरों वाले सूक्ष्म जंतु हैं, जिन्हें जल भालू भी कहते हैं। ये खुले अंतरिक्ष में भी जीवित रहे हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜਾਨਵਰ ਅਤੇ ਉਸ ਦੀ ਖ਼ਾਸ ਯੋਗਤਾ):\n1. ਚਮਗਿੱਦੜ – ਗੂੰਜ ਨਾਲ ਰਾਹ ਲੱਭਣਾ\n2. ਸ਼ਹਿਦ ਦੀ ਮੱਖੀ – ਨਾਚ ਨਾਲ ਭੋਜਨ ਬਾਰੇ ਦੱਸਣਾ\n3. ਟਾਰਡੀਗ੍ਰੇਡ – ਅੱਤ ਦੀ ਠੰਢ ਅਤੇ ਖ਼ੁਸ਼ਕੀ ਵਿੱਚ ਜਿਊਂਦੇ ਰਹਿਣਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟਾਰਡੀਗ੍ਰੇਡ ਅੱਠ ਲੱਤਾਂ ਵਾਲੇ ਬਹੁਤ ਛੋਟੇ ਜਾਨਵਰ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਜਲ ਭਾਲੂ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਖੁੱਲ੍ਹੇ ਪੁਲਾੜ ਵਿੱਚ ਵੀ ਜਿਊਂਦੇ ਰਹੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP020-003",
+  "cpId": "UPSC-SCI-CP-020",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Legume crops such as gram add nitrogen to the soil.\nStatement-II: Their leaves directly absorb nitrogen gas from the air.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Rhizobium bacteria in the root nodules fix the nitrogen with an enzyme called nitrogenase. No plant can use nitrogen gas directly."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: चना जैसी दलहनी फसलें मिट्टी में नाइट्रोजन बढ़ाती हैं।\nकथन-II: इनकी पत्तियाँ वायु से नाइट्रोजन गैस सीधे सोखती हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "जड़ की गाँठों के राइज़ोबियम जीवाणु नाइट्रोजनेज़ एंज़ाइम से नाइट्रोजन स्थिर करते हैं। कोई पौधा नाइट्रोजन गैस का सीधे उपयोग नहीं कर सकता।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਛੋਲਿਆਂ ਵਰਗੀਆਂ ਫਲੀਦਾਰ ਫ਼ਸਲਾਂ ਮਿੱਟੀ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਵਧਾਉਂਦੀਆਂ ਹਨ।\nਬਿਆਨ-II: ਇਨ੍ਹਾਂ ਦੇ ਪੱਤੇ ਹਵਾ ਵਿੱਚੋਂ ਨਾਈਟ੍ਰੋਜਨ ਗੈਸ ਸਿੱਧੀ ਸੋਖਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਜੜ੍ਹਾਂ ਦੀਆਂ ਗੰਢਾਂ ਵਿਚਲੇ ਰਾਈਜ਼ੋਬੀਅਮ ਬੈਕਟੀਰੀਆ ਨਾਈਟ੍ਰੋਜਨੇਜ਼ ਐਂਜ਼ਾਈਮ ਨਾਲ ਨਾਈਟ੍ਰੋਜਨ ਨੂੰ ਵਰਤੋਂ ਯੋਗ ਬਣਾਉਂਦੇ ਹਨ। ਕੋਈ ਪੌਦਾ ਨਾਈਟ੍ਰੋਜਨ ਗੈਸ ਨੂੰ ਸਿੱਧਾ ਨਹੀਂ ਵਰਤ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-SCI-CP020-004",
+  "cpId": "UPSC-SCI-CP-020",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to circadian rhythm, consider the following statements:\n1. It follows a cycle of about 24 hours.\n2. Light is the main signal that resets it.\n3. Only human beings have it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Plants, insects and even some bacteria have it. Jet lag happens when it does not match the local time."
+  },
+  "hi": {
+   "stem": "दैनिक जैविक लय (सर्केडियन रिदम) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह लगभग 24 घंटे के चक्र पर चलती है।\n2. इसे फिर से मिलाने वाला मुख्य संकेत प्रकाश है।\n3. यह केवल मनुष्यों में होती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पौधों, कीटों और कुछ जीवाणुओं में भी यह होती है। स्थानीय समय से मेल न होने पर जेट लैग होता है।"
+  },
+  "pa": {
+   "stem": "ਸਰੀਰ ਦੀ ਰੋਜ਼ਾਨਾ ਜੈਵਿਕ ਘੜੀ (ਸਰਕੇਡੀਅਨ ਰਿਦਮ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਲਗਭਗ 24 ਘੰਟਿਆਂ ਦੇ ਚੱਕਰ ਉੱਤੇ ਚੱਲਦੀ ਹੈ।\n2. ਇਸ ਨੂੰ ਮੁੜ ਮਿਲਾਉਣ ਵਾਲਾ ਮੁੱਖ ਸੰਕੇਤ ਪ੍ਰਕਾਸ਼ ਹੈ।\n3. ਇਹ ਸਿਰਫ਼ ਮਨੁੱਖਾਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੌਦਿਆਂ, ਕੀੜਿਆਂ ਅਤੇ ਕੁਝ ਬੈਕਟੀਰੀਆ ਵਿੱਚ ਵੀ ਇਹ ਹੁੰਦੀ ਹੈ। ਸਥਾਨਕ ਸਮੇਂ ਨਾਲ ਮੇਲ ਨਾ ਹੋਣ ਉੱਤੇ ਜੈੱਟ ਲੈਗ ਹੁੰਦਾ ਹੈ।"
+  }
+ }
+]
