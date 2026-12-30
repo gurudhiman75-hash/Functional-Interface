@@ -7,13 +7,13 @@ const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
  Medium:[["F01",14],["F04",13],["F06",13]],
  Hard:[["F07",10],["F08",15],["F11",15]],
 };
-const strides:Record<string,number>={F01:7,F02:11,F03:13,F04:17,F05:19,F06:23,F07:29,F08:307,F09:31,F10:5,F11:997};
+const strides:Record<string,number>={F01:15,F02:27,F03:27,F04:17,F05:33,F06:19,F07:21,F08:2801,F09:31,F10:33,F11:13999};
 const out:string[]=[
  "# PUN-001 CP013 Review — ਵਾਕ-ਵਟਾਂਦਰਾ ਅਤੇ ਸ਼ੁੱਧੀ",
  "",
  "Status: AWAITING HUMAN REVIEW",
  "",
- "Authority inventory: 89 sentence-classification + 63 transformation + 71 correction = 223 audited examples.",
+ "Authority inventory: 200 sentence-classification + 200 transformation + 250 correction = 650 audited examples.",
  "",
  "Easy tests direct function, forward transformation, correction, no-error selection and grammatical blanks. Medium tests combined classification, reverse transformation and error diagnosis. Hard tests transformation validity, dual structural analysis and mixed-rule verification.",
  ""

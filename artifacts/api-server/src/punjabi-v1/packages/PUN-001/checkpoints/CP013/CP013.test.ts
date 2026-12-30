@@ -6,11 +6,11 @@ import {
 } from "./CP013-authorities";
 import { CP013_BLANK_SURFACES,CP013_FAMILIES,getCP013BreadthReport } from "./engine";
 
-assert.equal(CP013_CLASSIFICATION_ITEMS.length,89);
-assert.equal(CP013_TRANSFORMATION_ITEMS.length,63);
-assert.equal(CP013_CORRECTION_ITEMS.length,71);
+assert.equal(CP013_CLASSIFICATION_ITEMS.length,200);
+assert.equal(CP013_TRANSFORMATION_ITEMS.length,200);
+assert.equal(CP013_CORRECTION_ITEMS.length,250);
 assert.equal(CP013_FAMILIES.length,11);
-assert.equal(CP013_BLANK_SURFACES.length,63);
+assert.equal(CP013_BLANK_SURFACES.length,242);
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 const city=/(ਦਿੱਲੀ|ਚੰਡੀਗੜ੍ਹ|ਲੁਧਿਆਣਾ|ਅੰਮ੍ਰਿਤਸਰ|ਪਟਿਆਲਾ|ਜਲੰਧਰ|ਮੋਹਾਲੀ|ਬਠਿੰਡਾ|ਮਾਨਸਾ)/u;
@@ -95,12 +95,12 @@ for(const a of CP013_BLANK_SURFACES){
 
 
 const breadth=getCP013BreadthReport();
-assert.equal(breadth.classificationAuthorities,89);
-assert.equal(breadth.transformationAuthorities,63);
-assert.equal(breadth.correctionAuthorities,71);
-assert.equal(breadth.totalAtomicAuthorities,223);
+assert.equal(breadth.classificationAuthorities,200);
+assert.equal(breadth.transformationAuthorities,200);
+assert.equal(breadth.correctionAuthorities,250);
+assert.equal(breadth.totalAtomicAuthorities,650);
 assert.equal(breadth.blankCompletionAuthorities,CP013_BLANK_SURFACES.length);
-assert.equal(breadth.totalSemanticCapacity,8341+71+CP013_BLANK_SURFACES.length+(89*71*4));
+assert.equal(breadth.totalSemanticCapacity,241792);
 
 const global=new Set<string>();
 const f11Outcomes=new Set<string>();
@@ -196,17 +196,17 @@ for(const family of CP013_FAMILIES){
  }
  assert.equal(local.size,family.semanticCapacity,family.familyId+": semantic capacity mismatch");
  const expected:number=(family.familyId==="F01"||family.familyId==="F02"||family.familyId==="F08"||family.familyId==="F11")
-  ?89
+  ?200
   :(family.familyId==="F03"||family.familyId==="F04"||family.familyId==="F07")
-   ?63
-   :family.familyId==="F10"?CP013_BLANK_SURFACES.length:71;
+   ?200
+   :family.familyId==="F10"?CP013_BLANK_SURFACES.length:250;
  assert.equal(targetCoverage.size,expected,family.familyId+": exhaustive target authority coverage required");
- if(family.familyId==="F08")assert.equal(secondCoverage.size,89,"F08 must exercise every classification authority in second position");
- if(family.familyId==="F11")assert.equal(secondCoverage.size,71,"F11 must exercise every correction authority in second position");
+ if(family.familyId==="F08")assert.equal(secondCoverage.size,200,"F08 must exercise every classification authority in second position");
+ if(family.familyId==="F11")assert.equal(secondCoverage.size,250,"F11 must exercise every correction authority in second position");
 }
-assert.equal(pairs.size,7832);
-assert.equal(mixed.size,25276);
-assert.deepEqual(distribution,[6319,6319,6319,6319]);
+assert.equal(pairs.size,39800);
+assert.equal(mixed.size,200000);
+assert.deepEqual(distribution,[50000,50000,50000,50000]);
 assert.equal(global.size,breadth.totalSemanticCapacity);
 assert.equal(f11Outcomes.size,4,"F11 must expose all four truth outcomes");
 

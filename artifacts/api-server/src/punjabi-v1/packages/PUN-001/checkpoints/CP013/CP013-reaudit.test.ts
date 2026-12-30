@@ -25,7 +25,7 @@ test("CP013 main clause negation and individual explanations",()=>{
  const f=CP013_FAMILIES.find(x=>x.familyId==="F02")!;
  const q=f.generate(51,"Easy");
  assert.equal(q.options[q.correctIndex],"ਨਾਂਹ-ਵਾਚਕ ਵਾਕ");
- assert.equal(new Set(Array.from({length:89},(_,i)=>f.generate(i+1,"Easy").explanation)).size,89);
+ assert.equal(new Set(Array.from({length:200},(_,i)=>f.generate(i+1,"Easy").explanation)).size,200);
 });
 test("CP004 subjects and CP005 adverb roles disambiguate the task",()=>{
  const f=CP004_FAMILIES.find(x=>x.familyId==="F08")!;

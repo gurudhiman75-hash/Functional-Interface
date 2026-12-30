@@ -1,3 +1,6 @@
+import { additionalCorrections } from "./CP013-corrections";
+import { additionalTransformations } from "./CP013-transformations";
+import { additionalClassifications } from "./CP013-classifications";
 /**
  * CP013: Syntax & Sentence Diagnostics (ਵਾਕ-ਵਟਾਂਦਰਾ, ਵਾਕ-ਵੰਡ ਅਤੇ ਵਾਕ-ਸ਼ੁੱਧੀ)
  * Exhaustively audited forward-port authority bank for Punjabi syntax, transformation, and correction.
@@ -745,6 +748,7 @@ export const CP013_CLASSIFICATION_ITEMS: readonly SentenceClassificationItem[] =
     functionReasonPa: "‘ਬੱਲੇ!’ ਨਾਲ ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਜਿੱਤ ਦੀ ਖ਼ੁਸ਼ੀ ਜ਼ਾਹਰ ਕੀਤੀ ਹੈ।",
     explanationPa: "ਇੱਕੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਹੋਣ ਕਰਕੇ ਇਹ ਸਧਾਰਨ ਵਾਕ ਹੈ।",
   },
+  ...additionalClassifications,
 ];
 
 export const CP013_TRANSFORMATION_ITEMS: readonly SentenceTransformationItem[] = [
@@ -1567,6 +1571,7 @@ export const CP013_TRANSFORMATION_ITEMS: readonly SentenceTransformationItem[] =
     ],
     explanationPa: "ਵਿਰੋਧ-ਸੂਚਕ ਸੰਯੁਕਤ ਵਾਕ ਨੂੰ ਰਿਆਇਤੀ ਵਾਕੰਸ਼ ‘ਦੇ ਬਾਵਜੂਦ’ ਨਾਲ ਸਧਾਰਨ ਬਣਾਇਆ ਗਿਆ।",
   },
+  ...additionalTransformations,
 ];
 
 export const CP013_CORRECTION_ITEMS: readonly SentenceCorrectionItem[] = [
@@ -2422,4 +2427,5 @@ export const CP013_CORRECTION_ITEMS: readonly SentenceCorrectionItem[] = [
     ],
     explanationPa: "‘ਮੇਰਾ ਮਿੱਤਰ’ ਨਾਲ ਵਰਤਮਾਨ ਕਾਲ ਦੀ ਸਹਾਇਕ ਕਿਰਿਆ ‘ਹੈ’ ਆਉਂਦੀ ਹੈ।",
   },
+  ...additionalCorrections,
 ];

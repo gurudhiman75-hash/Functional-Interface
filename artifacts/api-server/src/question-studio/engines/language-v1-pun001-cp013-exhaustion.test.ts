@@ -9,6 +9,7 @@ import { languageV1QuestionStudioAdapter as router } from "./language-v1-adapter
 // A repeated semantic key or an inaccessible last rank breaks the advertised capacity.
 const practiceAnswers = [
   "ਹੈਂ", "ਪੜ੍ਹੋਗੀਆਂ", "ਖੋਲ੍ਹੋ", "ਕਰਾਂਗੀ", "ਹੋ", "ਸਨ", "ਵੀਰੇ, ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ?", "ਆਏ ਹਨ",
+  "ਹੈਂ", "ਹੋ", "ਹਾਂ", "ਹੈ", "ਹਨ", "ਹੈਂ", "ਹਾਂ", "ਹੋ", "ਹਨ", "ਹੈ", "ਹੋ", "ਹੈਂ", "ਹਾਂ", "ਹੈ", "ਹਨ", "ਹਾਂ", "ਹੈਂ", "ਹੋ", "ਹਨ", "ਹੈ", "ਹੈਂ", "ਹੋ", "ਚੱਲੋ", "ਦੱਸੋ", "ਬੈਠੋ", "ਪੜ੍ਹੋ", "ਸੁਣੋ", "ਦੌੜੋ", "ਚੁੱਕੋ", "ਖਿੱਚੋ", "ਲਿਖੋ", "ਕਰੋ", "ਸੋਚੋ", "ਕਰੋ", "ਖਿੱਚੋ", "ਰੱਖੋ", "ਫੜੋ", "ਬੋਲੋ", "ਲੱਭੋ", "ਰੱਖੋ", "ਖੋਲ੍ਹੋ", "ਤੁਰੋ",
 ];
 const all = new Set<string>();
 const families = [...CP013_FAMILIES, ...addedFamilies("CP013")];
@@ -39,7 +40,7 @@ for (const family of families) {
     statusCode: 409, message: /No unused CP013/,
   });
 }
-assert.equal(all.size, 33759);
+assert.equal(all.size, 241842);
 console.log("CP013 composite history passed for", all.size, "distinct questions");
 
 // Compare the real language router with the package adapter, including history.
@@ -55,10 +56,10 @@ const syntaxMixed = await router.generate(syntaxRequest);
 assert.equal(syntaxMixed.questions.length, 36);
 assert.equal(new Set(syntaxMixed.questions.map(q => q.familyId)).size, 12);
 for (const [id, difficulty, capacity] of [
-  ["F01", "Medium", 89], ["F02", "Easy", 89], ["F03", "Easy", 63],
-  ["F04", "Medium", 63], ["F05", "Easy", 71], ["F06", "Medium", 71],
-  ["F07", "Hard", 63], ["F08", "Hard", 7832], ["F09", "Easy", 71],
-  ["F10", "Easy", 63], ["F11", "Hard", 25276], ["F12", "Medium", 8],
+  ["F01", "Medium", 200], ["F02", "Easy", 200], ["F03", "Easy", 200],
+  ["F04", "Medium", 200], ["F05", "Easy", 250], ["F06", "Medium", 250],
+  ["F07", "Hard", 200], ["F08", "Hard", 39800], ["F09", "Easy", 250],
+  ["F10", "Easy", 242], ["F11", "Hard", 200000], ["F12", "Medium", 50],
 ] as const) {
   const request = { ...syntaxRequest, canonicalProblemId: "PUN-001-CP013-" + id,
     difficulty, count: Math.min(50, capacity) };

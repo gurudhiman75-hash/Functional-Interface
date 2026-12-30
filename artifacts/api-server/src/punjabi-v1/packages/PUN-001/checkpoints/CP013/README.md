@@ -3,12 +3,12 @@
 Status: **REVIEW_ONLY / AWAITING_HUMAN_REVIEW**
 
 ## Exhaustive audited authority surface
-- 89 sentence-classification authorities
-- 63 meaning-preserving transformation authorities
-- 71 high-confidence sentence-correction authorities
-- 223 total retained authorities
+- 200 sentence-classification authorities
+- 200 meaning-preserving transformation authorities
+- 250 high-confidence sentence-correction authorities
+- 650 core examples plus 50 shared applications
 
-The donor exposed 245 raw records:
+The initial audit retained 223 examples. The expansion adds 427 core and 42 shared examples. The donor exposed 245 raw records:
 - 90 classification
 - 75 transformation
 - 80 correction
@@ -59,16 +59,16 @@ COR-048 now explicitly marks the plural. See the [reference ledger](CP013-SOURCE
 - F12 Shared address and agreement exercises — Medium
 
 ## Governed semantic breadth
-The original eight families contribute 8,341 combinations before answer-order permutations. The blueprint-gap pass adds:
-- 71 no-error sentence decisions;
-- 63 controlled blanks with a single aligned span. Eight broader edits stay in the sentence tasks only.
-- 25,276 mixed-rule verification cases (89 classification × 71 correction × 4 truth patterns).
+The original eight families contribute 41,300 combinations before answer-order permutations. The blueprint-gap pass adds:
+- 250 no-error sentence decisions;
+- 242 controlled blanks with a single aligned span. Eight broader edits stay in the sentence tasks only.
+- 200,000 mixed-rule verification cases (200 classification × 250 correction × 4 truth patterns).
 
-Total governed semantic breadth after gap closure: **33,751 core questions** before answer-order permutations.
+Total governed semantic breadth after gap closure: **241,792 core questions** before answer-order permutations.
 
-The eight F12 applications bring the Studio pool to **33,759** questions.
+The 50 F12 applications bring the Studio pool to **241,842** questions.
 
-F08 still exhaustively enumerates every ordered pair of distinct classification authorities: 89 × 88 = 7,832 hard dual-analysis cases.
+F08 still exhaustively enumerates every ordered pair of distinct classification authorities: 200 × 199 = 39,800 hard dual-analysis cases.
 
 ## Editorial controls
 - Punjabi-only learner stems and explanations
