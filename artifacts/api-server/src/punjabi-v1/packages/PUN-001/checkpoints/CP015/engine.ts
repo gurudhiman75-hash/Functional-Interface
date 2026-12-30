@@ -164,7 +164,7 @@ export const CP015_FAMILIES = [
     const s = i % 6, pair = (x: number) => `${month(2 * x).name}-${month(2 * x + 1).name}`;
     const rest = SEASONS.map((_, x) => x).filter((x) => x !== s);
     return {
-      stem: i < 6 ? `ਦੇਸੀ ਮਹੀਨੇ ${pair(s)} ਕਿਹੜੀ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?` : `${SEASONS[s]} ਰੁੱਤ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨਿਆਂ ਵਿੱਚ ਆਉਂਦੀ ਹੈ?`,
+      stem: "ਰਵਾਇਤੀ ਛੇ ਰੁੱਤਾਂ ਦੀ ਵੰਡ ਅਨੁਸਾਰ "+(i < 6 ? `ਦੇਸੀ ਮਹੀਨੇ ${pair(s)} ਕਿਹੜੀ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?` : `${SEASONS[s]} ਰੁੱਤ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨਿਆਂ ਵਿੱਚ ਆਉਂਦੀ ਹੈ?`),
       correctAnswer: i < 6 ? SEASONS[s]! : pair(s), distractors: rest.map((x) => i < 6 ? SEASONS[x]! : pair(x)),
       explanation: `${pair(s)} ਵਿੱਚ ${SEASONS[s]} ਰੁੱਤ ਹੁੰਦੀ ਹੈ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਅਗਲੀ ਰੁੱਤ ${SEASONS[(s+1)%6]} ਹੈ, ਜੋ ${pair((s+1)%6)} ਵਿੱਚ ਆਉਂਦੀ ਹੈ।`,
       authorityIds: [`CP015-SEA-${s + 1}`,`CP015-SEA-${(s+1)%6+1}`],

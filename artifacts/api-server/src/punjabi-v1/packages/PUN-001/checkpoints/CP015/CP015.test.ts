@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { DESI_MONTHS, NUMBER_WORDS, SPELLINGS, ORDINALS, SEASONS } from "./CP015-authorities";
+import { CP015_AUTHORITY_COUNT, DESI_MONTHS, NUMBER_WORDS, SPELLINGS, ORDINALS, SEASONS } from "./CP015-authorities";
 import { CP015_CAPACITY, CP015_FAMILIES, fractionWord } from "./engine";
 import { checkEveryQuestion } from "../exhaustive-check";
 
@@ -38,8 +38,19 @@ for (const q of all) {
 
 
 assert.equal(CP015_FAMILIES.length,23);
-assert.equal(all.length,716);
+assert.equal(all.length,1841);
+assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,CP015_AUTHORITY_COUNT);
+for(const variant of ["ਸਿਤੰਬਰ","ਦਿਸੰਬਰ","ਸ਼ੁਕਰਵਾਰ","ਬੁਧਵਾਰ","ਕਤਕ","ਮਘਰ","ਸੌਣ","ਅਸੂ","ਫਗਣ"]){
+  assert(!SPELLINGS.some(s=>s.incorrect.some(x=>x.normalize()===variant.normalize())));
+}
 assert.equal(new Set(all.map(q=>q.stem.normalize("NFC").replace(/\s+/g," "))).size,all.length);
+for(const [id,size] of [["F12",900],["F22",297]] as const){
+  const values=all.filter(q=>q.metadata.familyId===id).map(q=>id==="F12"?digits(q.stem.match(/[੦-੯]+/)![0]):Number(q.stem.replace(/[^0-9]/g,"")));
+  assert.equal(new Set(values).size,size);
+  const target=id==="F12"?Array.from({length:900},(_,i)=>100+i):
+    [1000,100000,10000000].flatMap(unit=>Array.from({length:99},(_,i)=>(i+1)*unit));
+  assert.deepEqual(new Set(values),new Set(target));
+}
 const monthPatterns=new Set<string>();
 const clockReadings=new Map<string,string>();
 for(const f of CP015_FAMILIES){
@@ -72,10 +83,18 @@ for(const f of CP015_FAMILIES){
       case "F11":assert.equal(a,numbers.map(n=>NUMBER_WORDS[n]).join(" / "));break;
       case "F12":{
         const n=digits(q.stem.match(/[੦-੯]+/)![0]);
-        const [high,low]=a.split(" ਸੌ ");
+        const [high,low="ਸਿਫ਼ਰ"]=a.split(/ ਸੌ ?/).filter(Boolean);
         assert.equal(NUMBER_WORDS.indexOf(high!)*100+NUMBER_WORDS.indexOf(low!),n);break;
       }
-      case "F13":clockReadings.set(q.stem.match(/\d+:\d+/)![0],a);break;
+      case "F13":{
+        const time=q.stem.match(/\d+:\d+/)![0];
+        const [hour,minute]=time.split(":").map(Number) as [number,number];
+        const expected=minute===15?"ਸਵਾ "+NUMBER_WORDS[hour]:
+          minute===30?(hour===1?"ਡੇਢ":hour===2?"ਢਾਈ":"ਸਾਢੇ "+NUMBER_WORDS[hour]):
+          hour===12?"ਪੌਣਾ ਇੱਕ":"ਪੌਣੇ "+NUMBER_WORDS[hour+1];
+        assert.equal(a,expected);
+        clockReadings.set(time,a);break;
+      }
       case "F14":assert(q.stem.includes("ਬੱਸ "+clockReadings.get(a)+" ਵਜੇ"));break;
       case "F15":
         assert.equal(first,ORDINALS[i]);

@@ -1,0 +1,296 @@
+id	value	basis	references
+CP015-CLOCK-10:15	ਸਵਾ ਦਸ	rule	T C N
+CP015-CLOCK-10:30	ਸਾਢੇ ਦਸ	rule	T C N
+CP015-CLOCK-10:45	ਪੌਣੇ ਗਿਆਰਾਂ	rule	T C N
+CP015-CLOCK-11:15	ਸਵਾ ਗਿਆਰਾਂ	rule	T C N
+CP015-CLOCK-11:30	ਸਾਢੇ ਗਿਆਰਾਂ	rule	T C N
+CP015-CLOCK-11:45	ਪੌਣੇ ਬਾਰਾਂ	rule	T C N
+CP015-CLOCK-12:15	ਸਵਾ ਬਾਰਾਂ	rule	T C N
+CP015-CLOCK-12:30	ਸਾਢੇ ਬਾਰਾਂ	rule	T C N
+CP015-CLOCK-12:45	ਪੌਣਾ ਇੱਕ	rule	T C N
+CP015-CLOCK-1:15	ਸਵਾ ਇੱਕ	rule	T C N
+CP015-CLOCK-1:30	ਡੇਢ	rule	T C N
+CP015-CLOCK-1:45	ਪੌਣੇ ਦੋ	rule	T C N
+CP015-CLOCK-2:15	ਸਵਾ ਦੋ	rule	T C N
+CP015-CLOCK-2:30	ਢਾਈ	rule	T C N
+CP015-CLOCK-2:45	ਪੌਣੇ ਤਿੰਨ	rule	T C N
+CP015-CLOCK-3:15	ਸਵਾ ਤਿੰਨ	rule	T C N
+CP015-CLOCK-3:30	ਸਾਢੇ ਤਿੰਨ	rule	T C N
+CP015-CLOCK-3:45	ਪੌਣੇ ਚਾਰ	rule	T C N
+CP015-CLOCK-4:15	ਸਵਾ ਚਾਰ	rule	T C N
+CP015-CLOCK-4:30	ਸਾਢੇ ਚਾਰ	rule	T C N
+CP015-CLOCK-4:45	ਪੌਣੇ ਪੰਜ	rule	T C N
+CP015-CLOCK-5:15	ਸਵਾ ਪੰਜ	rule	T C N
+CP015-CLOCK-5:30	ਸਾਢੇ ਪੰਜ	rule	T C N
+CP015-CLOCK-5:45	ਪੌਣੇ ਛੇ	rule	T C N
+CP015-CLOCK-6:15	ਸਵਾ ਛੇ	rule	T C N
+CP015-CLOCK-6:30	ਸਾਢੇ ਛੇ	rule	T C N
+CP015-CLOCK-6:45	ਪੌਣੇ ਸੱਤ	rule	T C N
+CP015-CLOCK-7:15	ਸਵਾ ਸੱਤ	rule	T C N
+CP015-CLOCK-7:30	ਸਾਢੇ ਸੱਤ	rule	T C N
+CP015-CLOCK-7:45	ਪੌਣੇ ਅੱਠ	rule	T C N
+CP015-CLOCK-8:15	ਸਵਾ ਅੱਠ	rule	T C N
+CP015-CLOCK-8:30	ਸਾਢੇ ਅੱਠ	rule	T C N
+CP015-CLOCK-8:45	ਪੌਣੇ ਨੌਂ	rule	T C N
+CP015-CLOCK-9:15	ਸਵਾ ਨੌਂ	rule	T C N
+CP015-CLOCK-9:30	ਸਾਢੇ ਨੌਂ	rule	T C N
+CP015-CLOCK-9:45	ਪੌਣੇ ਦਸ	rule	T C N
+CP015-DAY-0	ਸੋਮਵਾਰ	weekday order	D S
+CP015-DAY-1	ਮੰਗਲਵਾਰ	weekday order	D S
+CP015-DAY-2	ਬੁੱਧਵਾਰ	weekday order	D S
+CP015-DAY-3	ਵੀਰਵਾਰ	weekday order	D S
+CP015-DAY-4	ਸ਼ੁੱਕਰਵਾਰ	weekday order	D S
+CP015-DAY-5	ਸ਼ਨਿੱਚਰਵਾਰ	weekday order	D S
+CP015-DAY-6	ਐਤਵਾਰ	weekday order	D S
+CP015-EST-0	ਕਈ ਸੌ	rule	A G J
+CP015-EST-1	ਕਈ ਹਜ਼ਾਰ	rule	A G J
+CP015-EST-2	ਲਗਭਗ ਦਸ	rule	A G J
+CP015-EST-3	ਲਗਭਗ ਵੀਹ	rule	A G J
+CP015-EST-4	ਕਈ ਦਰਜਨ	rule	A G J
+CP015-EST-5	ਲਗਭਗ ਪੰਜ	rule	A G J
+CP015-FEST-1	ਵੈਸਾਖੀ / ਵੈਸਾਖ	calendar	B M
+CP015-FEST-2	ਲੋਹੜੀ / ਪੋਹ	calendar	W M
+CP015-FRC-10¼	ਸਵਾ ਦਸ	rule	F T N
+CP015-FRC-10½	ਸਾਢੇ ਦਸ	rule	F T N
+CP015-FRC-10¾	ਪੌਣੇ ਗਿਆਰਾਂ	rule	F T N
+CP015-FRC-11¼	ਸਵਾ ਗਿਆਰਾਂ	rule	F T N
+CP015-FRC-11½	ਸਾਢੇ ਗਿਆਰਾਂ	rule	F T N
+CP015-FRC-11¾	ਪੌਣੇ ਬਾਰਾਂ	rule	F T N
+CP015-FRC-12¼	ਸਵਾ ਬਾਰਾਂ	rule	F T N
+CP015-FRC-12½	ਸਾਢੇ ਬਾਰਾਂ	rule	F T N
+CP015-FRC-12¾	ਪੌਣੇ ਤੇਰਾਂ	rule	F T N
+CP015-FRC-13¼	ਸਵਾ ਤੇਰਾਂ	rule	F T N
+CP015-FRC-13½	ਸਾਢੇ ਤੇਰਾਂ	rule	F T N
+CP015-FRC-13¾	ਪੌਣੇ ਚੌਦਾਂ	rule	F T N
+CP015-FRC-14¼	ਸਵਾ ਚੌਦਾਂ	rule	F T N
+CP015-FRC-14½	ਸਾਢੇ ਚੌਦਾਂ	rule	F T N
+CP015-FRC-14¾	ਪੌਣੇ ਪੰਦਰਾਂ	rule	F T N
+CP015-FRC-15¼	ਸਵਾ ਪੰਦਰਾਂ	rule	F T N
+CP015-FRC-15½	ਸਾਢੇ ਪੰਦਰਾਂ	rule	F T N
+CP015-FRC-15¾	ਪੌਣੇ ਸੋਲਾਂ	rule	F T N
+CP015-FRC-16¼	ਸਵਾ ਸੋਲਾਂ	rule	F T N
+CP015-FRC-16½	ਸਾਢੇ ਸੋਲਾਂ	rule	F T N
+CP015-FRC-16¾	ਪੌਣੇ ਸਤਾਰਾਂ	rule	F T N
+CP015-FRC-17¼	ਸਵਾ ਸਤਾਰਾਂ	rule	F T N
+CP015-FRC-17½	ਸਾਢੇ ਸਤਾਰਾਂ	rule	F T N
+CP015-FRC-17¾	ਪੌਣੇ ਅਠਾਰਾਂ	rule	F T N
+CP015-FRC-18¼	ਸਵਾ ਅਠਾਰਾਂ	rule	F T N
+CP015-FRC-18½	ਸਾਢੇ ਅਠਾਰਾਂ	rule	F T N
+CP015-FRC-18¾	ਪੌਣੇ ਉੱਨੀ	rule	F T N
+CP015-FRC-19¼	ਸਵਾ ਉੱਨੀ	rule	F T N
+CP015-FRC-19½	ਸਾਢੇ ਉੱਨੀ	rule	F T N
+CP015-FRC-19¾	ਪੌਣੇ ਵੀਹ	rule	F T N
+CP015-FRC-1¼	ਸਵਾ ਇੱਕ	rule	F T N
+CP015-FRC-1½	ਡੇਢ	rule	F T N
+CP015-FRC-1¾	ਪੌਣੇ ਦੋ	rule	F T N
+CP015-FRC-20¼	ਸਵਾ ਵੀਹ	rule	F T N
+CP015-FRC-20½	ਸਾਢੇ ਵੀਹ	rule	F T N
+CP015-FRC-20¾	ਪੌਣੇ ਇੱਕੀ	rule	F T N
+CP015-FRC-2¼	ਸਵਾ ਦੋ	rule	F T N
+CP015-FRC-2½	ਢਾਈ	rule	F T N
+CP015-FRC-2¾	ਪੌਣੇ ਤਿੰਨ	rule	F T N
+CP015-FRC-3¼	ਸਵਾ ਤਿੰਨ	rule	F T N
+CP015-FRC-3½	ਸਾਢੇ ਤਿੰਨ	rule	F T N
+CP015-FRC-3¾	ਪੌਣੇ ਚਾਰ	rule	F T N
+CP015-FRC-4¼	ਸਵਾ ਚਾਰ	rule	F T N
+CP015-FRC-4½	ਸਾਢੇ ਚਾਰ	rule	F T N
+CP015-FRC-4¾	ਪੌਣੇ ਪੰਜ	rule	F T N
+CP015-FRC-5¼	ਸਵਾ ਪੰਜ	rule	F T N
+CP015-FRC-5½	ਸਾਢੇ ਪੰਜ	rule	F T N
+CP015-FRC-5¾	ਪੌਣੇ ਛੇ	rule	F T N
+CP015-FRC-6¼	ਸਵਾ ਛੇ	rule	F T N
+CP015-FRC-6½	ਸਾਢੇ ਛੇ	rule	F T N
+CP015-FRC-6¾	ਪੌਣੇ ਸੱਤ	rule	F T N
+CP015-FRC-7¼	ਸਵਾ ਸੱਤ	rule	F T N
+CP015-FRC-7½	ਸਾਢੇ ਸੱਤ	rule	F T N
+CP015-FRC-7¾	ਪੌਣੇ ਅੱਠ	rule	F T N
+CP015-FRC-8¼	ਸਵਾ ਅੱਠ	rule	F T N
+CP015-FRC-8½	ਸਾਢੇ ਅੱਠ	rule	F T N
+CP015-FRC-8¾	ਪੌਣੇ ਨੌਂ	rule	F T N
+CP015-FRC-9¼	ਸਵਾ ਨੌਂ	rule	F T N
+CP015-FRC-9½	ਸਾਢੇ ਨੌਂ	rule	F T N
+CP015-FRC-9¾	ਪੌਣੇ ਦਸ	rule	F T N
+CP015-GROUP-1	ਦੋਵੇਂ	rule	F G
+CP015-GROUP-2	ਤਿੰਨੇ	rule	F G
+CP015-GROUP-3	ਚਾਰੇ	rule	F G
+CP015-GROUP-4	ਪੰਜੇ	rule	F G
+CP015-GROUP-5	ਦੋਵੇਂ	rule	F G
+CP015-GROUP-6	ਤਿੰਨੇ	rule	F G
+CP015-GROUP-7	ਚਾਰੇ	rule	F G
+CP015-GROUP-8	ਪੰਜੇ	rule	F G
+CP015-MON-1	ਚੇਤ / ਮਾਰਚ / ਅਪਰੈਲ	approximate span	M D
+CP015-MON-10	ਪੋਹ / ਦਸੰਬਰ / ਜਨਵਰੀ	approximate span	M D
+CP015-MON-11	ਮਾਘ / ਜਨਵਰੀ / ਫ਼ਰਵਰੀ	approximate span	M D
+CP015-MON-12	ਫੱਗਣ / ਫ਼ਰਵਰੀ / ਮਾਰਚ	approximate span	M D
+CP015-MON-2	ਵੈਸਾਖ / ਅਪਰੈਲ / ਮਈ	approximate span	M D
+CP015-MON-3	ਜੇਠ / ਮਈ / ਜੂਨ	approximate span	M D
+CP015-MON-4	ਹਾੜ / ਜੂਨ / ਜੁਲਾਈ	approximate span	M D
+CP015-MON-5	ਸਾਉਣ / ਜੁਲਾਈ / ਅਗਸਤ	approximate span	M D
+CP015-MON-6	ਭਾਦੋਂ / ਅਗਸਤ / ਸਤੰਬਰ	approximate span	M D
+CP015-MON-7	ਅੱਸੂ / ਸਤੰਬਰ / ਅਕਤੂਬਰ	approximate span	M D
+CP015-MON-8	ਕੱਤਕ / ਅਕਤੂਬਰ / ਨਵੰਬਰ	approximate span	M D
+CP015-MON-9	ਮੱਘਰ / ਨਵੰਬਰ / ਦਸੰਬਰ	approximate span	M D
+CP015-MULT-0-0	ਦੁੱਗਣਾ / ਦੁੱਗਣੀ	editorial form	F G O
+CP015-MULT-0-1	ਤਿੱਗਣਾ / ਤਿੱਗਣੀ	editorial form	F G O
+CP015-MULT-0-2	ਚੌਗੁਣਾ / ਚੌਗੁਣੀ	editorial form	F G O
+CP015-MULT-1-0	ਦੁੱਗਣਾ / ਦੁੱਗਣੀ	editorial form	F G O
+CP015-MULT-1-1	ਤਿੱਗਣਾ / ਤਿੱਗਣੀ	editorial form	F G O
+CP015-MULT-1-2	ਚੌਗੁਣਾ / ਚੌਗੁਣੀ	editorial form	F G O
+CP015-MULT-2-0	ਦੁੱਗਣਾ / ਦੁੱਗਣੀ	editorial form	F G O
+CP015-MULT-2-1	ਤਿੱਗਣਾ / ਤਿੱਗਣੀ	editorial form	F G O
+CP015-MULT-2-2	ਚੌਗੁਣਾ / ਚੌਗੁਣੀ	editorial form	F G O
+CP015-MULT-3-0	ਦੁੱਗਣਾ / ਦੁੱਗਣੀ	editorial form	F G O
+CP015-MULT-3-1	ਤਿੱਗਣਾ / ਤਿੱਗਣੀ	editorial form	F G O
+CP015-MULT-3-2	ਚੌਗੁਣਾ / ਚੌਗੁਣੀ	editorial form	F G O
+CP015-NUM-0	ਸਿਫ਼ਰ	lexical	Z
+CP015-NUM-1	ਇੱਕ	lexical	H
+CP015-NUM-10	ਦਸ	lexical	N
+CP015-NUM-100	ਸੌ	lexical	N
+CP015-NUM-11	ਗਿਆਰਾਂ	lexical	N
+CP015-NUM-12	ਬਾਰਾਂ	lexical	N
+CP015-NUM-13	ਤੇਰਾਂ	lexical	N
+CP015-NUM-14	ਚੌਦਾਂ	lexical	N
+CP015-NUM-15	ਪੰਦਰਾਂ	lexical	N
+CP015-NUM-16	ਸੋਲਾਂ	lexical	N
+CP015-NUM-17	ਸਤਾਰਾਂ	lexical	N
+CP015-NUM-18	ਅਠਾਰਾਂ	lexical	N
+CP015-NUM-19	ਉੱਨੀ	lexical	N
+CP015-NUM-2	ਦੋ	lexical	N
+CP015-NUM-20	ਵੀਹ	lexical	N
+CP015-NUM-21	ਇੱਕੀ	lexical	N
+CP015-NUM-22	ਬਾਈ	lexical	N
+CP015-NUM-23	ਤੇਈ	lexical	N
+CP015-NUM-24	ਚੌਵੀ	lexical	N
+CP015-NUM-25	ਪੱਚੀ	lexical	N
+CP015-NUM-26	ਛੱਬੀ	lexical	N
+CP015-NUM-27	ਸਤਾਈ	lexical	N
+CP015-NUM-28	ਅਠਾਈ	lexical	N
+CP015-NUM-29	ਉਣੱਤੀ	lexical	N29
+CP015-NUM-3	ਤਿੰਨ	lexical	N
+CP015-NUM-30	ਤੀਹ	lexical	N
+CP015-NUM-31	ਇਕੱਤੀ	lexical	N
+CP015-NUM-32	ਬੱਤੀ	lexical	N
+CP015-NUM-33	ਤੇਤੀ	lexical	N
+CP015-NUM-34	ਚੌਂਤੀ	lexical	N
+CP015-NUM-35	ਪੈਂਤੀ	lexical	N
+CP015-NUM-36	ਛੱਤੀ	lexical	N
+CP015-NUM-37	ਸੈਂਤੀ	lexical	N
+CP015-NUM-38	ਅਠੱਤੀ	lexical	N
+CP015-NUM-39	ਉਣਤਾਲੀ	lexical	N39
+CP015-NUM-4	ਚਾਰ	lexical	N
+CP015-NUM-40	ਚਾਲੀ	lexical	N
+CP015-NUM-41	ਇਕਤਾਲੀ	lexical	N
+CP015-NUM-42	ਬਤਾਲੀ	lexical	N42
+CP015-NUM-43	ਤਰਤਾਲੀ	lexical	N
+CP015-NUM-44	ਚੁਤਾਲੀ	lexical	N
+CP015-NUM-45	ਪੰਤਾਲੀ	lexical	N
+CP015-NUM-46	ਛਿਆਲੀ	lexical	N
+CP015-NUM-47	ਸੰਤਾਲੀ	lexical	N
+CP015-NUM-48	ਅਠਤਾਲੀ	lexical	N
+CP015-NUM-49	ਉਣੰਜਾ	lexical	N49
+CP015-NUM-5	ਪੰਜ	lexical	N
+CP015-NUM-50	ਪੰਜਾਹ	lexical	N
+CP015-NUM-51	ਇਕਵੰਜਾ	lexical	N
+CP015-NUM-52	ਬਵੰਜਾ	lexical	N
+CP015-NUM-53	ਤਰਵੰਜਾ	lexical	N
+CP015-NUM-54	ਚੁਰੰਜਾ	lexical	N
+CP015-NUM-55	ਪਚਵੰਜਾ	lexical	N
+CP015-NUM-56	ਛਪੰਜਾ	lexical	N
+CP015-NUM-57	ਸਤਵੰਜਾ	lexical	N
+CP015-NUM-58	ਅਠਵੰਜਾ	lexical	N
+CP015-NUM-59	ਉਣਾਹਠ	lexical	N59
+CP015-NUM-6	ਛੇ	lexical	N
+CP015-NUM-60	ਸੱਠ	lexical	N
+CP015-NUM-61	ਇਕਾਹਠ	lexical	N
+CP015-NUM-62	ਬਾਹਠ	lexical	N
+CP015-NUM-63	ਤਰੇਹਠ	lexical	N63
+CP015-NUM-64	ਚੌਂਹਠ	lexical	N
+CP015-NUM-65	ਪੈਂਹਠ	lexical	N
+CP015-NUM-66	ਛਿਆਹਠ	lexical	N
+CP015-NUM-67	ਸਤਾਹਠ	lexical	N
+CP015-NUM-68	ਅਠਾਹਠ	lexical	N
+CP015-NUM-69	ਉਣ੍ਹੱਤਰ	lexical	N69
+CP015-NUM-7	ਸੱਤ	lexical	N
+CP015-NUM-70	ਸੱਤਰ	lexical	N
+CP015-NUM-71	ਇਕਹੱਤਰ	lexical	N71
+CP015-NUM-72	ਬਹੱਤਰ	lexical	N
+CP015-NUM-73	ਤਿਹੱਤਰ	lexical	N
+CP015-NUM-74	ਚੁਹੱਤਰ	lexical	N
+CP015-NUM-75	ਪੰਝੱਤਰ	lexical	N
+CP015-NUM-76	ਛਿਹੱਤਰ	lexical	N
+CP015-NUM-77	ਸਤੱਤਰ	lexical	N
+CP015-NUM-78	ਅਠੱਤਰ	lexical	N
+CP015-NUM-79	ਉਣਾਸੀ	lexical	N79
+CP015-NUM-8	ਅੱਠ	lexical	N
+CP015-NUM-80	ਅੱਸੀ	lexical	N
+CP015-NUM-81	ਇਕਾਸੀ	lexical	N
+CP015-NUM-82	ਬਿਆਸੀ	lexical	N
+CP015-NUM-83	ਤਿਰਾਸੀ	lexical	N83
+CP015-NUM-84	ਚੁਰਾਸੀ	lexical	N
+CP015-NUM-85	ਪਚਾਸੀ	lexical	N
+CP015-NUM-86	ਛਿਆਸੀ	lexical	N
+CP015-NUM-87	ਸਤਾਸੀ	lexical	N
+CP015-NUM-88	ਅਠਾਸੀ	lexical	N
+CP015-NUM-89	ਉਣਾਨਵੇਂ	lexical	N89
+CP015-NUM-9	ਨੌਂ	lexical	N
+CP015-NUM-90	ਨੱਬੇ	lexical	N
+CP015-NUM-91	ਇਕਾਨਵੇਂ	lexical	N
+CP015-NUM-92	ਬਾਨਵੇਂ	lexical	N
+CP015-NUM-93	ਤਿਰਾਨਵੇਂ	lexical	N93
+CP015-NUM-94	ਚੁਰਾਨਵੇਂ	lexical	N
+CP015-NUM-95	ਪਚਾਨਵੇਂ	lexical	N
+CP015-NUM-96	ਛਿਆਨਵੇਂ	lexical	N
+CP015-NUM-97	ਸਤਾਨਵੇਂ	lexical	N
+CP015-NUM-98	ਅਠਾਨਵੇਂ	lexical	N
+CP015-NUM-99	ਨੜਿਨਵੇਂ	lexical	N
+CP015-ORD-1	ਪਹਿਲਾ / ਪਹਿਲੀ	editorial form	O
+CP015-ORD-10	ਦਸਵਾਂ / ਦਸਵੀਂ	editorial form	O
+CP015-ORD-11	ਗਿਆਰ੍ਹਵਾਂ / ਗਿਆਰ੍ਹਵੀਂ	editorial form	O
+CP015-ORD-12	ਬਾਰ੍ਹਵਾਂ / ਬਾਰ੍ਹਵੀਂ	editorial form	O
+CP015-ORD-2	ਦੂਜਾ / ਦੂਜੀ	editorial form	O
+CP015-ORD-3	ਤੀਜਾ / ਤੀਜੀ	editorial form	O
+CP015-ORD-4	ਚੌਥਾ / ਚੌਥੀ	editorial form	O
+CP015-ORD-5	ਪੰਜਵਾਂ / ਪੰਜਵੀਂ	editorial form	O
+CP015-ORD-6	ਛੇਵਾਂ / ਛੇਵੀਂ	editorial form	O
+CP015-ORD-7	ਸੱਤਵਾਂ / ਸੱਤਵੀਂ	editorial form	O
+CP015-ORD-8	ਅੱਠਵਾਂ / ਅੱਠਵੀਂ	editorial form	O
+CP015-ORD-9	ਨੌਵਾਂ / ਨੌਵੀਂ	editorial form	O
+CP015-SCALE-0	1000 ਹਜ਼ਾਰ	place value	L
+CP015-SCALE-1	100000 ਲੱਖ	place value	L
+CP015-SCALE-2	10000000 ਕਰੋੜ	place value	L
+CP015-SEA-1	ਬਸੰਤ / ਚੇਤ ਵੈਸਾਖ	traditional cycle	R
+CP015-SEA-2	ਗਰਮੀ / ਜੇਠ ਹਾੜ	traditional cycle	R
+CP015-SEA-3	ਬਰਸਾਤ / ਸਾਉਣ ਭਾਦੋਂ	traditional cycle	R
+CP015-SEA-4	ਸਰਦ / ਅੱਸੂ ਕੱਤਕ	traditional cycle	R
+CP015-SEA-5	ਹੇਮੰਤ / ਮੱਘਰ ਪੋਹ	traditional cycle	R
+CP015-SEA-6	ਸ਼ਿਸ਼ਰ / ਮਾਘ ਫੱਗਣ	traditional cycle	R
+CP015-SPL-ASU	ਅੱਸੂ	editorial form	N D M S
+CP015-SPL-AUG	ਅਗਸਤ	editorial form	N D M S
+CP015-SPL-DEC	ਦਸੰਬਰ	editorial form	N D M S
+CP015-SPL-FEB	ਫ਼ਰਵਰੀ	editorial form	N D M S
+CP015-SPL-FRI	ਸ਼ੁੱਕਰਵਾਰ	editorial form	N D M S
+CP015-SPL-JAN	ਜਨਵਰੀ	editorial form	N D M S
+CP015-SPL-JUL	ਜੁਲਾਈ	editorial form	N D M S
+CP015-SPL-JUN	ਜੂਨ	editorial form	N D M S
+CP015-SPL-KAT	ਕੱਤਕ	editorial form	N D M S
+CP015-SPL-MAG	ਮੱਘਰ	editorial form	N D M S
+CP015-SPL-MAR	ਮਾਰਚ	editorial form	N D M S
+CP015-SPL-MAY	ਮਈ	editorial form	N D M S
+CP015-SPL-MON	ਸੋਮਵਾਰ	editorial form	N D M S
+CP015-SPL-N19	ਉੱਨੀ	editorial form	N D M S
+CP015-SPL-N50	ਪੰਜਾਹ	editorial form	N D M S
+CP015-SPL-N95	ਪਚਾਨਵੇਂ	editorial form	N D M S
+CP015-SPL-NOV	ਨਵੰਬਰ	editorial form	N D M S
+CP015-SPL-OCT	ਅਕਤੂਬਰ	editorial form	N D M S
+CP015-SPL-PHA	ਫੱਗਣ	editorial form	N D M S
+CP015-SPL-SAT	ਸ਼ਨਿੱਚਰਵਾਰ	editorial form	N D M S
+CP015-SPL-SAU	ਸਾਉਣ	editorial form	N D M S
+CP015-SPL-SEP	ਸਤੰਬਰ	editorial form	N D M S
+CP015-SPL-SUN	ਐਤਵਾਰ	editorial form	N D M S
+CP015-SPL-THU	ਵੀਰਵਾਰ	editorial form	N D M S
+CP015-SPL-TUE	ਮੰਗਲਵਾਰ	editorial form	N D M S
+CP015-SPL-WED	ਬੁੱਧਵਾਰ	editorial form	N D M S
+CP015-UNIT-0	ਦੋ	rule	P J N
+CP015-UNIT-1	ਛੇ	rule	P J N
+CP015-UNIT-2	ਬਾਰਾਂ	rule	P J N
+CP015-UNIT-3	ਸੌ	rule	P J N

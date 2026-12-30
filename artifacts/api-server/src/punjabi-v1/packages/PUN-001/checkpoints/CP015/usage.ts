@@ -35,14 +35,28 @@ export const proofreading = proofs.map(([n,bad,rule],i)=>{
     "CP015-NUM-"+n,"CP015-NUM-"+m);
 });
 
-const hundreds = (n:number)=>word(Math.floor(n/100))+" ਸੌ "+word(n%100);
-export const numeralReading = Array.from({length:48},(_,i)=>{
-  const h=1+(i+6)%9, tail=11+(i*17+75)%88, n=h*100+tail;
+// Keep the original 48 ordinals stable for saved Studio history.
+const original = new Set(Array.from({length:48},(_,i)=>
+  (1+(i+6)%9)*100+11+(i*17+75)%88));
+const universe = Array.from({length:900},(_,i)=>100+i);
+const hundreds = (n:number)=>word(Math.floor(n/100))+" ਸੌ"+(n%100?" "+word(n%100):"");
+export const numeralReading = [...original,...universe.filter(n=>!original.has(n))].map(n=>{
+  const h=Math.floor(n/100), tail=n%100;
   const other=h===9?8:h+1, near=tail>88?tail-10:tail+10;
-  return row(`ਗੁਰਮੁਖੀ ਅੰਕਾਂ ਵਿੱਚ ਲਿਖੀ ਸੰਖਿਆ ‘${digits(n)}’ ਦਾ ਸਹੀ ਸ਼ਬਦ-ਰੂਪ ਕਿਹੜਾ ਹੈ?`,hundreds(n),
+  const detail=tail===0?"ਦਹਾਈਆਂ ਤੇ ਇਕਾਈਆਂ ਦੋਵੇਂ ਸਿਫ਼ਰ ਹਨ।":
+    tail<10?`ਦਹਾਈਆਂ ਦੀ ਥਾਂ ਸਿਫ਼ਰ ਹੈ ਤੇ ਇਕਾਈਆਂ ਦੀ ਥਾਂ ‘${digits(tail)}’ ਹੈ।`:
+    `ਆਖ਼ਰੀ ਦੋ ਅੰਕਾਂ ‘${digits(tail)}’ ਨੂੰ ‘${word(tail)}’ ਪੜ੍ਹਦੇ ਹਾਂ।`;
+  const value=digits(n);
+  const prompts=[
+    `ਗੁਰਮੁਖੀ ਅੰਕਾਂ ਵਿੱਚ ਲਿਖੀ ਸੰਖਿਆ ‘${value}’ ਦਾ ਸਹੀ ਸ਼ਬਦ-ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+    `ਰਸੀਦ ਉੱਤੇ ${value} ਰੁਪਏ ਲਿਖੇ ਹਨ। ਰਕਮ ਨੂੰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖਣ ਲਈ ‘ਰੁਪਏ’ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਲਿਖੋਗੇ?`,
+    `“ਪੁਸਤਕਾਲੇ ਵਿੱਚ ${value} ਨਵੀਆਂ ਕਿਤਾਬਾਂ ਆਈਆਂ।” ਅੰਕਾਂ ਦੀ ਥਾਂ ਕਿਹੜੇ ਸ਼ਬਦ ਲਿਖੋਗੇ?`,
+    `ਸੂਚੀ ਵਿੱਚ ਦਰਜ ਕ੍ਰਮ ਅੰਕ ${value} ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਪੜ੍ਹੋਗੇ?`,
+  ];
+  return row(prompts[original.has(n)?0:n%4]!,hundreds(n),
     [hundreds(h*100+near),hundreds(other*100+tail),hundreds(other*100+near)],
-    `‘${digits(h)}’ ਸੈਂਕੜਿਆਂ ਦੀ ਥਾਂ ਉੱਤੇ ਹੈ ਅਤੇ ‘${digits(tail)}’ ਨੂੰ ‘${word(tail)}’ ਪੜ੍ਹਦੇ ਹਾਂ। ਪੂਰੀ ਸੰਖਿਆ ‘${hundreds(n)}’ ਹੈ।`,
-    "CP015-NUM-"+h,"CP015-NUM-"+tail);
+    `‘${digits(h)}’ ਸੈਂਕੜਿਆਂ ਦੀ ਥਾਂ ਉੱਤੇ ਹੈ। ${detail} ਪੂਰੀ ਸੰਖਿਆ ‘${hundreds(n)}’ ਹੈ।`,
+    "CP015-NUM-"+h,"CP015-NUM-"+tail,...(original.has(n)?[]:["CP015-NUM-100"]));
 });
 
 const hour = (h:number)=>(h+11)%12+1;
@@ -133,20 +147,32 @@ const truth=["ਕੇਵਲ ਪਹਿਲਾ ਕਥਨ","ਕੇਵਲ ਦੂਜਾ
 export const calendar=Array.from({length:24},(_,i)=>{
   const k=i%12, j=(k+(i<12?3:7))%12, season=Math.floor(j/2);
   const mask=(i*3+1)%4, first=mask===0||mask===2, second=mask===1||mask===2;
-  return row(`1. ${month(k)} ਤੋਂ ਠੀਕ ਬਾਅਦ ${month(k+(first?1:2))} ਆਉਂਦਾ ਹੈ।\n2. ${month(j)} ਦਾ ਸੰਬੰਧ ${SEASONS[(season+(second?0:1))%6]} ਰੁੱਤ ਨਾਲ ਹੈ।\nਦੇਸੀ ਮਹੀਨਿਆਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?`,
+  return row(`1. ${month(k)} ਤੋਂ ਠੀਕ ਬਾਅਦ ${month(k+(first?1:2))} ਆਉਂਦਾ ਹੈ।\n2. ${month(j)} ਦਾ ਸੰਬੰਧ ${SEASONS[(season+(second?0:1))%6]} ਰੁੱਤ ਨਾਲ ਹੈ।\nਰਵਾਇਤੀ ਛੇ ਰੁੱਤਾਂ ਦੀ ਵੰਡ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?`,
     truth[mask]!,truth.filter((_,x)=>x!==mask),
     `${month(k)} ਤੋਂ ਅਗਲਾ ਮਹੀਨਾ ${month(k+1)} ਹੈ। ${month(season*2)} ਅਤੇ ${month(season*2+1)} ਦੋਵੇਂ ${SEASONS[season]} ਰੁੱਤ ਦੇ ਮਹੀਨੇ ਹਨ।`,
     "CP015-MON-"+(k+1),"CP015-SEA-"+(season+1));
 });
 const scales=["ਹਜ਼ਾਰ","ਲੱਖ","ਕਰੋੜ"];
-export const largeNumbers=scales.flatMap((scale,i)=>[1,2,5,10,15,25,50,75].map(n=>{
-  const tail=[",000",",00,000",",00,00,000"][i]!;
-  const alt=scales[(i+1)%3]!, other=word(n===1?10:n===10?1:n+1);
-  return row(`‘${n}${tail}’ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਪੜ੍ਹੋਗੇ?`,word(n)+" "+scale,
-    [word(n)+" "+alt,other+" "+scale,other+" "+alt],
-    `${n} ਤੋਂ ਬਾਅਦ ${word(3+2*i)} ਸਿਫ਼ਰਾਂ ਹਨ। ਇਸ ਲਈ ${n} ਨੂੰ ${scale} ਦੇ ਰੂਪ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹਾਂ। ਪੂਰੀ ਗਿਣਤੀ ‘${word(n)} ${scale}’ ਹੈ।`,
-    "CP015-SCALE-"+i,"CP015-NUM-"+n);
-}));
+const initial=[1,2,5,10,15,25,50,75];
+const coefficients=Array.from({length:99},(_,i)=>i+1);
+function byScale(values:number[]){
+  return scales.flatMap((scale,i)=>values.map(n=>{
+    const tail=[",000",",00,000",",00,00,000"][i]!;
+    const alt=scales[(i+1)%3]!, other=word(n===1?10:n===10?1:n===99?98:n+1);
+    const value=n+tail;
+    const prompts=[
+      `‘${value}’ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਪੜ੍ਹੋਗੇ?`,
+      `“ਪੁਲ ਦੀ ਮੁਰੰਮਤ ਲਈ ${value} ਰੁਪਏ ਮਨਜ਼ੂਰ ਹੋਏ।” ਅੰਕਾਂ ਦੀ ਥਾਂ ਕਿਹੜੇ ਸ਼ਬਦ ਲਿਖੋਗੇ?`,
+      `ਇੱਕ ਰਿਪੋਰਟ ਵਿੱਚ ਆਬਾਦੀ ${value} ਦਰਜ ਹੈ। ਇਸ ਗਿਣਤੀ ਦਾ ਸਹੀ ਸ਼ਬਦ-ਰੂਪ ਚੁਣੋ।`,
+    ];
+    return row(prompts[initial.includes(n)?0:(n+i)%3]!,word(n)+" "+scale,
+      [word(n)+" "+alt,other+" "+scale,other+" "+alt],
+      `ਇੱਕ ${scale} ਨੂੰ ਅੰਕਾਂ ਵਿੱਚ 1${tail} ਲਿਖਦੇ ਹਾਂ। ${value} ਵਿੱਚ ${n} ਵਾਰ 1${tail} ਹੈ। ਪੂਰੀ ਗਿਣਤੀ ‘${word(n)} ${scale}’ ਹੈ।`,
+      "CP015-SCALE-"+i,"CP015-NUM-"+n);
+  }));
+}
+export const largeNumbers=[...byScale(initial),...byScale(coefficients.filter(n=>!initial.includes(n)))];
+
 export const festivals:Row[]=[
   row("ਲੋਹੜੀ ਦੀ ਰਾਤ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਦੀ ਆਖ਼ਰੀ ਰਾਤ ਹੁੰਦੀ ਹੈ?","ਪੋਹ",["ਮਾਘ","ਮੱਘਰ","ਫੱਗਣ"],"ਲੋਹੜੀ ਪੋਹ ਦੀ ਆਖ਼ਰੀ ਰਾਤ ਨੂੰ ਮਨਾਈ ਜਾਂਦੀ ਹੈ। ਅਗਲੇ ਦਿਨ ਮਾਘ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।","CP015-FEST-2"),
   row("ਲੋਹੜੀ ਤੋਂ ਅਗਲੇ ਦਿਨ ਕਿਹੜਾ ਦੇਸੀ ਮਹੀਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?","ਮਾਘ",["ਪੋਹ","ਮੱਘਰ","ਫੱਗਣ"],"ਪੋਹ ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਲੋਹੜੀ ਆਉਂਦੀ ਹੈ। ਇਸ ਤੋਂ ਅਗਲਾ ਦਿਨ ਮਾਘ ਦੀ ਪਹਿਲੀ ਤਾਰੀਖ਼ ਹੁੰਦਾ ਹੈ।","CP015-FEST-2","CP015-MON-11"),
