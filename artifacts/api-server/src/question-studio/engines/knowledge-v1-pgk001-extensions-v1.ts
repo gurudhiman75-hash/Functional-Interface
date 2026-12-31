@@ -111,6 +111,23 @@ export function pgkRanjitExtensionQl(id: string) {
   }
 }
 
+// Preserve the banked CP017 extension IDs in both checkpoint and QL draws.
+export function pgkReformExtensionQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-607": return "PGK-001-QL-112";
+    case "PGK-001-GAP-022": return "PGK-001-QL-113";
+    case "PGK-001-GAP-609": return "PGK-001-QL-114";
+    case "PGK-001-GAP-027": return "PGK-001-QL-115";
+    case "PGK-001-GAP-613": return "PGK-001-QL-115";
+    case "PGK-001-GAP-619": return "PGK-001-QL-116";
+    case "PGK-001-GAP-024": return "PGK-001-QL-117";
+    case "PGK-001-GAP-041": return "PGK-001-QL-118";
+    case "PGK-001-GAP-058": return "PGK-001-QL-118";
+    case "PGK-001-GAP-628": return "PGK-001-QL-118";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -149,7 +166,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const bandaQl = pgkBandaExtensionQl(questionId);
   const mislQl = pgkMislExtensionQl(questionId);
   const ranjitQl = pgkRanjitExtensionQl(questionId);
-  const mappedQl = ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const reformQl = pgkReformExtensionQl(questionId);
+  const mappedQl = reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -163,7 +181,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
