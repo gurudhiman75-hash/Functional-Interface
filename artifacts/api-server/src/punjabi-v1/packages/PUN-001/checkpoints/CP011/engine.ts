@@ -102,7 +102,7 @@ export function generateCP011F01(seed:number,difficulty:PunjabiDifficulty){
 }
 export function generateCP011F02(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F02");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,ps=pickSafe(a,4,seed+17);
- return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_MEANING_TO_IDIOM",stem:pickVariant([`‘${a.meaningPa}’ ਭਾਵ ਲਈ ਢੁਕਵਾਂ ਮੁਹਾਵਰਾ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`ਦਿੱਤੇ ਭਾਵ ‘${a.meaningPa}’ ਨਾਲ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ਮੇਲ ਖਾਂਦਾ ਹੈ?`],i),correctAnswer:a.idiomPa,distractors:ps.map(x=>x.idiomPa),explanation:explain(a),authorityIds:[a.id,...ps.map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_MEANING_TO_IDIOM",stem:pickVariant([`‘${a.meaningPa}’ ਭਾਵ ਲਈ ਢੁਕਵਾਂ ਮੁਹਾਵਰਾ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`ਦਿੱਤੇ ਭਾਵ ‘${a.meaningPa}’ ਨਾਲ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ਮੇਲ ਖਾਂਦਾ ਹੈ?`],i),correctAnswer:a.idiomPa,distractors:ps.map(x=>x.idiomPa),explanation:`${situations[a.id]}\nਅਜਿਹੀ ਸਥਿਤੀ ਲਈ ‘${a.idiomPa}’ ਮੁਹਾਵਰਾ ਵਰਤਦੇ ਹਾਂ।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 function explain(a:CP011Authority){
  return `‘${a.idiomPa}’ ਦਾ ਭਾਵ ਹੈ ‘${a.meaningPa}’। ਮਿਸਾਲ ਵਜੋਂ, ${situations[a.id]}`;
@@ -113,7 +113,7 @@ export function generateCP011F03(seed:number,difficulty:PunjabiDifficulty){
 }
 export function generateCP011F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,ps=pickSafe(a,3,seed+41);
- return assemble({seed,difficulty,familyId:"F04",subtype:"FIGURATIVE_PRECISION",stem:pickVariant([`‘${a.idiomPa}’ ਦਾ ਮੁਹਾਵਰੇਦਾਰ ਅਰਥ ਚੁਣੋ।`,`‘${a.idiomPa}’ ਦਾ ਲਾਖਣਿਕ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.idiomPa}’ ਦਾ ਲਾਖਣਿਕ ਭਾਵ ਕਿਹੜਾ ਹੈ?`],i),correctAnswer:a.meaningPa,distractors:[a.literalTrapPa,ps[0]!.meaningPa,ps[1]!.meaningPa],explanation:`${explain(a)}`,authorityIds:[a.id,...ps.map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F04",subtype:"FIGURATIVE_PRECISION",stem:pickVariant([`‘${a.idiomPa}’ ਦਾ ਮੁਹਾਵਰੇਦਾਰ ਅਰਥ ਚੁਣੋ।`,`‘${a.idiomPa}’ ਦਾ ਲਾਖਣਿਕ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.idiomPa}’ ਦਾ ਲਾਖਣਿਕ ਭਾਵ ਕਿਹੜਾ ਹੈ?`],i),correctAnswer:a.meaningPa,distractors:[a.literalTrapPa,ps[0]!.meaningPa,ps[1]!.meaningPa],explanation:`‘${a.literalTrapPa}’ ਸ਼ਾਬਦਿਕ ਅਰਥ ਹੈ। ‘${a.idiomPa}’ ਦਾ ਮੁਹਾਵਰੇ ਵਜੋਂ ਭਾਵ ਹੈ ‘${a.meaningPa}’।\n${situations[a.id]}`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 export function generateCP011F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F05");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,falsePairs=pickFalsePairs(a,seed+53),ps=falsePairs.flat();

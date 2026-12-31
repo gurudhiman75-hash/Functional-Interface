@@ -85,6 +85,6 @@ export const advancedParts=modes.map(([subtype,name,difficulty])=>{
    return item(flags&4?fact+" "+orderText:orderText+" "+fact,
      "‘"+ask+"’ ਵਿੱਚ ਲੁਪਤ ਉਦੇਸ਼ ਕਿਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ ਅਤੇ ‘"+other+"’ ਦਾ ਉਦੇਸ਼ ਕੌਣ ਹੈ?",
      [pair(first,second),pair(first,first),pair(left?b:a,second),pair(left?b:a,first)],
-     (left?b:a)+" ਨੇ ਹਦਾਇਤ ਦਿੱਤੀ ਹੈ। ਹੁਕਮੀ ਵਾਕ ਵਿੱਚ ‘ਤੁਸੀਂ’ ਤੋਂ ਭਾਵ "+first+" ਹੈ। “"+fact+"” ਵਿੱਚ ਕੰਮ "+second+" ਕਰ ਰਹੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਵਾਕ ਦਾ ਉਦੇਸ਼ ‘"+second+"’ ਹੈ।");
+     (left?b:a)+" ਨੇ ਹਦਾਇਤ ਦਿੱਤੀ ਹੈ। ਹੁਕਮੀ ਵਾਕ ਵਿੱਚ ‘ਤੁਸੀਂ’ ਤੋਂ ਭਾਵ "+first+" ਹੈ।\n“"+fact+"” ਇਸ ਵਾਕ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲੀ "+second+" ਹੈ। ਇਸ ਲਈ ਉਦੇਸ਼ ‘"+second+"’ ਹੈ।");
  })};
 });

@@ -1,3 +1,4 @@
+import {separateInstruction} from "../presentation";
 import { createRng } from "../../../../core/deterministic-rng";
 import { practice, objects, classes } from "./practice";
 import { assembleQuestion, ordinal, requireDifficulty, type QuestionDraft } from "../../../../core/assemble-question";
@@ -23,7 +24,7 @@ function family(familyId: string, subtype: string, difficulty: PunjabiDifficulty
       const correctIndex=createRng("CP018:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
       const options=[...q.options];
       [options[q.correctIndex],options[correctIndex]]=[options[correctIndex]!,options[q.correctIndex]!];
-      return {...q,options,correctIndex,metadata:{...q.metadata,seed}};
+      return {...q,stem:separateInstruction(q.stem),options,correctIndex,metadata:{...q.metadata,seed}};
     },
   };
 }
@@ -89,7 +90,7 @@ export const CP018_FAMILIES = [
     return {
       stem: i % 2 ? `${quote(x)} ਕਿਹੜੀ ਬਾਣੀ ਦੀ ਤੁਕ ਹੈ?` : `${quote(x)} ਤੁਕ ਕਿਸ ਬਾਣੀ ਵਿੱਚੋਂ ਹੈ?`,
       correctAnswer: x.bani!, distractors: BANIS.filter((b) => b !== x.bani),
-      explanation: `ਇਹ ਤੁਕ ‘${x.bani}’ ਵਿੱਚੋਂ ਹੈ। ਇਸ ਦੇ ਰਚਨਹਾਰ ${AUTHORS[x.author]} ਹਨ।`, authorityIds: [x.id],
+      explanation: `${quote(x)}\nਇਹ ਤੁਕ ${AUTHORS[x.author]} ਦੀ ਰਚਨਾ ‘${x.bani}’ ਵਿੱਚੋਂ ਹੈ।`, authorityIds: [x.id],
     };
   }),
   family("F05", "AUTHOR_TO_LINE", "Medium", GURU_LINES.length, (i) => {
@@ -98,7 +99,7 @@ export const CP018_FAMILIES = [
     return {
       stem: `${lines.map((y,k)=>`${k+1}. ${quote(y)}`).join("\n")}\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤੁਕ ${AUTHORS[x.author]} ਦੀ ਹੈ?`,
       correctAnswer: "ਤੁਕ "+(lines.indexOf(x)+1), distractors: lines.map((_,j)=>"ਤੁਕ "+(j+1)),
-      explanation: credit(x), authorityIds: [x.id],
+      explanation: `ਤੁਕ ${lines.indexOf(x)+1} — ${credit(x)}`, authorityIds: [x.id],
     };
   }),
   family("F06", "HOW_MANY_KINDS", "Easy", KIND_COUNTS.length, facts(KIND_COUNTS)),
@@ -143,7 +144,7 @@ export const CP018_FAMILIES = [
     return {
       stem: `“${say(a.m, b.f)}” ਨਾਂਵਾਂ ਦਾ ਕ੍ਰਮ ਉਹੀ ਰੱਖਦਿਆਂ ਦੋਵਾਂ ਵਿਅਕਤੀਆਂ ਦਾ ਲਿੰਗ ਬਦਲੋ।`,
       correctAnswer: say(a.f, b.m), distractors: [say(a.f, b.f), say(a.m, b.m), say(b.m, a.f)],
-      explanation: `‘${a.m}’ ਤੋਂ ‘${a.f}’ ਅਤੇ ‘${b.f}’ ਤੋਂ ‘${b.m}’ ਬਣਦਾ ਹੈ। ‘ਨੇ’ ਤੋਂ ਪਹਿਲਾਂ ‘${a.f}’ ਅਤੇ ‘ਨੂੰ’ ਤੋਂ ਪਹਿਲਾਂ ‘${b.m}’ ਆਵੇਗਾ।`,
+      explanation: `‘${a.m}’ ਦੀ ਥਾਂ ‘${a.f}’ ਅਤੇ ‘${b.f}’ ਦੀ ਥਾਂ ‘${b.m}’ ਆਵੇਗਾ। ਦੋਹਾਂ ਦਾ ਕ੍ਰਮ ਉਹੀ ਰੱਖੋ।\n“${say(a.f,b.m)}”`,
       authorityIds: [`CP018-PPL-${a.m}`, `CP018-PPL-${b.m}`],
     };
   }),

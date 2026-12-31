@@ -230,7 +230,7 @@ export function generateCP013F07(seed:number,difficulty:PunjabiDifficulty){
    "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਵਾਕ ਦਾ ਰੂਪ ਬਦਲਿਆ ਹੈ ਪਰ ਭਾਵ ਨਹੀਂ?"
   ],i),
   correctAnswer:correct,distractors:wrong,
-  explanation:`“${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪ “${a.correctSentence}” ਹੈ। ${a.explanationPa}`,
+  explanation:`ਮੂਲ ਵਾਕ — ${a.originalSentence}\nਬਦਲਿਆ ਵਾਕ (${a.targetCategory}) — ${a.correctSentence}\n${a.explanationPa}`,
   authorityIds:[a.id]
  });
 }
@@ -306,7 +306,7 @@ export function generateCP013F10(seed:number,difficulty:PunjabiDifficulty){
    `“${a.template}”\nਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?`
   ],i),
   correctAnswer:a.correct,distractors:a.distractors,
-  explanation:a.explanation,authorityIds:[a.authorityId]
+  explanation:`ਖ਼ਾਲੀ ਥਾਂ ਵਿੱਚ ‘${a.correct}’ ਆਵੇਗਾ। ${a.explanation}\n${a.template.replace('____',a.correct)}`,authorityIds:[a.authorityId]
  });
 }
 

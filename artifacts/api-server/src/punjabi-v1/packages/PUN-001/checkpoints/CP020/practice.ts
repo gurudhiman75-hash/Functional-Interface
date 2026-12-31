@@ -485,7 +485,7 @@ for (const reverse of [false, true]) {
         reverse ? "‘" + a.word + "’ ਦਾ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ਚੁਣੋ।" : "ਸੰਸਕ੍ਰਿਤ ਦੇ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਕਿਹੜਾ ਹੈ?",
         xs.map((x) => (reverse ? x.origin : x.word)),
         xs,
-        a.note,
+        reverse ? "‘"+a.word+"’ ਤਦਭਵ ਰੂਪ ਹੈ। ਇਸ ਦਾ ਮੂਲ ਸੰਸਕ੍ਰਿਤ ਸ਼ਬਦ ‘"+a.origin+"’ ਹੈ।" : a.note,
       );
     },
   );

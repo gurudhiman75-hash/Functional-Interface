@@ -1,3 +1,4 @@
+import {separateInstruction} from "../presentation";
 import { practice } from "./usage";
 import { createRng } from "../../../../core/deterministic-rng";
 import { assembleQuestion, ordinal, requireDifficulty, type QuestionDraft } from "../../../../core/assemble-question";
@@ -21,7 +22,7 @@ function family(familyId: string, subtype: string, difficulty: PunjabiDifficulty
       const correctIndex = createRng("CP015:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
       const options = [...q.options];
       [options[q.correctIndex],options[correctIndex]] = [options[correctIndex]!,options[q.correctIndex]!];
-      return {...q,options,correctIndex};
+      return {...q,stem:separateInstruction(q.stem),options,correctIndex};
     },
   };
 }
@@ -99,7 +100,7 @@ export const CP015_FAMILIES = [
         `“ਟੀਮ ਨੇ ${word(n)} ਦੌੜਾਂ ਬਣਾਈਆਂ।” ਸਕੋਰ ਅੰਕਾਂ ਵਿੱਚ ਕਿਵੇਂ ਲਿਖੋਗੇ?`,
         `“ਬਕਸੇ ਵਿੱਚ ${word(n)} ਕਿਤਾਬਾਂ ਹਨ।” ਕਿਤਾਬਾਂ ਦੀ ਗਿਣਤੀ ਅੰਕਾਂ ਵਿੱਚ ਚੁਣੋ।`][i%3]!,
       correctAnswer: String(n), distractors: confusable(n).map(String),
-      explanation: numberNote(n), authorityIds: [num(n)],
+      explanation: `‘${word(n)}’ ਨੂੰ ਅੰਕਾਂ ਵਿੱਚ ${n} ਲਿਖਦੇ ਹਾਂ। ਦਹਾਈ ਦਾ ਅੰਕ ${Math.floor(n/10)} ਹੈ ਤੇ ਇਕਾਈ ਦਾ ਅੰਕ ${n%10} ਹੈ।`, authorityIds: [num(n)],
     };
   }),
   family("F03", "DAY_MONTH_NUMBER_SPELLING", "Easy", SPELLINGS.length, (i) => {
@@ -129,7 +130,7 @@ export const CP015_FAMILIES = [
     return {
       stem: i%2 ? `‘${f.words}’ ਨੂੰ ਅੰਕਾਂ ਵਿੱਚ ਕਿਵੇਂ ਲਿਖਾਂਗੇ?` : `“ਦਰਜ਼ੀ ਨੇ ${f.words} ਮੀਟਰ ਕੱਪੜਾ ਲਿਆ।” ਮੀਟਰਾਂ ਦੀ ਗਿਣਤੀ ਅੰਕਾਂ ਵਿੱਚ ਚੁਣੋ।`,
       correctAnswer: f.text, distractors: near,
-      explanation: fractionNote(f), authorityIds: [`CP015-FRC-${f.text}`],
+      explanation: `‘${f.words}’ ਨੂੰ ਅੰਕਾਂ ਵਿੱਚ ਇਉਂ ਲਿਖਾਂਗੇ।\n${f.whole} + ${PARTS[f.part]} = ${f.text}`, authorityIds: [`CP015-FRC-${f.text}`],
     };
   }),
   family("F06", "DESI_MONTH_SPAN", "Medium", 24, (i) => {

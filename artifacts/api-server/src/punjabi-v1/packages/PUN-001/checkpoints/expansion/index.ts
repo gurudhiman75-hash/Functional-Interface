@@ -1,3 +1,5 @@
+import {separateInstruction} from "../presentation";
+import {formSets} from "./grammar-forms";
 import {affixSets} from "../CP008/application";
 import {verbSets} from "../CP006/application";
 import {modifierSets} from "../CP005/application";
@@ -26,7 +28,7 @@ const spelling:PracticeSet={
   }),
 };
 
-export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets,...verbSets,...relationSets,...affixSets];
+export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets,...verbSets,...relationSets,...affixSets,...formSets];
 export const extraCapacity=practiceSets.reduce((n,s)=>n+s.rows.length,0);
 export const practiceSourceStatus="REVIEW_PENDING" as const;
 
@@ -45,7 +47,7 @@ function buildFamily(set:PracticeSet):PunjabiQuestionFamilyDefinition {
       options.splice(correctIndex,0,answer);
       const fingerprint=cp+"-EX-"+semanticHash([cpId,familyId,id,stem,answer,...options]);
       return {
-        id:`${cpId}-${familyId}-${fingerprint}`,stem,options,correctIndex,explanation,difficulty,
+        id:`${cpId}-${familyId}-${fingerprint}`,stem:separateInstruction(stem),options,correctIndex,explanation,difficulty,
         metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,
           language:"pa-Guru",seed,authorityIds:cp==="CP002"?[id,spellingContexts[i]![0]]:[id],
           generatorRevision:"3.0.0-practice",fingerprint,lifecycle:"REVIEW_ONLY"},

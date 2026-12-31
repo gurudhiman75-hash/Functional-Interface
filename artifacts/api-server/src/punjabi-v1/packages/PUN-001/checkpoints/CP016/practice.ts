@@ -206,7 +206,7 @@ const repair=GAP_SENTENCES.map((g,i)=>{
   const goal=g.mark==="DANDI"?"ਬਿਆਨ ਦਾ ਭਾਵ ਰੱਖਦਿਆਂ ":g.mark==="QUESTION"?"ਸਿੱਧਾ ਸਵਾਲ ਬਣਾਉਣ ਲਈ ":"";
   const wrong=g.wrong.filter(x=>x!==bad).map(label);
   return item(context(sample,`${goal}ਇਸ ਵਾਕ ਵਿੱਚ ${label(bad)} ਦੀ ਥਾਂ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਲਾਉਣਾ ਚਾਹੀਦਾ ਹੈ?`),
-    label(g.mark),[...wrong,"ਚਿੰਨ੍ਹ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ"],g.whyPa,g.id);
+    label(g.mark),[...wrong,"ਚਿੰਨ੍ਹ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ"],label(bad)+" ਦੀ ਥਾਂ "+label(g.mark)+" ਲਾਓ। "+g.whyPa,g.id);
 });
 const multi=lists.map(([place,a,b,c],i)=>{
   const [name,request]=calls[i]!;
@@ -369,12 +369,15 @@ const paragraphEdits=clauses.map(([a,b],i)=>{
     join(story,appeal),[join(badStory,appeal),join(story,badAppeal),join(badStory,badAppeal)],
     `‘${a}’ ਤੋਂ ਬਾਅਦ ਬਿੰਦੀ-ਕਾਮਾ ਦੋ ਪੂਰੇ ਖੰਡਾਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ। ‘${name}’ ਪਿੱਛੋਂ ਕਾਮਾ ਬੇਨਤੀ ਦੀ ਸ਼ੁਰੂਆਤ ਦੱਸਦਾ ਹੈ।`,"CP016-CLAUSE-"+i,"CP016-CALL-"+i);
 });
+const signNames:Record<string,string>={"।":"ਡੰਡੀ",",":"ਕਾਮਾ","?":"ਪ੍ਰਸ਼ਨ-ਚਿੰਨ੍ਹ","!":"ਵਿਸਮਿਕ ਚਿੰਨ੍ਹ","“":"ਸ਼ੁਰੂ ਦਾ ਉਧਰਣ ਚਿੰਨ੍ਹ","”":"ਅੰਤ ਦਾ ਉਧਰਣ ਚਿੰਨ੍ਹ","‘":"ਸ਼ੁਰੂ ਦਾ ਇਕਹਿਰਾ ਉਧਰਣ ਚਿੰਨ੍ਹ","’":"ਅੰਤ ਦਾ ਇਕਹਿਰਾ ਉਧਰਣ ਚਿੰਨ੍ਹ","-":"ਜੋੜਨੀ",":":"ਦੁਬਿੰਦੀ",";":"ਬਿੰਦੀ-ਕਾਮਾ","—":"ਡੈਸ਼",".":"ਬਿੰਦੀ","(":"ਖੁੱਲ੍ਹਦੀ ਬਰੈਕਟ",")":"ਬੰਦ ਹੁੰਦੀ ਬਰੈਕਟ"};
 const counts=[...sentences.map(s=>({correct:s.correct,ids:[s.id]})),...paragraphEdits.map(p=>({correct:p.correctAnswer,ids:p.authorityIds}))].map(s=>{
   const marks=s.correct.match(/\p{P}/gu)??[];
   const n=marks.length;
+  const anchors=[...s.correct.matchAll(/([^\s\p{P}]+)([।,?!;:])/gu)].map(([,w,m])=>"‘"+w+"’ ਤੋਂ ਬਾਅਦ "+signNames[m!]);
+  const pointer=anchors.length ? anchors.map(a=>a+(a.endsWith("ਡੰਡੀ")||a.endsWith("ਦੁਬਿੰਦੀ")?" ਆਉਂਦੀ ਹੈ।":" ਆਉਂਦਾ ਹੈ।")).join(" ") : "ਹਰੇਕ ਚਿੰਨ੍ਹ ਨੂੰ ਵੱਖਰਾ ਗਿਣੋ।";
   const choices=[1,2,3,4,5,6].filter(x=>x!==n).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n)).slice(0,3);
   return item(`1. ${s.correct}\nਲੜੀ ਨੰਬਰ ਨੂੰ ਛੱਡ ਕੇ ਹਰ ਲਿਖਿਆ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਵੱਖਰਾ ਗਿਣੋ। ਕੁੱਲ ਕਿੰਨੇ ਚਿੰਨ੍ਹ ਹਨ?`,
-    String(n),choices.map(String),`ਵਾਕ ਵਿੱਚ ਕੁੱਲ ${n} ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਹਨ।\n${marks.map((mark,j)=>(j+1)+". ("+mark+")").join("\n")}`,...s.ids);
+    String(n),choices.map(String),`${pointer}\n${marks.map((symbol,j)=>(j+1)+". "+(signNames[symbol]??symbol)+" ("+symbol+")").join("\n")}\nਕੁੱਲ ਚਿੰਨ੍ਹ — ${n}।`,...s.ids);
 });
 export const practice=[
   ["F10","PUNCTUATION_PAIRED","Hard",paired],

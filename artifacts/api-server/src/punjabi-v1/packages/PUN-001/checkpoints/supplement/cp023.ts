@@ -143,14 +143,15 @@ export const cp023=names.map((name,k)=>({name,difficulty:levels[k]!,subtype:"MUL
   const others=createRng("senses:"+i+":"+k).pickDistinct(data.filter(t=>t.word!==word&&t.word!==u.word),3);
   const words=[word,...others.map(t=>t.word)];
   if(k===0)return item(cue(v)+" ਦੋਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",words);
-  if(k===1)return item(two(line(x),line(y))+"ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।",words);
+  if(k===1)return item(two(line(x),line(y))+"ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।",words,
+    "1. "+line(left)+" — "+q(a)+"।\n2. "+line(right)+" — "+q(b)+"।\nਦੋਵਾਂ ਥਾਵਾਂ ਉੱਤੇ "+q(word)+" ਆਵੇਗਾ।");
   if(k===2)return item(two(cue(v),cue(u))+"ਦੋਵਾਂ ਲੜੀਆਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",four(word,u.word,others[0]!.word,others[1]!.word),why(i)+"\n"+why(j),[i,j]);
   if(k===3||k===4){
     const first=k===3;
-    return item(line(first?left:right)+"\nਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(word)+" ਦਾ ਕੀ ਅਰਥ ਹੈ?",[first?a:b,first?b:a,v.nearA,v.nearB],why(i,!first));
+    return item(line(first?left:right)+"\nਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(word)+" ਦਾ ਕੀ ਅਰਥ ਹੈ?",[first?a:b,first?b:a,v.nearA,v.nearB],why(i,!first).split("\n")[0]!+"\n"+q(first?b:a)+" ਵਾਲਾ ਅਰਥ ਇਸ ਦੂਜੇ ਵਾਕ ਵਿੱਚ ਹੈ। "+line(first?right:left));
   }
   const flip=createRng("reverse"+i).shuffle([true,false])[0];
-  if(k===5)return item(two(line(flip?right:left),line(flip?left:right))+"ਦੋਵਾਂ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ "+q(word)+" ਦੇ ਅਰਥ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",[pair(flip?b:a,flip?a:b),pair(flip?a:b,flip?b:a),pair(flip?b:a,flip?v.nearA:v.nearB),pair(flip?v.nearB:v.nearA,flip?a:b)],why(i,!!flip));
+  if(k===5)return item(two(line(flip?right:left),line(flip?left:right))+"ਦੋਵਾਂ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ "+q(word)+" ਦੇ ਅਰਥ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",[pair(flip?b:a,flip?a:b),pair(flip?a:b,flip?b:a),pair(flip?b:a,flip?v.nearA:v.nearB),pair(flip?v.nearB:v.nearA,flip?a:b)],[flip?right:left,flip?left:right].map((text,index)=>(index+1)+". "+line(text)+" — "+q(word)+" ਦਾ ਭਾਵ "+q((index===0)!==!!flip?a:b)+" ਹੈ।").join("\n"));
   const pos=createRng("claims"+k+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
   const claim=(s:string,w:string,m:string)=>line(s)+" — "+q(w)+" ਦਾ ਅਰਥ "+q(m);
   const labels=["ਪਹਿਲਾ","ਦੂਜਾ","ਤੀਜਾ","ਚੌਥਾ"];
@@ -163,15 +164,15 @@ export const cp023=names.map((name,k)=>({name,difficulty:levels[k]!,subtype:"MUL
     const t=parts[pos]!;
     return item(lines.join("\n")+"\nਕਿਹੜਾ ਅਰਥ ਦਿੱਤੇ ਪ੍ਰਸੰਗ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ?",[labels[pos]!,...labels.filter((_,n)=>pos!==n)],labels[pos]+" ਅਰਥ ਗ਼ਲਤ ਹੈ। "+why(data.indexOf(t),(i+pos)%2!==0),[i,j,(i+31)%data.length,(i+47)%data.length]);
   }
-  if(k===7)return item(two(line(left),line(u.right))+q(word)+" ਅਤੇ "+q(u.word)+" ਦੇ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਸਹੀ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(a,u.b,b,u.a),line(left)+" ਵਿੱਚ "+q(word)+" ਤੋਂ ਭਾਵ "+q(a)+" ਹੈ। "+line(u.right)+" ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ "+q(u.b)+" ਹੈ।",[i,j]);
-  if(k===9)return item(line(x)+"\nਉਹ ਸ਼ਬਦ ਚੁਣੋ ਜਿਸ ਦਾ ਇੱਕ ਹੋਰ "+(word==="ਅਰਥ"?"ਭਾਵ":"ਅਰਥ")+" "+q(b)+" ਵੀ ਹੈ।",words);
+  if(k===7)return item(two(line(left),line(u.right))+q(word)+" ਅਤੇ "+q(u.word)+" ਦੇ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਸਹੀ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(a,u.b,b,u.a),"1. "+line(left)+" ਇੱਥੇ "+q(word)+" ਤੋਂ ਭਾਵ "+q(a)+" ਹੈ।\n2. "+line(u.right)+" ਇੱਥੇ "+q(u.word)+" ਦਾ ਅਰਥ "+q(u.b)+" ਹੈ।",[i,j]);
+  if(k===9)return item(line(x)+"\nਉਹ ਸ਼ਬਦ ਚੁਣੋ ਜਿਸ ਦਾ ਇੱਕ ਹੋਰ "+(word==="ਅਰਥ"?"ਭਾਵ":"ਅਰਥ")+" "+q(b)+" ਵੀ ਹੈ।",words,line(left)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q(a)+" ਹੈ।\nਦੂਜਾ ਅਰਥ "+q(b)+" ਇਸ ਮਿਸਾਲ ਤੋਂ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ। "+line(right));
   if(k===10)return item(two(line(y)+" (ਸੰਕੇਤ — "+b+")",line(u.left))+"ਪਹਿਲੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ਬਦ ਅਤੇ ਦੂਜੇ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(word,u.a,others[0]!.word,u.b),"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q(b)+" ਹੈ।\nਦੂਜੇ ਵਾਕ ਵਿੱਚ "+q(u.word)+" ਦਾ ਭਾਵ "+q(u.a)+" ਹੈ।",[i,j]);
   if(k===11){
     const group=[v,u,get(i+61)];
     const mask=createRng("number"+i).shuffle([0,1,2]).slice(0,pos);
     const lines=group.map((t,n)=>(n+1)+". "+claim(n===1?t.left:t.right,t.word,mask.includes(n)===(n===1)?t.a:t.b));
     const nums=["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"];
-    return item(lines.join("\n")+"\nਕਿੰਨੇ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ ਅਰਥ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ?",[nums[pos]!,...nums.filter((_,n)=>n!==pos)],group.map((t,n)=>(n+1)+". "+(mask.includes(n)?"ਸਹੀ। ":"ਗ਼ਲਤ। ")+line(n===1?t.left:t.right)+" ਵਿੱਚ "+q(t.word)+" ਦਾ ਅਰਥ "+q(n===1?t.a:t.b)+" ਹੈ।").join("\n"),[i,j,(i+61)%data.length]);
+    return item(lines.join("\n")+"\nਕਿੰਨੇ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ ਅਰਥ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ?",[nums[pos]!,...nums.filter((_,n)=>n!==pos)],group.map((t,n)=>(n+1)+". "+(mask.includes(n)?"ਸਹੀ। ":"ਗ਼ਲਤ। ")+line(n===1?t.left:t.right)+" ਇੱਥੇ "+q(t.word)+" ਦਾ ਅਰਥ "+q(n===1?t.a:t.b)+" ਹੈ।").join("\n"),[i,j,(i+61)%data.length]);
   }
   const verdict=["ਦੋਵੇਂ ਸਹੀ","ਕੇਵਲ ਪਹਿਲਾ ਸਹੀ","ਕੇਵਲ ਦੂਜਾ ਸਹੀ","ਦੋਵੇਂ ਗ਼ਲਤ"];
   return item(two(claim(right,word,pos<2?b:a),claim(u.left,u.word,pos%2===0?u.a:u.b))+"ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",[verdict[pos]!,...verdict.filter((_,n)=>n!==pos)],"1. "+(pos<2?"ਸਹੀ। ":"ਗ਼ਲਤ। ")+q(word)+" ਇੱਥੇ "+q(b)+" ਦੇ ਅਰਥ ਵਿੱਚ ਹੈ।\n2. "+(pos%2===0?"ਸਹੀ। ":"ਗ਼ਲਤ। ")+q(u.word)+" ਇੱਥੇ "+q(u.a)+" ਦੇ ਅਰਥ ਵਿੱਚ ਹੈ।",[i,j]);
@@ -182,13 +183,13 @@ for(const [k,name] of ["ਤੀਜਾ ਅਰਥ","ਤਿੰਨ ਪ੍ਰਸੰਗ
   cp023.push({name,difficulty,subtype:"MEANING_TRIPLE_"+k,rows:third.map(([i,context,c],n)=>{
     const {word,a,b,left,right}=get(i);
     const extra=get(i+43);
-    const explanation=line(context)+" ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q(c)+" ਹੈ।\n"+why(i);
+    const explanation=line(context)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q(c)+" ਹੈ।\nਇਸੇ ਸ਼ਬਦ ਦੇ ਦੋ ਹੋਰ ਅਰਥ ਹਨ — "+q(a)+" ਤੇ "+q(b)+"।";
     const sources=[i];
     if(k===0)return {stem:line(context)+"\nਇੱਥੇ "+q(word)+" ਦਾ ਕਿਹੜਾ ਅਰਥ ਢੁੱਕਦਾ ਹੈ?",choices:[c,a,b,get(i).nearA],explanation,sources};
-    if(k===1)return {stem:[get(i).x,get(i).y,context.split(" ").map(token=>token===word?"___":token).join(" ")].map((l,j)=>(j+1)+". "+line(l)).join("\n")+"\nਤਿੰਨਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਢੁੱਕਦਾ ਹੈ?",choices:[word,extra.word,get(i+73).word,get(i+94).word],explanation,sources};
+    if(k===1)return {stem:[get(i).x,get(i).y,context.split(" ").map(token=>token===word?"___":token).join(" ")].map((l,j)=>(j+1)+". "+line(l)).join("\n")+"\nਤਿੰਨਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਢੁੱਕਦਾ ਹੈ?",choices:[word,extra.word,get(i+73).word,get(i+94).word],explanation:[left,right,context].map((text,j)=>(j+1)+". "+line(text)+" — "+q([a,b,c][j]!)).join("\n"),sources};
     const order=createRng("triple"+n).shuffle([0,1,2]);
     const lines=order.map((j,z)=>(z+1)+". "+line([left,right,context][j]!));
-    const orderedWhy=order.map((j,h)=>(h+1)+". "+line([left,right,context][j]!)+" ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q([a,b,c][j]!)+" ਹੈ।").join("\n");
+    const orderedWhy=order.map((j,h)=>(h+1)+". "+line([left,right,context][j]!)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q([a,b,c][j]!)+" ਹੈ।").join("\n");
     const [x,y,z]=order.map(j=>[a,b,c][j]!);
     return {stem:lines.join("\n")+"\nਤਿੰਨਾਂ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ "+q(word)+" ਦੇ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",choices:[[x,y,z],[x,z,y],[z,y,x],[y,x,z]].map(r=>r.join(" / ")),explanation:orderedWhy,sources};
   })});

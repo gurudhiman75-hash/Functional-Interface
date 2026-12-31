@@ -85,7 +85,7 @@ export function generateCP008F02(seed:number,difficulty:PunjabiDifficulty){
 }
 export function generateCP008F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F03");const i=ord(seed,CP008_DERIVATION_AUTHORITIES.length),d=CP008_DERIVATION_AUTHORITIES[i]!;
- return assemble({seed,difficulty,familyId:"F03",subtype:"ROOT_RECOVERY",stem:pickVariant([`‘${d.derived}’ ਦਾ ਮੂਲ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`‘${d.derived}’ ਵਿੱਚੋਂ ${d.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਵੱਖ ਕਰਨ ’ਤੇ ਮੂਲ ਸ਼ਬਦ ਕਿਹੜਾ ਮਿਲਦਾ ਹੈ?`,`ਸ਼ਬਦ-ਰਚਨਾ ਅਨੁਸਾਰ ‘${d.derived}’ ਦਾ ਮੂਲ ਅੰਗ ਚੁਣੋ।`],i),correctAnswer:d.root,distractors:rootDistractors(d),explanation:explainRoot(d),authorityIds:[d.affixId,d.id]});
+ return assemble({seed,difficulty,familyId:"F03",subtype:"ROOT_RECOVERY",stem:pickVariant([`‘${d.derived}’ ਦਾ ਮੂਲ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`,`‘${d.derived}’ ਵਿੱਚੋਂ ${d.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਵੱਖ ਕਰਨ ’ਤੇ ਮੂਲ ਸ਼ਬਦ ਕਿਹੜਾ ਮਿਲਦਾ ਹੈ?`,`ਸ਼ਬਦ-ਰਚਨਾ ਅਨੁਸਾਰ ‘${d.derived}’ ਦਾ ਮੂਲ ਅੰਗ ਚੁਣੋ।`],i),correctAnswer:d.root,distractors:rootDistractors(d),explanation:`‘${d.derived}’ ਵਿੱਚੋਂ ${d.type==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ‘${d.affix}’ ਵੱਖ ਕਰਨ ਨਾਲ ਮੂਲ ਸ਼ਬਦ ‘${d.root}’ ਮਿਲਦਾ ਹੈ।`,authorityIds:[d.affixId,d.id]});
 }
 // Prefer grammatically comparable alternatives (people, properties, places,
 // actions and so on). The indices below are one-based F04 seeds.

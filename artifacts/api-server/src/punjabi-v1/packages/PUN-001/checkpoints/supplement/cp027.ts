@@ -205,7 +205,7 @@ export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
       const units=createRng("count27"+i).shuffle([...lines.slice(0,count),...createRng("parts"+i).shuffle(lines.slice(3)).slice(0,3-count)]);
       return item(numbered(units),"ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸ਼ਬਦ ਸਮੂਹ ਉਪਵਾਕ ਹਨ?",
         ordered(["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"],count),
-        (count?"‘"+rel(k)+"’ ਵਿੱਚ ‘"+cop+"’ ਕਿਰਿਆ ਹੈ। "+(count>1?"‘"+actor+" "+action+"’ ਵਿੱਚ ਵੀ ਕਰਤਾ ਤੇ ਕਿਰਿਆ ਦੋਵੇਂ ਹਨ। ":"")+(count===3?"‘ਜਦੋਂ’ ਨਾਲ ਸ਼ੁਰੂ ਹੋਇਆ ਸਮੂਹ ਵੀ ਉਪਵਾਕ ਹੈ।":"ਬਾਕੀ ਹਿੱਸੇ ਵਿੱਚ ਕੋਈ ਹੋਰ ਪੂਰੀ ਕਿਰਿਆ ਨਹੀਂ ਹੈ।"):"‘"+units.join("’, ‘")+"’ ਵਿੱਚੋਂ ਕਿਸੇ ਦੀ ਆਪਣੀ ਪੂਰੀ ਕਿਰਿਆ ਨਹੀਂ ਹੈ। ਇਹ ਤਿੰਨੇ ਵਾਕੰਸ਼ ਹਨ।"));
+        (count?"‘"+rel(k)+"’ ਵਿੱਚ ‘"+cop+"’ ਕਿਰਿਆ ਹੈ। "+(count>1?"‘"+actor+" "+action+"’ ਵਿੱਚ ਵੀ ਕਰਤਾ ਤੇ ਕਿਰਿਆ ਦੋਵੇਂ ਹਨ। ":"")+(count===3?"‘ਜਦੋਂ’ ਨਾਲ ਸ਼ੁਰੂ ਹੋਇਆ ਸਮੂਹ ਵੀ ਉਪਵਾਕ ਹੈ।":count===1?"ਬਾਕੀ ਦੋਵਾਂ ਸਮੂਹਾਂ ਵਿੱਚ ਪੂਰੀ ਕਿਰਿਆ ਨਹੀਂ ਹੈ।":"ਬਾਕੀ ਰਹਿੰਦੇ ਸਮੂਹ ਵਿੱਚ ਪੂਰੀ ਕਿਰਿਆ ਨਹੀਂ ਹੈ।"):"‘"+units.join("’, ‘")+"’ ਵਿੱਚੋਂ ਕਿਸੇ ਦੀ ਆਪਣੀ ਪੂਰੀ ਕਿਰਿਆ ਨਹੀਂ ਹੈ। ਇਹ ਤਿੰਨੇ ਵਾਕੰਸ਼ ਹਨ।"));
     }
     case 10:{
       const finish=(part:string)=>part+", ਉਹ "+state+"।";

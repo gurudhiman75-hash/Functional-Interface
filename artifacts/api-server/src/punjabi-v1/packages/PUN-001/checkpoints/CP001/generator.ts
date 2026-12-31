@@ -623,7 +623,7 @@ function nasal(seed:number) {
   const key=row[4]!;
   return prompt(row,`‘${x.letter}’ ਦੇ ਵਰਗ ਦਾ ਨਾਸਕੀ ਵਿਅੰਜਨ ਕਿਹੜਾ ਹੈ?`,
     [key.letter,...series.filter(r=>r!==row).map(r=>r[4]!.letter)],
-    `${x.vargPa} ਦਾ ਕ੍ਰਮ ਹੈ — ${row.map(y=>y.letter).join(", ")}। ਇਸ ਵਰਗ ਦਾ ਆਖ਼ਰੀ ਅੱਖਰ ‘${key.letter}’ ਨਾਸਕੀ ਵਿਅੰਜਨ ਹੈ।`);
+    `‘${x.letter}’ ${x.vargPa} ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਇਸ ਵਰਗ ਦਾ ਕ੍ਰਮ ਹੈ — ${row.map(y=>y.letter).join(", ")}। ਇਸ ਵਰਗ ਦਾ ਆਖ਼ਰੀ ਅੱਖਰ ‘${key.letter}’ ਨਾਸਕੀ ਵਿਅੰਜਨ ਹੈ।`);
 }
 function secondLetter(seed:number) {
   const rows=pick(sameInitial,seed);

@@ -77,13 +77,13 @@ function build(skill: number, i: number, n: number) {
   if (skill === 3) {
     const peers = [at(1), at(6), at(12)];
     return row(quote(w) + (sandhi ? " ਦਾ ਸਹੀ ਸੰਧੀ-ਵਿਛੇਦ ਚੁਣੋ।" : " ਦਾ ਢੁੱਕਵਾਂ ਵਿਸਥਾਰ ਕਿਹੜਾ ਹੈ?"),
-      [c,...peers.map(cue)], [i,...peers], explain(i));
+      [c,...peers.map(cue)], [i,...peers], sandhi ? quote(w)+" ਦਾ ਵਿਛੇਦ "+quote(c)+" ਹੈ। "+ruleText(i)+"।" : quote(w)+" ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਲਿਖੀਏ ਤਾਂ ਭਾਵ ਹੈ "+quote(c)+"।");
   }
   if (skill === 4 && sandhi) {
     const correct = ruleText(i);
     const others = [...new Set(group.map(ruleText))].filter((x) => x !== correct);
     return row(quote(w) + " ਬਣਦਿਆਂ ਕਿਹੜੀਆਂ ਸਵਰ ਧੁਨੀਆਂ ਮਿਲੀਆਂ ਤੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਕਿਹੜੀ ਧੁਨੀ ਆਈ?",
-      [correct,...createRng("sandhi"+i).pickDistinct(others,3)], [i], explain(i));
+      [correct,...createRng("sandhi"+i).pickDistinct(others,3)], [i], quote(w)+" ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ — "+c+"। ਧੁਨੀਆਂ ਦਾ ਬਦਲਾਅ ਇਸ ਤਰ੍ਹਾਂ ਹੁੰਦਾ ਹੈ।\n"+correct);
   }
   if (skill === 4) {
     const ids = [i,at(3),at(8),at(15)];
