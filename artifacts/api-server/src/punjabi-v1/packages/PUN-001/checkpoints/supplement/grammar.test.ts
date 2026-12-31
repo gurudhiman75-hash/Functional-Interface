@@ -24,7 +24,7 @@ const pattern = (w: string) => {
   const [a,b] = w.split("-");
   if (a === b) return "ਪੂਰੇ ਸ਼ਬਦ ਦਾ ਦੁਹਰਾਅ";
   if (extraForms.includes(w)) return "ਪਹਿਲੇ ਸ਼ਬਦ ਦੀ ਗੂੰਜ";
-  if ("ਦਿਨ ਸੁੱਖ ਚੰਗਾ ਜਿੱਤ ਲਾਭ ਉੱਚਾ ਛੋਟਾ ਅੰਦਰ ਉੱਪਰ ਅੱਗੇ".split(" ").includes(a!)) return "ਵਿਰੋਧੀ ਅਰਥ";
+  if ("ਦਿਨ ਸੁੱਖ ਚੰਗਾ ਜਿੱਤ ਲਾਭ ਉੱਚਾ ਛੋਟਾ ਅੰਦਰ ਉੱਪਰ ਅੱਗੇ ਸੱਚ ਕੱਚਾ ਨੇੜੇ".split(" ").includes(a!)) return "ਵਿਰੋਧੀ ਅਰਥ";
   return "ਦੋ ਰਿਸ਼ਤੇ ਜਾਂ ਪਦਵੀਆਂ";
 };
 function check21(f: string, ids: number[], stem: string, options: string[]) {
@@ -42,7 +42,7 @@ function check21(f: string, ids: number[], stem: string, options: string[]) {
     const count = stem.split("।")[0]!.split(", ").filter((w) => pattern(w) === label).length;
     return ["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"][count]!;
   }
-  const [word,cue,context,rule] = data[ids[0]!]!;
+  const [word,cue,context,rule] = data[ids[0]!>=140 ? ids[0]!-20 : ids[0]!]!;
   switch ((no-1)%6) {
     case 0: assert.equal(quotes[0],cue); return word;
     case 1: assert.equal(stem,context); return word;
@@ -67,13 +67,14 @@ function check21(f: string, ids: number[], stem: string, options: string[]) {
     }
   }
 }
-assert.equal(new Set([...data.map((r) => r[0]), ...extraForms]).size,140);
-assert.equal(new Set(data.map((r) => r[1])).size,120);
+assert.equal(new Set([...data.map((r) => r[0]), ...extraForms]).size,182);
+assert.equal(new Set(data.map((r) => r[1])).size,156);
 
 import { motion, events, ability, verbs } from "./cp022-data";
 
 // Reconstruct keys from the source records and the material visible in the stem.
 const voiceRecords = events.map(([agent,obj,g,v,part,mode],i)=>{
+  const tense=i<120?Math.floor(i/40):Math.floor((i-120)/12);
   const vs=verbs.find((row)=>row.some((form)=>form===v))!;
   const prefix=mode==="ask"?"ਕੀ ":"";
   const suffix=mode==="ask"?"?":"।";
@@ -81,8 +82,8 @@ const voiceRecords = events.map(([agent,obj,g,v,part,mode],i)=>{
   const tail=vs[g]+" "+[
     ["ਗਿਆ","ਜਾਂਦਾ ਹੈ","ਜਾਵੇਗਾ"],["ਗਈ","ਜਾਂਦੀ ਹੈ","ਜਾਵੇਗੀ"],
     ["ਗਏ","ਜਾਂਦੇ ਹਨ","ਜਾਣਗੇ"],["ਗਈਆਂ","ਜਾਂਦੀਆਂ ਹਨ","ਜਾਣਗੀਆਂ"],
-  ][g]![Math.floor(i/40)]!;
-  const active=prefix+agent+(i<40?" ਨੇ ":" ")+body+v+(i>=40&&i<80?" ਹੈ":"")+suffix;
+  ][g]![tense]!;
+  const active=prefix+agent+(tense===0?" ਨੇ ":" ")+body+v+(tense===1?" ਹੈ":"")+suffix;
   const passive=prefix+agent+" ਵੱਲੋਂ "+body+tail+suffix;
   const omitted=prefix+body+tail+suffix;
   return {active,passive,omitted,tail,gap:passive.replace(tail,"___"),
@@ -109,7 +110,7 @@ function check22(f:string,id:number,stem:string) {
     return ["ਪਹਿਲਾ ਵਾਕ","ਦੂਜਾ ਵਾਕ","ਤੀਜਾ ਵਾਕ","ਚੌਥਾ ਵਾਕ"][kind.indexOf(label)]!;
   }
   if (no===21) return ability.find(([line])=>line===texts[0])![1];
-  if (no===23) return voiceRecords[id-12]!.ongoing;
+  if (no===23) return voiceRecords[id>=632?id-512:id-12]!.ongoing;
   if ([1,3,8,10,14,16].includes(no))
     return texts.map((line)=>voiceRecords.find((r)=>r.gap===line)!.tail).join(" / ");
   if ([2,9,15].includes(no)) return voiceRecords.find(r=>r.active===texts[0])!.passive;
@@ -120,8 +121,8 @@ function check22(f:string,id:number,stem:string) {
   });
   return a?(b?"ਦੋਵੇਂ ਸਹੀ":"ਸਿਰਫ਼ ਪਹਿਲੀ ਸਹੀ"):b?"ਸਿਰਫ਼ ਦੂਜੀ ਸਹੀ":"ਦੋਵੇਂ ਗ਼ਲਤ";
 }
-assert.equal(new Set(voiceRecords.map(r=>r.active)).size,120);
-assert.equal(new Set(ability.map(([s])=>s)).size,40);
+assert.equal(new Set(voiceRecords.map(r=>r.active)).size,156);
+assert.equal(new Set(ability.map(([s])=>s)).size,52);
 for (let start=0;start<120;start+=40) {
   for(let g=0;g<4;g++) assert.equal(events.slice(start,start+40).filter(r=>r[2]===g).length,10);
 }
@@ -208,7 +209,7 @@ for(const cp of supplements){
         assert(stem.includes("\n") && !/  |\n\n/.test(stem),stem);
       }
       if(n===27 && f.familyId>"F06"){
-        const rec=scenes27[(a!-60)%40]!;
+        const rec=scenes27[a!<140 ? (a!-60)%40 : 40+(a!-140)%12]!;
         const [place,actor,manner,,adj,noun,gender]=rec;
         const g=Number(gender), np=adj+" "+noun;
         const lines=stem.split("\n").slice(0,-1).map(s=>s.replace(/^\d+\. /,""));
@@ -226,7 +227,7 @@ for(const cp of supplements){
           case "F16":expected=["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"][lines.filter(l=>/ (ਹੈ|ਹਨ)$/.test(l)||(l.startsWith("ਜਦੋਂ ")&&l.endsWith(rec[8]!))).length]!;break;
           case "F17":expected=relative+", ਉਹ "+rec[8]+"।";break;
           case "F18":
-            expected=marked27[a!-100]![3]!;
+            expected=marked27[a!<140 ? a!-100 : a!-112]![3]!;
             assert(options.every(option=>lines[0]!.includes(option)),stem);
             assert(options.some(option=>option!==expected && expected.endsWith(" "+option) && option.endsWith(" ਨੂੰ")),stem);
             assert(options.some(option=>option!==expected && option.includes(expected)),stem);
@@ -318,7 +319,7 @@ for(const cp of supplements){
           assert(phrase && stem.includes(phrase),stem);
         }
         expected=no<=24 ? check22(f.familyId,a!,stem) : advanced(no,(q.authorityIds as string[]).map(id=>Number(id.slice(-3))-1),stem);
-        assert((q.authorityIds as string[]).every(id=>Number(id.slice(-3))>=1 && Number(id.slice(-3))<=632));
+        assert((q.authorityIds as string[]).every(id=>Number(id.slice(-3))>=1 && Number(id.slice(-3))<=756));
       }else{
         if (["F04","F05","F13"].includes(f.familyId)) {
           assert.ok(String(q.explanation).startsWith(stem.split("\n")[0]!),stem);
@@ -361,7 +362,7 @@ for(const cp of supplements){
             expected=claims.map(l=>meaning.get(l.split("“")[1]!.split("”")[0]!)).join(" / ");
             break;
           }
-          case "F16":expected=({"ਹਾਰ":"ਮਾਲਾ","ਕੱਲ੍ਹ":"ਬੀਤਿਆ ਦਿਨ","ਚਾਲ":"ਖੇਡ ਵਿੱਚ ਇੱਕ ਵਾਰੀ","ਅੰਕ":"ਰਸਾਲੇ ਦੀ ਕਿਸ਼ਤ","ਪੱਤਾ":"ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦਾ ਇੱਕ ਹਿੱਸਾ","ਅੱਡਾ":"ਸਵਾਰੀਆਂ ਲਈ ਗੱਡੀਆਂ ਰੁਕਣ ਦੀ ਥਾਂ","ਸੂਈ":"ਸਿਲਾਈ ਦਾ ਸੰਦ","ਗੱਲ":"ਵਾਅਦਾ","ਭਾਰ":"ਚਿੰਤਾ ਦਾ ਬੋਝ","ਜੋੜ":"ਜਮ੍ਹਾਂ ਕਰਨ ਦਾ ਨਤੀਜਾ","ਲਹਿਰ":"ਸਮਾਜਿਕ ਅੰਦੋਲਨ","ਗੋਲ":"ਚੱਕਰ ਵਰਗਾ","ਕਲਮ":"ਲਾਉਣ ਲਈ ਕੱਟੀ ਟਾਹਣੀ","ਸੰਗ":"ਝਿਜਕ","ਗੇੜਾ":"ਫੇਰੀ","ਮੁਖ":"ਕਿਸੇ ਚੀਜ਼ ਦਾ ਖੁੱਲ੍ਹਾ ਸਿਰਾ"} as Record<string,string>)[word]!;break;
+          case "F16":expected=({"ਗਰਮ": "ਗੁੱਸੇ ਵਾਲਾ", "ਕਲੀ": "ਅਣਖਿੜਿਆ ਫੁੱਲ", "ਤੇਜ਼": "ਵੱਧ ਰਫ਼ਤਾਰ ਵਾਲੀ", "ਡੂੰਘਾ": "ਗੰਭੀਰ", "ਕੱਚਾ": "ਤਜਰਬੇ ਤੋਂ ਬਿਨਾਂ", "ਪੱਕਾ": "ਭਰੋਸੇਯੋਗ", "ਡੰਡੀ": "ਤੱਕੜੀ ਦੀ ਲੇਟਵੀਂ ਛੜ", "ਖੁੱਲ੍ਹਾ": "ਬੰਦ ਨਾ ਹੋਇਆ", "ਸੁਰ": "ਸੰਗੀਤ ਦੀ ਧੁਨੀ", "ਦਮ": "ਸਾਹ", "ਦਾਣਾ": "ਮੁਹਾਸਾ", "ਦਾਗ਼": "ਬਦਨਾਮੀ", "ਦੰਦ": "ਨਿੱਕੀ ਨੋਕ", "ਦੌੜ": "ਭੱਜਣ ਦਾ ਮੁਕਾਬਲਾ", "ਜੰਗ": "ਲੋਹੇ ਉੱਤੇ ਬਣਦੀ ਲਾਲ ਭੂਰੀ ਪਰਤ", "ਮੋਹਰ": "ਛਾਪ","ਕੋਟ": "ਕਿਲ੍ਹਾ", "ਫਲ": "ਨਤੀਜਾ", "ਮੂਲ": "ਅਸਲ ਰਕਮ", "ਤਾਰ": "ਧਾਤ ਦੀ ਤੰਦ", "ਘੋੜੀ": "ਲਾੜੇ ਦੀ ਸਿਫ਼ਤ ਦਾ ਵਿਆਹ ਗੀਤ", "ਕੰਧ": "ਮੇਲ ਵਿੱਚ ਰੁਕਾਵਟ", "ਮੂੰਹ": "ਭਾਂਡੇ ਦਾ ਖੁੱਲ੍ਹਾ ਹਿੱਸਾ", "ਲੇਖ": "ਨਿਬੰਧ", "ਚਾਨਣ": "ਗਿਆਨ", "ਕਰ": "ਟੈਕਸ", "ਮਾਲ": "ਪਾਲਤੂ ਪਸ਼ੂ", "ਜਾਲ": "ਫਸਾਉਣ ਦੀ ਚਾਲ", "ਧਾਰ": "ਕੱਟਣ ਵਾਲਾ ਤਿੱਖਾ ਕਿਨਾਰਾ", "ਅੱਖ": "ਵੇਖਣ ਦਾ ਅੰਗ", "ਗੋਲੀ": "ਬੰਦੂਕ ਵਿੱਚੋਂ ਚੱਲਣ ਵਾਲਾ ਧਾਤ ਦਾ ਟੁਕੜਾ", "ਤਿਲ": "ਚਮੜੀ ਉੱਤੇ ਕੁਦਰਤੀ ਕਾਲਾ ਨਿਸ਼ਾਨ", "ਬੱਤੀ": "ਦੀਵੇ ਦੀ ਵੱਟੀ", "ਚੱਕਰ": "ਗੇੜਾ", "ਮਿੱਠਾ": "ਪਿਆਰ ਭਰਿਆ", "ਖੇਡ": "ਮਦਾਰੀ ਦਾ ਕਰਤਬ","ਹਾਰ":"ਮਾਲਾ","ਕੱਲ੍ਹ":"ਬੀਤਿਆ ਦਿਨ","ਚਾਲ":"ਖੇਡ ਵਿੱਚ ਇੱਕ ਵਾਰੀ","ਅੰਕ":"ਰਸਾਲੇ ਦੀ ਕਿਸ਼ਤ","ਪੱਤਾ":"ਤਾਸ਼ ਦੀ ਗੁੱਟੀ ਦਾ ਇੱਕ ਹਿੱਸਾ","ਅੱਡਾ":"ਸਵਾਰੀਆਂ ਲਈ ਗੱਡੀਆਂ ਰੁਕਣ ਦੀ ਥਾਂ","ਸੂਈ":"ਸਿਲਾਈ ਦਾ ਸੰਦ","ਗੱਲ":"ਵਾਅਦਾ","ਭਾਰ":"ਚਿੰਤਾ ਦਾ ਬੋਝ","ਜੋੜ":"ਜਮ੍ਹਾਂ ਕਰਨ ਦਾ ਨਤੀਜਾ","ਲਹਿਰ":"ਸਮਾਜਿਕ ਅੰਦੋਲਨ","ਗੋਲ":"ਚੱਕਰ ਵਰਗਾ","ਕਲਮ":"ਲਾਉਣ ਲਈ ਕੱਟੀ ਟਾਹਣੀ","ਸੰਗ":"ਝਿਜਕ","ਗੇੜਾ":"ਫੇਰੀ","ਮੁਖ":"ਕਿਸੇ ਚੀਜ਼ ਦਾ ਖੁੱਲ੍ਹਾ ਸਿਰਾ"} as Record<string,string>)[word]!;break;
           default:throw Error(f.familyId);
         }
       }
@@ -388,15 +389,15 @@ for (const cpId of pkg.cpIds.slice(15)) {
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
 assert.equal(expressionPairs.size,72);
-assert.equal(notes27.size,840);
-assert.equal(sources27.size,140);
-assert.equal(clauseNotes.size,764);
-assert.equal(clauseSets.size,396);
+assert.equal(notes27.size,984);
+assert.equal(sources27.size,164);
+assert.equal(clauseNotes.size,784);
+assert.equal(clauseSets.size,416);
 assert.equal(clauseSources.size,156);
-assert.equal(stems.size,10764);
-console.log("Passed 10764 questions, 146 families and 7 new checkpoint rotations");
+assert.equal(stems.size,11696);
+console.log("Passed 11696 questions, 146 families and 7 new checkpoint rotations");
 
-for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256],["PUN-001-CP026",244],["PUN-001-CP027",280]] as const) {
+for(const [cpId,levelSize] of [["PUN-001-CP021",364],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256],["PUN-001-CP026",244],["PUN-001-CP027",328]] as const) {
 for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
   for (let i=0; i<12; i++) {
     const input = {...request,canonicalProblemId:cpId,difficulty,count:50,seed:cpId+"-"+i};
@@ -404,8 +405,8 @@ for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
     const targets = questions.map(q => (q.authorityIds as string[])[0]);
     assert.equal(new Set(targets).size,50,difficulty+" "+i);
   }
-  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?764:difficulty==="Hard"?276:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?2832:difficulty==="Easy"?752:1040) :
-    cpId.endsWith("023") ? (difficulty==="Mixed"?3352:difficulty==="Hard"?1128:1112) :
+  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?784:difficulty==="Hard"?296:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?3312:difficulty==="Easy"?912:1200) :
+    cpId.endsWith("023") ? (difficulty==="Mixed"?3388:difficulty==="Hard"?1164:1112) :
     difficulty === "Mixed" ? levelSize*3 : levelSize;
   const history: string[] = [];
   while (history.length < capacity) {

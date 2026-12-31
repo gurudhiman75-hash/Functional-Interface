@@ -480,6 +480,34 @@ router.get("/mixture-coverage", authenticate, requireAdminPermission("content.ge
     } catch (error) { next(error); }
   });
 
+router.get("/punjabi/families", authenticate, requireAdminPermission("content.generation.run"),
+  async (_req, res, next) => {
+    try {
+      const { punFamilyCatalogV1 } = await import("../question-studio/engines/language-v1-pun001-adapter-v1");
+      res.json(punFamilyCatalogV1());
+    } catch (error) { next(error); }
+  });
+
+router.post("/punjabi/availability", authenticate, requireAdminPermission("content.generation.run"),
+  async (req, res, next) => {
+    try {
+      const { punFamilyCatalogV1, previewPunFamilyV1 } = await import("../question-studio/engines/language-v1-pun001-adapter-v1");
+      const questionLanguageId = asString(req.body?.questionLanguageId);
+      const family = punFamilyCatalogV1().find(f => f.id === questionLanguageId);
+      const difficulty = family?.difficulties.find(d => d === req.body?.difficulty);
+      if (!difficulty) {
+        res.status(400).json({ error: "Select a valid Punjabi QL and difficulty." });
+        return;
+      }
+      const seed = asString(req.body?.seed);
+      res.set("Cache-Control", "no-store");
+      res.json(await previewPunFamilyV1({
+        packageId: "PUN-001", language: "pa", questionLanguageId, difficulty, seed,
+        punExcludedKeys: seed ? [] : await punHistory(sqlClient),
+      }));
+    } catch (error) { next(error); }
+  });
+
 router.post(
   "/runs",
   authenticate,
@@ -657,7 +685,7 @@ router.post(
     const timestamp = new Date().toISOString();
 
     try {
-      const punExcludedKeys = freshPun ? await punHistory(sqlClient) : undefined;
+      const punExcludedKeys = freshPun ? await punHistory(sqlClient) : packageId === "PUN-001" && questionLanguageId ? [] : undefined;
       const generatedQuestions: Array<Record<string, unknown>> = [];
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;

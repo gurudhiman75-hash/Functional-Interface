@@ -235,15 +235,19 @@ export const practice=modes.map(([subtype,name,difficulty])=>{
 const heads="ਸਵੇਰ ਸ਼ਾਮ ਮਹੀਨਾ ਪਲ ਰਾਤ ਦਿਨ ਮੌਸਮ ਸਾਲ ਸਕੂਲ ਮੈਦਾਨ ਬਾਗ਼ ਸ਼ਹਿਰ ਕਮਰਾ ਦੁਕਾਨ ਪਿੰਡ ਹਸਪਤਾਲ".split(" ");
 export const contrast={
  subtype:"CONTEXT",name:"ਇੱਕੋ ਸ਼ਬਦ ਦੇ ਵੱਖਰੇ ਕੰਮ",difficulty:"Hard" as const,
- rows:relative.map((_,i)=>{
+ // The additional comparisons use distinct unordered clause pairs.
+ rows:[...relative.map((_,i)=>i),...Array.from({length:20},(_,i)=>16+i)].map(index=>{
+   const i=index%16;
    const time=i<8,marker=time?"ਜਦੋਂ":"ਜਿੱਥੇ",kind=time?"ਸਮਾਂ":"ਥਾਂ";
    const noun="ਨਾਂਵ ਦੀ ਪਛਾਣ",k=i%4;
    const adj=(n:number)=>({text:relative[n]!,id:clauses.length+tasks.length+n,role:noun,
      why:"‘"+marker+"’ ਵਾਲਾ ਭਾਗ ‘"+heads[n]+"’ ਨਾਂਵ ਬਾਰੇ ਹੋਰ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ।"});
    const adv=(n:number)=>({text:time?clauses[32+n]!.text:tasks[24+n]!.line,id:time?32+n:clauses.length+24+n,role:kind,
      why:"‘"+marker+"’ ਵਾਲਾ ਭਾਗ ‘"+(time?clauses[32+n]!.main:tasks[24+n]!.main)+"’ ਵਿੱਚ ਦੱਸੇ ਕੰਮ ਦਾ "+(time?"ਸਮਾਂ ਦੱਸਦਾ ਹੈ।":"ਸਥਾਨ ਦੱਸਦਾ ਹੈ।")});
-   const a=k===0||k===2?adj(i):adv(i%8);
-   const b=k===1?adj(i):k===2?adj(i+1):adv((i+3)%8);
+   const extra=index>=16;
+   const a=extra?(k===1?adv(i%8):adj(i)):k===0||k===2?adj(i):adv(i%8);
+   const offset=index>=32?6:4;
+   const b=extra?(k===1?adj((time?0:8)+(i+offset)%8):adv((i+offset)%8)):k===1?adj(i):k===2?adj(i+1):adv((i+3)%8);
    const key=a.role+" / "+b.role;
    const choices=[noun,kind].flatMap(x=>[noun,kind].map(y=>x+" / "+y));
    return {stem:numbered([a.text,b.text])+"\nਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ‘"+marker+"’ ਨਾਲ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਭਾਗ ਦਾ ਕੰਮ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",

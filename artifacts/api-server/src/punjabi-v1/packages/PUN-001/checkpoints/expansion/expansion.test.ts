@@ -1,3 +1,4 @@
+import {reviewExercises} from "./review-exercises";
 import {separateInstruction} from "../presentation";
 import {punKey} from "../../../../../question-studio/pun-selection";
 import assert from "node:assert/strict";
@@ -9,7 +10,7 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,1029);
+ assert.equal(extraCapacity,2468);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -52,42 +53,47 @@ test("context set exactly complements existing spelling coverage",()=>{
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
  assert.equal(m.questionFamilyCount,537);
- assert.equal(m.atomicAuthorityCount,13617);
- assert.equal(m.aggregateSemanticCapacity,7976108501827);
+ assert.equal(m.atomicAuthorityCount,16541);
+ assert.equal(m.aggregateSemanticCapacity,7976108507273);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
+  const extras=reviewExercises[selector]??[];
+  const keys=new Map(set.rows.map(row=>[separateInstruction(row[1]),row[2]] as const));
+  for(const [stem,key] of extras)keys.set(stem,key);
+  const size=set.rows.length+extras.length;
+  assert.equal(keys.size,size);
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
-    runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
+    runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,size*2),seed:"expansion"};
   // CP006–CP014 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
-    req.count=Math.min(50,set.rows.length);
-    if(set.rows.length<50) {
+  if (extras.length || ["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+    req.count=Math.min(50,size);
+    if(size<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
     } else {
       const history:string[]=[];
-      while(history.length<set.rows.length){
-        const count=Math.min(50,set.rows.length-history.length);
+      while(history.length<size){
+        const count=Math.min(50,size-history.length);
         const page=await adapter.generate({...req,count,punExcludedKeys:history.slice()});
         assert.equal(page.questions.length,count);
         history.push(...page.questions.map(q=>punKey(q.stem,q.options,q.questionId,q.correctIndex)));
       }
-      assert.equal(new Set(history).size,set.rows.length);
+      assert.equal(new Set(history).size,size);
       await assert.rejects(adapter.generate({...req,count:1,punExcludedKeys:history}),{statusCode:409});
     }
   }
   const batch=await adapter.generate(req);
   assert.deepEqual(batch,await adapter.generate(req));
   assert.equal(batch.questions.length,req.count);
-  const width=Math.min(req.count,set.rows.length);
+  const width=Math.min(req.count,size);
   for(let n=0;n<req.count;n+=width)assert.equal(new Set(batch.questions.slice(n,n+width).map(q=>q.stem)).size,width);
   for(const q of batch.questions){
    assert.equal(q.patternId,selector);
    assert.equal(q.humanReviewApproved,false);
    assert.equal(q.testEligible,false);
    assert.equal(q.publiclyPublishable,false);
-   const key=set.rows.find(row=>separateInstruction(row[1])===q.stem)![2];
+   const key=keys.get(String(q.stem));
    assert.equal((q.options as string[])[Number(q.correctIndex)],key);
   }
  });
@@ -118,8 +124,8 @@ test("CP010 applied selectors exhaust every case, respect review gates and reset
 import {formSets} from "./grammar-forms";
 
 test("direct inflection, gender, adjective categories and carrier exclusions",()=>{
- const masculine="ਘਰ ਰੁੱਖ ਦਰਵਾਜ਼ਾ ਕਮਰਾ ਬਸਤਾ ਪੱਖਾ ਦੁੱਧ ਪਾਣੀ ਚੰਦ ਸੂਰਜ ਫੁੱਲ ਪੱਤਾ ਕਾਗਜ਼ ਰਾਹ ਪੁਲ ਖੂਹ".split(" ");
- const categories=["ਮਿੱਠਾ ਨੀਲੀ ਉੱਚੀ ਸਾਫ਼ ਲੰਮਾ","ਸੱਤ ਦੋ ਤਿੰਨ ਪੰਜ ਚਾਰ","ਥੋੜ੍ਹਾ ਬਹੁਤਾ ਥੋੜ੍ਹੀ ਬਹੁਤੀ","ਇਹ ਉਹ","ਮੇਰਾ ਸਾਡਾ ਤੁਹਾਡਾ ਮੇਰੀ ਸਾਡੀ"].map(x=>x.split(" "));
+ const masculine="ਘਰ ਰੁੱਖ ਦਰਵਾਜ਼ਾ ਕਮਰਾ ਬਸਤਾ ਪੱਖਾ ਦੁੱਧ ਪਾਣੀ ਚੰਦ ਸੂਰਜ ਫੁੱਲ ਪੱਤਾ ਕਾਗਜ਼ ਰਾਹ ਪੁਲ ਖੂਹ ਤਾਲਾ ਸ਼ੀਸ਼ਾ ਦੀਵਾ ਪਰਦਾ ਤਲਾਅ ਰੱਸਾ ਬੂਟਾ ਤਾਰਾ ਕੁੜਤਾ ਕੱਪੜਾ".split(" ");
+ const categories=["ਮਿੱਠਾ ਨੀਲੀ ਉੱਚੀ ਸਾਫ਼ ਲੰਮਾ ਕਾਲਾ ਗਰਮ ਚੌੜੀ ਭਾਰੀ ਸੋਹਣਾ ਨਵੀਂ ਠੰਢੀ ਕੱਚਾ","ਸੱਤ ਦੋ ਤਿੰਨ ਪੰਜ ਚਾਰ ਛੇ ਅੱਠ ਨੌਂ ਦਸ ਗਿਆਰਾਂ ਬਾਰਾਂ ਵੀਹ ਪੰਦਰਾਂ","ਥੋੜ੍ਹਾ ਬਹੁਤਾ ਥੋੜ੍ਹੀ ਬਹੁਤੀ","ਇਹ ਉਹ","ਮੇਰਾ ਸਾਡਾ ਤੁਹਾਡਾ ਮੇਰੀ ਸਾਡੀ ਤੇਰੀ ਤੁਹਾਡੀ ਤੇਰਾ ਮੇਰੇ"].map(x=>x.split(" "));
  const signs:Record<string,string[]>={
   "ੳ":["ਔਂਕੜ","ਦੁਲੈਂਕੜ","ਹੋੜਾ"],"ੲ":["ਸਿਹਾਰੀ","ਬਿਹਾਰੀ","ਲਾਂ"],"ਅ":["ਕੰਨਾ","ਦੁਲਾਵਾਂ","ਕਨੌੜਾ"]
  };
@@ -151,4 +157,59 @@ test("direct inflection, gender, adjective categories and carrier exclusions",()
   assert.deepEqual(expected,[answer],stem);
  }
  assert.equal(seen.size,12);
+});
+
+test("paired contexts do not recycle individual sentences, even in reverse order",()=>{
+ const seen=new Set<string>();
+ for(const id of ["CP006-F17","CP007-F11","CP007-F12"]){
+  const set=practiceSets.find(s=>s.cp+"-"+s.familyId===id)!;
+  const outcomes=new Map<string,number>();
+  for(const [ref,stem,key] of set.rows){
+   const sentences=stem.split("\n").slice(0,2);
+   assert.equal(sentences.length,2);
+   for(const line of sentences){
+    const text=line.normalize("NFC").replace(/^\d+\.\s*/u,"").replace(/[‘’“”।?]/gu,"").replace(/\s+/gu," ").trim();
+    assert(text&&!seen.has(text),ref+" "+text);
+    seen.add(text);
+   }
+   if(ref.includes("-PAIR-"))outcomes.set(key,(outcomes.get(key)??0)+1);
+  }
+  assert.deepEqual([...outcomes.values()],[9,9,9,9]);
+ }
+ assert.equal(seen.size,312);
+});
+
+test("Studio review additions retain their keys, positions and review gates across pages",async()=>{
+ const all=new Set<string>(),ids=new Set<string>();
+ assert.equal(Object.keys(reviewExercises).length,29);
+ for(const [selector,rows] of Object.entries(reviewExercises)){
+  const expected=new Map(rows.map(([stem,key,...rest])=>[stem,{key,note:rest[3]}]));
+  const seen:string[]=[], counts=[0,0,0,0];
+  const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
+   runtimeMode:"review-only",difficulty:"Mixed",seed:"review-coverage"};
+  for(const count of [50,2]){
+   const page=await adapter.generate({...req,count,punExcludedKeys:[...seen]});
+   for(const q of page.questions){
+    const stem=String(q.stem),slot=Number(q.correctIndex);
+    counts[slot]=counts[slot]!+1;
+    seen.push(punKey(q.stem,q.options,q.questionId,q.correctIndex));
+    const entry=expected.get(stem);
+    if(!entry)continue;
+    assert.equal((q.options as string[])[slot],entry.key);
+    assert.equal(q.explanation,entry.note);
+    assert.equal(q.manualApprovalRequired,true);
+    assert.equal(q.publiclyPublishable,false);
+    assert.equal(q.testEligible,false);
+    assert.equal(q.sourceLifecycle,"REVIEW_ONLY");
+    for(const value of [stem,...q.options as string[],String(q.explanation)]){
+     assert.equal(value.normalize("NFC").trim(),value);
+     if(!selector.endsWith("014-F17"))assert(!/[a-z]/i.test(value),value);
+    }
+    all.add(stem);ids.add(String(q.questionId));expected.delete(stem);
+   }
+  }
+  assert.equal(expected.size,0,selector);
+  assert.deepEqual(counts,[13,13,13,13],selector);
+ }
+ assert.equal(all.size,990);assert.equal(ids.size,990);
 });

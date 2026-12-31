@@ -73,11 +73,13 @@ function pairedSources(n: number, partners: number) {
  return pairs;
 }
 const casePairs = pairedSources(CP007_KARAK_AUTHORITIES.length,4);
-const relationPairs = pairedSources(CP007_ALL_SAMBANDHAK_AUTHORITIES.length,2);
+// Keep existing F09 ranks stable. SR43 onward are classification prompts only.
+const pairedRelationCount = 42;
+const relationPairs = pairedSources(pairedRelationCount,2);
 
 export function cp007PairRanks(id: "F08"|"F09", seed: number) {
  const statement = id==="F09";
- const n = statement ? CP007_ALL_SAMBANDHAK_AUTHORITIES.length : CP007_KARAK_AUTHORITIES.length;
+ const n = statement ? pairedRelationCount : CP007_KARAK_AUTHORITIES.length;
  const partners = statement ? 2 : 4;
  const width = CP007_YOJAK_AUTHORITIES.length;
  const order: number[] = [];

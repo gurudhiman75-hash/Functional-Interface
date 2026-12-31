@@ -699,3 +699,71 @@ CP014-EX-005	everyday	‘ਕੀ ਮੈਂ ਤੁਹਾਡੀ ਕਲਮ ਕੁਝ
 CP014-EX-006	everyday	“Nice to meet you. Is this your first visit to Amritsar?” ਦਾ ਭਾਵ ਚੁਣੋ।	ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ। ਕੀ ਤੁਸੀਂ ਪਹਿਲੀ ਵਾਰ ਅੰਮ੍ਰਿਤਸਰ ਆਏ ਹੋ?	Meaning compared	expansion/practice.ts	first visit
 CP014-EX-007	everyday	‘ਮੇਰੀ ਭੈਣ ਮੇਰੇ ਨਾਲੋਂ ਦੋ ਸਾਲ ਛੋਟੀ ਹੈ।’ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਚੁਣੋ।	My sister is two years younger than I am.	Meaning compared	expansion/practice.ts	two years younger
 CP014-EX-008	everyday	“Let's meet outside the library at half past four.” ਦਾ ਅਨੁਵਾਦ ਚੁਣੋ।	ਆਓ, ਸਾਢੇ ਚਾਰ ਵਜੇ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਬਾਹਰ ਮਿਲੀਏ।	Meaning compared	expansion/practice.ts	outside at 4:30
+CP014-EX-009	everyday	“Please wait until the bus stops.” ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।	ਕਿਰਪਾ ਕਰਕੇ ਬੱਸ ਰੁਕਣ ਤੱਕ ਉਡੀਕ ਕਰੋ।	Meaning compared	expansion/practice.ts	ਉਡੀਕ ਬੱਸ ਦੇ ਰੁਕਣ ਤੱਕ ਕਰਨੀ ਹੈ। ਬੱਸ ਆਪ ਰੋਕਣ ਲਈ ਨਹੀਂ ਕਿਹਾ ਗਿਆ।
+CP014-EX-010	everyday	“Where did you leave the keys?” ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।	ਤੁਸੀਂ ਚਾਬੀਆਂ ਕਿੱਥੇ ਛੱਡੀਆਂ ਸਨ?	Meaning compared	expansion/practice.ts	ਸਵਾਲ ਉਸ ਥਾਂ ਬਾਰੇ ਹੈ ਜਿੱਥੇ ਚਾਬੀਆਂ ਛੱਡੀਆਂ ਗਈਆਂ ਸਨ।
+CP014-EX-011	everyday	“I have already paid the fare.” ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।	ਮੈਂ ਕਿਰਾਇਆ ਪਹਿਲਾਂ ਹੀ ਦੇ ਦਿੱਤਾ ਹੈ।	Meaning compared	expansion/practice.ts	ਕਿਰਾਇਆ ਦੇਣ ਦਾ ਕੰਮ ਪਹਿਲਾਂ ਹੀ ਮੁੱਕ ਚੁੱਕਾ ਹੈ।
+CP014-EX-012	everyday	“Could you speak a little more slowly?” ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।	ਕੀ ਤੁਸੀਂ ਥੋੜ੍ਹਾ ਹੋਰ ਹੌਲੀ ਬੋਲ ਸਕਦੇ ਹੋ?	Meaning compared	expansion/practice.ts	ਬੇਨਤੀ ਬੋਲਣ ਦੀ ਰਫ਼ਤਾਰ ਘਟਾਉਣ ਦੀ ਹੈ। ਆਵਾਜ਼ ਉੱਚੀ ਕਰਨ ਦੀ ਨਹੀਂ।
+TRN-037	sentence	The library closes at sunset.	ਲਾਇਬ੍ਰੇਰੀ ਸੂਰਜ ਡੁੱਬਣ ਵੇਲੇ ਬੰਦ ਹੁੰਦੀ ਹੈ।	Original example	CP014-translation-authorities.ts	ਬੰਦ ਹੋਣ ਦਾ ਸਮਾਂ ਸੂਰਜ ਡੁੱਬਣ ਵੇਲਾ ਹੈ।
+TRN-038	sentence	The train left before noon.	ਰੇਲਗੱਡੀ ਦੁਪਹਿਰ ਤੋਂ ਪਹਿਲਾਂ ਚੱਲੀ।	Original example	CP014-translation-authorities.ts	ਗੱਡੀ ਦੁਪਹਿਰ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰਵਾਨਾ ਹੋ ਗਈ ਸੀ।
+TRN-039	sentence	The road will reopen next week.	ਸੜਕ ਅਗਲੇ ਹਫ਼ਤੇ ਮੁੜ ਖੁੱਲ੍ਹੇਗੀ।	Original example	CP014-translation-authorities.ts	ਸੜਕ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਣੀ ਹੈ ਅਤੇ ਸਮਾਂ ਅਗਲਾ ਹਫ਼ਤਾ ਹੈ।
+TRN-040	sentence	The shop is closed every Monday.	ਦੁਕਾਨ ਹਰ ਸੋਮਵਾਰ ਬੰਦ ਰਹਿੰਦੀ ਹੈ।	Original example	CP014-translation-authorities.ts	ਗੱਲ ਹਰੇਕ ਸੋਮਵਾਰ ਦੀ ਹੈ, ਕਿਸੇ ਇੱਕ ਤਾਰੀਖ਼ ਦੀ ਨਹੀਂ।
+TRN-041	sentence	Visitors must sign the register.	ਮੁਲਾਕਾਤੀਆਂ ਲਈ ਰਜਿਸਟਰ ਵਿੱਚ ਦਸਤਖ਼ਤ ਕਰਨੇ ਲਾਜ਼ਮੀ ਹਨ।	Original example	CP014-translation-authorities.ts	ਮੁਲਾਕਾਤੀ ਲਈ ਦਸਤਖ਼ਤ ਕਰਨਾ ਜ਼ਰੂਰੀ ਹੈ ਅਤੇ ਉਹ ਰਜਿਸਟਰ ਵਿੱਚ ਕਰਨੇ ਹਨ।
+TRN-042	sentence	You may borrow two books.	ਤੁਸੀਂ ਦੋ ਕਿਤਾਬਾਂ ਉਧਾਰ ਲੈ ਸਕਦੇ ਹੋ।	Original example	CP014-translation-authorities.ts	ਦੋ ਕਿਤਾਬਾਂ ਉਧਾਰ ਲੈਣ ਦੀ ਆਗਿਆ ਦਿੱਤੀ ਗਈ ਹੈ।
+TRN-043	sentence	Do not block the entrance.	ਦਾਖ਼ਲੇ ਦਾ ਰਾਹ ਨਾ ਰੋਕੋ।	Original example	CP014-translation-authorities.ts	ਅੰਦਰ ਜਾਣ ਵਾਲਾ ਰਾਹ ਖੁੱਲ੍ਹਾ ਰੱਖਣ ਦੀ ਹਦਾਇਤ ਹੈ।
+TRN-044	sentence	Only members can vote.	ਸਿਰਫ਼ ਮੈਂਬਰ ਵੋਟ ਪਾ ਸਕਦੇ ਹਨ।	Original example	CP014-translation-authorities.ts	ਵੋਟ ਪਾਉਣ ਦਾ ਹੱਕ ਮੈਂਬਰਾਂ ਤੱਕ ਸੀਮਤ ਹੈ।
+TRN-045	sentence	The clinic is opposite the school.	ਕਲੀਨਿਕ ਸਕੂਲ ਦੇ ਸਾਹਮਣੇ ਹੈ।	Original example	CP014-translation-authorities.ts	ਕਲੀਨਿਕ ਸਕੂਲ ਦੇ ਐਨ ਮੂਹਰੇ ਹੈ।
+TRN-046	sentence	Leave the parcel at the reception desk.	ਪਾਰਸਲ ਸਵਾਗਤ ਕਾਊਂਟਰ ਉੱਤੇ ਛੱਡ ਦਿਓ।	Original example	CP014-translation-authorities.ts	ਪਾਰਸਲ ਉਸ ਕਾਊਂਟਰ ਉੱਤੇ ਰੱਖਣਾ ਹੈ ਜਿੱਥੇ ਮੁਲਾਕਾਤੀਆਂ ਦਾ ਸਵਾਗਤ ਹੁੰਦਾ ਹੈ।
+TRN-047	sentence	The bus stops near the bridge.	ਬੱਸ ਪੁਲ ਦੇ ਨੇੜੇ ਰੁਕਦੀ ਹੈ।	Original example	CP014-translation-authorities.ts	ਬੱਸ ਦੇ ਰੁਕਣ ਦੀ ਥਾਂ ਪੁਲ ਦੇ ਕੋਲ ਦੱਸੀ ਹੈ।
+TRN-048	sentence	The keys are in the top drawer.	ਚਾਬੀਆਂ ਸਭ ਤੋਂ ਉੱਪਰਲੇ ਦਰਾਜ਼ ਵਿੱਚ ਹਨ।	Original example	CP014-translation-authorities.ts	ਚਾਬੀਆਂ ਦਰਾਜ਼ ਦੇ ਅੰਦਰ ਹਨ ਅਤੇ ਦਰਾਜ਼ ਸਭ ਤੋਂ ਉੱਪਰ ਹੈ।
+TRN-049	sentence	Both teams reached the final.	ਦੋਵੇਂ ਟੀਮਾਂ ਫਾਈਨਲ ਵਿੱਚ ਪਹੁੰਚੀਆਂ।	Original example	CP014-translation-authorities.ts	ਦੋਹਾਂ ਟੀਮਾਂ ਨੇ ਆਖ਼ਰੀ ਮੁਕਾਬਲੇ ਵਿੱਚ ਥਾਂ ਬਣਾਈ ਹੈ। ਜਿੱਤ ਦਾ ਜ਼ਿਕਰ ਨਹੀਂ ਹੈ।
+TRN-050	sentence	Several seats are still vacant.	ਕਈ ਸੀਟਾਂ ਅਜੇ ਵੀ ਖ਼ਾਲੀ ਹਨ।	Original example	CP014-translation-authorities.ts	ਇੱਕ ਤੋਂ ਵੱਧ ਸੀਟਾਂ ਖ਼ਾਲੀ ਹਨ। ਸਾਰੀਆਂ ਸੀਟਾਂ ਬਾਰੇ ਦਾਅਵਾ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।
+TRN-051	sentence	Each child received a pencil.	ਹਰੇਕ ਬੱਚੇ ਨੂੰ ਇੱਕ ਪੈਨਸਿਲ ਮਿਲੀ।	Original example	CP014-translation-authorities.ts	ਪੈਨਸਿਲ ਇੱਕ ਬੱਚੇ ਨੂੰ ਨਹੀਂ ਸਗੋਂ ਹਰੇਕ ਬੱਚੇ ਨੂੰ ਮਿਲੀ ਹੈ।
+TRN-052	sentence	Neither answer is correct.	ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਉੱਤਰ ਸਹੀ ਨਹੀਂ ਹੈ।	Original example	CP014-translation-authorities.ts	ਪਹਿਲਾ ਅਤੇ ਦੂਜਾ ਦੋਵੇਂ ਉੱਤਰ ਗ਼ਲਤ ਹਨ।
+CP014-EX-013	everyday	“ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਰਸਤਾ ਦੱਸ ਸਕਦੇ ਹੋ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Could you show me the way?	Original example	expansion/practice.ts	ਇੱਥੇ ਰਾਹ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।
+CP014-EX-014	everyday	“ਮੇਰੀ ਬੱਸ ਹੁਣੇ ਹੀ ਨਿਕਲੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My bus has just left.	Original example	expansion/practice.ts	ਬੱਸ ਥੋੜ੍ਹੀ ਦੇਰ ਪਹਿਲਾਂ ਰਵਾਨਾ ਹੋਈ ਹੈ।
+CP014-EX-015	everyday	“ਮੈਂ ਆਪਣੀ ਛਤਰੀ ਘਰ ਭੁੱਲ ਆਇਆ ਹਾਂ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I left my umbrella at home.	Original example	expansion/practice.ts	ਛਤਰੀ ਕਿੱਥੇ ਰਹਿ ਗਈ, ਇਹ ਜਾਣਕਾਰੀ ਕਾਇਮ ਰਹਿਣੀ ਚਾਹੀਦੀ ਹੈ।
+CP014-EX-016	everyday	“ਮੈਨੂੰ ਬਿਨਾਂ ਖੰਡ ਤੋਂ ਚਾਹ ਚਾਹੀਦੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I would like tea without sugar.	Original example	expansion/practice.ts	ਚਾਹ ਵਿੱਚ ਖੰਡ ਨਹੀਂ ਪਾਉਣੀ।
+CP014-EX-017	everyday	“ਦੁੱਧ ਫਰਿੱਜ ਵਿੱਚ ਰੱਖ ਦਿਓ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Put the milk in the fridge.	Original example	expansion/practice.ts	ਦੁੱਧ ਨੂੰ ਠੰਢਾ ਰੱਖਣ ਲਈ ਫਰਿੱਜ ਵਿੱਚ ਰੱਖਣ ਦੀ ਗੱਲ ਹੈ।
+CP014-EX-018	everyday	“ਕੀ ਮੈਂ ਇੱਥੇ ਬੈਠ ਸਕਦੀ ਹਾਂ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	May I sit here?	Original example	expansion/practice.ts	ਬੋਲਣ ਵਾਲੀ ਆਪਣੇ ਬੈਠਣ ਦੀ ਆਗਿਆ ਮੰਗ ਰਹੀ ਹੈ।
+CP014-EX-019	everyday	“ਅਸੀਂ ਅਜੇ ਖਾਣਾ ਨਹੀਂ ਖਾਧਾ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	We have not eaten yet.	Original example	expansion/practice.ts	ਅਜੇ ਤੱਕ ਖਾਣਾ ਨਹੀਂ ਖਾਧਾ ਗਿਆ। ਅੱਗੇ ਖਾਣ ਤੋਂ ਇਨਕਾਰ ਨਹੀਂ ਕੀਤਾ।
+CP014-EX-020	everyday	“ਮੇਰੀ ਭੈਣ ਅੱਜ ਪੈਦਲ ਸਕੂਲ ਗਈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My sister walked to school today.	Original example	expansion/practice.ts	ਸਫ਼ਰ ਪੈਦਲ ਹੋਇਆ ਅਤੇ ਮੰਜ਼ਿਲ ਸਕੂਲ ਸੀ।
+CP014-EX-021	everyday	“ਦਰਵਾਜ਼ੇ ਨੂੰ ਅੰਦਰੋਂ ਕੁੰਡੀ ਲੱਗੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	The door is locked from the inside.	Original example	expansion/practice.ts	ਅੰਦਰੋਂ ਬੰਦ ਹੋਣ ਦੀ ਜਾਣਕਾਰੀ ਜ਼ਰੂਰੀ ਹੈ।
+CP014-EX-022	everyday	“ਮੈਂ ਤੈਨੂੰ ਅੱਧੇ ਘੰਟੇ ਬਾਅਦ ਫ਼ੋਨ ਕਰਾਂਗਾ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I will call you in half an hour.	Original example	expansion/practice.ts	ਅੱਧੇ ਘੰਟੇ ਦਾ ਮਤਲਬ ਤੀਹ ਮਿੰਟਾਂ ਬਾਅਦ ਹੈ।
+CP014-EX-023	everyday	“ਕਿਰਪਾ ਕਰਕੇ ਮੇਰੇ ਲਈ ਵੀ ਇੱਕ ਟਿਕਟ ਲੈ ਲਿਓ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Please get a ticket for me too.	Original example	expansion/practice.ts	ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਲਈ ਵੀ ਟਿਕਟ ਲੈਣ ਦੀ ਬੇਨਤੀ ਕਰਦਾ ਹੈ।
+CP014-EX-024	everyday	“ਇਹ ਚਾਬੀ ਕਿਸ ਦੀ ਹੈ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Whose key is this?	Original example	expansion/practice.ts	ਚਾਬੀ ਦੇ ਮਾਲਕ ਬਾਰੇ ਪੁੱਛਿਆ ਹੈ।
+CP014-EX-025	everyday	“ਬੱਚੇ ਅਜੇ ਵੀ ਸੁੱਤੇ ਪਏ ਹਨ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	The children are still asleep.	Original example	expansion/practice.ts	ਨੀਂਦ ਅਜੇ ਜਾਰੀ ਹੈ।
+CP014-EX-026	everyday	“ਸਾਨੂੰ ਅਗਲੇ ਅੱਡੇ ਉੱਤੇ ਉਤਰਨਾ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	We have to get off at the next stop.	Original example	expansion/practice.ts	ਅਗਲੇ ਅੱਡੇ ਉੱਤੇ ਸਵਾਰੀ ਤੋਂ ਉਤਰਨਾ ਹੈ।
+CP014-EX-027	everyday	“ਮੈਂ ਇਹ ਫ਼ਿਲਮ ਪਹਿਲਾਂ ਵੀ ਵੇਖੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I have seen this film before.	Original example	expansion/practice.ts	ਫ਼ਿਲਮ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਪਹਿਲਾਂ ਵੇਖੀ ਜਾ ਚੁੱਕੀ ਹੈ।
+CP014-EX-028	everyday	“ਕੀ ਬਾਹਰ ਅਜੇ ਵੀ ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Is it still raining outside?	Original example	expansion/practice.ts	ਸਵਾਲ ਮੌਜੂਦਾ ਵੇਲੇ ਮੀਂਹ ਜਾਰੀ ਹੋਣ ਬਾਰੇ ਹੈ।
+CP014-EX-029	everyday	“ਸਬਜ਼ੀ ਵਿੱਚ ਲੂਣ ਥੋੜ੍ਹਾ ਘੱਟ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	The dish needs a little more salt.	Original example	expansion/practice.ts	ਲੂਣ ਘੱਟ ਹੈ, ਇਸ ਲਈ ਥੋੜ੍ਹਾ ਹੋਰ ਪਾਉਣ ਦੀ ਲੋੜ ਹੈ।
+CP014-EX-030	everyday	“ਨਵੀਂ ਜੁੱਤੀ ਮੇਰੇ ਪੈਰਾਂ ਵਿੱਚ ਲੱਗਦੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My new shoes hurt my feet.	Original example	expansion/practice.ts	ਜੁੱਤੀ ਪਾਉਣ ਨਾਲ ਪੈਰਾਂ ਵਿੱਚ ਤਕਲੀਫ਼ ਹੁੰਦੀ ਹੈ।
+CP014-EX-031	everyday	“ਆਪਣੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਕਰੋ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Wait for your turn.	Original example	expansion/practice.ts	ਹਦਾਇਤ ਆਪਣੀ ਵਾਰੀ ਆਉਣ ਤੱਕ ਉਡੀਕਣ ਦੀ ਹੈ।
+CP014-EX-032	everyday	“ਮੈਨੂੰ ਤੇਰੀ ਗੱਲ ਸੁਣਾਈ ਨਹੀਂ ਦਿੱਤੀ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I could not hear what you said.	Original example	expansion/practice.ts	ਗੱਲ ਕੰਨਾਂ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚੀ। ਸਹਿਮਤੀ ਬਾਰੇ ਕੁਝ ਨਹੀਂ ਕਿਹਾ ਗਿਆ।
+CP014-EX-033	everyday	“ਰੋਟੀ ਠੰਢੀ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਖਾ ਲਓ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Eat before the food gets cold.	Original example	expansion/practice.ts	ਭੋਜਨ ਅਜੇ ਗਰਮ ਹੈ ਤੇ ਇਸੇ ਵੇਲੇ ਖਾਣ ਲਈ ਕਿਹਾ ਹੈ।
+CP014-EX-034	everyday	“ਅੱਜ ਬਾਜ਼ਾਰ ਵਿੱਚ ਬਹੁਤ ਭੀੜ ਸੀ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	The market was very crowded today.	Original example	expansion/practice.ts	ਭੀੜ ਅੱਜ ਸੀ ਤੇ ਵਾਕ ਬੀਤੇ ਸਮੇਂ ਦਾ ਹੈ।
+CP014-EX-035	everyday	“ਕੀ ਦੁਕਾਨ ਐਤਵਾਰ ਨੂੰ ਵੀ ਖੁੱਲ੍ਹਦੀ ਹੈ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Does the shop open on Sundays too?	Original example	expansion/practice.ts	ਵੀ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਬਾਕੀ ਦਿਨਾਂ ਦੇ ਨਾਲ ਐਤਵਾਰ ਬਾਰੇ ਪੁੱਛਿਆ ਹੈ।
+CP014-EX-036	everyday	“ਮੇਰਾ ਫ਼ੋਨ ਚਾਰਜ ਹੋ ਰਿਹਾ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My phone is charging.	Original example	expansion/practice.ts	ਚਾਰਜ ਹੋਣ ਦਾ ਕੰਮ ਚੱਲ ਰਿਹਾ ਹੈ।
+CP014-EX-037	everyday	“ਮੈਂ ਖਿੜਕੀ ਖੋਲ੍ਹ ਦਿਆਂ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Shall I open the window?	Original example	expansion/practice.ts	ਬੋਲਣ ਵਾਲਾ ਆਪ ਖਿੜਕੀ ਖੋਲ੍ਹਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ।
+CP014-EX-038	everyday	“ਦੋਵੇਂ ਬੱਚੇ ਇਕੱਠੇ ਘਰ ਆਏ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Both children came home together.	Original example	expansion/practice.ts	ਦੋਵੇਂ ਇੱਕੋ ਵੇਲੇ ਘਰ ਪਹੁੰਚੇ।
+CP014-EX-039	everyday	“ਅੱਜ ਮੇਰੀ ਛੁੱਟੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	It is my day off today.	Original example	expansion/practice.ts	ਬੋਲਣ ਵਾਲਾ ਆਪਣੀ ਅੱਜ ਦੀ ਛੁੱਟੀ ਬਾਰੇ ਦੱਸ ਰਿਹਾ ਹੈ।
+CP014-EX-040	everyday	“ਉਹ ਪਿਛਲੇ ਸਾਲ ਇੱਥੇ ਆਈ ਸੀ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My sister came here last year.	Original example	expansion/practice.ts	ਆਉਣ ਦੀ ਘਟਨਾ ਪਿਛਲੇ ਸਾਲ ਹੋਈ ਸੀ।
+CP014-EX-041	everyday	“ਕੀ ਮੈਨੂੰ ਇੱਕ ਹੋਰ ਗਲਾਸ ਪਾਣੀ ਮਿਲ ਸਕਦਾ ਹੈ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Could I have another glass of water?	Original example	expansion/practice.ts	ਇੱਕ ਹੋਰ ਗਲਾਸ ਪਾਣੀ ਮੰਗਿਆ ਹੈ।
+CP014-EX-042	everyday	“ਮੇਰੇ ਕੋਲ ਖੁੱਲ੍ਹੇ ਪੈਸੇ ਨਹੀਂ ਹਨ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I do not have any change.	Original example	expansion/practice.ts	ਖੁੱਲ੍ਹੇ ਪੈਸੇ ਨਾ ਹੋਣ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਪੈਸੇ ਹੀ ਨਹੀਂ ਹਨ।
+CP014-EX-043	everyday	“ਮੇਰੀ ਭੈਣ ਨੇ ਮੈਨੂੰ ਘਰ ਤੱਕ ਛੱਡ ਦਿੱਤਾ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My sister dropped me off at home.	Original example	expansion/practice.ts	ਮੈਨੂੰ ਘਰ ਪਹੁੰਚਾਇਆ ਗਿਆ। ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਘਰੋਂ ਲੈਣ ਦੀ ਗੱਲ ਨਹੀਂ ਹੈ।
+CP014-EX-044	everyday	“ਅਸੀਂ ਰਸਤੇ ਵਿੱਚ ਚਾਹ ਪੀਣ ਲਈ ਰੁਕੇ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	We stopped for tea on the way.	Original example	expansion/practice.ts	ਸਫ਼ਰ ਵਿਚਾਲੇ ਰੁਕਣ ਦਾ ਮਕਸਦ ਚਾਹ ਪੀਣਾ ਸੀ।
+CP014-EX-045	everyday	“ਮੈਨੂੰ ਦੇਰ ਹੋ ਰਹੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I am running late.	Original example	expansion/practice.ts	ਇੱਥੇ ਭਾਵ ਸਮੇਂ ਸਿਰ ਨਾ ਪਹੁੰਚ ਸਕਣ ਦਾ ਹੈ।
+CP014-EX-046	everyday	“ਤੁਸੀਂ ਕਿੰਨੀ ਦੇਰ ਤੋਂ ਉਡੀਕ ਕਰ ਰਹੇ ਹੋ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	How long have you been waiting?	Original example	expansion/practice.ts	ਉਡੀਕ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਹੁਣ ਤੱਕ ਦਾ ਸਮਾਂ ਪੁੱਛਿਆ ਹੈ।
+CP014-EX-047	everyday	“ਕਿਤਾਬ ਪੜ੍ਹ ਕੇ ਮੈਨੂੰ ਵਾਪਸ ਕਰ ਦਿਓ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Return the book to me after reading it.	Original example	expansion/practice.ts	ਪਹਿਲਾਂ ਕਿਤਾਬ ਪੜ੍ਹਨੀ ਹੈ ਤੇ ਫਿਰ ਮੋੜਨੀ ਹੈ।
+CP014-EX-048	everyday	“ਇਹ ਕਮੀਜ਼ ਮੇਰੇ ਲਈ ਬਹੁਤ ਵੱਡੀ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	This shirt is too big for me.	Original example	expansion/practice.ts	ਕਮੀਜ਼ ਦਾ ਮਾਪ ਲੋੜ ਤੋਂ ਵੱਡਾ ਹੈ।
+CP014-EX-049	everyday	“ਮੈਨੂੰ ਇਸ ਵੇਲੇ ਭੁੱਖ ਨਹੀਂ ਹੈ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	I am not hungry now.	Original example	expansion/practice.ts	ਗੱਲ ਇਸ ਵੇਲੇ ਭੁੱਖ ਨਾ ਲੱਗਣ ਦੀ ਹੈ।
+CP014-EX-050	everyday	“ਮੇਰੇ ਭਰਾ ਨੇ ਮੇਰੀ ਗੱਲ ਵਿਚਾਲੇ ਹੀ ਕੱਟ ਦਿੱਤੀ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	My brother interrupted me.	Original example	expansion/practice.ts	ਗੱਲ ਪੂਰੀ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਦੂਜਾ ਵਿਅਕਤੀ ਬੋਲ ਪਿਆ।
+CP014-EX-051	everyday	“ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਕੱਲ੍ਹ ਸਵੇਰੇ ਜਗਾ ਦਿਓਗੇ?” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Will you wake me up tomorrow morning?	Original example	expansion/practice.ts	ਆਉਣ ਵਾਲੀ ਸਵੇਰ ਜਗਾਉਣ ਲਈ ਕਿਹਾ ਹੈ।
+CP014-EX-052	everyday	“ਘਰ ਪਹੁੰਚ ਕੇ ਮੈਨੂੰ ਸੁਨੇਹਾ ਭੇਜ ਦਿਓ।” ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਚੁਣੋ।	Send me a message when you get home.	Original example	expansion/practice.ts	ਸੁਨੇਹਾ ਘਰ ਪਹੁੰਚਣ ਮਗਰੋਂ ਭੇਜਣਾ ਹੈ।
+PSG-051-Q1	inferential	ਬੱਚਿਆਂ ਦੀ ਗਿਣਤੀ ਵਧਣ ਦਾ ਸਭ ਤੋਂ ਸੰਭਾਵੀ ਕਾਰਨ ਕੀ ਸੀ?	ਗੱਡੀ ਦਾ ਸਮਾਂ ਸਕੂਲ ਦੀ ਛੁੱਟੀ ਤੋਂ ਬਾਅਦ ਦਾ ਹੋ ਗਿਆ	Passage review	PSG-051	ਦੁਪਹਿਰ ਵੇਲੇ ਬੱਚੇ ਸਕੂਲ ਹੁੰਦੇ ਸਨ। ਸ਼ਾਮ ਨੂੰ ਉਹ ਗੱਡੀ ਕੋਲ ਜਾ ਸਕਦੇ ਸਨ। ਕਿਤਾਬਾਂ ਤੇ ਦਿਨ ਪਹਿਲਾਂ ਵਾਲੇ ਹੀ ਰਹੇ।
+PSG-051-Q2	inferential	ਪੁਰਾਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਬੱਚਿਆਂ ਦੇ ਘੱਟ ਨਾਂ ਵੇਖ ਕੇ ਕਿਹੜਾ ਸਿੱਟਾ ਕੱਢਣਾ ਜਲਦਬਾਜ਼ੀ ਹੋਵੇਗੀ?	ਬੱਚਿਆਂ ਨੂੰ ਪੜ੍ਹਨ ਦਾ ਸ਼ੌਕ ਘੱਟ ਸੀ	Passage review	PSG-051	ਰਜਿਸਟਰ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕਿਸ ਨੇ ਕਿਤਾਬ ਲਈ। ਜਿਹੜੇ ਬੱਚੇ ਸਕੂਲ ਵਿੱਚ ਸਨ, ਉਨ੍ਹਾਂ ਦੀ ਪੜ੍ਹਨ ਵਿੱਚ ਦਿਲਚਸਪੀ ਦਾ ਅੰਦਾਜ਼ਾ ਇਸ ਤੋਂ ਨਹੀਂ ਲੱਗਦਾ।
+VOC-051	vocabulary	ਬੇਨਤੀ	ਨਿਮਰਤਾ ਨਾਲ ਕੀਤੀ ਮੰਗ	Token in passage	PSG-051	ਬੱਚਿਆਂ ਨੇ ਗੱਡੀ ਦਾ ਸਮਾਂ ਬਦਲਣ ਲਈ ਕਿਹਾ ਸੀ। ਇੱਥੇ ‘ਬੇਨਤੀ’ ਉਸੇ ਮੰਗ ਨੂੰ ਕਿਹਾ ਗਿਆ ਹੈ।
+SUP-051	support	ਚਲਦੀ ਫਿਰਦੀ ਲਾਇਬ੍ਰੇਰੀ	ਗੱਡੀ ਦੇ ਆਉਣ ਦਾ ਦਿਨ ਉਹੀ ਰਿਹਾ।	Passage review	PSG-051	‘ਉਸੇ ਦਿਨ ਸ਼ਾਮ ਨੂੰ’ ਤੋਂ ਸਪਸ਼ਟ ਹੈ ਕਿ ਗੱਡੀ ਬੁੱਧਵਾਰ ਨੂੰ ਹੀ ਆਉਂਦੀ ਰਹੀ।
+PSG-052-Q1	inferential	ਦੋਵੇਂ ਕੌਲੀਆਂ ਇੱਕੋ ਖਿੜਕੀ ਕੋਲ ਰੱਖਣ ਦਾ ਕੀ ਮਕਸਦ ਹੋ ਸਕਦਾ ਸੀ?	ਦੋਵਾਂ ਨੂੰ ਲਗਭਗ ਇੱਕੋ ਜਿਹੀ ਰੌਸ਼ਨੀ ਮਿਲੇ	Passage review	PSG-052	ਖਿੜਕੀ ਕੋਲ ਥਾਂ ਇੱਕੋ ਜਿਹੀ ਰੱਖਣ ਨਾਲ ਰੌਸ਼ਨੀ ਦਾ ਫ਼ਰਕ ਘਟਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਦੋਵਾਂ ਸਮੂਹਾਂ ਦੀ ਤੁਲਨਾ ਕਰਨੀ ਸੌਖੀ ਹੁੰਦੀ ਹੈ।
+PSG-052-Q2	inferential	ਪੰਜਵੇਂ ਦਿਨ ਦੇ ਨਤੀਜੇ ਤੋਂ ਕਿਹੜੀ ਗੱਲ ਕਹੀ ਜਾ ਸਕਦੀ ਹੈ?	ਉਸ ਦਿਨ ਤੱਕ ਨਵੇਂ ਬੀਜਾਂ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਪੁੰਗਿਆ ਸੀ	Passage review	PSG-052	ਦੋਵਾਂ ਵਿੱਚੋਂ ਦਸ-ਦਸ ਬੀਜ ਲਏ ਸਨ। ਦਸ ਵਿੱਚੋਂ ਅੱਠ ਨਵੇਂ ਬੀਜ ਪੁੰਗੇ ਪਰ ਪੁਰਾਣੇ ਸਿਰਫ਼ ਚਾਰ ਹੀ ਪੁੰਗੇ। ਅੱਗੇ ਕਿੰਨੇ ਬੀਜ ਪੁੰਗਣਗੇ ਜਾਂ ਕਿੰਨੀ ਫ਼ਸਲ ਹੋਵੇਗੀ, ਇਸ ਦਾ ਪਤਾ ਅਜੇ ਨਹੀਂ ਲੱਗਾ।
+VOC-052	vocabulary	ਸਿੱਲ੍ਹੀ	ਥੋੜ੍ਹੀ ਜਿਹੀ ਗਿੱਲੀ	Token in passage	PSG-052	ਬੀਜ ਪੁੰਗਣ ਲਈ ਨਮੀ ਚਾਹੀਦੀ ਹੈ। ‘ਸਿੱਲ੍ਹੀ ਰੂੰ’ ਤੋਂ ਭਾਵ ਹੈ ਅਜਿਹੀ ਰੂੰ ਜਿਸ ਵਿੱਚ ਥੋੜ੍ਹਾ ਪਾਣੀ ਹੋਵੇ।
+SUP-052	support	ਬੀਜਾਂ ਦੀ ਪਰਖ	ਦੋਵਾਂ ਕੌਲੀਆਂ ਵਿੱਚ ਸ਼ੁਰੂ ਵੇਲੇ ਬੀਜਾਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਸੀ।	Passage review	PSG-052	ਹਰ ਥੈਲੀ ਵਿੱਚੋਂ ਦਸ ਬੀਜ ਲਏ ਗਏ ਸਨ। ਚਾਰ ਤੇ ਅੱਠ ਪੁੰਗੇ ਹੋਏ ਬੀਜਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।

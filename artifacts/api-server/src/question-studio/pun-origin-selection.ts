@@ -61,6 +61,17 @@ function vocabularyBatch(families: readonly Family[], cpId: string, history?: Se
     const start = eligible.length ? offset % eligible.length : 0;
     const order = [...eligible.slice(start), ...eligible.slice(0, start)];
     order.sort((a, b) => (counts.get(a.familyId) ?? 0) - (counts.get(b.familyId) ?? 0));
+    if (mixed && cpId === "PUN-001-CP020") {
+      // Reserve scarce word sets before broad families draw from them.
+      const remaining = new Map<Family, number>();
+      for (const family of order) {
+        if (!counts.has(family.familyId)) {
+          remaining.set(family, entries(family).filter(row =>
+            !used.has(row.key) && !row.ids.some(id => vocabulary.has(id))).length);
+        }
+      }
+      order.sort((a, b) => (remaining.get(a) ?? Infinity) - (remaining.get(b) ?? Infinity));
+    }
     // First avoid all previously shown words, then avoid repeated targets.
     // Only relax vocabulary when necessary. Never relax question exclusions.
     for (const pass of [0, 1, 2, 3]) {

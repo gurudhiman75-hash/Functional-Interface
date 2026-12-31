@@ -1,5 +1,5 @@
 import {senses} from "./senses";
-import {usage} from "./usage";
+import {usage,reverseUsage} from "./usage";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty,PunjabiGeneratedQuestion } from "../../../../core/types";
@@ -261,8 +261,8 @@ export function generateCP009F08(seed:number,difficulty:PunjabiDifficulty){
 const same = usage.filter(row => row[0].startsWith("S"));
 const opposite = usage.filter(row => row[0].startsWith("A"));
 const formats = [
-  ["F10","SYNONYM_IN_SENTENCE","Medium",same],
-  ["F11","ANTONYM_IN_SENTENCE","Medium",opposite],
+  ["F10","SYNONYM_IN_SENTENCE","Medium",[...same,...reverseUsage.filter(r=>r[0].startsWith("S"))]],
+  ["F11","ANTONYM_IN_SENTENCE","Medium",[...opposite,...reverseUsage.filter(r=>r[0].startsWith("A"))]],
   ["F12","MATCH_MEANINGS","Hard",usage],
   ["F13","REPAIR_RELATION","Hard",usage],
 ] as const;

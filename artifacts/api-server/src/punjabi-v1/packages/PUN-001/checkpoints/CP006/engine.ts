@@ -103,8 +103,34 @@ const TRANSITIVITY_RELATIONS=[
  "ਦੋਵੇਂ ਅਕਰਮਕ ਕਿਰਿਆਵਾਂ ਹਨ",
  "ਦੋਵੇਂ ਸਕਰਮਕ ਕਿਰਿਆਵਾਂ ਹਨ",
 ] as const;
+const changes=[
+ [4,"ਕੱਚ ਦੀ ਪਲੇਟ ਟੁੱਟ ਗਈ।","ਗੇਂਦ ਨੇ ਕੱਚ ਦੀ ਪਲੇਟ ___।","ਤੋੜ ਦਿੱਤੀ","ਟੁੱਟ ਗਈ","ਪਲੇਟ"],
+ [10,"ਰੁਮਾਲ ਸੁੱਕ ਗਿਆ।","ਮੈਂ ਰੁਮਾਲ ਧੁੱਪ ਵਿੱਚ ___।","ਸੁਕਾਇਆ","ਸੁੱਕਿਆ","ਰੁਮਾਲ"],
+ [14,"ਟਾਹਣੀ ਹਿੱਲੀ।","ਬਾਂਦਰ ਨੇ ਟਾਹਣੀ ___।","ਹਿਲਾਈ","ਹਿੱਲੀ","ਟਾਹਣੀ"],
+ [16,"ਪਾਣੀ ਵਿੱਚ ਖੰਡ ਘੁਲ ਗਈ।","ਰਾਣੀ ਨੇ ਪਾਣੀ ਵਿੱਚ ਖੰਡ ___।","ਘੋਲੀ","ਘੁਲੀ","ਖੰਡ"],
+ [20,"ਖਿੜਕੀ ਖੁੱਲ੍ਹ ਗਈ।","ਚੌਕੀਦਾਰ ਨੇ ਖਿੜਕੀ ___।","ਖੋਲ੍ਹੀ","ਖੁੱਲ੍ਹੀ","ਖਿੜਕੀ"],
+ [22,"ਬੱਸ ਰੁਕੀ।","ਡਰਾਈਵਰ ਨੇ ਬੱਸ ___।","ਰੋਕੀ","ਰੁਕੀ","ਬੱਸ"],
+ [25,"ਮੋਮ ਪਿਘਲ ਗਈ।","ਕਾਰੀਗਰ ਨੇ ਮੋਮ ___।","ਪਿਘਲਾਈ","ਪਿਘਲੀ","ਮੋਮ"],
+ [27,"ਚਾਦਰ ਫੈਲ ਗਈ।","ਬੱਚੀ ਨੇ ਚਾਦਰ ___।","ਫੈਲਾਈ","ਫੈਲੀ","ਚਾਦਰ"],
+ [34,"ਬੱਚਾ ਜਾਗ ਪਿਆ।","ਦਾਦੀ ਨੇ ਬੱਚੇ ਨੂੰ ___।","ਜਗਾਇਆ","ਜਾਗਿਆ","ਬੱਚੇ ਨੂੰ"],
+ [35,"ਪਹੀਆ ਘੁੰਮਿਆ।","ਮੁੰਡੇ ਨੇ ਪਹੀਆ ___।","ਘੁਮਾਇਆ","ਘੁੰਮਿਆ","ਪਹੀਆ"],
+ [37,"ਬੱਸ ਦਾ ਕਿਰਾਇਆ ਵਧਿਆ।","ਕੰਪਨੀ ਨੇ ਬੱਸ ਦਾ ਕਿਰਾਇਆ ___।","ਵਧਾਇਆ","ਵਧਿਆ","ਕਿਰਾਇਆ"],
+ [38,"ਟਿਕਟ ਦਾ ਮੁੱਲ ਘਟਿਆ।","ਪ੍ਰਬੰਧਕਾਂ ਨੇ ਟਿਕਟ ਦਾ ਮੁੱਲ ___।","ਘਟਾਇਆ","ਘਟਿਆ","ਮੁੱਲ"],
+ [2,"ਤਾਰ ਦੇ ਦੋਵੇਂ ਸਿਰੇ ਜੁੜ ਗਏ।","ਮਿਸਤਰੀ ਨੇ ਤਾਰ ਦੇ ਦੋਵੇਂ ਸਿਰੇ ___।","ਜੋੜੇ","ਜੁੜੇ","ਸਿਰੇ"],
+] as const;
 export function generateCP006F11(seed:number,difficulty:PunjabiDifficulty){
- requireDiff(difficulty,["Medium"],"F11");const i=ord(seed,CP006_TRANSITIVITY_CONVERSIONS.length),a=CP006_TRANSITIVITY_CONVERSIONS[i]!;
+ requireDiff(difficulty,["Medium"],"F11");const base=CP006_TRANSITIVITY_CONVERSIONS.length;
+ const i=ord(seed,base+changes.length);
+ if(i>=base){
+  const [index,example,gap,answer,trap,object]=changes[i-base]!;
+  const ref=CP006_TRANSITIVITY_CONVERSIONS[index]!;
+  return assemble({seed,difficulty,familyId:"F11",subtype:"TRANSITIVITY_CONVERSION_RELATION",
+   stem:`“${example}”\n“${gap}”\nਪਹਿਲੇ ਵਾਕ ਦੀ ਕਿਰਿਆ ਦਾ ਸਕਰਮਕ ਰੂਪ ਵਰਤ ਕੇ ਦੂਜਾ ਵਾਕ ਪੂਰਾ ਕਰੋ।`,
+   correctAnswer:answer,distractors:[trap,ref.intransitive,ref.transitive],
+   explanation:`ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘${ref.intransitive}’ ਅਕਰਮਕ ਹੈ। ਦੂਜੇ ਵਿੱਚ ‘${object}’ ਕਰਮ ਹੈ, ਇਸ ਲਈ ‘${ref.transitive}’ ਦਾ ਰੂਪ ‘${answer}’ ਵਰਤਾਂਗੇ।`,
+   authorityIds:[ref.id]});
+ }
+ const a=CP006_TRANSITIVITY_CONVERSIONS[i]!;
  const reverse=(i*17)%CP006_TRANSITIVITY_CONVERSIONS.length<19;
  const [first,second]=reverse?[a.transitive,a.intransitive]:[a.intransitive,a.transitive];
  return assemble({seed,difficulty,familyId:"F11",subtype:"TRANSITIVITY_CONVERSION_RELATION",
@@ -123,7 +149,10 @@ export function generateCP006F12(seed:number,difficulty:PunjabiDifficulty){
   `“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.compoundVerb}’ ਦੀ ਸੰਚਾਲਕ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,
   `“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਮੁੱਖ ਕਿਰਿਆ ਨਾਲ ਜੁੜਿਆ ਸੰਚਾਲਕ ਰੂਪ ਚੁਣੋ।`,
   `“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਸੰਚਾਲਕ ਕਿਰਿਆ ਪਛਾਣੋ।`
- ],i),correctAnswer:a.sanchalakVerb,distractors:ds,explanation:a.explanationPa,authorityIds:[a.id]});
+ ],i),correctAnswer:a.sanchalakVerb,distractors:ds,
+ explanation:a.explanationPa.length<38
+  ? `‘${a.sentence.split(a.compoundVerb)[0]!.trim().split(" ").slice(-2).join(" ")} ${a.compoundVerb}’ ਵਿੱਚ ‘${a.mainVerb}’ ਮੁੱਖ ਕਿਰਿਆ ਹੈ। ਇਸ ਨਾਲ ਜੁੜੀ ‘${a.sanchalakVerb}’ ਸੰਚਾਲਕ ਕਿਰਿਆ ਹੈ।`
+  :a.explanationPa,authorityIds:[a.id]});
 }
 
 export const CP006_FAMILIES:readonly PunjabiQuestionFamilyDefinition[]=[
@@ -152,7 +181,7 @@ export function getCP006BreadthReport(){
   F08:statementPairs.length*4,
   F09:CP006_ASPECT_AUTHORITIES.length,
   F10:CP006_TENSE_SHIFTS.length,
-  F11:CP006_TRANSITIVITY_CONVERSIONS.length,
+  F11:CP006_TRANSITIVITY_CONVERSIONS.length+changes.length,
   F12:CP006_COMPOUND_VERBS.length,
  };
  return{

@@ -32,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_027_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 13617);
+assert.equal(metadata.atomicAuthorityCount, 16541);
 assert.equal(metadata.questionFamilyCount, 537);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108501827);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108507273);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -85,7 +85,7 @@ assert.equal(new Set(idiomMixed.questions.map(q => q.familyId)).size, 9);
 for (const [id, difficulty, capacity] of [
   ["F01", "Easy", 204], ["F02", "Easy", 204], ["F03", "Medium", 204],
   ["F04", "Medium", 204], ["F05", "Medium", 204], ["F06", "Medium", 40438],
-  ["F07", "Hard", 40438], ["F08", "Hard", 161752], ["F09", "Medium", 8],
+  ["F07", "Hard", 40438], ["F08", "Hard", 161752], ["F09", "Medium", 52],
 ] as const) {
   const request = { ...idiomRequest, canonicalProblemId: "PUN-001-CP011-" + id,
     difficulty, count: Math.min(50, capacity) };
@@ -263,7 +263,7 @@ const readingRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP014", s
 const readingKeys = new Set<string>();
 const mixedReading = await languageV1QuestionStudioAdapter.generate(readingRequest);
 assert.equal(new Set(mixedReading.questions.map(q => q.familyId)).size, 17);
-for (const [index, capacity] of [52,48,90,215,215,215,540,860,30,30,36,36,108,8,171,171,20].entries()) {
+for (const [index, capacity] of [52,52,90,215,215,215,544,860,52,52,52,52,108,52,171,171,52].entries()) {
   const id = "F" + String(index + 1).padStart(2, "0");
   const request = { ...readingRequest, canonicalProblemId: "PUN-001-CP014-" + id,
     count: Math.min(capacity, 50) };
@@ -294,15 +294,15 @@ for (const [index, capacity] of [52,48,90,215,215,215,540,860,30,30,36,36,108,8,
     ...request, count: 1, punExcludedKeys: keys,
   }), { statusCode: 409, message: /No unused CP014/ });
 }
-assert.equal(readingKeys.size, 2845);
+assert.equal(readingKeys.size, 3005);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(readingRequest)).questions, mixedReading.questions);
-console.log("PUN-001 Studio integration passed, including all 2,845 CP014 combinations");
+console.log("PUN-001 Studio integration passed, including all 3,005 CP014 combinations");
 
 const numeralRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP015", seed: "numeral-coverage", count: 50 };
 const numeralKeys = new Set<string>();
 const mixedNumeral = await languageV1QuestionStudioAdapter.generate(numeralRequest);
 assert.equal(new Set(mixedNumeral.questions.map(q => q.familyId)).size, 23);
-for (const [index, capacity] of [89,89,26,60,60,24,36,12,32,48,12,900,36,36,12,8,12,6,4,14,24,297,4].entries()) {
+for (const [index, capacity] of [89,89,26,60,60,60,60,52,70,495,52,900,52,52,52,52,52,52,52,56,52,297,12].entries()) {
   const id = "F" + String(index + 1).padStart(2, "0");
   const request = { ...numeralRequest, canonicalProblemId: "PUN-001-CP015-" + id,
     count: Math.min(capacity, 50) };
@@ -333,15 +333,15 @@ for (const [index, capacity] of [89,89,26,60,60,24,36,12,32,48,12,900,36,36,12,8
     ...request, count: 1, punExcludedKeys: keys,
   }), { statusCode: 409, message: /No unused CP015/ });
 }
-assert.equal(numeralKeys.size, 1841);
+assert.equal(numeralKeys.size, 2794);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(numeralRequest)).questions, mixedNumeral.questions);
-console.log("CP015 Studio: 1841 questions passed");
+console.log("CP015 Studio: 2794 questions passed");
 
 const punctuationRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP016", seed: "punctuation-coverage", count: 50 };
 const punctuationKeys = new Set<string>();
 const mixedPunctuation = await languageV1QuestionStudioAdapter.generate(punctuationRequest);
 assert.equal(new Set(mixedPunctuation.questions.map(q => q.familyId)).size, 22);
-for (const [index, capacity] of [13,13,84,15,15,95,96,132,60,107,95,36,48,48,36,36,36,32,16,30,84,168].entries()) {
+for (const [index, capacity] of [13,13,84,15,15,95,96,132,60,107,95,52,52,52,52,52,52,52,52,52,84,168].entries()) {
   const id = "F" + String(index + 1).padStart(2, "0");
   const request = { ...punctuationRequest, canonicalProblemId: "PUN-001-CP016-" + id,
     count: Math.min(capacity, 50) };
@@ -372,15 +372,15 @@ for (const [index, capacity] of [13,13,84,15,15,95,96,132,60,107,95,36,48,48,36,
     ...request, count: 1, punExcludedKeys: keys,
   }), { statusCode: 409, message: /No unused CP016/ });
 }
-assert.equal(punctuationKeys.size, 1295);
+assert.equal(punctuationKeys.size, 1445);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(punctuationRequest)).questions, mixedPunctuation.questions);
-console.log("CP016 Studio: 1295 questions passed");
+console.log("CP016 Studio: 1445 questions passed");
 
 const phoneticsRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP017", seed: "phonetics-coverage", count: 50 };
 const phoneticsKeys = new Set<string>();
 const mixedPhonetics = await languageV1QuestionStudioAdapter.generate(phoneticsRequest);
 assert.equal(new Set(mixedPhonetics.questions.map(q => q.familyId)).size, 32);
-for (const [index, capacity] of [28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,100,75,220,105,16,12,8,32,30,32,16,32].entries()) {
+for (const [index, capacity] of [28,28,50,100,20,20,10,10,10,21,26,10,72,80,52,60,52,52,52,52,100,75,220,105,52,52,52,52,60,64,52,64].entries()) {
   const id = "F" + String(index + 1).padStart(2, "0");
   const request = { ...phoneticsRequest, canonicalProblemId: "PUN-001-CP017-" + id,
     count: Math.min(capacity, 50) };
@@ -411,6 +411,6 @@ for (const [index, capacity] of [28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24
     ...request, count: 1, punExcludedKeys: keys,
   }), { statusCode: 409, message: /No unused CP017/ });
 }
-assert.equal(phoneticsKeys.size, 1258);
+assert.equal(phoneticsKeys.size, 1753);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(phoneticsRequest)).questions, mixedPhonetics.questions);
-console.log("CP017 Studio: 1258 questions passed");
+console.log("CP017 Studio: 1753 questions passed");

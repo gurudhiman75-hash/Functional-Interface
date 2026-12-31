@@ -88,4 +88,4 @@ export const SPELLINGS: readonly SpellingAuthority[] = [
 ];
 
 export const CP015_AUTHORITY_COUNT = NUMBER_WORDS.length + 60 + DESI_MONTHS.length + SEASONS.length + SPELLINGS.length
-  + 36 + ORDINALS.length + 8 + 12 + 6 + 4 + 7 + 3 + 2;
+  + 52 + ORDINALS.length + 12 + 12 + 10 + 4 + 7 + 3 + 2;

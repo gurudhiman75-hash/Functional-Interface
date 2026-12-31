@@ -6,9 +6,9 @@ export function advanced(no:number, ids:number[], stem:string) {
   const id=ids[0]!;
   const material=Array.from(stem.matchAll(/“([^”]+)”/gu),m=>m[1]!);
   if(no>=49) {
-    const [,actor,noun,v,aux]=reports[id-608]!;
+    const [,actor,noun,v,aux]=reports[id<632?id-608:id-704]!;
     const correct=actor+" ਵੱਲੋਂ "+noun+" "+v+" "+aux+"।";
-    if(no===49)return ["ਪੰਚਾਇਤ","ਵਿਦਿਆਰਥੀ","ਕਲਰਕ","ਨੌਜਵਾਨ","ਲਾਇਬ੍ਰੇਰੀ","ਕਪਤਾਨ","ਕਿਸਾਨ","ਮਕਾਨ ਮਾਲਕ","ਮਾਲੀ","ਜੱਜ","ਨਿਗਰਾਨ","ਮਕੈਨਿਕ","ਸਰਕਾਰ","ਕਵੀ","ਇੰਜੀਨੀਅਰ","ਸੈਲਾਨੀ","ਸੇਵਾਦਾਰ","ਕਰਮਚਾਰੀ","ਪੁਲਿਸ","ਦਾਦੀ","ਮਾਂ","ਯਾਤਰੀ","ਵਪਾਰੀ","ਪ੍ਰਬੰਧਕ"][id-608]!;
+    if(no===49)return ["ਪੰਚਾਇਤ","ਵਿਦਿਆਰਥੀ","ਕਲਰਕ","ਨੌਜਵਾਨ","ਲਾਇਬ੍ਰੇਰੀ","ਕਪਤਾਨ","ਕਿਸਾਨ","ਮਕਾਨ ਮਾਲਕ","ਮਾਲੀ","ਜੱਜ","ਨਿਗਰਾਨ","ਮਕੈਨਿਕ","ਸਰਕਾਰ","ਕਵੀ","ਇੰਜੀਨੀਅਰ","ਸੈਲਾਨੀ","ਸੇਵਾਦਾਰ","ਕਰਮਚਾਰੀ","ਪੁਲਿਸ","ਦਾਦੀ","ਮਾਂ","ਯਾਤਰੀ","ਵਪਾਰੀ","ਪ੍ਰਬੰਧਕ"][id-608] ?? actor;
     if(no===50)return correct;
     const error=material[1]!;
     assert.notEqual(error,correct);

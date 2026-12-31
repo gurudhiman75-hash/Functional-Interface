@@ -8,11 +8,11 @@ import { CP014_VOCABULARY_AUTHORITIES,CP014_SUPPORT_AUTHORITIES } from "./CP014-
 import { CP014_TRANSLATION_AUTHORITIES } from "./CP014-translation-authorities";
 import { CP014_FAMILIES,getCP014BreadthReport } from "./engine";
 
-assert.equal(CP014_ALL_PASSAGES.length,50);
+assert.equal(CP014_ALL_PASSAGES.length,52);
 assert.equal(CP014_ADMIN_TERMS.length,215);
-assert.equal(CP014_VOCABULARY_AUTHORITIES.length,30);
-assert.equal(CP014_SUPPORT_AUTHORITIES.length,30);
-assert.equal(CP014_TRANSLATION_AUTHORITIES.length,36);
+assert.equal(CP014_VOCABULARY_AUTHORITIES.length,32);
+assert.equal(CP014_SUPPORT_AUTHORITIES.length,32);
+assert.equal(CP014_TRANSLATION_AUTHORITIES.length,52);
 assert.equal(CP014_FAMILIES.length,16);
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
@@ -39,9 +39,9 @@ for(const p of CP014_ALL_PASSAGES){
   }
  }
 }
-assert.equal(passageQuestions,190);
+assert.equal(passageQuestions,194);
 assert.equal(typeCounts.get("factual"),52);
-assert.equal(typeCounts.get("inferential"),48);
+assert.equal(typeCounts.get("inferential"),52);
 assert.equal(typeCounts.get("title"),50);
 assert.equal(typeCounts.get("summary"),40);
 
@@ -88,7 +88,7 @@ for(const a of CP014_TRANSLATION_AUTHORITIES){
  assert.equal(a.wrongPunjabi.length,3);assert.equal(new Set(a.wrongPunjabi).size,3);assert(!a.wrongPunjabi.includes(a.punjabi as never));
  for(const v of [a.punjabi,...a.wrongPunjabi,a.explanationPa]){assert(!banned.test(v));}
 }
-assert.equal(translationGroups.size,9);
+assert.equal(translationGroups.size,13);
 for(const [group,count] of translationGroups)assert.equal(count,4,group+": translation group must contain four authorities");
 
 const wordsEn=new Set<string>(),wordsPa=new Set<string>();
@@ -128,14 +128,14 @@ for(const [en,pa] of Object.entries({
 }))assert.equal(term(en),pa.normalize("NFC"));
 assert(!CP014_ADMIN_TERMS.find(x=>x.englishTerm==="Sanction")!.distractors.includes("ਸਜ਼ਾ".normalize("NFC")));
 const breadth=getCP014BreadthReport();
-assert.equal(breadth.passageCount,50);
-assert.equal(breadth.passageQuestionAuthorities,190);
+assert.equal(breadth.passageCount,52);
+assert.equal(breadth.passageQuestionAuthorities,194);
 assert.equal(breadth.administrativeAuthorities,215);
-assert.equal(breadth.vocabularyAuthorities,30);
-assert.equal(breadth.supportedStatementAuthorities,30);
-assert.equal(breadth.sentenceTranslationAuthorities,36);
-assert.equal(breadth.totalAtomicAuthorities,692);
-assert.equal(breadth.totalSemanticCapacity,2837);
+assert.equal(breadth.vocabularyAuthorities,32);
+assert.equal(breadth.supportedStatementAuthorities,32);
+assert.equal(breadth.sentenceTranslationAuthorities,52);
+assert.equal(breadth.totalAtomicAuthorities,716);
+assert.equal(breadth.totalSemanticCapacity,2881);
 
 const audit=readFileSync(new URL("CP014-AUDIT.tsv",evidenceRoot),"utf8").trimEnd().split("\n").slice(1);
 const reviewed=audit.map(line=>line.split("\t")).filter(cols=>
@@ -157,8 +157,8 @@ const readings=new Map(audit.map(line=>{
  assert.equal(columns.length,7);
  return [columns[0]!,columns[3]!] as const;
 }));
-assert.equal(audit.length,700);
-assert.equal(readings.size,700);
+assert.equal(audit.length,768);
+assert.equal(readings.size,768);
 for(const passage of CP014_ALL_PASSAGES)
  for(const q of passage.questions)assert.equal(readings.get(q.qId),q.correctAnswer);
 for(const x of CP014_ADMIN_TERMS)assert.equal(readings.get(x.id),x.punjabiTerm);
@@ -167,7 +167,7 @@ for(const x of [...CP014_WORDS,...CP014_LOOKALIKES,...CP014_TRANSLATION_AUTHORIT
 for(const x of CP014_VOCABULARY_AUTHORITIES)assert.equal(readings.get(x.id),x.meaningPa);
 for(const x of CP014_SUPPORT_AUTHORITIES)assert.equal(readings.get(x.id),x.supportedStatement);
 const everyday=authoredSets.find(set=>set.cp==="CP014"&&set.familyId==="F14")!;
-assert.equal(everyday.rows.length,8);
+assert.equal(everyday.rows.length,52);
 for(const [id,,answer] of everyday.rows)assert.equal(readings.get(id),answer);
 
 const global=new Set<string>();
@@ -210,19 +210,19 @@ for(const family of CP014_FAMILIES){
  }
  assert.equal(local.size,family.semanticCapacity,family.familyId+": semantic capacity mismatch");
  const expected=family.familyId==="F01"?52
-  :family.familyId==="F02"?48
+  :family.familyId==="F02"?52
   :family.familyId==="F03"?90
-  :family.familyId==="F07"?190
+  :family.familyId==="F07"?194
   :(family.familyId==="F04"||family.familyId==="F05"||family.familyId==="F06"||family.familyId==="F08")?215
-  :(family.familyId==="F09"||family.familyId==="F10")?30
+  :(family.familyId==="F09"||family.familyId==="F10")?32
   :(family.familyId==="F15"||family.familyId==="F16")?171
   :family.familyId==="F17"?20
-  :36;
+  :family.familyId==="F13"?36:52;
  assert.equal(primaryCoverage.size,expected,family.familyId+": exhaustive primary authority coverage required");
- if(family.familyId==="F07")assert.equal(secondaryCoverage.size,190,"F07 must exercise all passage questions in second position");
+ if(family.familyId==="F07")assert.equal(secondaryCoverage.size,194,"F07 must exercise all passage questions in second position");
  if(family.familyId==="F08")assert.equal(secondaryCoverage.size,215,"F08 must exercise all admin authorities in second position");
 }
-assert.equal(global.size,2837);
+assert.equal(global.size,2881);
 assert.equal(f08Outcomes.size,4,"F08 must expose all four truth outcomes");
 
 // Reconstruct the key from the source record independently of option order.

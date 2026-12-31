@@ -68,4 +68,4 @@ export const supplements = topics.map(([topic,cp,first])=>{
 
 export const addedCapacity = [...capacities.values()].reduce((a,b)=>a+b,0);
 export const addedSources = scenes27.length + marked27.length + examples27.length + newSources + clauses.length + settings25.length + parts.length + examples.length + dialogueCount + scenes.length + senses.length
-  + data.length + extraForms.length + events.length + ability.length + motion.length + 432;
+  + data.length + extraForms.length + events.length + ability.length + motion.length + 432 + 36 + 28;

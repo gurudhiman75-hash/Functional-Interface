@@ -24,8 +24,8 @@ const verdicts = new Set(all.filter((q) => q.metadata.familyId === "F09").map((q
 assert.equal(verdicts.size, 4, "all four truth outcomes");
 
 assert.equal(CP016_FAMILIES.length,22);
-assert.equal(CP016_CAPACITY,1295);
-assert.equal(CP016_AUTHORITY_COUNT,495);
+assert.equal(CP016_CAPACITY,1409);
+assert.equal(CP016_AUTHORITY_COUNT,557);
 assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,CP016_AUTHORITY_COUNT);
 // Independent expected marks in source order, grouped by editorial rule.
 const gapKeys=[

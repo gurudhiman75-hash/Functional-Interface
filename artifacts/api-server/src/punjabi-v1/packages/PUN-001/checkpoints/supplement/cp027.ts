@@ -139,7 +139,12 @@ const ordered=(list:string[],i:number)=>[list[i]!,...list.filter((_,j)=>j!==i)];
 const quote=(s:string)=>"“"+s+"।”";
 const numbered=(list:string[])=>list.map((s,j)=>(j+1)+". "+s).join("\n");
 const roles=["ਕਰਤਾ","ਕਰਮ"];
-const patterns=createRng("CP027-pairs").shuffle(scenes27.map((_,j)=>j));
+// Keep legacy source IDs and permutations stable when appending contexts.
+const patterns=[...createRng("CP027-pairs").shuffle(Array.from({length:40},(_,i)=>i)),
+  ...createRng("CP027-new").shuffle(Array.from({length:12},(_,i)=>i))];
+const sceneId=(i:number)=>i<40 ? 60+i : 140+i-40;
+const markedId=(i:number)=>i<40 ? 100+i : 152+i-40;
+const nearby=(i:number,n:number)=>i<40 ? (i+n)%40 : 40+(i-40+n)%12;
 export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
  subtype,name,difficulty,
  rows:scenes27.map((record,i)=>{
@@ -148,10 +153,10 @@ export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
    const rel=(r:number)=>[relations[r],noun,adj,r<2?"ਹੈ":"ਹਨ"].join(" ");
    const obj=usage.replace("@",np), sub=np+" "+state;
    const sentence=[actor,place,manner,action].join(" ");
-   const item=(text:string,prompt:string,choices:string[],explanation:string,sources=[60+i])=>({
+   const item=(text:string,prompt:string,choices:string[],explanation:string,sources=[sceneId(i)])=>({
      stem:text+"\n"+prompt,choices,explanation,sources});
    const degree=adj.split(" ")[0]!, quality=adj.split(" ")[1]!;
-   const next=(offset:number)=>scenes27[(i+offset)%scenes27.length]!;
+   const next=(offset:number)=>scenes27[nearby(i,offset)]!;
    const sequence=patterns[i]!%4;
    switch(mode){
     case 0:return item(quote(obj),"‘"+noun+"’ ਨਾਲ ਆਇਆ ਪੂਰਾ ਵਿਸ਼ੇਸ਼ਣ ਵਾਕੰਸ਼ ਚੁਣੋ।",
@@ -181,7 +186,7 @@ export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
       const places=[place,next(3)[0]!,next(9)[0]!];
       const groups=createRng("odd27"+i).shuffle([manner,...places]);
       return item(numbered(groups),"ਤਿੰਨ ਵਾਕੰਸ਼ ਥਾਂ ਦੱਸਦੇ ਹਨ। ਕਿਹੜਾ ਵਾਕੰਸ਼ ਕੰਮ ਕਰਨ ਦਾ ਢੰਗ ਦੱਸਦਾ ਹੈ?",
-        [manner,...places],"‘"+manner+"’ ਇਸ ਸਵਾਲ ਦਾ ਜਵਾਬ ਹੈ ਕਿ ਕੰਮ ਕਿਵੇਂ ਹੋਇਆ। ‘"+places.join("’, ‘")+"’ ਦੱਸਦੇ ਹਨ ਕਿ ਕੰਮ ਕਿੱਥੇ ਹੋਇਆ।",[60+i,60+(i+3)%40,60+(i+9)%40]);
+        [manner,...places],"‘"+manner+"’ ਇਸ ਸਵਾਲ ਦਾ ਜਵਾਬ ਹੈ ਕਿ ਕੰਮ ਕਿਵੇਂ ਹੋਇਆ। ‘"+places.join("’, ‘")+"’ ਦੱਸਦੇ ਹਨ ਕਿ ਕੰਮ ਕਿੱਥੇ ਹੋਇਆ।",[sceneId(i),sceneId(nearby(i,3)),sceneId(nearby(i,9))]);
     }
     case 7:{
       const forms=["ਦੂਜਾ","ਦੂਜੀ","ਦੂਜੇ","ਦੂਜੀਆਂ"].map(p=>p+" "+noun);
@@ -201,7 +206,7 @@ export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
     }
     case 9:{
       const lines=[rel(k),actor+" "+action,"ਜਦੋਂ "+sub,place,manner,np];
-      const count=(patterns[(i+11)%40]!+1)%4;
+      const count=(patterns[nearby(i,11)]!+1)%4;
       const units=createRng("count27"+i).shuffle([...lines.slice(0,count),...createRng("parts"+i).shuffle(lines.slice(3)).slice(0,3-count)]);
       return item(numbered(units),"ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸ਼ਬਦ ਸਮੂਹ ਉਪਵਾਕ ਹਨ?",
         ordered(["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"],count),
@@ -215,13 +220,13 @@ export const extra27=moreModes.map(([subtype,name,difficulty],mode)=>({
     }
     default:{
       const [time,location,agent,patient,verb]=marked27[i]! as [string,string,string,string,string];
-      const order=[[time,location,agent,patient],[patient,agent,time,location],[location,time,agent,patient],[agent,time,location,patient]][patterns[(i+7)%40]!%4]!;
+      const order=[[time,location,agent,patient],[patient,agent,time,location],[location,time,agent,patient],[agent,time,location,patient]][patterns[nearby(i,7)]!%4]!;
       const shortPatient=patient.split(" ").slice(patient.endsWith(" ਜੀ ਨੂੰ")?-3:-2).join(" ");
       const adjacent=order.indexOf(patient);
       const wider=adjacent===0 ? patient+" "+agent : order[adjacent-1]+" "+patient;
       return item(quote([...order,verb].join(" ")),"ਇਸ ਵਾਕ ਵਿੱਚ ਕਰਮ ਵਜੋਂ ਵਰਤਿਆ ਪੂਰਾ ਵਾਕੰਸ਼ ਕਿਹੜਾ ਹੈ?",
        [patient,shortPatient,wider,time.endsWith(" ਨੂੰ")?time:agent],
-       "“"+agent+" ਕਿਸ ਨੂੰ "+verb+"?” ਪੂਰਾ ਜਵਾਬ ਹੈ ‘"+patient+"’। ਸਿਰਫ਼ ‘"+shortPatient+"’ ਚੁਣਨ ਨਾਲ ਕਰਮ ਦਾ ਕੁਝ ਵੇਰਵਾ ਰਹਿ ਜਾਂਦਾ ਹੈ। ‘"+time+"’ ਸਮਾਂ ਦੱਸਦਾ ਹੈ।",[100+i]);
+       "“"+agent+" ਕਿਸ ਨੂੰ "+verb+"?” ਪੂਰਾ ਜਵਾਬ ਹੈ ‘"+patient+"’। ਸਿਰਫ਼ ‘"+shortPatient+"’ ਚੁਣਨ ਨਾਲ ਕਰਮ ਦਾ ਕੁਝ ਵੇਰਵਾ ਰਹਿ ਜਾਂਦਾ ਹੈ। ‘"+time+"’ ਸਮਾਂ ਦੱਸਦਾ ਹੈ।",[markedId(i)]);
     }
    }
  }),

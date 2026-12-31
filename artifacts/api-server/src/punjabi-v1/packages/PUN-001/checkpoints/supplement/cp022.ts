@@ -7,7 +7,7 @@ type Row = { stem:string; choices:string[]; explanation:string; sources:number[]
 type Family = { name:string; difficulty:PunjabiDifficulty; subtype:string; rows:Row[] };
 export const cp022: Family[] = [];
 const add = (name:string, difficulty:PunjabiDifficulty, subtype:string, build:(i:number)=>Row) =>
-  cp022.push({name, difficulty, subtype, rows:Array.from({length:40},(_,i)=>build(i))});
+  cp022.push({name, difficulty, subtype, rows:Array.from({length:52},(_,i)=>build(i))});
 const quote = (s:string) => "‘" + s + "’";
 const ask = (s:string,task:string) => "“" + s + "”\n" + task;
 const pair = (a:string,b:string) => a + " / " + b;
@@ -20,11 +20,14 @@ const aux = [
   ["ਜਾਵੇਗਾ","ਜਾਵੇਗੀ","ਜਾਣਗੇ","ਜਾਣਗੀਆਂ"],
 ];
 const activeLabel = "ਕਰਤਰੀ ਵਾਚ", passiveLabel = "ਕਰਮਣੀ ਵਾਚ", impersonalLabel = "ਭਾਵ ਵਾਚ";
-const abilityId = (n:number) => n < 12 ? n+20 : n+120;
-const eventId = (n:number) => n < 20 ? n : n+12;
+const abilityId = (n:number) => n >= 40 ? 668+n-40 : n < 12 ? n+20 : n+120;
+const eventId = (n:number) => n >= 120 ? 632+n-120 : n < 20 ? n : n+12;
 
+// Append new examples after the original three 40-row tense groups.
+const eventIndex = (t:number,i:number) => i<40 ? t*40+i : 120+t*12+(i-40)%12;
+const motionId = (i:number) => i<40 ? 160+i : 680+i-40;
 const examples = events.map(([agent,object,gender,v,complement,mode],index) => {
-  const t = Math.floor(index/40);
+  const t = index<120 ? Math.floor(index/40) : Math.floor((index-120)/12);
   const forms = verbs.find((vs) => vs.some((s) => s === v))!;
   const participle = forms[gender];
   const finite = v + (t===1 ? " ਹੈ" : "");
@@ -57,9 +60,10 @@ const tasks = ["ਕਿਰਿਆ ਦਾ ਮੇਲ","ਕਰਮਣੀ ਰੂਪ","�
 const levels: PunjabiDifficulty[] = ["Easy","Medium","Hard","Medium","Easy","Hard"];
 const verdicts = ["ਦੋਵੇਂ ਸਹੀ","ਸਿਰਫ਼ ਪਹਿਲੀ ਸਹੀ","ਸਿਰਫ਼ ਦੂਜੀ ਸਹੀ","ਦੋਵੇਂ ਗ਼ਲਤ"];
 function family(t:number,k:number) {
-  const at = (i:number) => examples[t*40 + i%40]!;
+
   const tense = time[t]!;
   add(tasks[k] + " · " + tense, levels[k]!, skill[k] + (t ? "_"+t : ""), (i) => {
+    const at = (n:number) => examples[eventIndex(t,i<40 ? n%40 : n)]!;
     const a=at(i);
     const sources=[a.id];
     if (k===0) return {
@@ -146,7 +150,7 @@ add("ਭਾਵ ਵਾਚ ਨਾਲ ਤੁਲਨਾ","Hard","VOICE_CONTRAST",(i)=
 for (const k of [3,4,5]) family(0,k);
 for (const t of [1,2]) for (let k=0;k<6;k++) family(t,k);
 add("ਭਾਵ ਵਾਚ ਦੀ ਪਛਾਣ","Easy","VOICE_IMPERSONAL",(i)=>{
-  const refs = [examples[i]!,examples[40+(i+1)%40]!,examples[80+(i+2)%40]!];
+  const refs = [examples[eventIndex(0,i)]!,examples[40+(i+1)%40]!,examples[80+(i+2)%40]!];
   const lines=[ability[i]![0],refs[0]!.passive,refs[1]!.active,refs[2]!.passive];
   return {stem:chooseLine(lines,"ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਅਕਰਮਕ ਕਿਰਿਆ ਦਾ ਭਾਵ ਵਾਚ ਵਾਲਾ ਰੂਪ ਹੈ?",120+i),
     choices:lineOptions(120+i),sources:[abilityId(i),...refs.map((r)=>r.id)],explanation:ability[i]![0]+"\n"+whyAbility(i).split(" ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ")[0]!};
@@ -169,16 +173,16 @@ function omitted(i:number) {
   return a.passive.replace(a.agent+" ਵੱਲੋਂ ","");
 }
 add("ਜਾਣਾ ਅਤੇ ਕਰਮਣੀ ਵਾਚ","Easy","VOICE_MOTION",(i)=>{
-  const a=examples[i]!;
+  const a=examples[eventIndex(0,i)]!;
   const b=examples[40+(i+3)%40]!, c=examples[80+(i+5)%40]!;
-  const lines=[omitted(i),motion[i]!,b.active,c.active];
+  const lines=[omitted(eventIndex(0,i)),motion[i]!,b.active,c.active];
   return {stem:chooseLine(lines,"ਕਿਹੜਾ ਵਾਕ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਹੈ ਪਰ ਕੰਮ ਕਰਨ ਵਾਲੇ ਦਾ ਨਾਂ ਨਹੀਂ ਦੱਸਦਾ?",160+i),
-    choices:lineOptions(160+i),sources:[a.id,160+i,b.id,c.id],
-    explanation:"“"+omitted(i)+"” ਇੱਥੇ " + quote(a.tail) + " ਕਰਮਣੀ ਵਾਚ ਦਾ ਰੂਪ ਹੈ।\n“" + motion[i] +
+    choices:lineOptions(160+i),sources:[a.id,motionId(i),b.id,c.id],
+    explanation:"“"+omitted(eventIndex(0,i))+"” ਇੱਥੇ " + quote(a.tail) + " ਕਰਮਣੀ ਵਾਚ ਦਾ ਰੂਪ ਹੈ।\n“" + motion[i] +
       "” ਇੱਥੇ ‘ਜਾਣਾ’ ਇੱਕ ਥਾਂ ਤੋਂ ਦੂਜੀ ਥਾਂ ਜਾਣ ਦਾ ਕੰਮ ਦੱਸਦਾ ਹੈ।"};
 });
 add("ਚੱਲ ਰਹੀ ਕਿਰਿਆ","Medium","VOICE_PROGRESSIVE",(i)=>{
-  const [agent,object,g,v,part,mode] = events[i+40]!;
+  const [agent,object,g,v,part,mode] = events[eventIndex(1,i)]!;
   const forms=verbs.find((vs)=>vs.some((s)=>s===v))!;
   const base = roots[verbs.indexOf(forms)]!;
   const start = (mode==="ask"?"ਕੀ ":"")+agent;
@@ -187,13 +191,13 @@ add("ਚੱਲ ਰਹੀ ਕਿਰਿਆ","Medium","VOICE_PROGRESSIVE",(i)=>{
   const active=start+" "+material+base+" "+ongoing[forms[5]===v?1:0]+end;
   const passive=(j:number)=>start+" ਵੱਲੋਂ "+material+forms[j]+" ਜਾ "+ongoing[j]+end;
   return {stem:ask(active,"ਇਸ ਵੇਲੇ ਚੱਲ ਰਹੇ ਕੰਮ ਦਾ ਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਕਰਮਣੀ ਵਾਚ ਵਾਲਾ ਵਾਕ ਚੁਣੋ।"),
-    choices:[passive(g),passive(g^1),passive(g^2),examples[i+40]!.passive],sources:[eventId(i+40)],
+    choices:[passive(g),passive(g^1),passive(g^2),examples[eventIndex(1,i)]!.passive],sources:[eventId(eventIndex(1,i))],
     explanation:quote(object)+" "+genders[g]+" ਹੈ। ਚੱਲ ਰਹੇ ਕੰਮ ਲਈ "+quote(forms[g]+" ਜਾ "+ongoing[g])+
-      " ਲਿਖਦੇ ਹਾਂ। "+quote(examples[i+40]!.tail)+" ਆਮ ਤੌਰ ਉੱਤੇ ਹੁੰਦੇ ਕੰਮ ਲਈ ਵਰਤਦੇ ਹਾਂ।"};
+      " ਲਿਖਦੇ ਹਾਂ। "+quote(examples[eventIndex(1,i)]!.tail)+" ਆਮ ਤੌਰ ਉੱਤੇ ਹੁੰਦੇ ਕੰਮ ਲਈ ਵਰਤਦੇ ਹਾਂ।"};
 });
 add("ਕਰਮਣੀ ਵਾਕਾਂ ਦੀ ਗਿਣਤੀ","Hard","VOICE_COUNT",(i)=>{
   const n=createRng("voiceCount-"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
-  const a=(i+11)%40, b=40+(i+7)%40, c=80+(i+17)%40;
+  const a=i<40?(i+11)%40:eventIndex(0,i), b=i<40?40+(i+7)%40:eventIndex(1,i+3), c=i<40?80+(i+17)%40:eventIndex(2,i+7);
   const ids=createRng("which-"+i).shuffle([a,b,c]);
   const lines=ids.map((id,j)=>j<n ? omitted(id) : examples[id]!.active);
   const ordered=createRng("mix-"+i).shuffle([...lines,motion[i]!]);
@@ -205,7 +209,7 @@ add("ਕਰਮਣੀ ਵਾਕਾਂ ਦੀ ਗਿਣਤੀ","Hard","VOICE_COUNT
     return (j+1)+". "+quote(which<n?e.tail:e.finite)+" "+(which<n?passiveLabel:activeLabel)+" ਦਾ ਰੂਪ ਹੈ।";
   });
   return {stem:ordered.map((line,j)=>(j+1)+". “"+line+"”").join("\n")+"\nਕਿੰਨੇ ਵਾਕ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਹਨ?",
-    choices:[choices[n]!,...choices.filter((_,j)=>j!==n)],sources:[160+i,...ids.map(eventId)],
+    choices:[choices[n]!,...choices.filter((_,j)=>j!==n)],sources:[motionId(i),...ids.map(eventId)],
     explanation:reasons.join("\n")+"\nਕਰਮਣੀ ਵਾਚ ਵਾਲੇ ਵਾਕ — "+choices[n]+"।"};
 });
 cp022.push(...moreVoice);

@@ -6,7 +6,10 @@ type Row = { stem: string; choices: string[]; explanation: string; sources: Fact
 type Exercise = { name: string; difficulty: PunjabiDifficulty; rows: Row[] };
 export const exercises: Exercise[] = [];
 function family(name: string, difficulty: PunjabiDifficulty, count: number, make: (i: number) => Row) {
-  exercises.push({ name, difficulty, rows: Array.from({ length: count }, (_, i) => make(i)) });
+  const rows = Array.from({ length: count }, (_, i) => make(i));
+  // Keep all original seed indices. A separate range uses the indexed vocabulary.
+  if (count === 32) rows.push(...Array.from({ length: 20 }, (_, i) => make(extensionStart+i)));
+  exercises.push({ name, difficulty, rows });
 }
 // Distinguish homonyms without exposing the language or the answer.
 const senses = new Map([
@@ -43,9 +46,17 @@ const first = (s: string, all: string[]) => [s, ...all.filter((x) => x !== s)];
 const words = (a: Fact[]) => a.map((x) => x.word);
 const list = (a: Fact[]) => "‘" + words(a).join("’, ‘") + "’";
 const groups = [retained, inherited, retained.flatMap((_, i) => loans.slice(0, 3).map((group) => group[i]!))];
-const basic = (g: number, i: number) => at(at(groups, g), i);
-const loan = (g: number, i: number) => at(at(loans, g % 3), i);
-const base = (i: number) => at(inherited, i);
+const extensionStart = 96;
+const oldWords = new Set([...groups.flat(), ...loans.flat()].map(x=>x.word));
+const newWords = indexed.filter(x=>!oldWords.has(x.word));
+const newLoans = languages.slice(0,3).map(lang=>newWords.filter(x=>x.origin===lang));
+const newGroups = [newWords.filter(x=>x.kind===classes[0]), morePairs,
+  newLoans.flatMap(group=>group.slice(0,32))];
+const basic = (g: number, i: number) => i < extensionStart
+  ? at(at(groups,g),i) : at(at(newGroups,g),i-extensionStart);
+const loan = (g: number, i: number) => i < extensionStart
+  ? at(at(loans,g%3),i) : at(at(newLoans,g%3),i-extensionStart);
+const base = (i: number) => i < extensionStart ? at(inherited,i) : at(morePairs,i-extensionStart);
 const pair = (a: string, b: string) => a + " / " + b;
 const mapPair = (a: Fact, b: Fact) => a.origin + " — " + b.word;
 const cause = (a: Fact) =>
@@ -110,6 +121,32 @@ const targets =
   "ਹੱਥ ਮਦਦ ਕਵਿਤਾ ਮਾਂ ਅਭਿਆਸ ਸ਼ਹਿਰ ਅੱਠ ਸਵਾਲ ਭੈਣ ਮੈਚ ਮੋਰ ਗਿਆਨ ਦਰਜ਼ੀ ਗਣਿਤ ਰਾਤ ਕਮਲ ਹਵਾ ਡਾਕਟਰ ਕ੍ਰੋਧ ਦੁੱਧ ਸੱਪ ਚੰਨ ਅਰਥ ਮੱਥਾ ਉੱਤਰ ਸੱਤ ਸਟੇਜ ਵਕੀਲ ਬਰਫ਼ ਅਨੁਵਾਦ ਦਰਵਾਜ਼ਾ ਜੀਵਨ".split(
     " ",
   );
+const additionalContexts = [
+  ["ਦੁੱਧ","ਅਧਿਆਪਕ ਨੇ ਬੱਚਿਆਂ ਨੂੰ ਦੁੱਧ ਵੰਡਿਆ।"],
+  ["ਕਲਾ","ਮਾਂ ਨੇ ਮੈਨੂੰ ਕਢਾਈ ਦੀ ਕਲਾ ਸਿਖਾਈ।"],
+  ["ਅੱਖ","ਅੱਖ ਵਿੱਚ ਪਾਣੀ ਆਉਣ ਦਾ ਅਰਥ ਕੀ ਹੈ?"],
+  ["ਚੰਨ","ਰਾਤ ਨੂੰ ਆਕਾਸ਼ ਵਿੱਚ ਚੰਨ ਚਮਕ ਰਿਹਾ ਸੀ।"],
+  ["ਅਧਿਆਪਕ","ਅਧਿਆਪਕ ਨੇ ਸਾਨੂੰ ਪੰਜ ਸ਼ਬਦ ਲਿਖਣ ਲਈ ਕਿਹਾ।"],
+  ["ਦੰਦ","ਮਾਂ ਨੇ ਦੰਦ ਸਾਫ਼ ਕਰਨ ਦਾ ਅਭਿਆਸ ਕਰਵਾਇਆ।"],
+  ["ਅਨੁਵਾਦ","ਕਹਾਣੀ ਦਾ ਅਨੁਵਾਦ ਕਰਨ ਵਿੱਚ ਸੱਤ ਦਿਨ ਲੱਗੇ।"],
+  ["ਕੰਨ","ਅਧਿਆਪਕ ਨੇ ਸਾਰਿਆਂ ਨੂੰ ਕੰਨ ਲਾ ਕੇ ਸੁਣਨ ਲਈ ਕਿਹਾ।"],
+  ["ਅਨੁਮਾਨ","ਮਾਂ ਦਾ ਅਨੁਮਾਨ ਠੀਕ ਨਿਕਲਿਆ।"],
+  ["ਦਸ","ਕਵਿਤਾ ਦੀਆਂ ਦਸ ਸਤਰਾਂ ਯਾਦ ਕਰੋ।"],
+  ["ਉੱਤਰ","ਅੱਜ ਮੈਂ ਸਾਰੇ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਲਿਖੇ।"],
+  ["ਅਹਿੰਸਾ","ਮਾਂ ਨੇ ਸਾਨੂੰ ਅਹਿੰਸਾ ਦਾ ਪਾਠ ਪੜ੍ਹਾਇਆ।"],
+  ["ਰਾਤ","ਰਾਤ ਨੂੰ ਅਸੀਂ ਇਤਿਹਾਸ ਬਾਰੇ ਗੱਲਾਂ ਕੀਤੀਆਂ।"],
+  ["ਕੰਮ","ਅਧਿਆਪਕ ਨੇ ਸਾਡਾ ਕੰਮ ਵੇਖਿਆ।"],
+  ["ਕਮਲ","ਤਲਾਅ ਦੇ ਪਾਣੀ ਵਿੱਚ ਕਮਲ ਖਿੜਿਆ ਹੈ।"],
+  ["ਸੱਪ","ਅਧਿਆਪਕ ਨੇ ਸਾਨੂੰ ਸੱਪ ਦੀ ਤਸਵੀਰ ਦਿਖਾਈ।"],
+  ["ਕ੍ਰੋਧ","ਕ੍ਰੋਧ ਨਾਲ ਉਸ ਦਾ ਮੂੰਹ ਲਾਲ ਹੋ ਗਿਆ।"],
+  ["ਆਕਾਸ਼","ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਆਕਾਸ਼ ਲਾਲ ਹੋ ਗਿਆ।"],
+  ["ਹੱਥ","ਕਵਿਤਾ ਸੁਣਾਉਣ ਲਈ ਰੀਤ ਨੇ ਹੱਥ ਖੜ੍ਹਾ ਕੀਤਾ।"],
+  ["ਪੰਜ","ਅਭਿਆਸ ਲਈ ਪੰਜ ਵਾਕ ਲਿਖੋ।"],
+] as const;
+for (const [j,[word,line]] of additionalContexts.entries()) {
+  contexts[extensionStart+j]=line;
+  targets[extensionStart+j]=word;
+}
 family("ਵਾਕ ਵਿੱਚ ਵਰਤੋਂ", "Medium", 32, (i) => {
   const a = groups.flat().find((x) => x.word === targets[i])!;
   const others = groups
@@ -182,8 +219,30 @@ const rules: [string, number, string][] = [
     0,
     "ਸੰਸਕ੍ਰਿਤ ਦਾ ਰੂਪ ਬਿਨਾਂ ਤਬਦੀਲੀ ਦੇ ਅਪਣਾਇਆ ਗਿਆ ਹੈ। ਇਸੇ ਲਈ ‘ਦਾਸੀ’ ਤਤਸਮ ਹੈ।",
   ],
+  ["‘ਹਸਤ’ ਤੋਂ ਬਦਲ ਕੇ ‘ਹੱਥ’ ਬਣਿਆ। ਇਸ ਬਦਲਾਅ ਅਨੁਸਾਰ ‘ਹੱਥ’ ਦਾ ਵਰਗ ਚੁਣੋ।",1,"‘ਹੱਥ’ ਦਾ ਰੂਪ ਉਸ ਦੇ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ਨਾਲੋਂ ਬਦਲ ਗਿਆ ਹੈ। ਇਸ ਨੂੰ ਤਦਭਵ ਕਹਿੰਦੇ ਹਨ।"],
+  ["‘ਅਧਿਆਪਕ’ ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਉਸੇ ਰੂਪ ਵਿੱਚ ਲਿਆ ਗਿਆ ਹੈ। ਇਹ ਕਿਹੜੇ ਵਰਗ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",0,"ਸੰਸਕ੍ਰਿਤ ਦਾ ਮੂਲ ਰੂਪ ਕਾਇਮ ਰਹਿਣ ਕਰਕੇ ‘ਅਧਿਆਪਕ’ ਤਤਸਮ ਹੈ।"],
+  ["ਕਿਸੇ ਸ਼ਬਦ ਦਾ ਸਰੋਤ ਅਰਬੀ ਹੈ ਪਰ ਉਸ ਦਾ ਉਚਾਰਨ ਪੰਜਾਬੀ ਅਨੁਸਾਰ ਬਦਲ ਗਿਆ ਹੈ। ਮੂਲ ਦੇ ਪੱਖੋਂ ਇਹ ਕੀ ਹੈ?",3,"ਉਚਾਰਨ ਬਦਲਣ ਨਾਲ ਅਰਬੀ ਮੂਲ ਨਹੀਂ ਬਦਲਦਾ। ਇਹ ਵਿਦੇਸ਼ੀ ਸ਼ਬਦ ਹੈ।"],
+  ["‘ਅਗਨਿ’ ਤੋਂ ਵਿਕਸਿਤ ‘ਅੱਗ’ ਨੂੰ ਤਤਸਮ ਦੀ ਥਾਂ ਕਿਸ ਵਰਗ ਵਿੱਚ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ?",1,"ਮੂਲ ਸ਼ਬਦ ‘ਅਗਨਿ’ ਦਾ ਰੂਪ ਬਦਲ ਕੇ ‘ਅੱਗ’ ਬਣਿਆ। ਰੂਪ ਵਿੱਚ ਇਹ ਤਬਦੀਲੀ ਤਦਭਵ ਦੀ ਪਛਾਣ ਹੈ।"],
 ];
-family("ਸ਼ਬਦਾਂ ਦੀ ਵੰਡ ਦਾ ਆਧਾਰ", "Easy", rules.length, (i) => {
+// Use documented etymologies as clues. Each pair is tested once.
+const evidencePairs=Array.from({length:40},(_,i)=>{
+ const n=Math.floor(i/4);
+ const [a,b]=[
+  [retained[n+1]!,inherited[n+1]!],
+  [loans[0]![n+1]!,retained[n+11]!],
+  [inherited[n+11]!,loans[2]![n+1]!],
+  [loans[1]![n+1]!,loans[0]![n+11]!],
+ ][i%4]! as [Fact,Fact];
+ const cue=(x:Fact)=>x.kind===classes[0]?`‘${x.word}’ ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਬਿਨਾਂ ਰੂਪ ਬਦਲੇ ਲਿਆ ਗਿਆ ਹੈ।`:
+  x.kind===classes[1]?`‘${x.word}’ ਸੰਸਕ੍ਰਿਤ ਦੇ ‘${x.origin}’ ਦਾ ਬਦਲਿਆ ਹੋਇਆ ਰੂਪ ਹੈ।`:
+  `‘${x.word}’ ਦਾ ਮੂਲ ${x.origin} ਹੈ।`;
+ const alt=(x:Fact)=>x.kind===classes[0]?classes[1]!:x.kind===classes[1]?classes[0]!:classes[2]!;
+ const options=[a.kind,alt(a)].flatMap(x=>[b.kind,alt(b)].map(y=>x+" / "+y));
+ return item(`1. ${cue(a)}\n2. ${cue(b)}\nਦਿੱਤੀ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਦੋਵਾਂ ਸ਼ਬਦਾਂ ਦੇ ਵਰਗ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
+   options,[a,b],"1. "+a.note+"\n2. "+b.note);
+});
+family("ਸ਼ਬਦਾਂ ਦੀ ਵੰਡ ਦਾ ਆਧਾਰ", "Easy", rules.length+evidencePairs.length, (i) => {
+  if(i>=rules.length)return evidencePairs[i-rules.length]!;
   const [stem, n, why] = rules[i]!;
   const examples = [
     retained[31]!,
@@ -194,6 +253,7 @@ family("ਸ਼ਬਦਾਂ ਦੀ ਵੰਡ ਦਾ ਆਧਾਰ", "Easy", rules.
     loans[2]![0]!,
     local[1]!,
     retained[28]!,
+    base(2), retained[0]!, loans[1]![0]!, base(0),
   ];
   return item(stem, first(classes[n]!, classes), [examples[i]!], why);
 });
@@ -237,7 +297,8 @@ family("ਵਰਗ ਅਨੁਸਾਰ ਗਿਣਤੀ", "Medium", 32, (i) => {
 family("ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਪੰਜਾਬੀ", "Easy", 32, (i) => {
   const a = base(i),
     xs = [a, base(i + 5), base(i + 11), base(i + 21)];
-  return item("ਸੰਸਕ੍ਰਿਤ ਦੇ ‘" + a.origin + "’ ਤੋਂ ਕਿਹੜਾ ਪੰਜਾਬੀ ਸ਼ਬਦ ਬਣਿਆ ਹੈ?", words(xs), xs, a.note);
+  return item("ਸੰਸਕ੍ਰਿਤ ਦੇ ‘" + a.origin + "’ ਤੋਂ ਕਿਹੜਾ ਪੰਜਾਬੀ ਸ਼ਬਦ ਬਣਿਆ ਹੈ?", words(xs), xs,
+    i<extensionStart ? a.note : `‘${a.origin}’ ਦਾ ਬਦਲਿਆ ਹੋਇਆ ਪੰਜਾਬੀ ਰੂਪ ‘${a.word}’ ਹੈ। ‘${xs[1]!.word}’ ਦਾ ਮੂਲ ‘${xs[1]!.origin}’ ਹੈ।`);
 });
 family("ਪੰਜਾਬੀ ਤੋਂ ਸੰਸਕ੍ਰਿਤ", "Medium", 32, (i) => {
   const a = base(i),
@@ -246,7 +307,7 @@ family("ਪੰਜਾਬੀ ਤੋਂ ਸੰਸਕ੍ਰਿਤ", "Medium", 32, (i
     "‘" + a.word + "’ ਦਾ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ਕਿਹੜਾ ਹੈ?",
     xs.map((x) => x.origin),
     xs,
-    a.note,
+    i<extensionStart ? a.note : `‘${a.word}’ ਲਈ ਸਹੀ ਮੂਲ ‘${a.origin}’ ਹੈ। ‘${xs[2]!.origin}’ ਤੋਂ ‘${xs[2]!.word}’ ਬਣਿਆ ਹੈ।`,
   );
 });
 family("ਗ਼ਲਤ ਮੇਲ ਦੀ ਸੁਧਾਈ", "Hard", 32, (i) => {
