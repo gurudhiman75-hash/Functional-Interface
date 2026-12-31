@@ -746,3 +746,15 @@ export function deleteGenerationRun(runId: string) {
     { fallbackMessage: 'Unable to delete the batch run from the queue.' },
   );
 }
+
+export type PunjabiFamily = { id: string; name: string; difficulties: string[] };
+export function getPunjabiFamilies() {
+  return adminRequest<PunjabiFamily[]>('/admin/question-studio/punjabi/families',
+    { method: 'GET' }, { fallbackMessage: 'Unable to load Punjabi question types.' });
+}
+export function previewPunjabiFamily(questionLanguageId: string, difficulty: string, seed: string) {
+  return adminRequest<{ availableThisBatch: number; reachedBatchLimit: boolean }>(
+    '/admin/question-studio/punjabi/availability',
+    { method: 'POST', body: JSON.stringify({ questionLanguageId, difficulty, seed }) },
+    { fallbackMessage: 'Unable to check Punjabi question availability.' });
+}

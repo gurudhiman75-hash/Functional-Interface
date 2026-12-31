@@ -305,8 +305,24 @@ export function generateCP001F07(seed: number, difficulty: PunjabiDifficulty): P
 const unmarked = ["ਕਮਲ","ਮਿਹਨਤ","ਚਮਚਾ","ਜਲ","ਮੋਤੀ","ਹਲ","ਸਕੂਲ","ਖੇਡ","ਗੁਲਾਬ","ਨੀਲਾ"]
   .map(word=>practiceWords.find(w=>w.word===word)!);
 const plain = ["ਪਹਾੜ","ਕਹਾਣੀ","ਕਰਮ","ਵਾਹਨ","ਹਵਾ"].map(word=>practiceWords.find(w=>w.word===word)!);
-const markPool=[...CP001_LAGAKHAR_WORDS,...unmarked];
-const duttPool=[...CP001_DUTT_WORDS,...plain];
+// Read the actual spelling. Exclude ambiguous multi-mark targets and words
+// already tested by these two families.
+function moreSigns(rows:readonly CP001WordAuthority[],kind:"DUTT"|"LAGAKHAR"){
+  const seen=new Set(rows.map(r=>r.word.normalize()));
+  const signs=new Map(rows.map(r=>[r.targetSymbol,r]));
+  return practiceWords.flatMap(({id,word})=>{
+    const found=[...signs].filter(([symbol])=>word.includes(symbol));
+    if(seen.has(word)||found.length!==1)return [];
+    seen.add(word);
+    const [symbol,source]=found[0]!;
+    if(word.indexOf(symbol)!==word.lastIndexOf(symbol))return [];
+    return [{id,word,kind,sourceStatus:"REVIEW_PENDING" as const,targetNamePa:source.targetNamePa,targetSymbol:symbol}];
+  });
+}
+const moreMarks=moreSigns(CP001_LAGAKHAR_WORDS,"LAGAKHAR").slice(0,12);
+const moreDutt=moreSigns(CP001_DUTT_WORDS,"DUTT");
+const markPool=[...CP001_LAGAKHAR_WORDS,...unmarked,...moreMarks];
+const duttPool=[...CP001_DUTT_WORDS,...plain,...moreDutt];
 
 export function generateCP001F08(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP001 F08 supports Medium only");
@@ -495,7 +511,7 @@ function wordChoice(seed: number): Prompt {
   const feature = features[Math.floor(rank / 2)]!;
   const negative = rank % 2 === 1;
   const qualifies = (w: CP001WordAuthority) => w.word.includes(feature.symbol) !== negative;
-  const rng = createRng(`word-choice:${seed}`);
+  const rng = createRng(`word-choice:${rank}`);
   const yes = rng.pickOne(CP001_WORD_AUTHORITIES.filter(qualifies));
   const no = rng.pickDistinct(CP001_WORD_AUTHORITIES.filter(w => !qualifies(w)), 3);
   const words = [yes,...no];
@@ -841,7 +857,7 @@ const expandedFamilies: PunjabiQuestionFamilyDefinition[] = additions.map(
   }),
 );
 export const CP001_ADDED_WORDS = practiceWords.length;
-export const CP001_ADDED_CAPACITY = unmarked.length + plain.length + additions.reduce((total,row)=>total+row[4],0);
+export const CP001_ADDED_CAPACITY = unmarked.length + plain.length + moreMarks.length + moreDutt.length + additions.reduce((total,row)=>total+row[4],0);
 
 export function getCP001BreadthReport() {
   const capacities = {

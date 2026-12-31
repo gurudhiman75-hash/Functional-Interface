@@ -135,8 +135,15 @@ export const CP017_FAMILIES = [
       explanation: `‘${letter}’ ${kind.namePa} ਧੁਨੀ ਹੈ। ${kind.whyPa}।`, authorityIds: [SOUND_CLAIMS[i]!.id],
     };
   }),
-  family("F07", "TONE_LETTER", "Medium", 5, (i) => {
-    const row = SOUND_ROWS[i]!, answer = row.letters[3];
+  family("F07", "TONE_LETTER", "Medium", 10, (i) => {
+    const row = SOUND_ROWS[i%5]!, answer = row.letters[3];
+    if (i>=5) {
+      const sample=["ਘਰ","ਝੰਡਾ","ਢੋਲ","ਧਾਗਾ","ਭਰਾ"][i-5]!;
+      return {stem:`‘${sample}’ ਦਾ ਪਹਿਲਾ ਅੱਖਰ ਕਿਸ ਉਚਾਰਨ-ਸਥਾਨ ਦੇ ਸੁਰ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲੇ ਅੱਖਰਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?`,
+        correctAnswer:row.placePa,distractors:SOUND_ROWS.filter(r=>r!==row).map(r=>r.placePa),
+        explanation:`‘${sample}’ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ‘${answer}’ ਹੈ। ਇਹ ${row.letters.join(", ")} ਵਾਲੀ ${row.placePa} ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹੈ।`,
+        authorityIds:[`CP017-TON-${i-4}`]};
+    }
     return {
       stem: `${row.placePa} ਧੁਨੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅੱਖਰ ਸੁਰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?`,
       correctAnswer: answer, distractors: row.letters.filter((x) => x !== answer),

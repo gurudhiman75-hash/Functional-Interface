@@ -1,3 +1,4 @@
+import {withReviewExercises,reviewLimits,reviewCapacity} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion/review";
 import { originBatch, compoundBatch, voiceBatch, meaningBatch, speechBatch, partsBatch, clauseBatch, phraseBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
@@ -76,7 +77,7 @@ const baseDefinitions: readonly CpDefinition[] = [
 
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
   ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5)),
-    ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)],
+    ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)].map(f=>withReviewExercises(cp.cpId,f)),
 })).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId))).sort((a,b)=>a.cpId.localeCompare(b.cpId));
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
@@ -106,11 +107,11 @@ const finitePools = new Map<string,{capacities: Record<string,number>}>([
   ["PUN-001-CP017", {capacities:Object.fromEntries(CP017_FAMILIES.map(f=>[f.familyId,f.semanticCapacity]))}],
 ]);
 const FIXED_AUTHORITIES = syntax.totalAtomicAuthorities - 223 + phrases.totalAtomicAuthorities - 177 + vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
-const FIXED_CAPACITY = syntax.totalSemanticCapacity - 33696 + phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
+const FIXED_CAPACITY = syntax.totalSemanticCapacity - 33696 + phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410965 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
-const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities]);
+const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities, ...reviewLimits]);
 const verbLimits = new Map<string, number>(Object.entries(verbs.capacities));
 for (const family of addedFamilies("CP006")) {
   verbLimits.set(family.familyId, extraLimits.get(`PUN-001-CP006-${family.familyId}`)!);
@@ -320,11 +321,11 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + spelling.authorityCount + CP001_ADDED_WORDS + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
       + reading.totalAtomicAuthorities
-      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP019_AUTHORITY_COUNT + CP020_AUTHORITY_COUNT + extraCapacity + addedSources,
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP019_AUTHORITY_COUNT + CP020_AUTHORITY_COUNT + extraCapacity + reviewCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + spelling.totalSemanticCapacity + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
       + reading.totalSemanticCapacity
-      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP019_CAPACITY + CP001_ADDED_CAPACITY + CP020_CAPACITY + extraCapacity + addedCapacity,
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP019_CAPACITY + CP001_ADDED_CAPACITY + CP020_CAPACITY + extraCapacity + reviewCapacity + addedCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -387,7 +388,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const baseSeed = normalizedText(request.seed) || "pun001-question-studio-review-v1";
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
-    const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const used = request.punExcludedKeys || request.punAllowPartial ? new Set(request.punExcludedKeys) : undefined;
     const verbHistory = used ?? new Set<string>();
     const verbContexts = new Set<string>();
     // The same finite rank can be probed repeatedly as history fills up.
@@ -410,6 +411,11 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
 
+    // Seeded rotation gives each family a turn on fresh mixed requests.
+    // With exclusions the existing selectors must be free to skip depleted pools.
+    const rotate = selection.cpId && !selection.familyId && requestedDifficulty === "Mixed"
+      && !used?.size && /^PUN-001-CP(004|005|018|019|021|022)$/.test(selection.cpId);
+    try {
     for (let index = 0; index < count; index += 1) {
       const cp = selection.cpId
         ? findCp(selection.cpId)
@@ -418,9 +424,11 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         `${baseSeed}:${index}:${cp.cpId}:${selection.familyId ?? "AUTO"}`,
       );
 
+      const preferred = rotate && index < cp.families.length
+        ? at(cp.families, cpOffset + index) : undefined;
       const explicitFamily = selection.familyId
         ? cp.families.find((family) => family.familyId === selection.familyId)
-        : undefined;
+        : preferred;
       if (selection.familyId && !explicitFamily) {
         throw new Error(`${cp.cpId} has no family ${selection.familyId}`);
       }
@@ -430,7 +438,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         explicitFamily,
         requestedDifficulty === "Mixed" && !explicitFamily ? index + 1 : preliminarySeed,
       );
-      let family = chooseFamily(
+      let family = preferred ?? chooseFamily(
         cp,
         difficulty,
         selection.familyId,
@@ -452,7 +460,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         for(const candidate of order){
           const id=candidate.familyId;
           const slot=cp.cpId+"-"+id;
-          const size = poolReport.capacities[id] ?? batchLimits.get(slot);
+          const size = reviewLimits.get(slot) ?? poolReport.capacities[id] ?? batchLimits.get(slot);
           if (!size) throw new Error("Missing family capacity for " + slot);
           const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
           const level=candidate.targetDifficulties[0]!;
@@ -487,7 +495,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         // Prefer unseen sentences before reusing them for another skill.
         let found = false;
         for (const candidate of order) {
-          const size = verbLimits.get(candidate.familyId)!;
+          const size = reviewLimits.get(cp.cpId+"-"+candidate.familyId) ?? verbLimits.get(candidate.familyId)!;
           const level = candidate.targetDifficulties[0]!;
           // Both strides are coprime to their family sizes.
           const stride = candidate.familyId === "F08" ? 353 : candidate.familyId === "F06" ? 97 : 1;
@@ -564,7 +572,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         const selectVocabulary = cp.cpId === "PUN-001-CP020" ? selectOrigin : cp.cpId === "PUN-001-CP021" ? selectCompound : cp.cpId === "PUN-001-CP022" ? selectVoice : cp.cpId === "PUN-001-CP023" ? selectMeaning : cp.cpId === "PUN-001-CP024" ? selectSpeech : cp.cpId === "PUN-001-CP025" ? selectParts : cp.cpId === "PUN-001-CP026" ? selectClause : selectPhrase;
         const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
         ({ family, difficulty, generationSeed, question } = selectVocabulary(
-          difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
+          difficulty, mixed && !preferred, preferred?.familyId ?? selection.familyId, generationSeed, preliminarySeed - 1,
         ));
       } else if (cp.cpId === "PUN-001-CP001" || cp.cpId === "PUN-001-CP003") {
         // A different set of choices does not make a repeated prompt fresh.
@@ -586,7 +594,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           const isCP3 = cp.cpId === "PUN-001-CP003";
           const capacity = isCP3
             ? cp003Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!
-            : cp001Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!;
+            : reviewLimits.get(cp.cpId+"-"+family.familyId) ?? cp001Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!;
           const stride = isCP3 ? cp003RetryStride(capacity) : 1;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
@@ -645,7 +653,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
         }
         if (!found) throw Object.assign(new Error("No unused CP007 questions remain for this selection."), {statusCode:409});
-      } else if (finiteSelectors.has(selector) || (selection.familyId && ["PUN-001-CP004-F11","PUN-001-CP004-F12","PUN-001-CP005-F22"].includes(selector))) {
+      } else if (finiteSelectors.has(selector) || (selection.familyId && (selector==="PUN-001-CP005-F22" || selector==="PUN-001-CP004-F11" || selector==="PUN-001-CP004-F12" || (cp.cpId==="PUN-001-CP005" && !!limit && !!used)))) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));
@@ -754,6 +762,9 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       });
     }
 
+    } catch (error) {
+      if (!request.punAllowPartial || (error as {statusCode?: number})?.statusCode !== 409) throw error;
+    }
     return {
       questions,
       generationContext: {
@@ -772,8 +783,26 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         selectedCpId: selection.cpId ?? "DETERMINISTIC_CHAPTER_ROTATION",
         selectedFamilyId: selection.familyId ?? "DETERMINISTIC_ELIGIBLE_FAMILY",
         seed: baseSeed,
-        count,
+        count: questions.length,
+        ...(request.punAllowPartial ? { requestedCount: count, shortfall: count - questions.length } : {}),
       },
     };
   },
 };
+
+// Preview is read-only. A full batch means at least 50, never an exact lifetime total.
+export async function previewPunFamilyV1(request: QuestionStudioGenerationRequest) {
+  if (!normalizeSelection(request).familyId) throw new Error("Select a Punjabi question family");
+  const result = await languageV1Pun001QuestionStudioAdapterV1.generate({
+    ...request, count: 50, punAllowPartial: true,
+  });
+  return { availableThisBatch: result.questions.length, reachedBatchLimit: result.questions.length === 50 };
+}
+
+export function punFamilyCatalogV1() {
+  return cpDefinitions.flatMap(cp => cp.families.map(f => ({
+    id: cp.cpId + "-" + f.familyId,
+    name: String(("name" in f && f.name) || f.subtype),
+    difficulties: [...f.targetDifficulties],
+  })));
+}

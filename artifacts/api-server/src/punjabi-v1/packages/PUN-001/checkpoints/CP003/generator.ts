@@ -168,9 +168,20 @@ export function generateCP003F02(seed: number, difficulty: PunjabiDifficulty): P
 }
 export function generateCP003F03(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Easy") throw new Error("CP003 F03 supports Easy only");
-  const t = PERSON_NUMBER_PARADIGMS[ordinal(seed, PERSON_NUMBER_PARADIGMS.length)]!;
+  const rank = ordinal(seed, PERSON_NUMBER_PARADIGMS.length * 3);
+  const t = PERSON_NUMBER_PARADIGMS[rank % PERSON_NUMBER_PARADIGMS.length]!;
+  const example = [
+    ["ਮੈਂ ਅੱਜ ਆਪਣੀ ਕਿਤਾਬ ਘਰ ਭੁੱਲ ਆਈ ਹਾਂ।", "ਬੋਲਣ ਵਾਲੀ ਕੁੜੀ ਸਿਰਫ਼ ਆਪਣੇ ਬਾਰੇ ਗੱਲ ਕਰ ਰਹੀ ਹੈ।"],
+    ["ਅਸੀਂ ਤਿੰਨੇ ਇਕੱਠੇ ਸਕੂਲ ਜਾਂਦੇ ਹਾਂ।", "ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਨਾਲ ਦੋ ਹੋਰ ਜਣਿਆਂ ਨੂੰ ਵੀ ਸ਼ਾਮਲ ਕਰਦਾ ਹੈ।"],
+    ["ਤੂੰ ਮੇਰੇ ਨਾਲ ਮੇਲੇ ਚੱਲੇਂਗੀ?", "ਇਹ ਸਵਾਲ ਇੱਕੋ ਕੁੜੀ ਨੂੰ ਪੁੱਛਿਆ ਗਿਆ ਹੈ।"],
+    ["ਤੁਸੀਂ ਦੋਵੇਂ ਆਪਣੀਆਂ ਕਾਪੀਆਂ ਲੈ ਆਓ।", "‘ਦੋਵੇਂ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਹਦਾਇਤ ਦੋ ਜਣਿਆਂ ਨੂੰ ਦਿੱਤੀ ਗਈ ਹੈ।"],
+    ["ਮੇਲੇ ਵਿੱਚ ਮੈਂ ਪਹਿਲੀ ਵਾਰ ਚਰਖਾ ਚਲਾਇਆ।", "‘ਮੈਂ’ ਨਾਲ ਇੱਕ ਜਣਾ ਆਪਣਾ ਤਜਰਬਾ ਦੱਸ ਰਿਹਾ ਹੈ।"],
+    ["ਕੱਲ੍ਹ ਅਸੀਂ ਦੋਵੇਂ ਲਾਇਬ੍ਰੇਰੀ ਜਾਵਾਂਗੀਆਂ।", "ਬੋਲਣ ਵਾਲੀ ਆਪਣੇ ਨਾਲ ਇੱਕ ਹੋਰ ਜਣੀ ਨੂੰ ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ।"],
+    ["ਰਵੀ, ਤੂੰ ਇਹ ਚਿੱਤਰ ਕਦੋਂ ਬਣਾਇਆ ਸੀ?", "ਸਵਾਲ ਸਿੱਧਾ ਰਵੀ ਨੂੰ ਪੁੱਛਿਆ ਹੈ। ਸੁਣਨ ਵਾਲਾ ਇੱਕ ਜਣਾ ਹੈ।"],
+    ["ਬੱਚਿਓ, ਤੁਸੀਂ ਸਾਰੇ ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੇ ਹੋ ਜਾਓ।", "‘ਬੱਚਿਓ’ ਤੇ ‘ਸਾਰੇ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਗੱਲ ਕਈ ਬੱਚਿਆਂ ਨਾਲ ਹੋ ਰਹੀ ਹੈ।"],
+  ][rank - PERSON_NUMBER_PARADIGMS.length];
   const correct = `${t.personPa} — ${t.numberPa}`;
-  return assemble({ seed, difficulty, familyId: "F03", subtype: "PRONOUN_PERSON_NUMBER", stem: `${t.id === 'PAR-04' ? '“ਤੁਸੀਂ ਸਾਰੇ ਇੱਥੇ ਬੈਠੋ।” ਇਸ ਵਾਕ ਵਿੱਚ ' : ''}ਪੜਨਾਂਵ ‘${t.labelPa}’ ਦਾ ਪੁਰਖ ਅਤੇ ਵਚਨ ਚੁਣੋ।`, correctAnswer: correct, distractors: PERSON_NUMBER_PARADIGMS.map((x) => `${x.personPa} — ${x.numberPa}`).filter((x) => x !== correct), explanation: `‘${t.labelPa}’ ${t.id === "PAR-01" || t.id === "PAR-02" ? "ਬੋਲਣ ਵਾਲੇ" : "ਸੁਣਨ ਵਾਲੇ"} ਲਈ ਵਰਤਿਆ ਗਿਆ ਹੈ। ${t.id === "PAR-04" ? "‘ਸਾਰੇ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਗੱਲ ਕਈ ਜਣਿਆਂ ਨਾਲ ਹੋ ਰਹੀ ਹੈ। " : ""}ਇਸ ਲਈ ਸਹੀ ਉੱਤਰ ਹੈ ${correct}।`, authorityIds: [t.id] });
+  return assemble({ seed, difficulty, familyId: "F03", subtype: "PRONOUN_PERSON_NUMBER", stem: example ? `“${example[0]}” ਇਸ ਵਾਕ ਵਿੱਚ ‘${t.labelPa}’ ਕਿਹੜੇ ਪੁਰਖ ਤੇ ਵਚਨ ਵਿੱਚ ਵਰਤਿਆ ਗਿਆ ਹੈ?` : `${t.id === 'PAR-04' ? '“ਤੁਸੀਂ ਸਾਰੇ ਇੱਥੇ ਬੈਠੋ।” ਇਸ ਵਾਕ ਵਿੱਚ ' : ''}ਪੜਨਾਂਵ ‘${t.labelPa}’ ਦਾ ਪੁਰਖ ਅਤੇ ਵਚਨ ਚੁਣੋ।`, correctAnswer: correct, distractors: PERSON_NUMBER_PARADIGMS.map((x) => `${x.personPa} — ${x.numberPa}`).filter((x) => x !== correct), explanation: example ? `${example[1]} ਇਸ ਲਈ ‘${t.labelPa}’ ਦਾ ਪੁਰਖ ਤੇ ਵਚਨ ਹੈ — ${correct}।` : `‘${t.labelPa}’ ${t.id === "PAR-01" || t.id === "PAR-02" ? "ਬੋਲਣ ਵਾਲੇ" : "ਸੁਣਨ ਵਾਲੇ"} ਲਈ ਵਰਤਿਆ ਗਿਆ ਹੈ। ${t.id === "PAR-04" ? "‘ਸਾਰੇ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਗੱਲ ਕਈ ਜਣਿਆਂ ਨਾਲ ਹੋ ਰਹੀ ਹੈ। " : ""}ਇਸ ਲਈ ਸਹੀ ਉੱਤਰ ਹੈ ${correct}।`, authorityIds: [t.id] });
 }
 export function generateCP003F04(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP003 F04 supports Medium only");
@@ -320,7 +331,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
         ? "‘" + word + "’ " + forms[i % 4] + " ਹੈ। ਇਸ ਲਈ ‘" + base + "’ ਦਾ ਸੰਬੰਧ ਰੂਪ ‘" + correctAnswer + "’ ਹੋਵੇਗਾ।"
         : "‘" + base + "’ ਨਾਲ ‘ਨੂੰ’ ਜੋੜਨ ਵੇਲੇ ‘" + correctAnswer + "’ ਰੂਪ ਵਰਤਦੇ ਹਾਂ।";
       return assemble({...common, stem: "“" + sentence + "”\n‘" + base + "’ ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।",
-        correctAnswer, distractors: choices.filter(v => v !== correctAnswer),
+        correctAnswer, distractors: [...new Set(choices.filter(v => v !== correctAnswer))],
         explanation: sentence.replace("___", correctAnswer) + " " + why, authorityIds: ["CP003-" + id]});
     }
     const [a,b] = pairTasks[familyId][i]!;
@@ -334,7 +345,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
 }
 
 export function getCP003BreadthReport() {
-  const capacities = { ...contextLimits, F01: 225, F02: 60, F03: PERSON_NUMBER_PARADIGMS.length, F04: 225, F05: 5 * choose(45, 3) * 180, F06: 60, F07: CP003_PRONOUN_INFLECTION_AUTHORITY_COUNT, F08: REVERSE_INFLECTIONS.length, F09: 5 * choose(45, 2), F10: 1500, F11: 225 * 60, F12: choose(5, 3) * 45 * 45 * 45 } as const;
+  const capacities = { ...contextLimits, F01: 225, F02: 60, F03: PERSON_NUMBER_PARADIGMS.length * 3, F04: 225, F05: 5 * choose(45, 3) * 180, F06: 60, F07: CP003_PRONOUN_INFLECTION_AUTHORITY_COUNT, F08: REVERSE_INFLECTIONS.length, F09: 5 * choose(45, 2), F10: 1500, F11: 225 * 60, F12: choose(5, 3) * 45 * 45 * 45 } as const;
   return { nounAuthorityCount: CP003_NOUN_AUTHORITIES.length, pronounContextAuthorityCount: CP003_PRONOUN_CONTEXTS.length, pronounInflectionAuthorityCount: CP003_PRONOUN_INFLECTION_AUTHORITY_COUNT, totalAtomicAuthorities: CP003_NOUN_AUTHORITIES.length + CP003_PRONOUN_CONTEXTS.length + CP003_PRONOUN_INFLECTION_AUTHORITY_COUNT + contextCount, nounCategoryCount: NOUN_CATEGORIES.length, pronounCategoryCount: PRONOUN_CATEGORIES.length, familyCount: 19, capacities, totalSemanticCapacity: Object.values(capacities).reduce((sum, value) => sum + value, 0) } as const;
 }
 

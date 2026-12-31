@@ -55,7 +55,7 @@ for (const q of all) {
 }
 
 assert.equal(CP017_FAMILIES.length,32);
-assert.equal(CP017_CAPACITY,1258);
+assert.equal(CP017_CAPACITY,1437);
 assert.equal(new Set(all.map(q=>q.stem.normalize("NFC").replace(/\s+/gu," "))).size,all.length);
 const slots=[0,0,0,0], groups=new Set<string>(), orders=new Set<string>(), claims=new Set<string>();
 const labels=["ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ","ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਸੁਰ","ਨਾਸਿਕੀ"];
@@ -104,7 +104,14 @@ for(const f of CP017_FAMILIES){
       case "F23":assert.equal(a,words.map(w=>placeOf(w[0]!)).join(" / "));break;
       case "F24":assert.equal(a,words.map(kind).join(" / "));break;
       case "F25":assert.equal(a,["ਨਾਸਿਕਤਾ","ਦੁੱਤਤਾ","ਰਗੜਵਾਂ ਵਿਅੰਜਨ","ਡੱਕਵਾਂ ਵਿਅੰਜਨ","ਸੁਰ","ਬਲ"][i<8?Math.floor(i/4):2+Math.floor((i-8)/2)]);break;
-      case "F26":assert.equal(a,q.stem.includes("ਸੁਤੰਤਰ")||q.stem.includes("ਇਕੱਲਾ")?words[0]:"-ਆਂ");break;
+      case "F26":
+        if(i>=12){
+          const plural=words[i%2===0?1:0]!;
+          const ending=plural.endsWith("ਵਾਂ")?"ਵਾਂ":"ਆਂ";
+          const base=plural.slice(0,-ending.length);
+          assert.equal(a,i%2===0?"-"+ending:base+" + "+ending);break;
+        }
+        assert.equal(a,q.stem.includes("ਸੁਤੰਤਰ")||q.stem.includes("ਇਕੱਲਾ")?words[0]:"-ਆਂ");break;
       case "F28":{
         const invalid=q.options.filter(o=>{const [place,d]=o.split(" — ");return speech(place!)!==d;});
         assert.deepEqual(invalid,[a]);break;
@@ -157,6 +164,6 @@ assert.equal(wordPairs.size,220);
 assert.equal(pairs.size,105);
 for(const [i,a] of targets.entries())for(const b of targets.slice(i+1))
   assert(pairs.has([a,b].sort().join("|")));
-assert.equal(CP017_AUTHORITY_COUNT,316);
-assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,321);
+assert.equal(CP017_AUTHORITY_COUNT,360);
+assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,365);
 console.log(`CP017 passed: ${all.length} questions in ${CP017_FAMILIES.length} families`);

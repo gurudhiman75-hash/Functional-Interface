@@ -59,6 +59,8 @@ export type QuestionStudioGenerationRequest = {
   pgkExcludedQuestionIds?: ReadonlySet<string>;
   /** Server-only content keys for fresh Punjabi Grammar draws. */
   punExcludedKeys?: readonly string[];
+  /** Return a shorter batch on exhaustion, including zero when fully used. */
+  punAllowPartial?: boolean;
   runtimeMode?: string;
   canonicalProblemId?: string;
   questionLanguageId?: string;

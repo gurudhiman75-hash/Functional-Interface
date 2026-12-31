@@ -74,6 +74,8 @@ function fractionNote(f: ReturnType<typeof fraction>): string {
 const MONTH_SETS: number[][] = [];
 for (let a = 0; a < 12; a++) for (let b = a + 1; b < 12; b++)
   for (let c = b + 1; c < 12; c++) for (let d = c + 1; d < 12; d++) MONTH_SETS.push([a, b, c, d]);
+const seasonContrasts=createRng("CP015-seasons").shuffle(DESI_MONTHS.flatMap((_,x)=>
+  DESI_MONTHS.flatMap((_,y)=>y>x && (x>>1)!==(y>>1) ? [[x,y] as const] : [])));
 const numberSets = MONTH_SETS.filter(set=>set[3]!<NINES.length).map(set=>set.map(k=>NINES[k]!));
 
 // Cycle through all 23 non-chronological permutations.
@@ -133,18 +135,47 @@ export const CP015_FAMILIES = [
       explanation: `‘${f.words}’ ਨੂੰ ਅੰਕਾਂ ਵਿੱਚ ਇਉਂ ਲਿਖਾਂਗੇ।\n${f.whole} + ${PARTS[f.part]} = ${f.text}`, authorityIds: [`CP015-FRC-${f.text}`],
     };
   }),
-  family("F06", "DESI_MONTH_SPAN", "Medium", 24, (i) => {
+  family("F06", "DESI_MONTH_SPAN", "Medium", 60, (i) => {
     const m = month(i), k = i % 12, near = [k - 2, k - 1, k + 1, k + 2].map(month);
     const span = (x: typeof m) => `ਅੱਧ ${x.from} ਤੋਂ ਅੱਧ ${x.to}`;
+    if (i>=24) {
+      const before=month(k-1);
+      const both=i>=48;
+      const describe=(j:number)=>both ? month(j-1).name+" / "+month(j).name : month(j).name;
+      const target=i<36?k-1:k;
+      const prompt=i<36?`${m.from} ਦੇ ਪਹਿਲੇ ਹਫ਼ਤੇ`:i<48?`${m.from} ਦੇ ਆਖ਼ਰੀ ਹਫ਼ਤੇ`:m.from+" ਦੇ ਸ਼ੁਰੂ ਤੇ ਅੰਤ";
+      return {
+        stem:both ? `${prompt} ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਹੁੰਦੇ ਹਨ?` :
+          `${prompt} ਵਿੱਚ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜਾ ਦੇਸੀ ਮਹੀਨਾ ਚੱਲ ਰਿਹਾ ਹੁੰਦਾ ਹੈ?`,
+        correctAnswer:describe(target),
+        distractors:both ? [m.name+" / "+before.name,describe(k-1),describe(k+1)] :
+          [target-1,target+1,target+2].map(describe),
+        explanation:i<36?`${before.name} ਲਗਭਗ ਅੱਧ ${m.from} ਤੱਕ ਚੱਲਦਾ ਹੈ। ਇਸ ਲਈ ਪਹਿਲਾ ਹਫ਼ਤਾ ${before.name} ਵਿੱਚ ਆਉਂਦਾ ਹੈ।`:
+          i<48?`ਅੱਧ ${m.from} ਦੇ ਨੇੜੇ ${m.name} ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਤੇ ਅੱਧ ${m.to} ਤੱਕ ਚੱਲਦਾ ਹੈ। ਇਸ ਲਈ ${m.from} ਦਾ ਆਖ਼ਰੀ ਹਫ਼ਤਾ ${m.name} ਵਿੱਚ ਆਉਂਦਾ ਹੈ।`:
+          `${m.from} ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ${before.name} ਹੁੰਦਾ ਹੈ। ਮਹੀਨੇ ਦੇ ਅੱਧ ਦੇ ਨੇੜੇ ${m.name} ਚੜ੍ਹਦਾ ਹੈ।`,
+        authorityIds:[mon(k-1),mon(k)],
+      };
+    }
     const byName = i < 12;
     return {
       stem: byName ? `${span(m)} ਤੱਕ ਕਿਹੜਾ ਦੇਸੀ ਮਹੀਨਾ ਹੁੰਦਾ ਹੈ?` : `ਦੇਸੀ ਮਹੀਨਾ ‘${m.name}’ ਲਗਭਗ ਕਦੋਂ ਤੋਂ ਕਦੋਂ ਤੱਕ ਹੁੰਦਾ ਹੈ?`,
       correctAnswer: byName ? m.name : span(m), distractors: near.map((x) => byName ? x.name : span(x)),
-      explanation: `‘${m.name}’ ਲਗਭਗ ${span(m)} ਤੱਕ ਹੁੰਦਾ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ${month(k+1).name} ਆਉਂਦਾ ਹੈ।`, authorityIds: [mon(k),mon(k+1)].filter((v,i,ids)=>ids.indexOf(v)===i),
+      explanation: byName ? `ਅੱਧ ${m.from} ਤੋਂ ${m.name} ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਤੇ ਅੱਧ ${m.to} ਤੱਕ ਚੱਲਦਾ ਹੈ।` : `‘${m.name}’ ਲਗਭਗ ${span(m)} ਤੱਕ ਹੁੰਦਾ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ${month(k+1).name} ਆਉਂਦਾ ਹੈ।`, authorityIds: [mon(k),mon(k+1)].filter((v,i,ids)=>ids.indexOf(v)===i),
     };
   }),
-  family("F07", "DESI_MONTH_POSITION", "Medium", 36, (i) => {
+  family("F07", "DESI_MONTH_POSITION", "Medium", 60, (i) => {
     const k = i % 12, kind = Math.floor(i / 12), m = month(k);
+    if(kind>=3){
+      const step=kind===3?1:-1;
+      const chain=[0,1,2].map(n=>month(k+step*n).name);
+      return {
+        stem:kind===3?`${m.name} ਤੋਂ ਦੋ ਮਹੀਨੇ ਬਾਅਦ ਕਿਹੜਾ ਦੇਸੀ ਮਹੀਨਾ ਆਉਂਦਾ ਹੈ?`:
+          `${m.name} ਤੋਂ ਦੋ ਮਹੀਨੇ ਪਹਿਲਾਂ ਕਿਹੜਾ ਦੇਸੀ ਮਹੀਨਾ ਸੀ?`,
+        correctAnswer:chain[2]!,distractors:[1,-1,3].map(n=>month(k+step*n).name),
+        explanation:`${m.name} ਤੋਂ ${step===1?"ਅੱਗੇ":"ਪਿੱਛੇ"} ਗਿਣਿਆਂ ਪਹਿਲਾਂ ${chain[1]} ਤੇ ਫਿਰ ${chain[2]} ਆਉਂਦਾ ਹੈ।`,
+        authorityIds:[mon(k),mon(k+step),mon(k+2*step)],
+      };
+    }
     const answer = kind === 0 ? month(k - 1) : kind === 1 ? month(k + 1) : m;
     const at = DESI_MONTHS.indexOf(answer);
     return {
@@ -155,23 +186,43 @@ export const CP015_FAMILIES = [
       ][kind]!,
       correctAnswer: answer.name,
       distractors: [at - 3, at - 2, at - 1, at + 1, at + 2, at + 3].map(month).filter((x) => x !== m || kind === 2).map((x) => x.name),
-      explanation: kind === 0 ? `‘${answer.name}’ ਤੋਂ ਬਾਅਦ ‘${m.name}’ ਆਉਂਦਾ ਹੈ।`
+      explanation: kind === 0 ? `‘${m.name}’ ਤੋਂ ਇੱਕ ਮਹੀਨਾ ਪਿੱਛੇ ਜਾਈਏ ਤਾਂ ‘${answer.name}’ ਆਉਂਦਾ ਹੈ।`
         : kind === 1 ? `‘${m.name}’ ਤੋਂ ਬਾਅਦ ‘${answer.name}’ ਆਉਂਦਾ ਹੈ।`
         : `${YEAR_NOTE} ਇਸ ਕ੍ਰਮ ਵਿੱਚ ${ORDINALS[k]} ਮਹੀਨਾ ‘${m.name}’ ਹੈ।`,
       authorityIds: [mon(k),mon(at)].filter((v,i,ids)=>ids.indexOf(v)===i),
     };
   }),
-  family("F08", "MONTHS_AND_SEASON", "Medium", 12, (i) => {
+  family("F08", "MONTHS_AND_SEASON", "Medium", 52, (i) => {
     const s = i % 6, pair = (x: number) => `${month(2 * x).name}-${month(2 * x + 1).name}`;
+    if(i>=12){
+      const offset=i-12;
+      const k=offset%12;
+      const a=Math.floor(k/2);
+      const intro="ਰਵਾਇਤੀ ਛੇ ਰੁੱਤਾਂ ਦੀ ਵੰਡ ਅਨੁਸਾਰ ";
+      if(offset<12) return {
+        stem:intro+month(k).name+" ਕਿਸ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+        correctAnswer:SEASONS[a]!,distractors:SEASONS.filter((_,j)=>j!==a),
+        explanation:`${month(k).name} ${SEASONS[a]} ਰੁੱਤ ਦਾ ${k%2?"ਦੂਜਾ":"ਪਹਿਲਾ"} ਮਹੀਨਾ ਹੈ। ਇਸ ਰੁੱਤ ਦੇ ਦੋ ਮਹੀਨੇ ${month(2*a).name} ਤੇ ${month(2*a+1).name} ਹਨ।`,
+        authorityIds:[mon(k),"CP015-SEA-"+(a+1)],
+      };
+      // Distinct unordered pairs only. Skip pairs from the same season.
+      const [x,y]=seasonContrasts[offset-12]!;
+      const u=Math.floor(x/2),v=Math.floor(y/2);
+      const label=(r:number,t:number)=>SEASONS[r]+" / "+SEASONS[t];
+      return {stem:intro+`${month(x).name} ਤੇ ${month(y).name} ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਰੁੱਤਾਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?`,
+        correctAnswer:label(u,v),distractors:[label(v,u),label(u,u),label(v,v)],
+        explanation:`${month(x).name} ਦਾ ਜੋੜਾ ${month(x^1).name} ਨਾਲ ਬਣਦਾ ਹੈ। ਇਹ ${SEASONS[u]} ਰੁੱਤ ਦੇ ਮਹੀਨੇ ਹਨ। ${month(y).name} ਤੇ ${month(y^1).name} ${SEASONS[v]} ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।`,
+        authorityIds:[mon(x),mon(y),"CP015-SEA-"+(u+1),"CP015-SEA-"+(v+1)]};
+    }
     const rest = SEASONS.map((_, x) => x).filter((x) => x !== s);
     return {
       stem: "ਰਵਾਇਤੀ ਛੇ ਰੁੱਤਾਂ ਦੀ ਵੰਡ ਅਨੁਸਾਰ "+(i < 6 ? `ਦੇਸੀ ਮਹੀਨੇ ${pair(s)} ਕਿਹੜੀ ਰੁੱਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?` : `${SEASONS[s]} ਰੁੱਤ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨਿਆਂ ਵਿੱਚ ਆਉਂਦੀ ਹੈ?`),
       correctAnswer: i < 6 ? SEASONS[s]! : pair(s), distractors: rest.map((x) => i < 6 ? SEASONS[x]! : pair(x)),
-      explanation: `${pair(s)} ਵਿੱਚ ${SEASONS[s]} ਰੁੱਤ ਹੁੰਦੀ ਹੈ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਅਗਲੀ ਰੁੱਤ ${SEASONS[(s+1)%6]} ਹੈ, ਜੋ ${pair((s+1)%6)} ਵਿੱਚ ਆਉਂਦੀ ਹੈ।`,
+      explanation: i>=6 ? `${SEASONS[s]} ਰੁੱਤ ਦਾ ਪਹਿਲਾ ਮਹੀਨਾ ${month(2*s).name} ਅਤੇ ਦੂਜਾ ${month(2*s+1).name} ਹੈ।` : `${pair(s)} ਵਿੱਚ ${SEASONS[s]} ਰੁੱਤ ਹੁੰਦੀ ਹੈ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਅਗਲੀ ਰੁੱਤ ${SEASONS[(s+1)%6]} ਹੈ, ਜੋ ${pair((s+1)%6)} ਵਿੱਚ ਆਉਂਦੀ ਹੈ।`,
       authorityIds: [`CP015-SEA-${s + 1}`,`CP015-SEA-${(s+1)%6+1}`],
     };
   }),
-  family("F09","NUMBER_PAIR_AUDIT","Medium",32,(i)=>{
+  family("F09","NUMBER_PAIR_AUDIT","Medium",numberSets.length,(i)=>{
     const wrong=i%2===1;
     const values=createRng("pair"+i).shuffle(numberSets[(i*17)%numberSets.length]!);
     const [n,a,b,c]=values as [number,number,number,number];
@@ -181,12 +232,12 @@ export const CP015_FAMILIES = [
       stem:`${createRng("nine"+i).shuffle(values).join(", ")} ਵਿੱਚੋਂ ਕਿਹੜੀ ਸੰਖਿਆ ਦਾ ਸ਼ਬਦ-ਰੂਪ ${wrong?"ਗ਼ਲਤ":"ਸਹੀ"} ਦਿੱਤਾ ਗਿਆ ਹੈ?`,
       correctAnswer:label(n,wrong?mismatch:n),
       distractors:wrong?[label(a,a),label(b,b),label(c,c)]:[label(a,b),label(b,c),label(c,a)],
-      explanation:wrong?`${n} ਦਾ ਸਹੀ ਰੂਪ ‘${word(n)}’ ਹੈ। ‘${word(mismatch)}’ ਤਾਂ ${mismatch} ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।`:
+      explanation:wrong?`${n} ਦਾ ਸਹੀ ਰੂਪ ‘${word(n)}’ ਹੈ। ‘${word(mismatch)}’ ਤਾਂ ${mismatch} ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਬਾਕੀ ਤਿੰਨ ਸੰਖਿਆਵਾਂ ${a}, ${b} ਤੇ ${c} ਦੇ ਸ਼ਬਦ-ਰੂਪ ਸਹੀ ਹਨ।`:
         `${numberNote(n)} ਬਾਕੀ ਜੋੜਿਆਂ ਦੇ ਸਹੀ ਰੂਪ ਹਨ — ${label(a,a)}, ${label(b,b)}, ${label(c,c)}।`,
       authorityIds:(wrong?[...values,mismatch]:values).map(num),
     };
   }),
-  family("F10","DESI_MONTH_ORDER","Hard",48,(i)=>{
+  family("F10","DESI_MONTH_ORDER","Hard",MONTH_SETS.length,(i)=>{
     const set=MONTH_SETS[(i*103+17)%MONTH_SETS.length]!;
     const names=set.map(k=>month(k).name);
     const show=(order:readonly number[])=>order.map(k=>names[k]!).join(", ");

@@ -69,6 +69,31 @@ const triples=groups.map((n,k)=>{
   return item(lines(indices.map(i=>words[i]![4]),"ਤਿੰਨਾਂ ਵਾਕਾਂ ਦੀਆਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।"),
     alternatives,indices.map((i,j)=>(j+1)+". "+note(i)).join("\n"),...indices.map(wordId));
 });
+// Use the paired vocabulary in new situations, with each alternate checked against its own context.
+const extraContexts=[
+  ["ਉਸ ਨੇ ਵਿਦੇਸ਼ ਵਿੱਚ ਪੂਰਾ ਇੱਕ ___ ਬਿਤਾਇਆ।","ਨਾਨੀ ਨੇ ਠੰਢ ਲੱਗਣ ਉੱਤੇ ___ ਲਪੇਟ ਲਈ।"],
+  ["ਸਕੂਲ ਦੇ ਸਮਾਗਮ ਵਿੱਚ ਪੁਰਾਣੇ ਸਾਥੀਆਂ ਦਾ ___ ਹੋਇਆ।","ਬੁਰਸ਼ ਨਾਲ ਜੁੱਤੀ ਉੱਤੇ ਲੱਗੀ ___ ਹਟਾਓ।"],
+  ["ਉਸ ਨੇ ਅਰਜ਼ੀ ਲਿਖਣ ਲਈ ___ ਪੰਨਾ ਕੱਢਿਆ।","ਬਿਨਾਂ ਖੰਡ ਤੋਂ ਕੌਫ਼ੀ ਦਾ ਸੁਆਦ ਮੈਨੂੰ ___ ਲੱਗਿਆ।"],
+  ["ਗੱਡੀ ਨੂੰ ਧੱਕਾ ਲਾਉਣ ਲਈ ਸਾਰਿਆਂ ਨੇ ਰਲ ਕੇ ___ ਲਾਇਆ।","ਬੱਚੇ ਦੀ ਚਿੱਤਰਕਾਰੀ ਵੇਖ ਕੇ ਮਾਂ ਨੇ ਕਿਹਾ, ‘___ ਓਏ!’"],
+] as const;
+extraContexts.forEach(([x,y],k)=>{
+  const a=2*k,b=a+1;
+  const complete=(s:string,i:number)=>s.replace("___",word(i));
+  pairedGaps.push(item(lines([y,x],"ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕ ਲਈ ਢੁਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।"),
+    pair(word(b),word(a),word(a),word(b)),complete(y,b)+" "+complete(x,a)+" "+contrast(a),wordId(a),wordId(b)));
+  const v=[2,0,3,1][k]!;
+  verdict.push(item(lines([complete(x,v<2?a:b),complete(y,v%2===0?b:a)],"ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਸ਼ਬਦ ਦੀ ਚੋਣ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਸਹੀ ਹੈ?"),
+    [verdicts[v]!,...verdicts.filter((_,i)=>i!==v)],"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ "+note(a)+" ਦੂਜੇ ਵਿੱਚ "+note(b),wordId(a),wordId(b)));
+  const ids=[a+1-k%2,a+10,a+17,a+24];
+  const opts=ids.map((i,j)=>word(i)+" — "+meaning(j?i:i^1));
+  mismatch.push(item(lines(createRng("extra-mismatch"+k).shuffle(opts),"ਕਿਹੜਾ ਸ਼ਬਦ ਆਪਣੇ ਸਹੀ ਅਰਥ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ?"),
+    opts,note(ids[0]!)+" "+note(ids[0]!^1),...ids.map(wordId)));
+  const third=(a+2)%8;
+  const seq=[a,third,b];
+  triples.push(item(lines([x,extraContexts[third/2]![0],y],"ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਸ਼ਬਦਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।"),
+    [0,3,5,6].map(mask=>seq.map((i,j)=>word(i^((mask>>j)&1))).join(" / ")),
+    seq.map((i,j)=>(j+1)+". "+note(i)).join("\n"),...seq.map(wordId)));
+});
 const meanings=readings.flatMap(([w,s,t,a,b],i)=>[s,t].map((text,j)=>{
   const other=readings[(i+3)%readings.length]!;
   return item(`“${text}”\nਇੱਥੇ ‘${w}’ ਕਿਸ ਅਰਥ ਵਿੱਚ ਆਇਆ ਹੈ?`,
@@ -82,6 +107,58 @@ const comparisons=readings.flatMap((a,i)=>[1,4].map((step,k)=>{
     readingId(i),readingId(j));
 }));
 
+
+// New illustrations of the twelve recorded sense contrasts, in authority order.
+const illustrations = [["ਮੈਂ ਕਈ ਚਿੱਠੀਆਂ ਭੇਜੀਆਂ ਪਰ ਇੱਕ ਦਾ ਵੀ ਉੱਤਰ ਨਹੀਂ ਆਇਆ।", "ਸਾਡੇ ਪਿੰਡ ਦੇ ਉੱਤਰ ਵੱਲ ਇੱਕ ਝੀਲ ਹੈ।", "ਚਿੱਠੀ ਦੇ ਜਵਾਬ ਦੀ ਉਡੀਕ ਸੀ", "ਝੀਲ ਕਿਹੜੇ ਪਾਸੇ ਹੈ, ਇਹ ਦੱਸਿਆ ਹੈ"],
+  ["ਮਾਂ ਨੇ ਧਾਗੇ ਨੂੰ ਵੱਟ ਦਿੱਤਾ।", "ਬੱਚੇ ਖੇਤ ਦੀ ਵੱਟ ਉੱਤੇ ਤੁਰ ਰਹੇ ਸਨ।", "ਧਾਗੇ ਨੂੰ ਮਰੋੜਿਆ ਗਿਆ", "ਬੱਚੇ ਖੇਤ ਦੇ ਕੰਢੇ ਉੱਤੇ ਤੁਰ ਰਹੇ ਸਨ"],
+  ["ਉਸ ਦੀ ਬਹਾਦਰੀ ਦੀ ਚਰਚਾ ਸਾਰੇ ਜੱਗ ਵਿੱਚ ਹੋਈ।", "ਮੇਜ਼ ਉੱਤੇ ਪਾਣੀ ਦਾ ਜੱਗ ਰੱਖ ਦਿਓ।", "ਚਰਚਾ ਦੂਰ ਤੱਕ ਫੈਲ ਗਈ", "ਪਾਣੀ ਰੱਖਣ ਲਈ ਭਾਂਡਾ ਚਾਹੀਦਾ ਹੈ"],
+  ["ਵਿਆਹ ਵਾਲੇ ਦਿਨ ਵਰ ਨੀਲੀ ਪੱਗ ਬੰਨ੍ਹ ਕੇ ਆਇਆ।", "ਕਹਾਣੀ ਵਿੱਚ ਪਰੀ ਨੇ ਬੱਚੇ ਨੂੰ ਤਿੰਨ ਵਰ ਦਿੱਤੇ।", "ਗੱਲ ਵਿਆਹ ਕਰਵਾਉਣ ਆਏ ਨੌਜਵਾਨ ਦੀ ਹੈ", "ਪਰੀ ਨੇ ਇੱਛਾਵਾਂ ਪੂਰੀਆਂ ਕਰਨ ਦੀ ਦਾਤ ਦਿੱਤੀ"],
+  ["ਪ੍ਰਧਾਨ ਨੇ ਮੀਟਿੰਗ ਦੇ ਅੰਤ ਵਿੱਚ ਪੂਰੀ ਚਰਚਾ ਦਾ ਸਾਰ ਦੱਸਿਆ।", "ਹੜ੍ਹ ਮਗਰੋਂ ਕੋਈ ਵੀ ਪਿੰਡ ਵਾਲਿਆਂ ਦੀ ਸਾਰ ਲੈਣ ਨਾ ਆਇਆ।", "ਪ੍ਰਧਾਨ ਨੇ ਚਰਚਾ ਦੀਆਂ ਮੁੱਖ ਗੱਲਾਂ ਦੁਹਰਾਈਆਂ", "ਹੜ੍ਹ ਪੀੜਤਾਂ ਦਾ ਹਾਲ ਪੁੱਛਣ ਦੀ ਗੱਲ ਹੈ"],
+  ["ਪੁਲ ਉੱਤੇ ਜਾਮ ਲੱਗਣ ਕਾਰਨ ਬੱਸ ਦੇਰ ਨਾਲ ਪਹੁੰਚੀ।", "ਉਸ ਨੇ ਚਾਂਦੀ ਦਾ ਜਾਮ ਸ਼ਰਬਤ ਨਾਲ ਭਰਿਆ।", "ਸੜਕ ਉੱਤੇ ਵਾਹਨ ਰੁਕ ਗਏ ਸਨ", "ਸ਼ਰਬਤ ਇੱਕ ਭਾਂਡੇ ਵਿੱਚ ਪਾਇਆ ਗਿਆ"],
+  ["ਅੱਜ ਅਸੀਂ ਭਾਗ ਕਰਨਾ ਸਿੱਖਿਆ।", "ਇਸ ਪੁਸਤਕ ਦੇ ਚਾਰ ਭਾਗ ਹਨ।", "ਗਣਿਤ ਦੀ ਇੱਕ ਕਿਰਿਆ ਸਿੱਖੀ ਗਈ", "ਪੁਸਤਕ ਨੂੰ ਚਾਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ"],
+  ["ਵੇਲਣੇ ਵਿੱਚੋਂ ਗੰਨੇ ਦਾ ਰਸ ਨਿਕਲਿਆ।", "ਮੈਨੂੰ ਲੋਕ ਗੀਤ ਸੁਣਨ ਵਿੱਚ ਬੜਾ ਰਸ ਆਉਂਦਾ ਹੈ।", "ਗੰਨਾ ਪੀੜ ਕੇ ਤਰਲ ਕੱਢਿਆ ਗਿਆ", "ਗੀਤ ਸੁਣ ਕੇ ਮਨ ਖ਼ੁਸ਼ ਹੁੰਦਾ ਹੈ"],
+  ["ਮੋਚੀ ਦਾ ਤਿੱਖਾ ਸੂਆ ਮੇਰੀ ਉਂਗਲ ਵਿੱਚ ਚੁੱਭ ਗਿਆ।", "ਸੂਆ ਸੁੱਕ ਗਿਆ ਤਾਂ ਕਿਸਾਨਾਂ ਨੂੰ ਸਿੰਜਾਈ ਲਈ ਟਿਊਬਵੈੱਲ ਚਲਾਉਣੇ ਪਏ।", "ਉਂਗਲ ਵਿੱਚ ਸੰਦ ਦੀ ਨੋਕ ਚੁੱਭੀ", "ਸਿੰਜਾਈ ਲਈ ਪਾਣੀ ਦੇ ਵਸੀਲੇ ਦੀ ਗੱਲ ਹੈ"],
+  ["ਜੱਜ ਨੇ ਦੋਵਾਂ ਧਿਰਾਂ ਦਾ ਪੱਖ ਸੁਣਿਆ।", "ਮੱਸਿਆ ਤੋਂ ਬਾਅਦ ਚਾਨਣਾ ਪੱਖ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।", "ਅਦਾਲਤ ਵਿੱਚ ਦੋਵਾਂ ਧਿਰਾਂ ਦੀਆਂ ਦਲੀਲਾਂ ਸੁਣੀਆਂ ਗਈਆਂ", "ਮੱਸਿਆ ਤੋਂ ਪੁੰਨਿਆ ਤੱਕ ਦੇ ਸਮੇਂ ਦੀ ਗੱਲ ਹੈ"],
+  ["ਘਰ ਵਿੱਚ ਅਸੀਂ ਆਪਣੀ ਮਾਂ ਬੋਲੀ ਬੋਲਦੇ ਹਾਂ।", "ਬੋਲੀ ਘੱਟ ਹੋਣ ਕਰਕੇ ਮਾਲਕ ਨੇ ਜ਼ਮੀਨ ਵੇਚਣ ਤੋਂ ਨਾਂਹ ਕਰ ਦਿੱਤੀ।", "ਘਰ ਵਿੱਚ ਗੱਲਬਾਤ ਕਰਨ ਦਾ ਜ਼ਿਕਰ ਹੈ", "ਜ਼ਮੀਨ ਲਈ ਪੇਸ਼ ਕੀਤੀ ਰਕਮ ਮਾਲਕ ਨੂੰ ਘੱਟ ਲੱਗੀ"],
+  ["ਰੁਮਾਲ ਉੱਤੇ ਲਾਲ ਫੁੱਲ ਕੱਢੇ ਹੋਏ ਸਨ।", "ਬੁੱਢੀ ਮਾਂ ਵਿਦੇਸ਼ ਗਏ ਆਪਣੇ ਲਾਲ ਦੀ ਉਡੀਕ ਕਰਦੀ ਰਹੀ।", "ਫੁੱਲਾਂ ਦਾ ਰੰਗ ਦੱਸਿਆ ਗਿਆ", "ਮਾਂ ਆਪਣੇ ਪੁੱਤਰ ਦੇ ਪਰਤਣ ਦੀ ਉਡੀਕ ਕਰ ਰਹੀ ਸੀ"]] as const;
+illustrations.forEach(([left,right,x,y],i)=>{
+  const [w,,,a,b]=readings[i]!;
+  const reverse=i%2===0;
+  twoReadings.push(item(lines(reverse?[right,left]:[left,right],`ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ‘${w}’ ਦੇ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`),
+    reverse?pair(b,a,a,b):pair(a,b,b,a),reverse?y+"। "+x+"।":x+"। "+y+"।",readingId(i)));
+  // Include both same-sense outcomes, so a changed sense cannot be assumed.
+  for(const [s,t,answer,other,why] of [[readings[i]![1],left,a,b,x],[readings[i]![2],right,b,a,y]] as const){
+    twoReadings.push(item(lines([s,t],`ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ‘${w}’ ਦਾ ਅਰਥ ਕ੍ਰਮਵਾਰ ਦੱਸੋ।`),
+      pair(answer,answer,other,other),why+`। ਇੱਥੇ ਵੀ ਪਹਿਲੇ ਵਾਕ ਵਾਂਗ ‘${w}’ ਦਾ ਅਰਥ ‘${answer}’ ਹੈ।`,readingId(i)));
+  }
+  for(const n of [0,1]){
+    const [text,why,answer,alt]=n?[right,y,b,a] as const:[left,x,a,b] as const;
+    const other=readings[(i+5)%12]!;
+    meanings.push(item(`“${text}”
+ਇਸ ਵਾਕ ਵਿੱਚ ‘${w}’ ਦਾ ਕੀ ਅਰਥ ਹੈ?`,
+      [answer,alt,other[3],other[4]],why+`। ਇੱਥੇ ‘${w}’ ਦਾ ਭਾਵ ‘${answer}’ ਹੈ।`,readingId(i)));
+    const j=(i+(n?5:2))%12;
+    const row=illustrations[j]!, target=readings[j]!, m=(i+n)%2;
+    comparisons.push(item(lines([text,row[m]!],`‘${w}’ ਅਤੇ ‘${target[0]}’ ਦੇ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`),
+      pair(answer,target[3+m]!,alt,target[4-m]!),"1. "+why+"।\n2. "+row[m+2]+"।",readingId(i),readingId(j)));
+  }
+});
+
+const additionalPairs=[
+ [0,"ਯਾਤਰੀ ਨੇ ਉੱਤਰ ਵੱਲ ਪੈਂਦੀ ਸੜਕ ਫੜੀ।","ਮੇਰੇ ਸੁਨੇਹੇ ਦਾ ਉੱਤਰ ਹੁਣੇ ਆਇਆ।","ਸੜਕ ਦੀ ਦਿਸ਼ਾ ਦੱਸੀ ਹੈ","ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਮਿਲਿਆ ਹੈ"],
+ [2,"ਬੱਚੇ ਨੇ ਖ਼ਾਲੀ ਜੱਗ ਵਿੱਚ ਲੱਸੀ ਪਾਈ।","ਉਸ ਨੇ ਸਾਰੇ ਜੱਗ ਦੀ ਸੈਰ ਕਰਨ ਦਾ ਸੁਪਨਾ ਵੇਖਿਆ।","ਲੱਸੀ ਰੱਖਣ ਵਾਲਾ ਭਾਂਡਾ ਹੈ","ਸੈਰ ਪੂਰੀ ਦੁਨੀਆ ਦੀ ਕਰਨੀ ਹੈ"],
+ [5,"ਮੇਜ਼ਬਾਨ ਨੇ ਮਹਿਮਾਨਾਂ ਲਈ ਕੱਚ ਦੇ ਜਾਮ ਮੰਗਵਾਏ।","ਟ੍ਰੈਫਿਕ ਜਾਮ ਕਾਰਨ ਅਸੀਂ ਪੈਦਲ ਤੁਰ ਪਏ।","ਮਹਿਮਾਨਾਂ ਲਈ ਪੀਣ ਵਾਲੇ ਭਾਂਡੇ ਚਾਹੀਦੇ ਹਨ","ਵਾਹਨ ਅੱਗੇ ਨਹੀਂ ਵਧ ਰਹੇ ਸਨ"],
+ [7,"ਸਰੋਤਿਆਂ ਨੂੰ ਕਥਾ ਸੁਣ ਕੇ ਬਹੁਤ ਰਸ ਆਇਆ।","ਗੁੜ ਬਣਾਉਣ ਲਈ ਗੰਨੇ ਦਾ ਰਸ ਕੜਾਹੇ ਵਿੱਚ ਉਬਾਲਿਆ ਜਾਂਦਾ ਹੈ।","ਕਥਾ ਸੁਣ ਕੇ ਸਰੋਤੇ ਖ਼ੁਸ਼ ਹੋਏ","ਗੁੜ ਬਣਾਉਣ ਲਈ ਗੰਨੇ ਦਾ ਤਰਲ ਉਬਾਲਿਆ ਗਿਆ"],
+] as const;
+additionalPairs.forEach(([i,s,t,x,y])=>{
+ const [w,,,a,b]=readings[i]!;
+ twoReadings.push(item(lines([s,t],`ਦੋਵਾਂ ਮਿਸਾਲਾਂ ਵਿੱਚ ‘${w}’ ਦੇ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`),pair(b,a,a,b),x+"। "+y+"।",readingId(i)));
+ const other=readings[(i+3)%12]!;
+ meanings.push(item(`“${s}”\nਇੱਥੇ ‘${w}’ ਦਾ ਕੀ ਭਾਵ ਹੈ?`,[b,a,other[3],other[4]],x+`। ਇਸ ਲਈ ‘${w}’ ਤੋਂ ਭਾਵ ‘${b}’ ਹੈ।`,readingId(i)));
+ const j=(i+3)%readings.length,r=readings[j]!;
+ const [,u,,z]=illustrations[j]!;
+ comparisons.push(item(lines([t,u],`‘${w}’ ਅਤੇ ‘${r[0]}’ ਦੇ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`),pair(a,r[4],b,r[3]),y+"। "+z+"।",readingId(i),readingId(j)));
+});
 
 export const passages: readonly (readonly [string,string,string])[]=[
   ["ਡਾਕੀਏ ਨੇ ਘਰ ਦਾ ___ ਲੱਭਣ ਲਈ ਗੁਆਂਢੀਆਂ ਤੋਂ ਪੁੱਛਿਆ। ਆਖ਼ਰ ਉਸ ਨੇ ਦਾਦੀ ਨੂੰ ਪੁੱਤਰ ਦੀ ___ ਦੇ ਦਿੱਤੀ।","ਪਤਾ","ਚਿੱਠੀ"],

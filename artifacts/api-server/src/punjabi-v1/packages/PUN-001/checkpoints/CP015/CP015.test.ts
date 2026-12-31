@@ -38,7 +38,7 @@ for (const q of all) {
 
 
 assert.equal(CP015_FAMILIES.length,23);
-assert.equal(all.length,1841);
+assert.equal(all.length,2592);
 assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,CP015_AUTHORITY_COUNT);
 for(const variant of ["ਸਿਤੰਬਰ","ਦਿਸੰਬਰ","ਸ਼ੁਕਰਵਾਰ","ਬੁਧਵਾਰ","ਕਤਕ","ਮਘਰ","ਸੌਣ","ਅਸੂ","ਫਗਣ"]){
   assert(!SPELLINGS.some(s=>s.incorrect.some(x=>x.normalize()===variant.normalize())));
@@ -72,10 +72,19 @@ for(const f of CP015_FAMILIES){
       }
       case "F06":{
         const m=DESI_MONTHS[i%12]!;
-        assert.equal(a,i<12?m.name:"ਅੱਧ "+m.from+" ਤੋਂ ਅੱਧ "+m.to);break;
+        const prev=DESI_MONTHS[(i+11)%12]!;
+        assert.equal(a,i<12?m.name:i<24?"ਅੱਧ "+m.from+" ਤੋਂ ਅੱਧ "+m.to:
+          i<36?prev.name:i<48?m.name:prev.name+" / "+m.name);break;
       }
-      case "F07":assert.equal(a,DESI_MONTHS[(i+(i<12?11:i<24?1:0))%12]!.name);break;
-      case "F08":assert.equal(a,i<6?SEASONS[i]:DESI_MONTHS[2*(i-6)]!.name+"-"+DESI_MONTHS[2*(i-6)+1]!.name);break;
+      case "F07":assert.equal(a,DESI_MONTHS[(i+(i<12?11:i<24?1:i<36?0:i<48?2:10))%12]!.name);break;
+      case "F08":{
+        if(i>=12){
+          const seen=q.stem.split(" ").flatMap(w=>DESI_MONTHS.flatMap((m,j)=>m.name===w?[SEASONS[j>>1]]:[]));
+          assert.equal(seen.length,i<24?1:2);
+          assert.equal(a,seen.join(" / "));break;
+        }
+        assert.equal(a,i<6?SEASONS[i]:DESI_MONTHS[2*(i-6)]!.name+"-"+DESI_MONTHS[2*(i-6)+1]!.name);break;
+      }
       case "F10":{
         const order=q.stem.split(" — ")[0]!.split(", ").map(m=>a.split(", ").indexOf(m));
         assert(!order.includes(-1));monthPatterns.add(order.join(""));break;
@@ -89,6 +98,13 @@ for(const f of CP015_FAMILIES){
       case "F13":{
         const time=q.stem.match(/\d+:\d+/)![0];
         const [hour,minute]=time.split(":").map(Number) as [number,number];
+        if(hour>12) {
+          const h=hour-12;
+          const period=hour<16?"ਦੁਪਹਿਰ":hour<20?"ਸ਼ਾਮ":"ਰਾਤ";
+          const expected=minute===15?"ਸਵਾ "+NUMBER_WORDS[h]:"ਪੌਣੇ "+NUMBER_WORDS[h+1];
+          assert.equal(a,period+" ਦੇ "+expected);
+          clockReadings.set(time,period+" "+expected);break;
+        }
         const expected=minute===15?"ਸਵਾ "+NUMBER_WORDS[hour]:
           minute===30?(hour===1?"ਡੇਢ":hour===2?"ਢਾਈ":"ਸਾਢੇ "+NUMBER_WORDS[hour]):
           hour===12?"ਪੌਣਾ ਇੱਕ":"ਪੌਣੇ "+NUMBER_WORDS[hour+1];
@@ -101,27 +117,36 @@ for(const f of CP015_FAMILIES){
         assert.equal(second,["ਪਹਿਲੀ","ਦੂਜੀ","ਤੀਜੀ","ਚੌਥੀ","ਪੰਜਵੀਂ","ਛੇਵੀਂ","ਸੱਤਵੀਂ","ਅੱਠਵੀਂ","ਨੌਵੀਂ","ਦਸਵੀਂ","ਗਿਆਰ੍ਹਵੀਂ","ਬਾਰ੍ਹਵੀਂ"][i]);break;
       case "F16":assert.equal(a,["ਦੋਵੇਂ","ਤਿੰਨੇ","ਚਾਰੇ","ਪੰਜੇ"][i%4]);break;
       case "F17":assert.equal(a,["ਦੁੱਗਣਾ / ਦੁੱਗਣੀ","ਤਿੱਗਣਾ / ਤਿੱਗਣੀ","ਚੌਗੁਣਾ / ਚੌਗੁਣੀ"][i%3]);break;
-      case "F18":assert.equal(a,["ਕਈ ਸੌ","ਕਈ ਹਜ਼ਾਰ","ਲਗਭਗ ਦਸ","ਲਗਭਗ ਵੀਹ","ਕਈ ਦਰਜਨ","ਲਗਭਗ ਪੰਜ"][i]);break;
-      case "F19":assert.equal(a,["ਦੋ","ਛੇ","ਬਾਰਾਂ","ਸੌ"][i]);break;
+      case "F18":assert.equal(a,["ਕਈ ਸੌ","ਕਈ ਹਜ਼ਾਰ","ਲਗਭਗ ਦਸ","ਲਗਭਗ ਵੀਹ","ਕਈ ਦਰਜਨ","ਲਗਭਗ ਪੰਜ","ਲਗਭਗ ਤੀਹ","ਲਗਭਗ ਅੱਠ","ਲਗਭਗ ਪੰਦਰਾਂ","ਲਗਭਗ ਪੰਜਾਹ"][i]);break;
+      case "F19":assert.equal(a,["ਦੋ","ਛੇ","ਬਾਰਾਂ","ਸੌ","ਚੌਵੀ","ਛੇ","ਪੰਜਾਹ","ਅਠਾਰਾਂ","ਦੋ","ਪੰਜ","ਦੋ ਸੌ ਪੰਜ","ਚੌਵੀ"][i]);break;
       case "F20":{
         const days=["ਸੋਮਵਾਰ","ਮੰਗਲਵਾਰ","ਬੁੱਧਵਾਰ","ਵੀਰਵਾਰ","ਸ਼ੁੱਕਰਵਾਰ","ਸ਼ਨਿੱਚਰਵਾਰ","ਐਤਵਾਰ"];
         const today=days.indexOf(q.stem.split(" ")[1]!);
-        assert.equal(a,days[(today+(q.stem.includes("ਸੀ।")?5:2))%7]);break;
+        const gap=i<14?2:NUMBER_WORDS.indexOf(q.stem.split(" ")[5]!);
+        assert(gap>=2&&gap<=5);
+        assert.equal(a,days[(today+7+(q.stem.includes("ਸੀ।")?-gap:gap))%7]);break;
       }
       case "F21":{
         const months=DESI_MONTHS.map(m=>m.name);
         const lines=q.stem.split("\n");
         const [x,y,z]=q.stem.split(/\s+/).filter(v=>months.includes(v)).map(v=>months.indexOf(v));
-        const t=(x!+1)%12===y, u=lines[1]!.includes(SEASONS[Math.floor(z!/2)]!);
+        const t=(x!+(i<24?1:11))%12===y;
+        const u=lines[1]!.includes(SEASONS[Math.floor(z!/2)]!) &&
+          (i<24 || lines[1]!.includes(z!%2?"ਦੂਜਾ":"ਪਹਿਲਾ"));
         assert.equal(a,t?(u?"ਦੋਵੇਂ ਕਥਨ":"ਕੇਵਲ ਪਹਿਲਾ ਕਥਨ"):(u?"ਕੇਵਲ ਦੂਜਾ ਕਥਨ":"ਕੋਈ ਵੀ ਕਥਨ ਨਹੀਂ"));break;
       }
       case "F22":{
         const [w,unit]=a.split(" ");
         assert.equal(NUMBER_WORDS.indexOf(w!)*({"ਹਜ਼ਾਰ":1000,"ਲੱਖ":100000,"ਕਰੋੜ":10000000} as Record<string,number>)[unit!]!,Number(q.stem.replace(/[^0-9]/g,"")));break;
       }
-      case "F23":assert.equal(a,["ਪੋਹ","ਮਾਘ","ਵੈਸਾਖ","ਚੇਤ"][i]);break;
+      case "F23":assert.equal(a,["ਪੋਹ","ਮਾਘ","ਵੈਸਾਖ","ਚੇਤ","ਪਹਿਲੀ ਮਾਘ","ਵੈਸਾਖ ਦੇ ਪਹਿਲੇ ਦਿਨ","ਪੋਹ ਤੇ ਵੈਸਾਖ","ਵੈਸਾਖੀ","ਲੋਹੜੀ — ਮਾਘ ਦਾ ਪਹਿਲਾ ਦਿਨ","ਦੂਜੀ","ਦੋ ਦਿਨ","ਸਿਰਫ਼ ਵੈਸਾਖੀ"][i]);break;
     }
   }
+}
+for(const [family,total] of [["F09",70],["F10",495]] as const){
+ const sets=all.filter(q=>q.metadata.familyId===family).map(q=>family==="F10"
+   ? q.options[q.correctIndex] : q.options.map(x=>x.split(" ")[0]).sort().join(","));
+ assert.equal(new Set(sets).size,total);
 }
 assert.equal(monthPatterns.size,23);
 assert.equal(clockReadings.get("4:45"),"ਪੌਣੇ ਪੰਜ");

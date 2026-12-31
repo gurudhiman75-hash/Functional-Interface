@@ -1,3 +1,4 @@
+import { getPunjabiFamilies, previewPunjabiFamily, type PunjabiFamily } from '@/features/question-studio/api';
 import { QuestionStem } from '@/components/QuestionStem';
 import { DownloadReviewBatch } from '@/features/question-studio/DownloadReviewBatch';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
@@ -773,10 +774,43 @@ export function QuestionStudioCockpitPage() {
   // Queue eligibility affects submission only. Keep the editor's preference across package changes.
   const queueAvailable = !fullCoverage && !!activePackage &&
     (!CHAPTER_ASYNC_ENABLED || isProductionChapterPackage(activePackage));
-  const stagingAsyncSelected = queueAvailable && asyncPreference;
   const [selectedQl, setSelectedQl] = useState('');
-  const qlChoices = useMemo(() => reasoningTypes(activePackage ?? undefined, exam), [activePackage, exam]);
+  const [punFamilies, setPunFamilies] = useState<PunjabiFamily[]>([]);
+  const [punError, setPunError] = useState(false);
+  const [refreshPun, setRefreshPun] = useState(0);
+  const isPunjabiPackage = activePackage?.packageId === 'PUN-001';
+  useEffect(() => {
+    if (!isPunjabiPackage || !canRun) return;
+    let current = true;
+    setPunError(false);
+    getPunjabiFamilies().then(rows => { if (current) setPunFamilies(rows); })
+      .catch(() => { if (current) setPunError(true); });
+    return () => { current = false; };
+  }, [isPunjabiPackage, canRun, refreshPun]);
+  const qlChoices = useMemo(() => isPunjabiPackage ? punFamilies.map(f => f.id)
+    : reasoningTypes(activePackage ?? undefined, exam), [activePackage, exam, isPunjabiPackage, punFamilies]);
   const exactQl = qlChoices.includes(selectedQl) ? selectedQl : '';
+  const punFamily = isPunjabiPackage ? punFamilies.find(f => f.id === exactQl) : undefined;
+  const stagingAsyncSelected = queueAvailable && asyncPreference && !punFamily;
+  const [preview, setPreview] = useState<{ key: string; available: number }>();
+  const previewKey = JSON.stringify([exactQl, difficulty, seed.trim(), refreshPun]);
+  const available = preview?.key === previewKey ? preview.available : undefined;
+  const punBlocked = !!punFamily && (selectedCpIds.size > 0 || !available || available < count || !punFamily.difficulties.includes(difficulty));
+  useEffect(() => {
+    setPreview(undefined);
+    if (!punFamily || !punFamily.difficulties.includes(difficulty) || generating) return;
+    let current = true;
+    const timer = setTimeout(() => {
+      previewPunjabiFamily(punFamily.id, difficulty, seed.trim()).then(result => {
+        if (!current) return;
+        setPreview({ key: previewKey, available: result.availableThisBatch });
+      }).catch(() => { if (current) setPreview({ key: previewKey, available: -1 }); });
+    }, 250);
+    return () => { current = false; clearTimeout(timer); };
+  }, [previewKey, punFamily, difficulty, seed, generating]);
+  useEffect(() => {
+    if (punFamily && available && available > 0 && count > available) setCount(available);
+  }, [punFamily, available, count]);
   useEffect(() => { setSelectedQl(''); }, [packageId, exam]);
   const availableCpIds = useMemo(() => {
     if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.percentageCoverage || activePackage.ratioCoverage) return [];
@@ -821,10 +855,10 @@ export function QuestionStudioCockpitPage() {
   );
   const difficultyFilterSupported = !coveringPercentage && !coveringMixture && !coveringRatio && activePackage?.difficultyFilterSupported !== false;
   const supportedDifficulties = useMemo(
-    () => activePackage?.supportedDifficulties?.length
+    () => punFamily ? punFamily.difficulties : activePackage?.supportedDifficulties?.length
       ? activePackage.supportedDifficulties
       : capabilities.difficulties,
-    [activePackage, capabilities.difficulties],
+    [activePackage, capabilities.difficulties, punFamily],
   );
 
   useEffect(() => {
@@ -1086,7 +1120,7 @@ export function QuestionStudioCockpitPage() {
         count: bulkAsyncMode ? count : Math.min(asyncMode ? limit : capabilities.maxBatchSize, count),
         packageId: activePackage.packageId,
         cpIds: cpIds.length > 0 ? cpIds : undefined,
-        ...(activePackage.engineId === 'reasoning-v1' && exactQl && !cpIds.length ? {questionLanguageId: exactQl} : {}),
+        ...((activePackage.engineId === 'reasoning-v1' || activePackage.packageId === 'PUN-001') && exactQl && !cpIds.length ? {questionLanguageId: exactQl} : {}),
         topic: activePackage.topic,
         subtopic: activePackage.subtopic,
         language: nativeGroupedReview ? 'en' : languages[0],
@@ -1192,7 +1226,7 @@ export function QuestionStudioCockpitPage() {
       }
       // Never replay uncertain failures; a timed-out request may already have
       // saved a review run. Each HTTP request retains the backend <=50 limit.
-      const chunkMax = Math.min(capabilities.maxBatchSize, Math.max(SYNC_CHUNK_TARGET, cpIds.length || 1));
+      const chunkMax = Math.min(capabilities.maxBatchSize, activePackage.packageId === 'PUN-001' && exactQl ? 50 : Math.max(SYNC_CHUNK_TARGET, cpIds.length || 1));
       const requested = count * generationLanguages.length;
       let completed = 0;
       let offset = 0;
@@ -1865,6 +1899,7 @@ export function QuestionStudioCockpitPage() {
             {coverageError && <p>Coverage could not be refreshed.</p>}
             <p className="text-xs text-muted-foreground">Shared across editors. Each template appears once per cycle. Exam ranking and difficulty filters are off. Batches save directly to review.</p>
           </div>}
+          {isPunjabiPackage && punError && <Button variant="outline" onClick={() => setRefreshPun(n => n + 1)}>Retry loading Punjabi QLs</Button>}
           {qlChoices.length > 0 && (
             <Field label="Question type (QL)">
               <Select value={exactQl || 'mix'} onValueChange={value => {
@@ -1874,11 +1909,17 @@ export function QuestionStudioCockpitPage() {
                 <SelectTrigger><SelectValue /></SelectTrigger>
                 <SelectContent>
                   <SelectItem value="mix">Choose CPs or use chapter mix</SelectItem>
-                  {qlChoices.map(id => <SelectItem key={id} value={id}>{id}</SelectItem>)}
+                  {qlChoices.map(id => <SelectItem key={id} value={id}>{id}{isPunjabiPackage && " · " + punFamilies.find(f => f.id === id)?.name}</SelectItem>)}
                 </SelectContent>
               </Select>
             </Field>
           )}
+          {punFamily && <div role="status" className="rounded-md border p-3 text-sm">
+            {available === undefined ? 'Checking availability…' : available < 0 ? 'Availability check failed.' :
+              <>{seed.trim() ? 'Seeded replay · saved questions may repeat' : 'Unused questions'} · <strong>{available === 50 ? '50+' : available}</strong>
+              {available === 0 ? ' · Choose another QL.' : ' · Batch size is capped at ' + available + '.'}</>}
+            <Button variant="ghost" size="sm" onClick={() => setRefreshPun(n => n + 1)}>Refresh</Button>
+          </div>}
           {!exactQl && activePackage && availableCpIds.length > 0 && (
             <div className="rounded-xl border bg-muted/10">
               <div className="flex flex-col gap-3 border-b px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
@@ -1969,7 +2010,7 @@ export function QuestionStudioCockpitPage() {
               </div>
             )}
             <Field label="Languages"><div className="flex min-h-10 flex-wrap items-center gap-3 rounded-md border px-3 py-2">{supportedLanguages.map((entry) => <label key={entry} className="flex items-center gap-2 text-xs"><Checkbox checked={languages.includes(entry)} disabled={generating || bulkBusy || stagingAsyncSubmitting || (languages.length === 1 && languages.includes(entry))} onCheckedChange={(checked) => setLanguages((current) => checked === true ? [...current, entry] : current.filter((value) => value !== entry))} />{LANGUAGE_LABELS[entry] ?? entry}</label>)}</div></Field>
-            <Field label={useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages) ? 'Canonical question groups' : 'Questions per language'}><Input type="number" min={1} max={BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? SYNC_BULK_LIMIT : ASYNC_ENABLED && stagingAsyncSelected ? (CHAPTER_ASYNC_ENABLED ? PRODUCTION_CHAPTER_BATCH_LIMIT : capabilities.maxBatchSize) : SYNC_BULK_LIMIT} value={count} onChange={(event) => setCount(Number(event.target.value) || 1)} /></Field>
+            <Field label={useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages) ? 'Canonical question groups' : 'Questions per language'}><Input type="number" min={1} max={punFamily ? Math.max(1, available ?? 1) : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? SYNC_BULK_LIMIT : ASYNC_ENABLED && stagingAsyncSelected ? (CHAPTER_ASYNC_ENABLED ? PRODUCTION_CHAPTER_BATCH_LIMIT : capabilities.maxBatchSize) : SYNC_BULK_LIMIT} value={count} onChange={(event) => setCount(Number(event.target.value) || 1)} /></Field>
           </div>
           {useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages)
             ? <p className="rounded-lg border border-primary/20 bg-primary/[0.03] px-3 py-2 text-xs">
@@ -2002,7 +2043,7 @@ export function QuestionStudioCockpitPage() {
           )}
           {queuedLanguageRuns.length > 0 && <div role="status" className="flex flex-wrap gap-2 text-xs">{queuedLanguageRuns.map((run) => <Button key={run.id} size="sm" variant="outline" onClick={() => setUrlSearchParams(withStagingResumeRunId(urlSearchParams, run.id), { replace: true })}>{LANGUAGE_LABELS[run.language] ?? run.language}: {run.publicCode}</Button>)}</div>}
           {!ASYNC_ENABLED || !stagingAsyncSelected ? <p className="text-xs text-muted-foreground">
-            Up to {SYNC_BULK_LIMIT} questions per language. Requests are split into review runs of at most {Math.min(capabilities.maxBatchSize, Math.max(SYNC_CHUNK_TARGET, selectedCpIds.size || 1))} questions. Keep this tab open until completion. After a failure, check saved runs before requesting more. No automatic publication.
+            Up to {punFamily ? 50 : SYNC_BULK_LIMIT} questions per language. Requests are split into review runs of at most {Math.min(capabilities.maxBatchSize, punFamily ? 50 : Math.max(SYNC_CHUNK_TARGET, selectedCpIds.size || 1))} questions. Keep this tab open until completion. After a failure, check saved runs before requesting more. No automatic publication.
           </p> : null}
           {BULK_ASYNC_ENABLED && stagingAsyncSelected && (
             <label className="flex items-center gap-2 text-xs">
@@ -2150,7 +2191,7 @@ export function QuestionStudioCockpitPage() {
                   This package uses standard generation. The production queue is unavailable for it.
                 </p>
               )}
-              {ASYNC_ENABLED && queueAvailable && (
+              {ASYNC_ENABLED && queueAvailable && !punFamily && (
                 <label className="flex max-w-80 items-start gap-2 text-xs text-muted-foreground">
                   <Checkbox checked={stagingAsyncSelected}
                     onCheckedChange={(value) => setStagingAsyncSelected(value === true)}
@@ -2158,10 +2199,10 @@ export function QuestionStudioCockpitPage() {
                   <span>{CHAPTER_ASYNC_ENABLED ? `Queue a production chapter review batch (1–${PRODUCTION_CHAPTER_BATCH_LIMIT} questions; subject to server approval; no automatic publication).` : 'Use isolated staging async queue (automatic staging dispatch when Cloud Scheduler and Cloud Tasks are running; normal Generate is unchanged).'}</span>
                 </label>
               )}
-              <Button onClick={() => void handleGenerate()} disabled={loading || generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy || !activePackage || !canRun} className="min-w-44">{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1.5 h-4 w-4" />}{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? 'Working…' : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? 'Create bulk review job' : stagingAsyncSelected && ASYNC_ENABLED ? (CHAPTER_ASYNC_ENABLED ? 'Queue chapter review batch' : 'Queue staging batch') : 'Generate review batch'}</Button>
+              <Button onClick={() => void handleGenerate()} disabled={punBlocked || loading || generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy || !activePackage || !canRun} className="min-w-44">{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1.5 h-4 w-4" />}{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? 'Working…' : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? 'Create bulk review job' : stagingAsyncSelected && ASYNC_ENABLED ? (CHAPTER_ASYNC_ENABLED ? 'Queue chapter review batch' : 'Queue staging batch') : 'Generate review batch'}</Button>
             </div>
           </div>
-          {activePackage && !fullCoverage && <div className="rounded-lg border bg-muted/20 px-3 py-2 text-xs text-muted-foreground"><span className="font-semibold text-foreground">{packageSubject(activePackage)} · {packageMainTopic(activePackage)} · {generationChapter(activePackage)}</span> · {activePackage.packageId} · {selectedCpIds.size > 0 ? `${selectedCpIds.size} selected CP(s)` : `${availableCpIds.length} CP(s), chapter mix`} · {difficultyFilterSupported ? `Difficulty: ${difficulty}` : 'Difficulty: engine managed'} · {activePackage.lifecycleStage ? `Lifecycle: ${activePackage.lifecycleStage.replace(/_/g, ' ')}` : 'Lifecycle: legacy'} · {activePackage.engineId ?? capabilities.defaultGenerationSystem ?? capabilities.generationSystem}</div>}
+          {activePackage && !fullCoverage && <div className="rounded-lg border bg-muted/20 px-3 py-2 text-xs text-muted-foreground"><span className="font-semibold text-foreground">{packageSubject(activePackage)} · {packageMainTopic(activePackage)} · {generationChapter(activePackage)}</span> · {activePackage.packageId} · {punFamily ? punFamily.id : selectedCpIds.size > 0 ? `${selectedCpIds.size} selected CP(s)` : `${availableCpIds.length} CP(s), chapter mix`} · {difficultyFilterSupported ? `Difficulty: ${difficulty}` : 'Difficulty: engine managed'} · {activePackage.lifecycleStage ? `Lifecycle: ${activePackage.lifecycleStage.replace(/_/g, ' ')}` : 'Lifecycle: legacy'} · {activePackage.engineId ?? capabilities.defaultGenerationSystem ?? capabilities.generationSystem}</div>}
         </CardContent>
       </Card>
         </TabsContent>

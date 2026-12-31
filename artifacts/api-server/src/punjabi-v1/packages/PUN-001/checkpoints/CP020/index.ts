@@ -11,7 +11,11 @@ export const CP020_FAMILIES = exercises.map(({ rows, name, difficulty }, index) 
   const subtype =
     ["WORD_ORIGIN_RECOGNITION", "WORD_ORIGIN_APPLICATION", "WORD_ORIGIN_PAIRED"][index] ??
     "WORD_ORIGIN_" + familyId;
-  const positions = createRng(cpId + familyId).shuffle(rows.map((_, i) => i % 4));
+  const initial = index < 22 ? (index === 3 ? 8 : 32) : rows.length;
+  const positions = [
+    ...createRng(cpId + familyId).shuffle(rows.slice(0, initial).map((_, i) => i % 4)),
+    ...createRng(cpId + familyId + "-extra").shuffle(rows.slice(initial).map((_, i) => i % 4)),
+  ];
   const family: PunjabiQuestionFamilyDefinition = {
     familyId,
     name,

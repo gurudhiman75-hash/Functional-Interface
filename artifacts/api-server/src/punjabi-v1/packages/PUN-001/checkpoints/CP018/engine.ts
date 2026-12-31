@@ -1,6 +1,6 @@
 import {separateInstruction} from "../presentation";
 import { createRng } from "../../../../core/deterministic-rng";
-import { practice, objects, classes } from "./practice";
+import { practice, objects, caseCount } from "./practice";
 import { assembleQuestion, ordinal, requireDifficulty, type QuestionDraft } from "../../../../core/assemble-question";
 import type { PunjabiDifficulty } from "../../../../core/types";
 import {
@@ -68,8 +68,20 @@ function alternatives<T>(key:T,pool:readonly T[],seed:string){
   return rng.shuffle([key,...rng.pickDistinct([...pool],3)]);
 }
 export const CP018_FAMILIES = [
-  family("F01", "RAAG_COUNT", "Easy", RAAG_COUNTS.length, (i) => {
-    const r = RAAG_COUNTS[i]!;
+  family("F01", "RAAG_COUNT", "Easy", RAAG_COUNTS.length * 2 + 2, (i) => {
+    const r = RAAG_COUNTS[i % RAAG_COUNTS.length]!;
+    if (i>=8) {
+      const sorted=[...RAAG_COUNTS].sort((a,b)=>i===8?b.count-a.count:a.count-b.count);
+      return {stem:`ਹੇਠ ਲਿਖੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਵਿੱਚੋਂ ਕਿਸ ਦੀ ਬਾਣੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਸਭ ਤੋਂ ${i===8?"ਵੱਧ":"ਘੱਟ"} ਰਾਗਾਂ ਵਿੱਚ ਦਰਜ ਹੈ?`,
+        correctAnswer:sorted[0]!.guruPa,distractors:sorted.slice(1).map(x=>x.guruPa),
+        explanation:sorted.map(x=>x.guruPa+" — "+x.count+" ਰਾਗ").join("। ")+"।",
+        authorityIds:sorted.map(x=>x.id)};
+    }
+    if (i >= RAAG_COUNTS.length) return {
+      stem: `ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਦੀ ਬਾਣੀ ${raags(r.count)} ਦਰਜ ਹੈ?`,
+      correctAnswer: r.guruPa, distractors: RAAG_COUNTS.filter(x => x !== r).map(x => x.guruPa),
+      explanation: `${raags(r.count)} ਦਰਜ ਬਾਣੀ ${r.guruPa} ਦੀ ਹੈ।`, authorityIds: [r.id],
+    };
     return {
       stem: i % 2 ? `${r.guruPa} ਨੇ ਕਿੰਨੇ ਰਾਗਾਂ ਵਿੱਚ ਬਾਣੀ ਰਚੀ?` : `ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ${r.guruPa} ਦੀ ਬਾਣੀ ਕਿੰਨੇ ਰਾਗਾਂ ਵਿੱਚ ਦਰਜ ਹੈ?`,
       correctAnswer: raags(r.count), distractors: RAAG_COUNTS.filter((x) => x !== r).map((x) => raags(x.count)),
@@ -148,7 +160,14 @@ export const CP018_FAMILIES = [
       authorityIds: [`CP018-PPL-${a.m}`, `CP018-PPL-${b.m}`],
     };
   }),
-  family("F13", "MATCH_GURU_AND_RAAGS", "Hard", ORDERS.length, (i) => {
+  family("F13", "MATCH_GURU_AND_RAAGS", "Hard", ORDERS.length+4, (i) => {
+    if(i>=ORDERS.length){
+      const k=i-ORDERS.length, target=RAAG_COUNTS[k]!;
+      const shown=RAAG_COUNTS.map((r,j)=>r.guruPa+" — "+(j===k?RAAG_COUNTS[(j+1)%4]!.count:r.count));
+      return {stem:shown.map((entry,j)=>(j+1)+". "+entry).join("\n")+"\nਰਾਗਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਕਿਹੜਾ ਮੇਲ ਗ਼ਲਤ ਹੈ?",
+        correctAnswer:shown[k]!,distractors:shown.filter((_,j)=>j!==k),
+        explanation:raagNote(target)+" ਬਾਕੀ ਤਿੰਨ ਮੇਲ ਸਹੀ ਹਨ।",authorityIds:RAAG_COUNTS.map(x=>x.id)};
+    }
     const rows = ORDERS[i]!.map((k) => RAAG_COUNTS[k]!), counts = rows.map((r) => r.count);
     return {
       stem: `${rows.map((r, k) => `${k + 1}. ${r.guruPa}`).join("\n")}\nਇਹਨਾਂ ਦੀ ਬਾਣੀ ਦੇ ਰਾਗਾਂ ਦੀ ਗਿਣਤੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?`,
@@ -173,4 +192,4 @@ export const CP018_CAPACITY = CP018_FAMILIES.reduce((n, f) => n + f.semanticCapa
 /** Distinct questions per family inside one batch. */
 export const CP018_BATCH_LIMITS = new Map(CP018_FAMILIES
   .map((f) => [`PUN-001-CP018-${f.familyId}`, f.semanticCapacity] as const));
-export const CP018_AUTHORITY_COUNT=sourceCount+objects.length+classes.length*5;
+export const CP018_AUTHORITY_COUNT=sourceCount+objects.length+caseCount;

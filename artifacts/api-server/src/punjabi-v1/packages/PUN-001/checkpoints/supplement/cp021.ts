@@ -7,7 +7,8 @@ const kind = (i: number) => {
   return rule === "pair" || rule === "relation" ? rule : "sandhi";
 };
 const indices = data.map((_, i) => i);
-const groups = ["sandhi", "pair", "relation"].map((k) => indices.filter((i) => kind(i) === k));
+const baseIndices = indices.slice(0,120);
+const groups = ["sandhi", "pair", "relation"].map((k) => baseIndices.filter((i) => kind(i) === k));
 const word = (i: number) => data[i]![0];
 const cue = (i: number) => data[i]![1];
 const quote = (s: string) => "‘" + s + "’";
@@ -33,9 +34,9 @@ function explain(i: number) {
 }
 const verdicts = ["ਦੋਵੇਂ ਸਹੀ", "ਸਿਰਫ਼ ਪਹਿਲਾ ਸਹੀ", "ਸਿਰਫ਼ ਦੂਜਾ ਸਹੀ", "ਦੋਵੇਂ ਗ਼ਲਤ"];
 const blocks = [
-  indices.slice(0,40),
-  indices.slice(40,80),
-  indices.slice(80),
+  [...indices.slice(0,40),...indices.slice(120,132)],
+  [...indices.slice(40,80),...indices.slice(132,144)],
+  [...indices.slice(80,120),...indices.slice(144)],
 ];
 const skills = [
   ["ਪਛਾਣ", "Easy", "RECOGNITION"],
@@ -47,7 +48,7 @@ const skills = [
 ] as const satisfies readonly (readonly [string, PunjabiDifficulty, string])[];
 
 function build(skill: number, i: number, n: number) {
-  const group = groups.find((g) => g.includes(i))!;
+  const group = i >= 120 ? indices.slice(120) : groups.find((g) => g.includes(i))!;
   const pos = group.indexOf(i);
   const at = (offset: number) => group[(pos + offset) % group.length]!;
   const sandhi = kind(i) === "sandhi";
@@ -113,7 +114,10 @@ export const cp021 = blocks.flatMap((block,part) => skills.map(([name,difficulty
   name: name + " · " + ["੧","੨","੩"][part],
   difficulty,
   subtype: "SANDHI_COMPOUND_" + tag + (part ? "_" + (part+1) : ""),
-  rows: block.map((i,n) => build(skill,i,n)),
+  rows: block.map((i,n) => {
+    const result = build(skill,i,n);
+    return {...result,sources:result.sources.map(sourceId)};
+  }),
 })));
 
 // Two-part forms are a comparison exercise. Full repetition and echo
@@ -124,13 +128,17 @@ export const extraForms = [
   "ਪਾਣੀ-ਵਾਣੀ","ਚਾਹ-ਵਾਹ","ਰੋਟੀ-ਵੋਟੀ","ਕੰਮ-ਵੰਮ","ਕਿਤਾਬ-ਵਿਤਾਬ",
   "ਕੱਪੜੇ-ਵੱਪੜੇ","ਦੁੱਧ-ਵੁੱਧ","ਸਬਜ਼ੀ-ਵਬਜ਼ੀ","ਪੈਸੇ-ਵੈਸੇ","ਫਲ-ਵਲ",
 ];
+extraForms.push("ਕਦਮ-ਕਦਮ","ਦੂਰ-ਦੂਰ","ਬੂੰਦ-ਬੂੰਦ","ਫੋਨ-ਵੋਨ","ਮੇਜ਼-ਵੇਜ਼","ਕੁਰਸੀ-ਵੁਰਸੀ");
 const patterns = [
   ["ਮਾਂ-ਪਿਉ","ਭੈਣ-ਭਰਾ","ਸੱਸ-ਸਹੁਰਾ","ਦਾਦਾ-ਦਾਦੀ","ਨਾਨਾ-ਨਾਨੀ","ਚਾਚਾ-ਚਾਚੀ","ਮਾਮਾ-ਮਾਮੀ","ਧੀ-ਪੁੱਤ","ਪਤੀ-ਪਤਨੀ","ਰਾਜਾ-ਰਾਣੀ"],
   ["ਦਿਨ-ਰਾਤ","ਸੁੱਖ-ਦੁੱਖ","ਚੰਗਾ-ਮਾੜਾ","ਜਿੱਤ-ਹਾਰ","ਲਾਭ-ਹਾਨੀ","ਉੱਚਾ-ਨੀਵਾਂ","ਛੋਟਾ-ਵੱਡਾ","ਅੰਦਰ-ਬਾਹਰ","ਉੱਪਰ-ਹੇਠਾਂ","ਅੱਗੇ-ਪਿੱਛੇ"],
-  extraForms.slice(0,10),extraForms.slice(10),
+  extraForms.slice(0,10),extraForms.slice(10,20),
 ];
 const labels = ["ਦੋ ਰਿਸ਼ਤੇ ਜਾਂ ਪਦਵੀਆਂ","ਵਿਰੋਧੀ ਅਰਥ","ਪੂਰੇ ਸ਼ਬਦ ਦਾ ਦੁਹਰਾਅ","ਪਹਿਲੇ ਸ਼ਬਦ ਦੀ ਗੂੰਜ"];
-const forms = [...data.map((r) => r[0]), ...extraForms];
+// Existing comparison forms own IDs 120–139.
+function sourceId(i:number) { return i<120 ? i : i+20; }
+const forms = [...data.slice(0,120).map(r=>r[0]), ...extraForms.slice(0,20),
+  ...data.slice(120).map(r=>r[0]), ...extraForms.slice(20)];
 const formsByType = patterns.map((group) => group.map((w) => {
   const id = forms.indexOf(w);
   if (id < 0) throw Error("Missing CP021 comparison form: " + w);
@@ -147,6 +155,13 @@ function reason(id: number) {
   ][typeOf(id)]!;
 }
 const targets = createRng("CP021-types").shuffle(formsByType.flat());
+const additions = [["ਤਾਇਆ-ਤਾਈ","ਮਾਸੀ-ਮਾਸੜ","ਪੋਤਾ-ਪੋਤੀ"],["ਸੱਚ-ਝੂਠ","ਕੱਚਾ-ਪੱਕਾ","ਨੇੜੇ-ਦੂਰ"],
+  extraForms.slice(20,23),extraForms.slice(23)].flatMap((list,g)=>list.map(w=>{
+    const id=forms.indexOf(w);
+    formsByType[g]!.push(id);
+    return id;
+  }));
+targets.push(...createRng("CP021-extra").shuffle(additions));
 const countNames = ["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"];
 for (const [stage, difficulty] of (["Easy","Medium","Hard"] as const).entries()) {
   const rows = targets.map((id, i) => {

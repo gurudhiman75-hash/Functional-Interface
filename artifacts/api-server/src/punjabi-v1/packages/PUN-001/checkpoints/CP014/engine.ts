@@ -307,6 +307,22 @@ const contrasts:Readonly<Record<string,readonly [string,string,string,string]>>=
  "TRN-034": ["switched off before cleaning", "switched on before cleaning", "switched off after cleaning", "switched off before use"],
  "TRN-035": ["keep a copy of the receipt", "return a copy of the receipt", "keep the original receipt", "keep a copy of the invoice"],
  "TRN-036": ["approved the proposal unanimously", "rejected the proposal unanimously", "approved the proposal by a narrow majority", "postponed the vote on the proposal"],
+ "TRN-037": ["closes at sunset", "opens at sunset", "closes before sunset", "closes at sunrise"],
+ "TRN-038": ["before noon", "at noon", "after noon", "at midnight"],
+ "TRN-039": ["will reopen next week", "will close next week", "reopened last week", "will reopen tomorrow"],
+ "TRN-040": ["every Monday", "every Friday", "only this Monday", "every morning"],
+ "TRN-041": ["must sign the register", "may sign the register", "must read the register", "must sign the form"],
+ "TRN-042": ["may borrow two books", "must return two books", "may lend two books", "may borrow one book"],
+ "TRN-043": ["Do not block the entrance", "Block the entrance", "Do not block the exit", "Close the gate"],
+ "TRN-044": ["Only members can vote", "All visitors can vote", "Members cannot vote", "Only officials can vote"],
+ "TRN-045": ["opposite the school", "behind the school", "inside the school", "beside the school"],
+ "TRN-046": ["at the reception desk", "at the main gate", "in the storeroom", "at the post office"],
+ "TRN-047": ["near the bridge", "on the bridge", "under the bridge", "beyond the bridge"],
+ "TRN-048": ["in the top drawer", "in the bottom drawer", "on the desk", "under the desk"],
+ "TRN-049": ["Both teams reached the final", "Neither team reached the final", "Only one team reached the final", "Both teams won the final"],
+ "TRN-050": ["Several seats are still vacant", "All seats are vacant", "Only one seat is vacant", "No seats are vacant"],
+ "TRN-051": ["Each child received a pencil", "Each child bought a pencil", "One child received a pencil", "Each child received a pen"],
+ "TRN-052": ["Neither answer is correct", "Both answers are correct", "Only the first answer is correct", "Only the second answer is correct"],
 };
 function reverseChoices(item:CP014TranslationAuthority){
  const row=contrasts[item.id];
@@ -324,15 +340,17 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
    `“${a.punjabi}”\nਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
    `“${a.punjabi}”\nਇਸ ਵਾਕ ਨਾਲ ਅਰਥ ਪੱਖੋਂ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`
   ],i),
-  correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
+  correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa+" ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਇਹ ਭਾਵ ‘"+contrasts[a.id]![0]+"’ ਨਾਲ ਪ੍ਰਗਟ ਹੁੰਦਾ ਹੈ।",authorityIds:[a.id]
  });
 }
 
 function translationPair(en:string,pa:string){return `${en} — ${pa}`;}
+// Keep the error-detection pool restricted to the original comparison sets.
+const errorSets=CP014_TRANSLATION_AUTHORITIES.filter(a=>Number(a.id.slice(4))<=36);
 export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F13");
- const n=CP014_TRANSLATION_AUTHORITIES.length,cap=n*3,r=ord(seed,cap),i=Math.floor(r/3),wrongIndex=r%3;
- const a=CP014_TRANSLATION_AUTHORITIES[i]!,peers=translationPeers(a);
+ const n=errorSets.length,cap=n*3,r=ord(seed,cap),i=Math.floor(r/3),wrongIndex=r%3;
+ const a=errorSets[i]!,peers=translationPeers(a);
  const wrong=a.wrongPunjabi[wrongIndex]!;
  return assemble({
   seed,difficulty,familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",
@@ -409,7 +427,7 @@ export const CP014_FAMILIES=[
  {familyId:"F10",subtype:"PASSAGE_SUPPORTED_STATEMENT",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_SUPPORT_AUTHORITIES.length,generate:generateCP014F10},
  {familyId:"F11",subtype:"CONTROLLED_ENGLISH_TO_PUNJABI_SENTENCE",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length,generate:generateCP014F11},
  {familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length,generate:generateCP014F12},
- {familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",targetDifficulties:["Hard"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length*3,generate:generateCP014F13},
+ {familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",targetDifficulties:["Hard"] as PunjabiDifficulty[],semanticCapacity:errorSets.length*3,generate:generateCP014F13},
  // F14 is the hand-written everyday translation family in ../expansion.
  {familyId:"F15",subtype:"ENGLISH_WORD_TO_PUNJABI",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP014_WORDS.length,generate:generateCP014F15},
  {familyId:"F16",subtype:"PUNJABI_WORD_TO_ENGLISH",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_WORDS.length,generate:generateCP014F16},
