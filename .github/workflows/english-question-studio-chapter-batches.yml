@@ -1,0 +1,45 @@
+name: Validate English Question Studio chapter batches
+
+on:
+  pull_request:
+    branches:
+      - New-main
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths:
+      - artifacts/api-server/src/question-studio/engines/language-v1-adapter.ts
+      - artifacts/api-server/src/question-studio/engines/language-v1-eng003-chapter-mix.test.ts
+      - artifacts/api-server/src/question-studio/engines/*eng003*
+      - artifacts/api-server/src/question-studio/engines/*eng002-cp007-cp008*
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: english-question-studio-chapter-batches-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-english-chapter-batches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm
+        run: corepack enable
+      - name: Install workspace dependencies
+        timeout-minutes: 10
+        run: pnpm install --frozen-lockfile
+      - name: Compile ENG-003 whole-chapter batch tests
+        run: pnpm --dir artifacts/api-server exec esbuild src/question-studio/engines/language-v1-eng003-chapter-mix.test.ts --bundle --platform=node --format=esm --outfile=dist/english-v1/eng-003-chapter-mix.test.mjs
+      - name: Run ENG-003 whole-chapter batch tests
+        run: node artifacts/api-server/dist/english-v1/eng-003-chapter-mix.test.mjs
+      - name: Compile ENG-002 CP007/CP008 adapter tests
+        run: pnpm --dir artifacts/api-server exec esbuild src/question-studio/engines/language-v1-eng002-cp007-cp008-adapter-v1.test.ts --bundle --platform=node --format=esm --outfile=dist/english-v1/eng-002-cp007-cp008-adapter.test.mjs
+      - name: Run ENG-002 CP007/CP008 adapter tests
+        run: node artifacts/api-server/dist/english-v1/eng-002-cp007-cp008-adapter.test.mjs
