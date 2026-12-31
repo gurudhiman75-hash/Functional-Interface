@@ -1,0 +1,3083 @@
+[
+  {
+    "id": 101,
+    "ql": 133,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-133-R01"
+    ],
+    "aliases": [
+      "QL-133-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "According to Census 2011, what was the population of Punjab?",
+      "options": [
+        "About 2.77 crore",
+        "About 1.77 crore",
+        "About 4.77 crore",
+        "About 3.77 crore"
+      ],
+      "explanation": "Punjab's Census 2011 population was 27,743,338, or about 2.77 crore. This figure belongs to the 2011 census snapshot, not a current population estimate."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब की जनसंख्या कितनी थी?",
+      "options": [
+        "लगभग 2.77 करोड़",
+        "लगभग 1.77 करोड़",
+        "लगभग 4.77 करोड़",
+        "लगभग 3.77 करोड़"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब की जनसंख्या 2,77,43,338 थी, यानी लगभग 2.77 करोड़। यह 2011 की जनगणना का आँकड़ा है, वर्तमान जनसंख्या का अनुमान नहीं।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "ਲਗਭਗ 2.77 ਕਰੋੜ",
+        "ਲਗਭਗ 1.77 ਕਰੋੜ",
+        "ਲਗਭਗ 4.77 ਕਰੋੜ",
+        "ਲਗਭਗ 3.77 ਕਰੋੜ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਕੁੱਲ ਅਬਾਦੀ 2,77,43,338 ਸੀ। ਇਸ ਤਰ੍ਹਾਂ ਕਰੋੜਾਂ ਵਿੱਚ ਲਿਖਿਆਂ 2011 ਦੀ ਅਬਾਦੀ ਲਗਭਗ 2.77 ਕਰੋੜ ਬਣਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 133,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-133-R02"
+    ],
+    "aliases": [
+      "QL-133-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was Punjab's population density in Census 2011?",
+      "options": [
+        "951 persons per sq km",
+        "751 persons per sq km",
+        "351 persons per sq km",
+        "551 persons per sq km"
+      ],
+      "explanation": "Punjab recorded a population density of 551 persons per square kilometre in Census 2011. Population density expresses the number of people living per unit of area."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब का जनसंख्या घनत्व कितना था?",
+      "options": [
+        "951 व्यक्ति प्रति वर्ग किमी",
+        "751 व्यक्ति प्रति वर्ग किमी",
+        "351 व्यक्ति प्रति वर्ग किमी",
+        "551 व्यक्ति प्रति वर्ग किमी"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब का जनसंख्या घनत्व 551 व्यक्ति प्रति वर्ग किलोमीटर था। जनसंख्या घनत्व किसी क्षेत्रफल इकाई में रहने वाले लोगों की संख्या बताता है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "951 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "751 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "351 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "551 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਅਬਾਦੀ ਦੀ ਘਣਤਾ ਪਤਾ ਕਰਨ ਲਈ ਕੁੱਲ ਅਬਾਦੀ ਨੂੰ ਵਰਗ ਕਿਲੋਮੀਟਰਾਂ ਵਿੱਚ ਮਾਪੇ ਖੇਤਰਫਲ ਨਾਲ ਵੰਡਦੇ ਹਾਂ। 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਹਰ ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਔਸਤਨ 551 ਲੋਕ ਰਹਿੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-133-R03"
+    ],
+    "aliases": [
+      "QL-133-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Punjab's population grew by approximately what percentage during 2001-2011?",
+      "options": [
+        "3.89%",
+        "33.89%",
+        "13.89%",
+        "23.89%"
+      ],
+      "explanation": "Punjab's decadal population growth during 2001-2011 was 13.89%. It measures the percentage increase between the 2001 and 2011 censuses."
+    },
+    "hi": {
+      "stem": "2001–2011 के दौरान पंजाब की जनसंख्या में लगभग कितने प्रतिशत वृद्धि हुई?",
+      "options": [
+        "3.89%",
+        "33.89%",
+        "13.89%",
+        "23.89%"
+      ],
+      "explanation": "2001 से 2011 के बीच पंजाब की दशकीय जनसंख्या वृद्धि 13.89% थी। यह 2001 और 2011 की जनगणनाओं के बीच जनसंख्या में प्रतिशत वृद्धि को दर्शाती है।"
+    },
+    "pa": {
+      "stem": "2001–2011 ਦੌਰਾਨ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਵਾਧਾ ਹੋਇਆ?",
+      "options": [
+        "3.89%",
+        "33.89%",
+        "13.89%",
+        "23.89%"
+      ],
+      "explanation": "2001 ਤੋਂ 2011 ਤੱਕ ਪੰਜਾਬ ਦੀ ਅਬਾਦੀ ਵਿੱਚ 13.89% ਵਾਧਾ ਹੋਇਆ। ਇਹ ਦਰ ਕੱਢਣ ਲਈ 2001 ਦੀ ਅਬਾਦੀ ਨੂੰ ਅਧਾਰ ਮੰਨ ਕੇ ਉਸ ਨਾਲ 2011 ਦੀ ਅਬਾਦੀ ਦੀ ਤੁਲਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-133-R04"
+    ],
+    "aliases": [
+      "QL-133-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "According to Census 2011, which was larger in Punjab?",
+      "options": [
+        "Both were equal",
+        "Male population",
+        "Female population",
+        "Only total population was recorded"
+      ],
+      "explanation": "Punjab had about 14.64 million males and 13.10 million females in Census 2011. The difference is also reflected in the state's sex ratio of 895."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब में किसकी जनसंख्या अधिक थी?",
+      "options": [
+        "दोनों समान थीं",
+        "पुरुष जनसंख्या",
+        "महिला जनसंख्या",
+        "केवल कुल जनसंख्या दर्ज की गई थी"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब में लगभग 1.46 करोड़ पुरुष और 1.31 करोड़ महिलाएँ थीं। यह अंतर राज्य के 895 के लिंगानुपात में भी दिखाई देता है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਕਿਸ ਦੀ ਆਬਾਦੀ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਦੋਵੇਂ ਬਰਾਬਰ ਸਨ",
+        "ਮਰਦਾਂ ਦੀ ਅਬਾਦੀ",
+        "ਔਰਤਾਂ ਦੀ ਅਬਾਦੀ",
+        "ਸਿਰਫ਼ ਕੁੱਲ ਅਬਾਦੀ ਦਰਜ ਕੀਤੀ ਗਈ ਸੀ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਲਗਭਗ 1.46 ਕਰੋੜ ਮਰਦ ਅਤੇ 1.31 ਕਰੋੜ ਔਰਤਾਂ ਸਨ। ਇਹ ਫ਼ਰਕ ਰਾਜ ਦੇ 895 ਦੇ ਲਿੰਗ ਅਨੁਪਾਤ ਵਿੱਚ ਵੀ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-133-R05"
+    ],
+    "aliases": [
+      "QL-133-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which figure is closest to Punjab's female population in Census 2011?",
+      "options": [
+        "1.31 crore",
+        "2.31 crore",
+        "1.81 crore",
+        "0.81 crore"
+      ],
+      "explanation": "Punjab's female population was 13,103,873 in Census 2011, or about 1.31 crore. The male population was about 1.46 crore."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब की महिला जनसंख्या के सबसे निकट कौन-सा आँकड़ा है?",
+      "options": [
+        "1.31 करोड़",
+        "2.31 करोड़",
+        "1.81 करोड़",
+        "0.81 करोड़"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब की महिला जनसंख्या 1,31,03,873 थी, यानी लगभग 1.31 करोड़। पुरुष जनसंख्या लगभग 1.46 करोड़ थी।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਔਰਤਾਂ ਦੀ ਆਬਾਦੀ ਲਗਭਗ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "1.31 ਕਰੋੜ",
+        "2.31 ਕਰੋੜ",
+        "1.81 ਕਰੋੜ",
+        "0.81 ਕਰੋੜ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਔਰਤਾਂ ਦੀ ਅਬਾਦੀ 1,31,03,873 ਸੀ, ਭਾਵ ਲਗਭਗ 1.31 ਕਰੋੜ। ਮਰਦਾਂ ਦੀ ਅਬਾਦੀ ਲਗਭਗ 1.46 ਕਰੋੜ ਸੀ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 133,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-133-R06"
+    ],
+    "aliases": [
+      "QL-133-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "About what share of India's population lived in Punjab in Census 2011?",
+      "options": [
+        "3.9 per cent",
+        "1.3 per cent",
+        "5.1 per cent",
+        "2.3 per cent"
+      ],
+      "explanation": "Punjab had about 2.77 crore of India's 121 crore people in 2011, while its area is about 1.5 per cent of the country."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में भारत की लगभग कितनी जनसंख्या पंजाब में थी?",
+      "options": [
+        "3.9 प्रतिशत",
+        "1.3 प्रतिशत",
+        "5.1 प्रतिशत",
+        "2.3 प्रतिशत"
+      ],
+      "explanation": "2011 में भारत के 121 करोड़ लोगों में से लगभग 2.77 करोड़ पंजाब में थे, जबकि इसका क्षेत्रफल देश का लगभग 1.5 प्रतिशत है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਆਬਾਦੀ ਪੰਜਾਬ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "3.9 ਫ਼ੀਸਦੀ",
+        "1.3 ਫ਼ੀਸਦੀ",
+        "5.1 ਫ਼ੀਸਦੀ",
+        "2.3 ਫ਼ੀਸਦੀ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਭਾਰਤ ਦੇ 121 ਕਰੋੜ ਲੋਕਾਂ ਵਿੱਚੋਂ ਲਗਭਗ 2.77 ਕਰੋੜ ਪੰਜਾਬ ਵਿੱਚ ਸਨ, ਜਦਕਿ ਇਸ ਦਾ ਖੇਤਰਫਲ ਦੇਸ਼ ਦਾ ਲਗਭਗ 1.5 ਫ਼ੀਸਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 134,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-134-R01"
+    ],
+    "aliases": [
+      "QL-134-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was Punjab's overall sex ratio in Census 2011?",
+      "options": [
+        "895 females per 1000 males",
+        "907 females per 1000 males",
+        "961 females per 1000 males",
+        "846 females per 1000 males"
+      ],
+      "explanation": "Punjab's overall sex ratio in Census 2011 was 895 females per 1000 males. Sex ratio compares the number of females with every 1000 males."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब का कुल लिंगानुपात कितना था?",
+      "options": [
+        "प्रति 1000 पुरुषों पर 895 महिलाएँ",
+        "प्रति 1000 पुरुषों पर 907 महिलाएँ",
+        "प्रति 1000 पुरुषों पर 961 महिलाएँ",
+        "प्रति 1000 पुरुषों पर 846 महिलाएँ"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब का कुल लिंगानुपात प्रति 1000 पुरुषों पर 895 महिलाएँ था। लिंगानुपात हर 1000 पुरुषों के मुकाबले महिलाओं की संख्या बताता है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 895 ਔਰਤਾਂ",
+        "ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 907 ਔਰਤਾਂ",
+        "ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 961 ਔਰਤਾਂ",
+        "ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 846 ਔਰਤਾਂ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 895 ਔਰਤਾਂ ਸਨ। ਲਿੰਗ ਅਨੁਪਾਤ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 134,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-134-R02"
+    ],
+    "aliases": [
+      "QL-134-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What was Punjab's child sex ratio for the 0-6 age group in Census 2011?",
+      "options": [
+        "875",
+        "895",
+        "846",
+        "907"
+      ],
+      "explanation": "Punjab's child sex ratio was 846 girls per 1000 boys in the 0-6 age group. This was lower than the state's overall sex ratio of 895."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब का 0–6 आयु वर्ग का बाल लिंगानुपात कितना था?",
+      "options": [
+        "875",
+        "895",
+        "846",
+        "907"
+      ],
+      "explanation": "0–6 आयु वर्ग में पंजाब का बाल लिंगानुपात प्रति 1000 लड़कों पर 846 लड़कियाँ था। यह राज्य के कुल लिंगानुपात 895 से कम था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ 0–6 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਬੱਚਿਆਂ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "875",
+        "895",
+        "846",
+        "907"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵਿੱਚ 0 ਤੋਂ 6 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਹਰ 1000 ਮੁੰਡਿਆਂ ਪਿੱਛੇ 846 ਕੁੜੀਆਂ ਸਨ। ਇਸ ਉਮਰ ਵਰਗ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਪੰਜਾਬ ਦੇ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ (895) ਤੋਂ ਘੱਟ ਸੀ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 134,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-134-R04"
+    ],
+    "aliases": [
+      "QL-134-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which area had the higher child sex ratio in Punjab in Census 2011?",
+      "options": [
+        "Both were exactly equal",
+        "Rural areas",
+        "The census did not separate them",
+        "Urban areas"
+      ],
+      "explanation": "The urban child sex ratio was 852, while the rural child sex ratio was 844. Both refer to the 0-6 age group in Census 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस क्षेत्र का बाल लिंगानुपात अधिक था?",
+      "options": [
+        "दोनों बिल्कुल समान थे",
+        "ग्रामीण क्षेत्र",
+        "जनगणना में अलग आँकड़े नहीं दिए गए",
+        "शहरी क्षेत्र"
+      ],
+      "explanation": "शहरी बाल लिंगानुपात 852 था, जबकि ग्रामीण बाल लिंगानुपात 844 था। दोनों आँकड़े 0–6 आयु वर्ग के लिए हैं।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਦਾ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਦੋਵੇਂ ਬਿਲਕੁਲ ਬਰਾਬਰ ਸਨ",
+        "ਪੇਂਡੂ ਖੇਤਰ",
+        "ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਵੱਖਰੇ ਅੰਕੜੇ ਨਹੀਂ ਦਿੱਤੇ ਗਏ",
+        "ਸ਼ਹਿਰੀ ਖੇਤਰ"
+      ],
+      "explanation": "ਸ਼ਹਿਰੀ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 852 ਸੀ, ਜਦਕਿ ਪੇਂਡੂ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 844 ਸੀ। ਦੋਵੇਂ ਅੰਕੜੇ 0–6 ਸਾਲ ਉਮਰ ਵਰਗ ਲਈ ਹਨ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 134,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-134-R05"
+    ],
+    "aliases": [
+      "QL-134-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Punjab's sex ratio was 895 in Census 2011. What was it in Census 2001?",
+      "options": [
+        "907",
+        "882",
+        "876",
+        "846"
+      ],
+      "explanation": "The ratio improved by 19 points, from 876 females per 1000 males in 2001 to 895 in 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब का लिंगानुपात 895 था। जनगणना 2001 में यह कितना था?",
+      "options": [
+        "907",
+        "882",
+        "876",
+        "846"
+      ],
+      "explanation": "लिंगानुपात 2001 के 876 से 19 अंक सुधरकर 2011 में प्रति 1000 पुरुषों पर 895 महिलाएँ हो गया।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ 895 ਸੀ। ਜਨਗਣਨਾ 2001 ਵਿੱਚ ਇਹ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "907",
+        "882",
+        "876",
+        "846"
+      ],
+      "explanation": "ਲਿੰਗ ਅਨੁਪਾਤ 2001 ਦੇ 876 ਤੋਂ 19 ਅੰਕ ਸੁਧਰ ਕੇ 2011 ਵਿੱਚ ਪ੍ਰਤੀ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 895 ਔਰਤਾਂ ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 134,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-134-R06"
+    ],
+    "aliases": [
+      "QL-134-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjab's child sex ratio rose to 846 in Census 2011 from what figure in 2001?",
+      "options": [
+        "875",
+        "798",
+        "826",
+        "776"
+      ],
+      "explanation": "Punjab's ratio for ages 0–6 was 798 in 2001, among the lowest in India, and it reached 846 in 2011."
+    },
+    "hi": {
+      "stem": "पंजाब का बाल लिंगानुपात 2001 के किस आँकड़े से बढ़कर जनगणना 2011 में 846 हुआ?",
+      "options": [
+        "875",
+        "798",
+        "826",
+        "776"
+      ],
+      "explanation": "0–6 आयु वर्ग में पंजाब का अनुपात 2001 में 798 था, जो भारत में सबसे कम में से एक था; 2011 में यह 846 हो गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 2001 ਦੇ ਕਿਸ ਅੰਕੜੇ ਤੋਂ ਵਧ ਕੇ 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ 846 ਹੋਇਆ?",
+      "options": [
+        "875",
+        "798",
+        "826",
+        "776"
+      ],
+      "explanation": "0–6 ਉਮਰ ਵਰਗ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਅਨੁਪਾਤ 2001 ਵਿੱਚ 798 ਸੀ, ਜੋ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਘੱਟ ਅਨੁਪਾਤਾਂ ਵਿੱਚੋਂ ਸੀ; 2011 ਵਿੱਚ ਇਹ 846 ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 135,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-135-R01"
+    ],
+    "aliases": [
+      "QL-135-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was Punjab's literacy rate in Census 2011?",
+      "options": [
+        "75.84%",
+        "65.84%",
+        "85.84%",
+        "95.84%"
+      ],
+      "explanation": "Punjab's effective literacy rate was 75.84% in Census 2011. Effective literacy is calculated for the population aged seven years and above."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब की साक्षरता दर कितनी थी?",
+      "options": [
+        "75.84%",
+        "65.84%",
+        "85.84%",
+        "95.84%"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब की प्रभावी साक्षरता दर 75.84% थी। प्रभावी साक्षरता दर 7 वर्ष और उससे अधिक आयु की जनसंख्या पर आधारित होती है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਸਾਖਰਤਾ ਦਰ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "75.84%",
+        "65.84%",
+        "85.84%",
+        "95.84%"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਪ੍ਰਭਾਵੀ ਸਾਖਰਤਾ ਦਰ 75.84% ਸੀ। ਪ੍ਰਭਾਵੀ ਸਾਖਰਤਾ ਦਰ 7 ਸਾਲ ਅਤੇ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੀ ਅਬਾਦੀ ਦੇ ਅਧਾਰ ਉੱਤੇ ਗਿਣੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 135,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-135-R02"
+    ],
+    "aliases": [
+      "QL-135-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which was higher in Punjab in Census 2011?",
+      "options": [
+        "Both were equal",
+        "Female literacy rate",
+        "Only total literacy was recorded",
+        "Male literacy rate"
+      ],
+      "explanation": "Male literacy was 80.44%, compared with female literacy of 70.73%. The gap was therefore nearly ten percentage points."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब में किसकी साक्षरता दर अधिक थी?",
+      "options": [
+        "दोनों समान थीं",
+        "महिला साक्षरता दर",
+        "केवल कुल साक्षरता दर्ज हुई",
+        "पुरुष साक्षरता दर"
+      ],
+      "explanation": "पुरुष साक्षरता 80.44% थी, जबकि महिला साक्षरता 70.73% थी। दोनों में लगभग दस प्रतिशत अंक का अंतर था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਕਿਸ ਦੀ ਸਾਖਰਤਾ ਦਰ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਦੋਵੇਂ ਬਰਾਬਰ ਸਨ",
+        "ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ",
+        "ਸਿਰਫ਼ ਕੁੱਲ ਸਾਖਰਤਾ ਦਰਜ ਕੀਤੀ ਗਈ",
+        "ਮਰਦਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵਿੱਚ ਮਰਦਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ 80.44% ਅਤੇ ਔਰਤਾਂ ਦੀ 70.73% ਸੀ। ਮਰਦਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ ਔਰਤਾਂ ਨਾਲੋਂ ਲਗਭਗ ਦਸ ਫ਼ੀਸਦੀ ਅੰਕ ਵੱਧ ਸੀ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 135,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-135-R04"
+    ],
+    "aliases": [
+      "QL-135-R04",
+      "QL-136-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which area had the higher literacy rate in Punjab in Census 2011?",
+      "options": [
+        "Only state-level literacy was calculated",
+        "Both were equal",
+        "Urban areas",
+        "Rural areas"
+      ],
+      "explanation": "Punjab's urban literacy rate was 83.18%, compared with 71.42% in rural areas. The urban-rural literacy gap was therefore substantial."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस क्षेत्र की साक्षरता दर अधिक थी?",
+      "options": [
+        "केवल राज्य-स्तरीय साक्षरता निकाली गई",
+        "दोनों समान थे",
+        "शहरी क्षेत्र",
+        "ग्रामीण क्षेत्र"
+      ],
+      "explanation": "पंजाब की शहरी साक्षरता दर 83.18% थी, जबकि ग्रामीण साक्षरता 71.42% थी। इससे शहरी और ग्रामीण साक्षरता में स्पष्ट अंतर दिखाई देता है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਦੀ ਸਾਖਰਤਾ ਦਰ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਸਿਰਫ਼ ਰਾਜ ਪੱਧਰ ਦੀ ਸਾਖਰਤਾ ਗਿਣੀ ਗਈ",
+        "ਦੋਵੇਂ ਬਰਾਬਰ ਸਨ",
+        "ਸ਼ਹਿਰੀ ਖੇਤਰ",
+        "ਪੇਂਡੂ ਖੇਤਰ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਸ਼ਹਿਰੀ ਸਾਖਰਤਾ ਦਰ 83.18% ਸੀ, ਜਦਕਿ ਪੇਂਡੂ ਸਾਖਰਤਾ 71.42% ਸੀ। ਇਸ ਨਾਲ ਸ਼ਹਿਰੀ ਅਤੇ ਪੇਂਡੂ ਸਾਖਰਤਾ ਵਿੱਚ ਸਪਸ਼ਟ ਫ਼ਰਕ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 135,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-135-R05"
+    ],
+    "aliases": [
+      "QL-135-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "For Census 2011 literacy calculations, which population is used for the effective literacy rate?",
+      "options": [
+        "Population aged 7 years and above",
+        "Only people aged 18 years and above",
+        "Entire population including all children below 7",
+        "Only school-going children"
+      ],
+      "explanation": "Effective literacy is calculated for people aged seven years and above. Children below seven are excluded from the effective literacy-rate denominator."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में प्रभावी साक्षरता दर की गणना किस आयु वर्ग की जनसंख्या से की जाती है?",
+      "options": [
+        "7 वर्ष और उससे अधिक आयु की जनसंख्या",
+        "केवल 18 वर्ष और उससे अधिक आयु के लोग",
+        "7 वर्ष से कम बच्चों सहित पूरी जनसंख्या",
+        "केवल स्कूल जाने वाले बच्चे"
+      ],
+      "explanation": "प्रभावी साक्षरता दर 7 वर्ष और उससे अधिक आयु के लोगों के लिए निकाली जाती है। 7 वर्ष से कम आयु के बच्चों को इसके हर में शामिल नहीं किया जाता।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਸਾਖਰਤਾ ਦਰ ਕੱਢਣ ਲਈ ਕਿਹੜੀ ਉਮਰ ਦੇ ਲੋਕਾਂ ਨੂੰ ਗਿਣਿਆ ਗਿਆ ਸੀ?",
+      "options": [
+        "7 ਸਾਲ ਅਤੇ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੀ ਅਬਾਦੀ",
+        "ਸਿਰਫ਼ 18 ਸਾਲ ਅਤੇ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਲੋਕ",
+        "7 ਸਾਲ ਤੋਂ ਘੱਟ ਬੱਚਿਆਂ ਸਮੇਤ ਪੂਰੀ ਅਬਾਦੀ",
+        "ਸਿਰਫ਼ ਸਕੂਲ ਜਾਣ ਵਾਲੇ ਬੱਚੇ"
+      ],
+      "explanation": "ਪ੍ਰਭਾਵੀ ਸਾਖਰਤਾ ਦਰ 7 ਸਾਲ ਅਤੇ ਇਸ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਲੋਕਾਂ ਲਈ ਗਿਣੀ ਜਾਂਦੀ ਹੈ। 7 ਸਾਲ ਤੋਂ ਘੱਟ ਉਮਰ ਦੇ ਬੱਚਿਆਂ ਨੂੰ ਇਸ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 135,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-135-R06"
+    ],
+    "aliases": [
+      "QL-135-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "By about how much did Punjab's literacy rate rise between 2001 and Census 2011?",
+      "options": [
+        "12 percentage points",
+        "6 percentage points",
+        "18 percentage points",
+        "2 percentage points"
+      ],
+      "explanation": "Literacy rose from 69.65 per cent in 2001 to 75.84 per cent in 2011."
+    },
+    "hi": {
+      "stem": "2001 और जनगणना 2011 के बीच पंजाब की साक्षरता दर लगभग कितनी बढ़ी?",
+      "options": [
+        "12 प्रतिशत अंक",
+        "6 प्रतिशत अंक",
+        "18 प्रतिशत अंक",
+        "2 प्रतिशत अंक"
+      ],
+      "explanation": "साक्षरता दर 2001 में 69.65 प्रतिशत थी, जो 2011 में 75.84 प्रतिशत हो गई।"
+    },
+    "pa": {
+      "stem": "2001 ਅਤੇ ਜਨਗਣਨਾ 2011 ਵਿਚਕਾਰ ਪੰਜਾਬ ਦੀ ਸਾਖਰਤਾ ਦਰ ਲਗਭਗ ਕਿੰਨੀ ਵਧੀ?",
+      "options": [
+        "12 ਫ਼ੀਸਦੀ ਅੰਕ",
+        "6 ਫ਼ੀਸਦੀ ਅੰਕ",
+        "18 ਫ਼ੀਸਦੀ ਅੰਕ",
+        "2 ਫ਼ੀਸਦੀ ਅੰਕ"
+      ],
+      "explanation": "ਸਾਖਰਤਾ ਦਰ 2001 ਵਿੱਚ 69.65 ਫ਼ੀਸਦੀ ਸੀ, ਜੋ 2011 ਵਿੱਚ 75.84 ਫ਼ੀਸਦੀ ਹੋ ਗਈ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 136,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-136-R01"
+    ],
+    "aliases": [
+      "QL-136-R01",
+      "QL-136-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What share of Punjab's population lived in rural areas in Census 2011?",
+      "options": [
+        "About 75%",
+        "About 37.5%",
+        "About 50%",
+        "About 62.5%"
+      ],
+      "explanation": "About 62.52% of Punjab's population lived in rural areas in Census 2011. The urban share was about 37.48%."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब की कितनी जनसंख्या ग्रामीण क्षेत्रों में रहती थी?",
+      "options": [
+        "लगभग 75%",
+        "लगभग 37.5%",
+        "लगभग 50%",
+        "लगभग 62.5%"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब की लगभग 62.52% जनसंख्या ग्रामीण क्षेत्रों में रहती थी। शहरी जनसंख्या का हिस्सा लगभग 37.48% था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਕਿੰਨੀ ਆਬਾਦੀ ਪੇਂਡੂ ਖੇਤਰਾਂ ਵਿੱਚ ਰਹਿੰਦੀ ਸੀ?",
+      "options": [
+        "ਲਗਭਗ 75%",
+        "ਲਗਭਗ 37.5%",
+        "ਲਗਭਗ 50%",
+        "ਲਗਭਗ 62.5%"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਲਗਭਗ 62.52% ਅਬਾਦੀ ਪੇਂਡੂ ਖੇਤਰਾਂ ਵਿੱਚ ਰਹਿੰਦੀ ਸੀ। ਸ਼ਹਿਰੀ ਅਬਾਦੀ ਦਾ ਹਿੱਸਾ ਲਗਭਗ 37.48% ਸੀ।"
+    }
+  },
+  {
+    "id": 322,
+    "ql": 136,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-136-R02",
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "By how many percentage points did Punjab’s urban population share rise between 2001 and 2011?",
+      "options": [
+        "6.19",
+        "3.56",
+        "2.56",
+        "4.56"
+      ],
+      "explanation": "The share rose from 33.92% to 37.48%. Subtraction gives 3.56 percentage points."
+    },
+    "hi": {
+      "stem": "2001 से 2011 तक पंजाब की शहरी आबादी का हिस्सा कितने प्रतिशत अंक बढ़ा?",
+      "options": [
+        "6.19",
+        "3.56",
+        "2.56",
+        "4.56"
+      ],
+      "explanation": "हिस्सा 33.92% से बढ़कर 37.48% हुआ। अंतर 3.56 प्रतिशत अंक है।"
+    },
+    "pa": {
+      "stem": "2001 ਤੋਂ 2011 ਤੱਕ ਪੰਜਾਬ ਦੀ ਸ਼ਹਿਰੀ ਆਬਾਦੀ ਦਾ ਹਿੱਸਾ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਅੰਕ ਵਧਿਆ?",
+      "options": [
+        "6.19",
+        "3.56",
+        "2.56",
+        "4.56"
+      ],
+      "explanation": "ਹਿੱਸਾ 33.92% ਤੋਂ ਵਧ ਕੇ 37.48% ਹੋਇਆ। ਫ਼ਰਕ 3.56 ਫ਼ੀਸਦੀ ਅੰਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 136,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-136-R03"
+    ],
+    "aliases": [
+      "QL-136-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Punjab district did urban residents form the largest percentage of the district population in Census 2011?",
+      "options": [
+        "Amritsar",
+        "Jalandhar",
+        "Ludhiana",
+        "S.A.S. Nagar"
+      ],
+      "explanation": "About 59 per cent of Ludhiana district's people lived in urban areas in 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस ज़िले की कुल आबादी में शहरी लोगों का प्रतिशत सबसे अधिक था?",
+      "options": [
+        "अमृतसर",
+        "जालंधर",
+        "लुधियाना",
+        "एस.ए.एस. नगर"
+      ],
+      "explanation": "2011 में लुधियाना जिले के लगभग 59 प्रतिशत लोग शहरी क्षेत्रों में रहते थे।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਕੁੱਲ ਆਬਾਦੀ ਵਿੱਚ ਸ਼ਹਿਰੀ ਲੋਕਾਂ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਗਭਗ 59 ਫ਼ੀਸਦੀ ਲੋਕ ਸ਼ਹਿਰੀ ਖੇਤਰਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 136,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-136-R05"
+    ],
+    "aliases": [
+      "QL-136-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which district of Punjab had the highest rural share of population in Census 2011?",
+      "options": [
+        "Tarn Taran",
+        "Fatehgarh Sahib",
+        "Bathinda",
+        "Patiala"
+      ],
+      "explanation": "About 87 per cent of Tarn Taran's people lived in villages in 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले में ग्रामीण जनसंख्या का हिस्सा सबसे अधिक था?",
+      "options": [
+        "तरनतारन",
+        "फतेहगढ़ साहिब",
+        "बठिंडा",
+        "पटियाला"
+      ],
+      "explanation": "2011 में तरनतारन के लगभग 87 प्रतिशत लोग गाँवों में रहते थे।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੇਂਡੂ ਆਬਾਦੀ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਤਰਨ ਤਾਰਨ ਦੇ ਲਗਭਗ 87 ਫ਼ੀਸਦੀ ਲੋਕ ਪਿੰਡਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 136,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-136-R06"
+    ],
+    "aliases": [
+      "QL-136-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which of these Punjab districts did urban residents exceed half the district population in Census 2011?",
+      "options": [
+        "Gurdaspur",
+        "Jalandhar",
+        "Sangrur",
+        "Hoshiarpur"
+      ],
+      "explanation": "In 2011, Ludhiana, S.A.S. Nagar, Amritsar and Jalandhar were more than half urban."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब के इन ज़िलों में से किसकी आधी से अधिक आबादी शहरी थी?",
+      "options": [
+        "गुरदासपुर",
+        "जालंधर",
+        "संगरूर",
+        "होशियारपुर"
+      ],
+      "explanation": "2011 में लुधियाना, एस.ए.एस. नगर, अमृतसर और जालंधर की आधी से अधिक जनसंख्या शहरी थी।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਮੁਤਾਬਕ ਪੰਜਾਬ ਦੇ ਇਨ੍ਹਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਅੱਧ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਸ਼ਹਿਰੀ ਸੀ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਜਲੰਧਰ",
+        "ਸੰਗਰੂਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਲੁਧਿਆਣਾ, ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਜਲੰਧਰ ਦੀ ਅੱਧੀ ਤੋਂ ਵੱਧ ਅਬਾਦੀ ਸ਼ਹਿਰੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 137,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-137-R03"
+    ],
+    "aliases": [
+      "QL-137-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which State had the highest share of Scheduled Castes in its population in Census 2011?",
+      "options": [
+        "Punjab",
+        "Uttar Pradesh",
+        "West Bengal",
+        "Himachal Pradesh"
+      ],
+      "explanation": "Scheduled Castes formed 31.94 per cent of Punjab's people in 2011. Uttar Pradesh had the largest number, not the largest share."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में किस राज्य की जनसंख्या में अनुसूचित जातियों का हिस्सा सबसे अधिक था?",
+      "options": [
+        "पंजाब",
+        "उत्तर प्रदेश",
+        "पश्चिम बंगाल",
+        "हिमाचल प्रदेश"
+      ],
+      "explanation": "2011 में पंजाब की जनसंख्या में अनुसूचित जातियाँ 31.94 प्रतिशत थीं। संख्या उत्तर प्रदेश में सबसे अधिक थी, हिस्सा नहीं।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਕਿਸ ਰਾਜ ਦੀ ਆਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਪੰਜਾਬ",
+        "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+        "ਪੱਛਮੀ ਬੰਗਾਲ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ 31.94 ਫ਼ੀਸਦੀ ਸਨ। ਗਿਣਤੀ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸੀ, ਹਿੱਸਾ ਨਹੀਂ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 137,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-137-R04"
+    ],
+    "aliases": [
+      "QL-137-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which district of Punjab had the highest share of Scheduled Castes in Census 2011?",
+      "options": [
+        "Ludhiana",
+        "Shaheed Bhagat Singh Nagar",
+        "Patiala",
+        "S.A.S. Nagar"
+      ],
+      "explanation": "Scheduled Castes formed about 42.5 per cent of this Doaba district's population in 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले में अनुसूचित जातियों का हिस्सा सबसे अधिक था?",
+      "options": [
+        "लुधियाना",
+        "शहीद भगत सिंह नगर",
+        "पटियाला",
+        "एस.ए.एस. नगर"
+      ],
+      "explanation": "2011 में दोआबा के इस जिले की जनसंख्या में अनुसूचित जातियाँ लगभग 42.5 प्रतिशत थीं।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਪਟਿਆਲਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਦੁਆਬੇ ਦੇ ਇਸ ਜ਼ਿਲ੍ਹੇ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਗਭਗ 42.5 ਫ਼ੀਸਦੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 137,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-137-R06"
+    ],
+    "aliases": [
+      "QL-137-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What Scheduled Tribe population did Census 2011 record for Punjab?",
+      "options": [
+        "About 2 lakh",
+        "About 15 lakh",
+        "Nil",
+        "About 9 lakh"
+      ],
+      "explanation": "No community was notified as a Scheduled Tribe in Punjab, so Census 2011 counted none there."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब की अनुसूचित जनजाति जनसंख्या कितनी दर्ज हुई?",
+      "options": [
+        "लगभग 2 लाख",
+        "लगभग 15 लाख",
+        "शून्य",
+        "लगभग 9 लाख"
+      ],
+      "explanation": "पंजाब में कोई समुदाय अनुसूचित जनजाति के रूप में अधिसूचित नहीं था, इसलिए जनगणना 2011 में यह संख्या शून्य रही।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਅਨੁਸੂਚਿਤ ਕਬੀਲਾ ਆਬਾਦੀ ਕਿੰਨੀ ਦਰਜ ਹੋਈ?",
+      "options": [
+        "ਲਗਭਗ 2 ਲੱਖ",
+        "ਲਗਭਗ 15 ਲੱਖ",
+        "ਸਿਫ਼ਰ",
+        "ਲਗਭਗ 9 ਲੱਖ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵਿੱਚ ਕੋਈ ਵੀ ਭਾਈਚਾਰਾ ਅਨੁਸੂਚਿਤ ਕਬੀਲੇ ਵਜੋਂ ਸੂਚੀ ਵਿੱਚ ਦਰਜ ਨਹੀਂ ਸੀ, ਇਸ ਲਈ ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਇਹ ਗਿਣਤੀ ਸਿਫ਼ਰ ਰਹੀ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 138,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-138-R01"
+    ],
+    "aliases": [
+      "QL-138-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "As per Census 2011, which district of Punjab had the highest population?",
+      "options": [
+        "Mansa",
+        "Muktsar",
+        "Barnala",
+        "Ludhiana"
+      ],
+      "explanation": "Ludhiana was Punjab's most populous district in the Census 2011 district tables. This ranking uses the district boundaries followed by Census 2011."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब में सबसे अधिक जनसंख्या वाला जिला कौन-सा था?",
+      "options": [
+        "मानसा",
+        "मुक्तसर",
+        "बरनाला",
+        "लुधियाना"
+      ],
+      "explanation": "जनगणना 2011 की जिला तालिकाओं में लुधियाना पंजाब का सबसे अधिक जनसंख्या वाला जिला था। यह क्रम जनगणना 2011 की जिला सीमाओं पर आधारित है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਮੁਕਤਸਰ",
+        "ਬਰਨਾਲਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਜ਼ਿਲ੍ਹਾ ਸਾਰਣੀਆਂ ਵਿੱਚ ਲੁਧਿਆਣਾ ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਅਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਸੀ। ਇਹ ਕ੍ਰਮ 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਜ਼ਿਲ੍ਹਾ ਹੱਦਾਂ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 138,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-138-R02"
+    ],
+    "aliases": [
+      "QL-138-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "As per Census 2011, which district of Punjab had the lowest population?",
+      "options": [
+        "Amritsar",
+        "Jalandhar",
+        "Barnala",
+        "Ludhiana"
+      ],
+      "explanation": "Barnala was the least populous district in the Census 2011 district tables. Later-created districts are not mixed into this ranking."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब में सबसे कम जनसंख्या वाला जिला कौन-सा था?",
+      "options": [
+        "अमृतसर",
+        "जालंधर",
+        "बरनाला",
+        "लुधियाना"
+      ],
+      "explanation": "जनगणना 2011 की जिला तालिकाओं में बरनाला सबसे कम जनसंख्या वाला जिला था। बाद में बने जिलों को इस क्रम में शामिल नहीं किया जाता।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਸਭ ਤੋਂ ਘੱਟ ਆਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਬਰਨਾਲਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਜ਼ਿਲ੍ਹਾ ਸਾਰਣੀਆਂ ਵਿੱਚ ਬਰਨਾਲਾ ਸਭ ਤੋਂ ਘੱਟ ਅਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਬਣੇ ਜ਼ਿਲ੍ਹਿਆਂ ਨੂੰ ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਨਹੀਂ ਜੋੜਿਆ ਜਾਂਦਾ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-138-R03"
+    ],
+    "aliases": [
+      "QL-138-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which district had the highest sex ratio in Punjab in Census 2011?",
+      "options": [
+        "Hoshiarpur",
+        "Ludhiana",
+        "Mansa",
+        "Bathinda"
+      ],
+      "explanation": "Hoshiarpur recorded the highest district sex ratio in Punjab at 961 females per 1000 males. Bathinda recorded the lowest at 868 in the Census 2011 district tables."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले का लिंगानुपात सबसे अधिक था?",
+      "options": [
+        "होशियारपुर",
+        "लुधियाना",
+        "मानसा",
+        "बठिंडा"
+      ],
+      "explanation": "होशियारपुर में सबसे अधिक जिला लिंगानुपात प्रति 1000 पुरुषों पर 961 महिलाएँ था। जनगणना 2011 में बठिंडा का लिंगानुपात सबसे कम 868 था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਮਾਨਸਾ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਹੁਸ਼ਿਆਰਪੁਰ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਵੱਧ ਸੀ। ਇੱਥੇ ਹਰ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 961 ਔਰਤਾਂ ਸਨ। ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਇਹ ਗਿਣਤੀ ਸਭ ਤੋਂ ਘੱਟ, ਭਾਵ 868 ਸੀ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-138-R04"
+    ],
+    "aliases": [
+      "QL-138-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which district had the lowest sex ratio in Punjab in Census 2011?",
+      "options": [
+        "Jalandhar",
+        "Bathinda",
+        "Rupnagar",
+        "Hoshiarpur"
+      ],
+      "explanation": "Bathinda recorded the lowest district sex ratio in Punjab at 868 in Census 2011. Hoshiarpur stood at the other end with 961."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले का लिंगानुपात सबसे कम था?",
+      "options": [
+        "जालंधर",
+        "बठिंडा",
+        "रूपनगर",
+        "होशियारपुर"
+      ],
+      "explanation": "जनगणना 2011 में बठिंडा का जिला लिंगानुपात सबसे कम 868 था। होशियारपुर 961 के साथ दूसरे छोर पर था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਘੱਟ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਬਠਿੰਡਾ",
+        "ਰੂਪਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਬਠਿੰਡਾ ਦਾ ਜ਼ਿਲ੍ਹਾ ਲਿੰਗ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਘੱਟ 868 ਸੀ। ਹੁਸ਼ਿਆਰਪੁਰ 961 ਦੇ ਨਾਲ ਦੂਜੇ ਸਿਰੇ ਉੱਤੇ ਸੀ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-138-R05"
+    ],
+    "aliases": [
+      "QL-138-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which district had the highest literacy rate in Punjab in Census 2011?",
+      "options": [
+        "Muktsar",
+        "Mansa",
+        "Sangrur",
+        "Hoshiarpur"
+      ],
+      "explanation": "Hoshiarpur had the highest district literacy rate in Punjab at about 84.6%. Mansa had the lowest at about 61.8%."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले की साक्षरता दर सबसे अधिक थी?",
+      "options": [
+        "मुक्तसर",
+        "मानसा",
+        "संगरूर",
+        "होशियारपुर"
+      ],
+      "explanation": "जनगणना 2011 में होशियारपुर की साक्षरता दर लगभग 84.6% थी, जो पंजाब में सबसे अधिक थी। मानसा की दर लगभग 61.8% थी, जो सबसे कम थी।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਾਖਰਤਾ ਦਰ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਮੁਕਤਸਰ",
+        "ਮਾਨਸਾ",
+        "ਸੰਗਰੂਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਹੁਸ਼ਿਆਰਪੁਰ ਦੀ ਸਾਖਰਤਾ ਦਰ ਲਗਭਗ 84.6% ਸੀ, ਜੋ ਪੰਜਾਬ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸੀ। ਮਾਨਸਾ ਦੀ ਦਰ ਲਗਭਗ 61.8% ਸੀ, ਜੋ ਸਭ ਤੋਂ ਘੱਟ ਸੀ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 138,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-138-R06"
+    ],
+    "aliases": [
+      "QL-138-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which district pair correctly marks the highest and lowest population density in Punjab in Census 2011?",
+      "options": [
+        "Hoshiarpur — highest; Mansa — lowest",
+        "Bathinda — highest; Barnala — lowest",
+        "Ludhiana — highest; Muktsar — lowest",
+        "Muktsar — highest; Ludhiana — lowest"
+      ],
+      "explanation": "Ludhiana had the highest district density at 978 persons per sq km. Muktsar had the lowest at 348 persons per sq km in the Census 2011 district tables."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के सबसे अधिक और सबसे कम जनसंख्या घनत्व वाले जिलों की सही जोड़ी कौन-सी है?",
+      "options": [
+        "होशियारपुर — सबसे अधिक; मानसा — सबसे कम",
+        "बठिंडा — सबसे अधिक; बरनाला — सबसे कम",
+        "लुधियाना — सबसे अधिक; मुक्तसर — सबसे कम",
+        "मुक्तसर — सबसे अधिक; लुधियाना — सबसे कम"
+      ],
+      "explanation": "जनगणना 2011 में लुधियाना का जिला घनत्व सबसे अधिक 978 व्यक्ति प्रति वर्ग किमी था। मुक्तसर का घनत्व सबसे कम 348 व्यक्ति प्रति वर्ग किमी था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਅਤੇ ਸਭ ਤੋਂ ਘੱਟ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਵਾਲੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਸਹੀ ਜੋੜੀ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ — ਸਭ ਤੋਂ ਵੱਧ; ਮਾਨਸਾ — ਸਭ ਤੋਂ ਘੱਟ",
+        "ਬਠਿੰਡਾ — ਸਭ ਤੋਂ ਵੱਧ; ਬਰਨਾਲਾ — ਸਭ ਤੋਂ ਘੱਟ",
+        "ਲੁਧਿਆਣਾ — ਸਭ ਤੋਂ ਵੱਧ; ਮੁਕਤਸਰ — ਸਭ ਤੋਂ ਘੱਟ",
+        "ਮੁਕਤਸਰ — ਸਭ ਤੋਂ ਵੱਧ; ਲੁਧਿਆਣਾ — ਸਭ ਤੋਂ ਘੱਟ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਲੁਧਿਆਣਾ ਦੀ ਜ਼ਿਲ੍ਹਾ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ 978 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ ਸੀ। ਮੁਕਤਸਰ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਘੱਟ 348 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R01"
+    ],
+    "aliases": [
+      "QL-139-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "About what share of Punjab's population was Sikh in Census 2011?",
+      "options": [
+        "68 per cent",
+        "48 per cent",
+        "78 per cent",
+        "58 per cent"
+      ],
+      "explanation": "Sikhs formed 57.69 per cent in 2011. Punjab is the only State of India with a Sikh majority."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब की लगभग कितनी जनसंख्या सिख थी?",
+      "options": [
+        "68 प्रतिशत",
+        "48 प्रतिशत",
+        "78 प्रतिशत",
+        "58 प्रतिशत"
+      ],
+      "explanation": "2011 में सिख 57.69 प्रतिशत थे। पंजाब भारत का एकमात्र सिख-बहुल राज्य है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਆਬਾਦੀ ਸਿੱਖ ਸੀ?",
+      "options": [
+        "68 ਫ਼ੀਸਦੀ",
+        "48 ਫ਼ੀਸਦੀ",
+        "78 ਫ਼ੀਸਦੀ",
+        "58 ਫ਼ੀਸਦੀ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਸਿੱਖ 57.69 ਫ਼ੀਸਦੀ ਸਨ। ਪੰਜਾਬ ਭਾਰਤ ਦਾ ਇੱਕੋ-ਇੱਕ ਸਿੱਖ ਬਹੁਗਿਣਤੀ ਵਾਲਾ ਰਾਜ ਹੈ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R02"
+    ],
+    "aliases": [
+      "QL-139-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which was the second-largest religious community in Punjab in Census 2011?",
+      "options": [
+        "Hindus",
+        "Buddhists",
+        "Muslims",
+        "Christians"
+      ],
+      "explanation": "Hindus formed 38.49 per cent of the State's population in 2011, after Sikhs at 57.69 per cent."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब का दूसरा सबसे बड़ा धार्मिक समुदाय कौन-सा था?",
+      "options": [
+        "हिंदू",
+        "बौद्ध",
+        "मुस्लिम",
+        "ईसाई"
+      ],
+      "explanation": "2011 में राज्य की जनसंख्या में सिख 57.69 प्रतिशत और उनके बाद हिंदू 38.49 प्रतिशत थे।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਧਾਰਮਿਕ ਭਾਈਚਾਰਾ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਹਿੰਦੂ",
+        "ਬੋਧੀ",
+        "ਮੁਸਲਮਾਨ",
+        "ਈਸਾਈ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਰਾਜ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਸਿੱਖ 57.69 ਫ਼ੀਸਦੀ ਅਤੇ ਉਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ਹਿੰਦੂ 38.49 ਫ਼ੀਸਦੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R03"
+    ],
+    "aliases": [
+      "QL-139-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Consider the following statements about Punjab in Census 2011:\nI. Punjab's overall sex ratio was 895.\nII. Its child sex ratio was 846.\nIII. Its urban sex ratio was higher than its rural sex ratio.\nWhich of the statements given above are correct?",
+      "options": [
+        "II and III only",
+        "I, II and III",
+        "I and II only",
+        "I and III only"
+      ],
+      "explanation": "Census 2011 recorded an overall sex ratio of 895 and a child sex ratio of 846 in Punjab. The rural sex ratio was higher than the urban figure."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. पंजाब का कुल लिंगानुपात 895 था।\nⅡ. बाल लिंगानुपात 846 था।\nⅢ. शहरी लिंगानुपात ग्रामीण लिंगानुपात से अधिक था।\nजनगणना 2011 के अनुसार कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅱ और Ⅲ",
+        "Ⅰ, Ⅱ और Ⅲ",
+        "केवल Ⅰ और Ⅱ",
+        "केवल Ⅰ और Ⅲ"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब का कुल लिंगानुपात 895 और बाल लिंगानुपात 846 था। ग्रामीण लिंगानुपात शहरी लिंगानुपात से अधिक था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਪੰਜਾਬ ਦਾ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ 895 ਸੀ।\nⅡ. ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 846 ਸੀ।\nⅢ. ਸ਼ਹਿਰੀ ਲਿੰਗ ਅਨੁਪਾਤ ਪੇਂਡੂ ਲਿੰਗ ਅਨੁਪਾਤ ਤੋਂ ਵੱਧ ਸੀ।\n2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅲ",
+        "Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅲ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ 895 ਅਤੇ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 846 ਸੀ। ਪੇਂਡੂ ਲਿੰਗ ਅਨੁਪਾਤ ਸ਼ਹਿਰੀ ਲਿੰਗ ਅਨੁਪਾਤ ਤੋਂ ਵੱਧ ਸੀ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R04"
+    ],
+    "aliases": [
+      "QL-139-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Consider the following statements about Punjab in Census 2011:\nI. Punjab's literacy rate was 75.84%.\nII. Female literacy exceeded male literacy.\nIII. Urban literacy was higher than rural literacy.\nWhich of the statements given above are correct?",
+      "options": [
+        "I and II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "explanation": "In Census 2011, Punjab's literacy rate was 75.84%. Male literacy exceeded female literacy, and urban literacy exceeded rural literacy."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. पंजाब की साक्षरता दर 75.84% थी।\nⅡ. महिला साक्षरता पुरुष साक्षरता से अधिक थी।\nⅢ. शहरी साक्षरता ग्रामीण साक्षरता से अधिक थी।\nजनगणना 2011 के अनुसार कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ और Ⅱ",
+        "केवल Ⅰ और Ⅲ",
+        "केवल Ⅱ और Ⅲ",
+        "Ⅰ, Ⅱ और Ⅲ"
+      ],
+      "explanation": "जनगणना 2011 के अनुसार पंजाब की साक्षरता दर 75.84% थी। पुरुषों की साक्षरता दर महिलाओं से और शहरी क्षेत्रों की दर ग्रामीण क्षेत्रों से अधिक थी।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਪੰਜਾਬ ਦੀ ਸਾਖਰਤਾ ਦਰ 75.84% ਸੀ।\nⅡ. ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ ਮਰਦਾਂ ਨਾਲੋਂ ਵੱਧ ਸੀ।\nⅢ. ਸ਼ਹਿਰੀ ਸਾਖਰਤਾ ਪੇਂਡੂ ਸਾਖਰਤਾ ਤੋਂ ਵੱਧ ਸੀ।\n2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅲ",
+        "Ⅰ, Ⅱ ਅਤੇ Ⅲ"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਸਾਖਰਤਾ ਦਰ 75.84% ਸੀ। ਮਰਦਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ ਔਰਤਾਂ ਨਾਲੋਂ ਅਤੇ ਸ਼ਹਿਰੀ ਖੇਤਰਾਂ ਦੀ ਦਰ ਪੇਂਡੂ ਖੇਤਰਾਂ ਨਾਲੋਂ ਵੱਧ ਸੀ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R05"
+    ],
+    "aliases": [
+      "QL-139-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which district-indicator set is correctly matched for Census 2011 Punjab?",
+      "options": [
+        "Mansa — highest literacy; Ludhiana — least populous; Hoshiarpur — lowest sex ratio",
+        "Muktsar — highest density; Mansa — highest literacy; Hoshiarpur — lowest literacy",
+        "Barnala — highest population; Bathinda — highest sex ratio; Ludhiana — lowest density",
+        "Ludhiana — highest density; Hoshiarpur — highest literacy; Mansa — lowest literacy"
+      ],
+      "explanation": "Ludhiana had the highest district population density, while Hoshiarpur had the highest literacy rate. Mansa recorded the lowest district literacy rate in the Census 2011 Punjab geography."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के जिला–संकेतक का कौन-सा समूह सही है?",
+      "options": [
+        "मानसा — सबसे अधिक साक्षरता; लुधियाना — सबसे कम जनसंख्या; होशियारपुर — सबसे कम लिंगानुपात",
+        "मुक्तसर — सबसे अधिक घनत्व; मानसा — सबसे अधिक साक्षरता; होशियारपुर — सबसे कम साक्षरता",
+        "बरनाला — सबसे अधिक जनसंख्या; बठिंडा — सबसे अधिक लिंगानुपात; लुधियाना — सबसे कम घनत्व",
+        "लुधियाना — सबसे अधिक घनत्व; होशियारपुर — सबसे अधिक साक्षरता; मानसा — सबसे कम साक्षरता"
+      ],
+      "explanation": "लुधियाना का जनसंख्या घनत्व सबसे अधिक और होशियारपुर की साक्षरता दर सबसे अधिक थी। मानसा में जिला साक्षरता दर सबसे कम थी।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਤਿੰਨਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸਹੀ ਦਿੱਤੀਆਂ ਗਈਆਂ ਹਨ?",
+      "options": [
+        "ਮਾਨਸਾ — ਸਭ ਤੋਂ ਵੱਧ ਸਾਖਰਤਾ; ਲੁਧਿਆਣਾ — ਸਭ ਤੋਂ ਘੱਟ ਅਬਾਦੀ; ਹੁਸ਼ਿਆਰਪੁਰ — ਸਭ ਤੋਂ ਘੱਟ ਲਿੰਗ ਅਨੁਪਾਤ",
+        "ਮੁਕਤਸਰ — ਸਭ ਤੋਂ ਵੱਧ ਘਣਤਾ; ਮਾਨਸਾ — ਸਭ ਤੋਂ ਵੱਧ ਸਾਖਰਤਾ; ਹੁਸ਼ਿਆਰਪੁਰ — ਸਭ ਤੋਂ ਘੱਟ ਸਾਖਰਤਾ",
+        "ਬਰਨਾਲਾ — ਸਭ ਤੋਂ ਵੱਧ ਅਬਾਦੀ; ਬਠਿੰਡਾ — ਸਭ ਤੋਂ ਵੱਧ ਲਿੰਗ ਅਨੁਪਾਤ; ਲੁਧਿਆਣਾ — ਸਭ ਤੋਂ ਘੱਟ ਘਣਤਾ",
+        "ਲੁਧਿਆਣਾ — ਸਭ ਤੋਂ ਵੱਧ ਘਣਤਾ; ਹੁਸ਼ਿਆਰਪੁਰ — ਸਭ ਤੋਂ ਵੱਧ ਸਾਖਰਤਾ; ਮਾਨਸਾ — ਸਭ ਤੋਂ ਘੱਟ ਸਾਖਰਤਾ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਦੀ ਅਬਾਦੀ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ ਅਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਦੀ ਸਾਖਰਤਾ ਦਰ ਸਭ ਤੋਂ ਵੱਧ ਸੀ। ਮਾਨਸਾ ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਸਾਖਰਤਾ ਦਰ ਸਭ ਤੋਂ ਘੱਟ ਸੀ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-139-R06"
+    ],
+    "aliases": [
+      "QL-139-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which district of Punjab had the highest Muslim share of population in Census 2011?",
+      "options": [
+        "Sangrur",
+        "Amritsar",
+        "Bathinda",
+        "Jalandhar"
+      ],
+      "explanation": "Muslims formed about 11 per cent of Sangrur in 2011 because Malerkotla was then part of that district."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के किस जिले में मुस्लिम जनसंख्या का हिस्सा सबसे अधिक था?",
+      "options": [
+        "संगरूर",
+        "अमृतसर",
+        "बठिंडा",
+        "जालंधर"
+      ],
+      "explanation": "2011 में संगरूर में मुस्लिम लगभग 11 प्रतिशत थे, क्योंकि मलेरकोटला तब इसी जिले का भाग था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਮੁਸਲਿਮ ਆਬਾਦੀ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਬਠਿੰਡਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "2011 ਵਿੱਚ ਸੰਗਰੂਰ ਵਿੱਚ ਮੁਸਲਮਾਨ ਲਗਭਗ 11 ਫ਼ੀਸਦੀ ਸਨ, ਕਿਉਂਕਿ ਮਾਲੇਰਕੋਟਲਾ ਉਦੋਂ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 139,
+    "difficulty": "Medium",
+    "sources": [
+      "MTF-015"
+    ],
+    "aliases": [
+      "MTF-015"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjab, Census 2011 — Match List I with List II and select the correct code.\n\nList I\nA. Punjab population\nB. Literacy rate\nC. Overall sex ratio\nD. Child sex ratio\n\nList II\n1. 75.84%\n2. 846\n3. About 2.77 crore\n4. 895",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "Census 2011 recorded Punjab's population at about 2.77 crore, literacy at 75.84%, overall sex ratio at 895 and child sex ratio at 846."
+    },
+    "hi": {
+      "stem": "पंजाब, जनगणना 2011 — सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. पंजाब की जनसंख्या\nB. साक्षरता दर\nC. कुल लिंगानुपात\nD. बाल लिंगानुपात\n\nसूची-2\n1. 75.84%\n2. 846\n3. लगभग 2.77 करोड़\n4. 895",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "जनगणना 2011 में पंजाब की जनसंख्या लगभग 2.77 करोड़, साक्षरता 75.84%, कुल लिंगानुपात 895 और बाल लिंगानुपात 846 था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ, 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ — ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ\nB. ਸਾਖਰਤਾ ਦਰ\nC. ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ\nD. ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ\n\nਸੂਚੀ-2\n1. 75.84%\n2. 846\n3. ਲਗਭਗ 2.77 ਕਰੋੜ\n4. 895",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਮੁਤਾਬਕ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਲਗਭਗ 2.77 ਕਰੋੜ ਅਤੇ ਸਾਖਰਤਾ ਦਰ 75.84% ਸੀ। ਹਰ 1,000 ਮਰਦਾਂ ਪਿੱਛੇ 895 ਔਰਤਾਂ ਸਨ। ਬੱਚਿਆਂ ਵਿੱਚ ਇਹ ਅਨੁਪਾਤ ਹਰ 1,000 ਮੁੰਡਿਆਂ ਪਿੱਛੇ 846 ਕੁੜੀਆਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-016"
+    ],
+    "aliases": [
+      "MTF-016"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Punjab, Census 2011 — Match List I with List II and select the correct code.\n\nList I\nA. Ludhiana\nB. Hoshiarpur\nC. Mansa\nD. Bathinda\n\nList II\n1. Lowest district literacy\n2. Highest district literacy\n3. Lowest district sex ratio\n4. Highest district population density",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "In Census 2011 Punjab, Ludhiana had the highest density, Hoshiarpur the highest literacy, Mansa the lowest literacy and Bathinda the lowest sex ratio."
+    },
+    "hi": {
+      "stem": "पंजाब, जनगणना 2011 — सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. लुधियाना\nB. होशियारपुर\nC. मानसा\nD. बठिंडा\n\nसूची-2\n1. सबसे कम जिला साक्षरता\n2. सबसे अधिक जिला साक्षरता\n3. सबसे कम जिला लिंगानुपात\n4. सबसे अधिक जिला जनसंख्या घनत्व",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "जनगणना 2011 में लुधियाना का घनत्व सबसे अधिक, होशियारपुर की साक्षरता सबसे अधिक, मानसा की साक्षरता सबसे कम और बठिंडा का लिंगानुपात सबसे कम था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ, 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ — ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਲੁਧਿਆਣਾ\nB. ਹੁਸ਼ਿਆਰਪੁਰ\nC. ਮਾਨਸਾ\nD. ਬਠਿੰਡਾ\n\nਸੂਚੀ-2\n1. ਸਭ ਤੋਂ ਘੱਟ ਜ਼ਿਲ੍ਹਾ ਸਾਖਰਤਾ\n2. ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਿਲ੍ਹਾ ਸਾਖਰਤਾ\n3. ਸਭ ਤੋਂ ਘੱਟ ਜ਼ਿਲ੍ਹਾ ਲਿੰਗ ਅਨੁਪਾਤ\n4. ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਿਲ੍ਹਾ ਆਬਾਦੀ ਦੀ ਘਣਤਾ",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਮੁਤਾਬਕ ਪੰਜਾਬ ਵਿੱਚ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਸੀ। ਸਾਖਰਤਾ ਦਰ ਸਭ ਤੋਂ ਵੱਧ ਹੁਸ਼ਿਆਰਪੁਰ ਅਤੇ ਸਭ ਤੋਂ ਘੱਟ ਮਾਨਸਾ ਦੀ ਸੀ। ਬਠਿੰਡਾ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ ਸਭ ਤੋਂ ਘੱਟ ਸੀ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 139,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1316"
+    ],
+    "aliases": [
+      "GAP-1316"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In the year before Census 2011, a Ludhiana resident worked for wages for exactly six months. How was the resident classified by duration of work?",
+      "options": [
+        "Main worker",
+        "Marginal worker",
+        "Non-worker",
+        "Duration unknown"
+      ],
+      "explanation": "Six months was the minimum for a main worker. A shorter period of work would place the person among marginal workers."
+    },
+    "hi": {
+      "stem": "2011 की जनगणना से पहले के एक साल में लुधियाना के एक व्यक्ति ने ठीक छह महीने मजदूरी की। काम की अवधि के अनुसार वह किस श्रेणी में आया?",
+      "options": [
+        "मुख्य कामगार",
+        "सीमांत कामगार",
+        "गैर-कामगार",
+        "अवधि अज्ञात"
+      ],
+      "explanation": "मुख्य कामगार के लिए कम से कम छह महीने काम करना जरूरी था। इससे कम समय काम करने वाले सीमांत कामगार थे।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਤੋਂ ਪਹਿਲੇ ਸਾਲ ਦੌਰਾਨ ਲੁਧਿਆਣਾ ਦੇ ਇੱਕ ਵਿਅਕਤੀ ਨੇ ਠੀਕ ਛੇ ਮਹੀਨੇ ਮਜ਼ਦੂਰੀ ਕੀਤੀ। ਕੰਮ ਦੀ ਮਿਆਦ ਅਨੁਸਾਰ ਉਹ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਇਆ?",
+      "options": [
+        "ਮੁੱਖ ਕਾਮਾ",
+        "ਸੀਮਾਂਤ ਕਾਮਾ",
+        "ਕੰਮ ਨਾ ਕਰਨ ਵਾਲਾ",
+        "ਮਿਆਦ ਦਾ ਪਤਾ ਨਹੀਂ"
+      ],
+      "explanation": "ਮੁੱਖ ਕਾਮੇ ਲਈ ਘੱਟੋ-ਘੱਟ ਛੇ ਮਹੀਨੇ ਕੰਮ ਕਰਨਾ ਜ਼ਰੂਰੀ ਸੀ। ਇਸ ਤੋਂ ਘੱਟ ਸਮਾਂ ਕੰਮ ਕਰਨ ਵਾਲੇ ਸੀਮਾਂਤ ਕਾਮੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 139,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1317"
+    ],
+    "aliases": [
+      "GAP-1317"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which pair represents two separate occupational categories in Punjab’s 2011 Census worker tables?",
+      "options": [
+        "Male and female workers",
+        "Rural and urban workers",
+        "Main and marginal workers",
+        "Cultivators and agricultural labourers"
+      ],
+      "explanation": "Cultivators and agricultural labourers were counted separately by type of work. Main and marginal refer to duration."
+    },
+    "hi": {
+      "stem": "पंजाब की 2011 की जनगणना में कौन-सा जोड़ा काम के प्रकार के आधार पर अलग-अलग श्रेणियाँ दिखाता है?",
+      "options": [
+        "पुरुष और महिला कामगार",
+        "ग्रामीण और शहरी कामगार",
+        "मुख्य और सीमांत कामगार",
+        "कृषक और खेतिहर मजदूर"
+      ],
+      "explanation": "कृषक और खेतिहर मजदूर काम के प्रकार से अलग किए गए थे। मुख्य और सीमांत का अंतर काम की अवधि पर था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਕਿਹੜਾ ਜੋੜਾ ਕੰਮ ਦੀ ਕਿਸਮ ਅਨੁਸਾਰ ਦੋ ਵੱਖਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਦਰਸਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਰਦ ਅਤੇ ਔਰਤ ਕਾਮੇ",
+        "ਪੇਂਡੂ ਅਤੇ ਸ਼ਹਿਰੀ ਕਾਮੇ",
+        "ਮੁੱਖ ਅਤੇ ਸੀਮਾਂਤ ਕਾਮੇ",
+        "ਕਾਸ਼ਤਕਾਰ ਅਤੇ ਖੇਤ ਮਜ਼ਦੂਰ"
+      ],
+      "explanation": "ਕਾਸ਼ਤਕਾਰਾਂ ਅਤੇ ਖੇਤ ਮਜ਼ਦੂਰਾਂ ਦੀ ਵੰਡ ਕੰਮ ਦੀ ਕਿਸਮ ਅਨੁਸਾਰ ਹੋਈ ਸੀ। ਮੁੱਖ ਅਤੇ ਸੀਮਾਂਤ ਦੀ ਵੰਡ ਕੰਮ ਦੀ ਮਿਆਦ ਅਨੁਸਾਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjab’s population was 243.59 lakh in 2001 and 277.43 lakh in 2011. What was the approximate increase in lakh?",
+      "options": [
+        "43.84",
+        "33.84",
+        "13.89",
+        "23.84"
+      ],
+      "explanation": "Subtract the earlier count from the later one. 277.43 − 243.59 = 33.84 lakh."
+    },
+    "hi": {
+      "stem": "पंजाब की आबादी 2001 में 243.59 लाख और 2011 में 277.43 लाख थी। लगभग कितने लाख की वृद्धि हुई?",
+      "options": [
+        "43.84",
+        "33.84",
+        "13.89",
+        "23.84"
+      ],
+      "explanation": "बाद की आबादी से पहले की आबादी घटाएँ। 277.43 − 243.59 = 33.84 लाख।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ 2001 ਵਿੱਚ 243.59 ਲੱਖ ਤੇ 2011 ਵਿੱਚ 277.43 ਲੱਖ ਸੀ। ਲਗਭਗ ਕਿੰਨੇ ਲੱਖ ਦਾ ਵਾਧਾ ਹੋਇਆ?",
+      "options": [
+        "43.84",
+        "33.84",
+        "13.89",
+        "23.84"
+      ],
+      "explanation": "ਬਾਅਦ ਦੀ ਆਬਾਦੀ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਦੀ ਆਬਾਦੀ ਘਟਾਓ। 277.43 − 243.59 = 33.84 ਲੱਖ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "By how many persons per square kilometre did Punjab’s population density increase from 2001 to 2011?",
+      "options": [
+        "57",
+        "77",
+        "67",
+        "87"
+      ],
+      "explanation": "Density rose from 484 to 551 persons per square kilometre. The increase was 551 − 484 = 67."
+    },
+    "hi": {
+      "stem": "2001 से 2011 तक पंजाब का जनसंख्या घनत्व प्रति वर्ग किमी कितने व्यक्ति बढ़ा?",
+      "options": [
+        "57",
+        "77",
+        "67",
+        "87"
+      ],
+      "explanation": "घनत्व 484 से बढ़कर 551 व्यक्ति प्रति वर्ग किमी हुआ। वृद्धि 551 − 484 = 67 थी।"
+    },
+    "pa": {
+      "stem": "2001 ਤੋਂ 2011 ਤੱਕ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ ਕਿੰਨੇ ਵਿਅਕਤੀ ਵਧੀ?",
+      "options": [
+        "57",
+        "77",
+        "67",
+        "87"
+      ],
+      "explanation": "ਘਣਤਾ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ 484 ਤੋਂ ਵਧ ਕੇ 551 ਵਿਅਕਤੀ ਹੋਈ। ਵਾਧਾ 551 − 484 = 67 ਸੀ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "India’s population grew by 17.70% and Punjab’s by 13.89% in 2001–11. By how many percentage points did Punjab trail India?",
+      "options": [
+        "4.19",
+        "2.81",
+        "5.81",
+        "3.81"
+      ],
+      "explanation": "Subtract the two growth rates. 17.70 − 13.89 = 3.81 percentage points."
+    },
+    "hi": {
+      "stem": "2001–11 में भारत की आबादी 17.70% और पंजाब की 13.89% बढ़ी। पंजाब की वृद्धि कितने प्रतिशत अंक कम थी?",
+      "options": [
+        "4.19",
+        "2.81",
+        "5.81",
+        "3.81"
+      ],
+      "explanation": "दोनों वृद्धि दरों का अंतर 17.70 − 13.89 = 3.81 प्रतिशत अंक है।"
+    },
+    "pa": {
+      "stem": "2001–11 ਵਿੱਚ ਭਾਰਤ ਦੀ ਆਬਾਦੀ 17.70% ਤੇ ਪੰਜਾਬ ਦੀ 13.89% ਵਧੀ। ਪੰਜਾਬ ਦਾ ਵਾਧਾ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਅੰਕ ਘੱਟ ਸੀ?",
+      "options": [
+        "4.19",
+        "2.81",
+        "5.81",
+        "3.81"
+      ],
+      "explanation": "ਦੋਵਾਂ ਵਾਧਾ ਦਰਾਂ ਦਾ ਫ਼ਰਕ 17.70 − 13.89 = 3.81 ਫ਼ੀਸਦੀ ਅੰਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 133,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Of Punjab’s 277.43 lakh people in 2011, 30.76 lakh were aged 0–6. Approximately what percentage was in this age group?",
+      "options": [
+        "11.1",
+        "15.1",
+        "9.1",
+        "13.9"
+      ],
+      "explanation": "Divide the child population by the total and multiply by 100. This gives about 11.1%."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब की 277.43 लाख आबादी में से 30.76 लाख बच्चे 0–6 वर्ष के थे। यह लगभग कितने प्रतिशत था?",
+      "options": [
+        "11.1",
+        "15.1",
+        "9.1",
+        "13.9"
+      ],
+      "explanation": "30.76 को 277.43 से भाग देकर 100 से गुणा करने पर लगभग 11.1% मिलता है।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ 277.43 ਲੱਖ ਆਬਾਦੀ ਵਿੱਚੋਂ 30.76 ਲੱਖ ਬੱਚੇ 0–6 ਸਾਲ ਦੇ ਸਨ। ਇਹ ਲਗਭਗ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਸਨ?",
+      "options": [
+        "11.1",
+        "15.1",
+        "9.1",
+        "13.9"
+      ],
+      "explanation": "30.76 ਨੂੰ 277.43 ਨਾਲ ਵੰਡ ਕੇ 100 ਨਾਲ ਗੁਣਾ ਕਰਨ ਉੱਤੇ ਲਗਭਗ 11.1% ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 134,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Between 2001 and 2011, by how many points did the improvement in Punjab’s child sex ratio exceed the improvement in its overall sex ratio?",
+      "options": [
+        "29",
+        "48",
+        "49",
+        "19"
+      ],
+      "explanation": "The child ratio gained 846 − 798 = 48 points. The overall ratio gained 895 − 876 = 19. The difference was 29."
+    },
+    "hi": {
+      "stem": "2001 से 2011 तक पंजाब के बाल लिंगानुपात में सुधार कुल लिंगानुपात के सुधार से कितने अंक अधिक था?",
+      "options": [
+        "29",
+        "48",
+        "49",
+        "19"
+      ],
+      "explanation": "बाल लिंगानुपात 846 − 798 = 48 अंक और कुल लिंगानुपात 895 − 876 = 19 अंक बढ़ा। अंतर 29 अंक था।"
+    },
+    "pa": {
+      "stem": "2001 ਤੋਂ 2011 ਤੱਕ ਪੰਜਾਬ ਦੇ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਵਿੱਚ ਸੁਧਾਰ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ ਦੇ ਸੁਧਾਰ ਨਾਲੋਂ ਕਿੰਨੇ ਅੰਕ ਵੱਧ ਸੀ?",
+      "options": [
+        "29",
+        "48",
+        "49",
+        "19"
+      ],
+      "explanation": "ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 846 − 798 = 48 ਅੰਕ ਅਤੇ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ 895 − 876 = 19 ਅੰਕ ਵਧਿਆ। ਫ਼ਰਕ 29 ਅੰਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 134,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At Punjab’s 2011 child sex ratio, how many girls aged 0–6 would correspond to 5,000 boys of the same age?",
+      "options": [
+        "4475",
+        "4260",
+        "4220",
+        "4230"
+      ],
+      "explanation": "There were 846 girls per 1,000 boys. For five such groups, 846 × 5 = 4,230."
+    },
+    "hi": {
+      "stem": "पंजाब के 2011 के बाल लिंगानुपात पर 0–6 वर्ष के 5,000 लड़कों के अनुपात में कितनी लड़कियाँ होंगी?",
+      "options": [
+        "4475",
+        "4260",
+        "4220",
+        "4230"
+      ],
+      "explanation": "प्रति 1,000 लड़कों पर 846 लड़कियाँ थीं। पाँच गुना करने पर 846 × 5 = 4,230।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2011 ਦੇ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਮੁਤਾਬਕ 0–6 ਸਾਲ ਦੇ 5,000 ਮੁੰਡਿਆਂ ਪਿੱਛੇ ਕਿੰਨੀਆਂ ਕੁੜੀਆਂ ਹੋਣਗੀਆਂ?",
+      "options": [
+        "4475",
+        "4260",
+        "4220",
+        "4230"
+      ],
+      "explanation": "ਹਰ 1,000 ਮੁੰਡਿਆਂ ਪਿੱਛੇ 846 ਕੁੜੀਆਂ ਸਨ। ਪੰਜ ਗੁਣਾ ਕਰਨ ਉੱਤੇ 846 × 5 = 4,230।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 134,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In Census 2011, how many fewer females per 1,000 males did Punjab record than India overall?",
+      "options": [
+        "68",
+        "49",
+        "48",
+        "32"
+      ],
+      "explanation": "India recorded 943 and Punjab 895. The shortfall was 943 − 895 = 48."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब में प्रति 1,000 पुरुषों पर भारत के औसत से कितनी महिलाएँ कम थीं?",
+      "options": [
+        "68",
+        "49",
+        "48",
+        "32"
+      ],
+      "explanation": "भारत का लिंगानुपात 943 और पंजाब का 895 था। अंतर 943 − 895 = 48 था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਪ੍ਰਤੀ 1,000 ਮਰਦਾਂ ਪਿੱਛੇ ਭਾਰਤ ਦੀ ਔਸਤ ਨਾਲੋਂ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਘੱਟ ਸਨ?",
+      "options": [
+        "68",
+        "49",
+        "48",
+        "32"
+      ],
+      "explanation": "ਭਾਰਤ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ 943 ਅਤੇ ਪੰਜਾਬ ਦਾ 895 ਸੀ। ਫ਼ਰਕ 943 − 895 = 48 ਸੀ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 135,
+    "difficulty": "Medium",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was Punjab’s male–female literacy gap in percentage points in Census 2011?",
+      "options": [
+        "11.76",
+        "7.46",
+        "10.88",
+        "9.71"
+      ],
+      "explanation": "Male literacy was 80.44% and female literacy 70.73%. The gap was 9.71 percentage points."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब में पुरुष और महिला साक्षरता दरों में कितने प्रतिशत अंक का अंतर था?",
+      "options": [
+        "11.76",
+        "7.46",
+        "10.88",
+        "9.71"
+      ],
+      "explanation": "पुरुष साक्षरता 80.44% और महिला साक्षरता 70.73% थी। अंतर 9.71 प्रतिशत अंक था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਮਰਦਾਂ ਤੇ ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ ਦਰ ਵਿੱਚ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਅੰਕਾਂ ਦਾ ਫ਼ਰਕ ਸੀ?",
+      "options": [
+        "11.76",
+        "7.46",
+        "10.88",
+        "9.71"
+      ],
+      "explanation": "ਮਰਦਾਂ ਦੀ ਸਾਖਰਤਾ 80.44% ਤੇ ਔਰਤਾਂ ਦੀ 70.73% ਸੀ। ਫ਼ਰਕ 9.71 ਫ਼ੀਸਦੀ ਅੰਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 135,
+    "difficulty": "Medium",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "By how many percentage points did urban female literacy exceed rural male literacy in Punjab in 2011?",
+      "options": [
+        "7.46",
+        "3.59",
+        "2.59",
+        "10.88"
+      ],
+      "explanation": "Urban women recorded 79.21% and rural men 76.62%. Subtracting gives 2.59 percentage points."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब की शहरी महिला साक्षरता ग्रामीण पुरुष साक्षरता से कितने प्रतिशत अंक अधिक थी?",
+      "options": [
+        "7.46",
+        "3.59",
+        "2.59",
+        "10.88"
+      ],
+      "explanation": "शहरी महिलाओं की दर 79.21% और ग्रामीण पुरुषों की 76.62% थी। अंतर 2.59 प्रतिशत अंक था।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀਆਂ ਸ਼ਹਿਰੀ ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ ਪੇਂਡੂ ਮਰਦਾਂ ਨਾਲੋਂ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਅੰਕ ਵੱਧ ਸੀ?",
+      "options": [
+        "7.46",
+        "3.59",
+        "2.59",
+        "10.88"
+      ],
+      "explanation": "ਸ਼ਹਿਰੀ ਔਰਤਾਂ ਦੀ ਦਰ 79.21% ਤੇ ਪੇਂਡੂ ਮਰਦਾਂ ਦੀ 76.62% ਸੀ। ਫ਼ਰਕ 2.59 ਫ਼ੀਸਦੀ ਅੰਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 135,
+    "difficulty": "Medium",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "A Punjab village has 1,000 people, including 100 children under seven and 720 literate adults. All others are illiterate. What is its effective literacy rate (%)?",
+      "options": [
+        "72",
+        "80",
+        "75",
+        "90"
+      ],
+      "explanation": "The eligible population is 1,000 − 100 = 900. The rate is 720 ÷ 900 × 100 = 80%."
+    },
+    "hi": {
+      "stem": "पंजाब के एक गाँव की 1,000 की आबादी में सात वर्ष से कम के 100 बच्चे और 720 साक्षर वयस्क हैं। बाकी सभी निरक्षर हैं। प्रभावी साक्षरता दर (%) कितनी है?",
+      "options": [
+        "72",
+        "80",
+        "75",
+        "90"
+      ],
+      "explanation": "सात वर्ष या अधिक की आबादी 1,000 − 100 = 900 है। दर 720 ÷ 900 × 100 = 80% है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਪਿੰਡ ਦੀ 1,000 ਆਬਾਦੀ ਵਿੱਚ ਸੱਤ ਸਾਲ ਤੋਂ ਛੋਟੇ 100 ਬੱਚੇ ਅਤੇ 720 ਪੜ੍ਹੇ-ਲਿਖੇ ਬਾਲਗ ਹਨ। ਬਾਕੀ ਸਾਰੇ ਅਨਪੜ੍ਹ ਹਨ। ਪ੍ਰਭਾਵੀ ਸਾਖਰਤਾ ਦਰ (%) ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "72",
+        "80",
+        "75",
+        "90"
+      ],
+      "explanation": "ਸੱਤ ਸਾਲ ਜਾਂ ਵੱਧ ਉਮਰ ਦੀ ਆਬਾਦੀ 1,000 − 100 = 900 ਹੈ। ਦਰ 720 ÷ 900 × 100 = 80% ਹੈ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 136,
+    "difficulty": "Medium",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Approximately how many lakh more people lived in rural than urban Punjab in 2011?",
+      "options": [
+        "69.45",
+        "79.44",
+        "89.45",
+        "73.45"
+      ],
+      "explanation": "Rural Punjab had 173.44 lakh residents and urban Punjab 103.99 lakh. The difference was 69.45 lakh."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब के गाँवों में शहरों की तुलना में लगभग कितने लाख अधिक लोग रहते थे?",
+      "options": [
+        "69.45",
+        "79.44",
+        "89.45",
+        "73.45"
+      ],
+      "explanation": "ग्रामीण आबादी 173.44 लाख और शहरी 103.99 लाख थी। अंतर 69.45 लाख था।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪਿੰਡਾਂ ਵਿੱਚ ਸ਼ਹਿਰਾਂ ਨਾਲੋਂ ਲਗਭਗ ਕਿੰਨੇ ਲੱਖ ਵੱਧ ਲੋਕ ਰਹਿੰਦੇ ਸਨ?",
+      "options": [
+        "69.45",
+        "79.44",
+        "89.45",
+        "73.45"
+      ],
+      "explanation": "ਪੇਂਡੂ ਆਬਾਦੀ 173.44 ਲੱਖ ਤੇ ਸ਼ਹਿਰੀ 103.99 ਲੱਖ ਸੀ। ਫ਼ਰਕ 69.45 ਲੱਖ ਸੀ।"
+    }
+  },
+  {
+    "id": 312,
+    "ql": 136,
+    "difficulty": "Medium",
+    "sources": [
+      "DEF"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "A non-statutory settlement in Punjab has 6,000 residents, 500 persons per sq km and 80% of male main workers in non-agricultural work. How would Census 2011 classify it?",
+      "options": [
+        "Statutory town",
+        "Village",
+        "Census town",
+        "Urban agglomeration"
+      ],
+      "explanation": "It meets all three thresholds for a census town, namely 5,000 people, density of 400 and 75% of male main workers in non-agricultural work."
+    },
+    "hi": {
+      "stem": "पंजाब की एक गैर-सांविधिक बस्ती में 6,000 लोग हैं, घनत्व 500 व्यक्ति प्रति वर्ग किमी है और 80% पुरुष मुख्य कामगार गैर-कृषि कार्य करते हैं। 2011 की जनगणना में यह किस श्रेणी में आएगी?",
+      "options": [
+        "सांविधिक नगर",
+        "गाँव",
+        "जनगणना नगर",
+        "नगरीय समूह"
+      ],
+      "explanation": "बस्ती 5,000 की आबादी, 400 के घनत्व और 75% पुरुष मुख्य कामगारों के गैर-कृषि कार्य की तीनों न्यूनतम शर्तें पूरी करती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਇੱਕ ਬਸਤੀ ਨੂੰ ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਸ਼ਹਿਰ ਨਹੀਂ ਐਲਾਨਿਆ ਗਿਆ। ਆਬਾਦੀ 6,000 ਹੈ, ਘਣਤਾ 500 ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ ਤੇ 80% ਮੁੱਖ ਮਰਦ ਕਾਮੇ ਖੇਤੀ ਤੋਂ ਬਾਹਰ ਕੰਮ ਕਰਦੇ ਹਨ। 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਇਹ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਵੇਗੀ?",
+      "options": [
+        "ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਐਲਾਨਿਆ ਸ਼ਹਿਰ",
+        "ਪਿੰਡ",
+        "ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਕਸਬਾ",
+        "ਸ਼ਹਿਰੀ ਸਮੂਹ"
+      ],
+      "explanation": "ਬਸਤੀ 5,000 ਦੀ ਆਬਾਦੀ, 400 ਦੀ ਘਣਤਾ ਤੇ 75% ਮੁੱਖ ਮਰਦ ਕਾਮਿਆਂ ਦੇ ਖੇਤੀ ਤੋਂ ਬਾਹਰ ਕੰਮ ਕਰਨ ਦੀਆਂ ਤਿੰਨੋਂ ਘੱਟੋ-ਘੱਟ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 313,
+    "ql": 136,
+    "difficulty": "Medium",
+    "sources": [
+      "DEF"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "A Punjab settlement with 4,200 residents had a municipal council in 2011. Which Census category applied to it?",
+      "options": [
+        "Village",
+        "Census town",
+        "Urban agglomeration",
+        "Statutory town"
+      ],
+      "explanation": "A municipality gives statutory town status even below the population threshold used for census towns."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब की 4,200 लोगों वाली बस्ती में नगर परिषद थी। जनगणना में यह किस श्रेणी में आई?",
+      "options": [
+        "गाँव",
+        "जनगणना नगर",
+        "नगरीय समूह",
+        "सांविधिक नगर"
+      ],
+      "explanation": "नगर परिषद होने से यह सांविधिक नगर है। जनगणना नगर की न्यूनतम आबादी की शर्त यहाँ लागू नहीं होती।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ 4,200 ਲੋਕਾਂ ਵਾਲੀ ਬਸਤੀ ਵਿੱਚ ਨਗਰ ਕੌਂਸਲ ਸੀ। ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਇਹ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਈ?",
+      "options": [
+        "ਪਿੰਡ",
+        "ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਕਸਬਾ",
+        "ਸ਼ਹਿਰੀ ਸਮੂਹ",
+        "ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਐਲਾਨਿਆ ਸ਼ਹਿਰ"
+      ],
+      "explanation": "ਨਗਰ ਕੌਂਸਲ ਹੋਣ ਕਰਕੇ ਇਹ ਕਾਨੂੰਨੀ ਤੌਰ ਉੱਤੇ ਸ਼ਹਿਰ ਹੈ। ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਾਲੇ ਕਸਬੇ ਲਈ ਆਬਾਦੀ ਦੀ ਘੱਟੋ-ਘੱਟ ਸ਼ਰਤ ਇੱਥੇ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।"
+    }
+  },
+  {
+    "id": 314,
+    "ql": 137,
+    "difficulty": "Medium",
+    "sources": [
+      "SC"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of these Punjab districts had a Scheduled Caste share above 40% in Census 2011?",
+      "options": [
+        "Jalandhar",
+        "Muktsar",
+        "Amritsar",
+        "Hoshiarpur"
+      ],
+      "explanation": "Muktsar recorded 42.31%. Jalandhar recorded 38.95%, Hoshiarpur 35.14% and Amritsar 30.95%."
+    },
+    "hi": {
+      "stem": "इनमें से पंजाब के किस ज़िले में जनगणना 2011 के अनुसार अनुसूचित जातियों का हिस्सा 40% से अधिक था?",
+      "options": [
+        "जालंधर",
+        "मुक्तसर",
+        "अमृतसर",
+        "होशियारपुर"
+      ],
+      "explanation": "मुक्तसर में हिस्सा 42.31% था। जालंधर में 38.95%, होशियारपुर में 35.14% और अमृतसर में 30.95% था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਇਨ੍ਹਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ 40% ਤੋਂ ਵੱਧ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਮੁਕਤਸਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਮੁਕਤਸਰ ਵਿੱਚ ਹਿੱਸਾ 42.31% ਸੀ। ਜਲੰਧਰ ਵਿੱਚ 38.95%, ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ 35.14% ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ 30.95% ਸੀ।"
+    }
+  },
+  {
+    "id": 315,
+    "ql": 137,
+    "difficulty": "Medium",
+    "sources": [
+      "SC"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Among these districts, which had the largest Scheduled Caste population in absolute numbers in 2011?",
+      "options": [
+        "Jalandhar",
+        "SBS Nagar",
+        "Muktsar",
+        "Hoshiarpur"
+      ],
+      "explanation": "Jalandhar had 854,444 Scheduled Caste residents. SBS Nagar had a higher percentage but only 260,284 residents in this category."
+    },
+    "hi": {
+      "stem": "इन ज़िलों में 2011 में अनुसूचित जातियों की कुल संख्या सबसे अधिक कहाँ थी?",
+      "options": [
+        "जालंधर",
+        "शहीद भगत सिंह नगर",
+        "मुक्तसर",
+        "होशियारपुर"
+      ],
+      "explanation": "जालंधर में संख्या 8,54,444 थी। शहीद भगत सिंह नगर में प्रतिशत अधिक था पर संख्या 2,60,284 थी।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ 2011 ਦੌਰਾਨ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਸਭ ਤੋਂ ਵੱਧ ਕਿੱਥੇ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਮੁਕਤਸਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਵਿੱਚ ਗਿਣਤੀ 8,54,444 ਸੀ। ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਵਿੱਚ ਫ਼ੀਸਦੀ ਵੱਧ ਸੀ ਪਰ ਗਿਣਤੀ 2,60,284 ਸੀ।"
+    }
+  },
+  {
+    "id": 316,
+    "ql": 137,
+    "difficulty": "Medium",
+    "sources": [
+      "SC"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "By how many percentage points did SBS Nagar’s Scheduled Caste share exceed Punjab’s in 2011?",
+      "options": [
+        "11.57",
+        "9.57",
+        "12.57",
+        "10.57"
+      ],
+      "explanation": "Subtract Punjab’s 31.94% from the district’s 42.51%. The gap was 10.57 percentage points."
+    },
+    "hi": {
+      "stem": "2011 में शहीद भगत सिंह नगर में अनुसूचित जातियों का हिस्सा पंजाब के औसत से कितने प्रतिशत अंक अधिक था?",
+      "options": [
+        "11.57",
+        "9.57",
+        "12.57",
+        "10.57"
+      ],
+      "explanation": "ज़िले के 42.51% में से पंजाब का 31.94% घटाने पर 10.57 प्रतिशत अंक मिलते हैं।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਪੰਜਾਬ ਦੀ ਔਸਤ ਤੋਂ ਕਿੰਨੇ ਫ਼ੀਸਦੀ ਅੰਕ ਵੱਧ ਸੀ?",
+      "options": [
+        "11.57",
+        "9.57",
+        "12.57",
+        "10.57"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਦੇ 42.51% ਵਿੱਚੋਂ ਪੰਜਾਬ ਦਾ 31.94% ਘਟਾਉਣ ਉੱਤੇ 10.57 ਫ਼ੀਸਦੀ ਅੰਕ ਮਿਲਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 317,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "DCHB"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many districts appear in Punjab’s original Census 2011 district tables?",
+      "options": [
+        "21",
+        "20",
+        "22",
+        "23"
+      ],
+      "explanation": "The tables use 20 districts. Pathankot, Fazilka and Malerkotla do not appear as separate districts in those tables."
+    },
+    "hi": {
+      "stem": "पंजाब की जनगणना 2011 की मूल ज़िलावार तालिकाओं में कितने ज़िले हैं?",
+      "options": [
+        "21",
+        "20",
+        "22",
+        "23"
+      ],
+      "explanation": "तालिकाओं में 20 ज़िले हैं। पठानकोट, फ़ाज़िल्का और मलेरकोटला अलग ज़िले नहीं गिने गए।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਮੂਲ ਜ਼ਿਲ੍ਹਾਵਾਰ ਸਾਰਣੀਆਂ ਵਿੱਚ ਕਿੰਨੇ ਜ਼ਿਲ੍ਹੇ ਹਨ?",
+      "options": [
+        "21",
+        "20",
+        "22",
+        "23"
+      ],
+      "explanation": "ਸਾਰਣੀਆਂ ਵਿੱਚ 20 ਜ਼ਿਲ੍ਹੇ ਹਨ। ਪਠਾਨਕੋਟ, ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਮਲੇਰਕੋਟਲਾ ਵੱਖਰੇ ਜ਼ਿਲ੍ਹੇ ਨਹੀਂ ਗਿਣੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 318,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "DCHB"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was the difference between Punjab’s highest and lowest district sex ratios in Census 2011?",
+      "options": [
+        "93",
+        "103",
+        "88",
+        "83"
+      ],
+      "explanation": "Hoshiarpur recorded 961 and Bathinda 868. The range was 961 − 868 = 93."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के सर्वाधिक और न्यूनतम ज़िला लिंगानुपातों में कितना अंतर था?",
+      "options": [
+        "93",
+        "103",
+        "88",
+        "83"
+      ],
+      "explanation": "होशियारपुर में 961 और बठिंडा में 868 था। अंतर 961 − 868 = 93 था।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਤੇ ਸਭ ਤੋਂ ਘੱਟ ਜ਼ਿਲ੍ਹਾ ਲਿੰਗ ਅਨੁਪਾਤਾਂ ਦਾ ਫ਼ਰਕ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "93",
+        "103",
+        "88",
+        "83"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ 961 ਅਤੇ ਬਠਿੰਡੇ ਵਿੱਚ 868 ਸੀ। ਫ਼ਰਕ 961 − 868 = 93 ਸੀ।"
+    }
+  },
+  {
+    "id": 319,
+    "ql": 138,
+    "difficulty": "Medium",
+    "sources": [
+      "DCHB"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of these districts had a literacy rate below 65% in Punjab in 2011?",
+      "options": [
+        "Firozpur",
+        "Mansa",
+        "Ludhiana",
+        "SAS Nagar"
+      ],
+      "explanation": "Mansa recorded 61.83%. Firozpur was above 68%, while Ludhiana and SAS Nagar both exceeded 80%."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब के इन ज़िलों में किसकी साक्षरता दर 65% से कम थी?",
+      "options": [
+        "फ़िरोज़पुर",
+        "मानसा",
+        "लुधियाना",
+        "साहिबज़ादा अजीत सिंह नगर"
+      ],
+      "explanation": "मानसा की दर 61.83% थी। फ़िरोज़पुर की दर 68% से अधिक और लुधियाना व साहिबज़ादा अजीत सिंह नगर की दरें 80% से अधिक थीं।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਇਨ੍ਹਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਦੀ ਸਾਖਰਤਾ ਦਰ 65% ਤੋਂ ਘੱਟ ਸੀ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਮਾਨਸਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਮਾਨਸਾ ਦੀ ਦਰ 61.83% ਸੀ। ਫ਼ਿਰੋਜ਼ਪੁਰ ਦੀ ਦਰ 68% ਤੋਂ ਵੱਧ ਅਤੇ ਲੁਧਿਆਣੇ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦੀਆਂ ਦਰਾਂ 80% ਤੋਂ ਵੱਧ ਸਨ।"
+    }
+  },
+  {
+    "id": 320,
+    "ql": 139,
+    "difficulty": "Medium",
+    "sources": [
+      "DEF"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "A Punjab worker harvested crops for four months and did no other economic work during the Census reference year. What was the worker’s classification by duration?",
+      "options": [
+        "Non-worker",
+        "Main worker",
+        "Marginal worker",
+        "Other worker"
+      ],
+      "explanation": "Work for less than six months places the person among marginal workers. The crop type does not determine duration."
+    },
+    "hi": {
+      "stem": "पंजाब के एक मज़दूर ने जनगणना के संदर्भ वर्ष में चार महीने फ़सल काटी और कोई अन्य आर्थिक काम नहीं किया। काम की अवधि के आधार पर उसकी श्रेणी क्या थी?",
+      "options": [
+        "गैर-कामगार",
+        "मुख्य कामगार",
+        "सीमांत कामगार",
+        "अन्य कामगार"
+      ],
+      "explanation": "छह महीने से कम काम करने पर व्यक्ति सीमांत कामगार होता है। वर्गीकरण काम की अवधि से होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਮਜ਼ਦੂਰ ਨੇ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੇ ਹਵਾਲਾ ਸਾਲ ਵਿੱਚ ਚਾਰ ਮਹੀਨੇ ਫ਼ਸਲ ਵੱਢੀ ਤੇ ਕੋਈ ਹੋਰ ਆਰਥਿਕ ਕੰਮ ਨਹੀਂ ਕੀਤਾ। ਕੰਮ ਦੀ ਮਿਆਦ ਮੁਤਾਬਕ ਉਹ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਗ਼ੈਰ-ਕਾਮਾ",
+        "ਮੁੱਖ ਕਾਮਾ",
+        "ਸੀਮਾਂਤ ਕਾਮਾ",
+        "ਹੋਰ ਕਾਮਾ"
+      ],
+      "explanation": "ਛੇ ਮਹੀਨਿਆਂ ਤੋਂ ਘੱਟ ਕੰਮ ਕਰਨ ਵਾਲਾ ਸੀਮਾਂਤ ਕਾਮਾ ਹੁੰਦਾ ਹੈ। ਇਹ ਵੰਡ ਕੰਮ ਦੀ ਮਿਆਦ ਮੁਤਾਬਕ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 321,
+    "ql": 139,
+    "difficulty": "Medium",
+    "sources": [
+      "C01"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was the combined percentage of Sikhs and Hindus in Punjab in Census 2011, using shares rounded to two decimals?",
+      "options": [
+        "97.28",
+        "96.18",
+        "94.68",
+        "95.18"
+      ],
+      "explanation": "Add the two reported shares. 57.69% + 38.49% = 96.18%."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब में सिखों और हिन्दुओं के दो दशमलव तक दिए गए प्रतिशतों का योग कितना था?",
+      "options": [
+        "97.28",
+        "96.18",
+        "94.68",
+        "95.18"
+      ],
+      "explanation": "दोनों हिस्से जोड़ने पर 57.69% + 38.49% = 96.18% मिलता है।"
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਿੱਖਾਂ ਤੇ ਹਿੰਦੂਆਂ ਦੀ ਦੋ ਦਸ਼ਮਲਵ ਤੱਕ ਦਿੱਤੀ ਫ਼ੀਸਦੀ ਦਾ ਜੋੜ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "97.28",
+        "96.18",
+        "94.68",
+        "95.18"
+      ],
+      "explanation": "ਦੋਵੇਂ ਹਿੱਸੇ ਜੋੜਨ ਉੱਤੇ 57.69% + 38.49% = 96.18% ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 133,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Punjab population groups with their approximate size in lakh in Census 2011.\nA. Males\nB. Females\nC. Rural residents\nD. Urban residents\n1. 103.99\n2. 131.04\n3. 146.39\n4. 173.44",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "Males — 146.39; Females — 131.04; Rural residents — 173.44; Urban residents — 103.99."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में पंजाब के जनसमूहों को उनकी अनुमानित आबादी (लाख में) से मिलाइए।\nA. पुरुष\nB. महिलाएँ\nC. ग्रामीण आबादी\nD. शहरी आबादी\n1. 103.99\n2. 131.04\n3. 146.39\n4. 173.44",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "पुरुष — 146.39; महिलाएँ — 131.04; ग्रामीण आबादी — 173.44; शहरी आबादी — 103.99."
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਮੂਹਾਂ ਦਾ ਮੇਲ ਉਨ੍ਹਾਂ ਦੀ ਲਗਭਗ ਆਬਾਦੀ (ਲੱਖਾਂ ਵਿੱਚ) ਨਾਲ ਕਰੋ।\nA. ਮਰਦ\nB. ਔਰਤਾਂ\nC. ਪੇਂਡੂ ਆਬਾਦੀ\nD. ਸ਼ਹਿਰੀ ਆਬਾਦੀ\n1. 103.99\n2. 131.04\n3. 146.39\n4. 173.44",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "ਮਰਦ — 146.39; ਔਰਤਾਂ — 131.04; ਪੇਂਡੂ ਆਬਾਦੀ — 173.44; ਸ਼ਹਿਰੀ ਆਬਾਦੀ — 103.99."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 133,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match Punjab’s indicators with their 2001 values. Density is in persons per square kilometre.\nA. Overall sex ratio\nB. Child sex ratio\nC. Population density\nD. Literacy rate (%)\n1. 876\n2. 69.65\n3. 798\n4. 484",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Overall sex ratio — 876; Child sex ratio — 798; Population density — 484; Literacy rate (%) — 69.65."
+    },
+    "hi": {
+      "stem": "पंजाब के सूचकों को उनके 2001 के मानों से मिलाइए। घनत्व व्यक्ति प्रति वर्ग किमी में है।\nA. कुल लिंगानुपात\nB. बाल लिंगानुपात\nC. जनसंख्या घनत्व\nD. साक्षरता दर (%)\n1. 876\n2. 69.65\n3. 798\n4. 484",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "कुल लिंगानुपात — 876; बाल लिंगानुपात — 798; जनसंख्या घनत्व — 484; साक्षरता दर (%) — 69.65."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸੂਚਕਾਂ ਦਾ ਮੇਲ 2001 ਦੇ ਅੰਕੜਿਆਂ ਨਾਲ ਕਰੋ। ਘਣਤਾ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿਅਕਤੀਆਂ ਵਿੱਚ ਹੈ।\nA. ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ\nB. ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ\nC. ਆਬਾਦੀ ਦੀ ਘਣਤਾ\nD. ਸਾਖਰਤਾ ਦਰ (%)\n1. 876\n2. 69.65\n3. 798\n4. 484",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ — 876; ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ — 798; ਆਬਾਦੀ ਦੀ ਘਣਤਾ — 484; ਸਾਖਰਤਾ ਦਰ (%) — 69.65."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 503,
+    "ql": 134,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the sex ratios for Punjab in Census 2011. Children are aged 0–6.\nA. Rural, all ages\nB. Urban, all ages\nC. Rural children\nD. Urban children\n1. 907\n2. 875\n3. 852\n4. 844",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Rural, all ages — 907; Urban, all ages — 875; Rural children — 844; Urban children — 852."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 के अनुसार पंजाब के लिंगानुपातों का मिलान कीजिए। बच्चों की आयु 0–6 वर्ष है।\nA. ग्रामीण, सभी आयु वर्ग\nB. शहरी, सभी आयु वर्ग\nC. ग्रामीण बच्चे\nD. शहरी बच्चे\n1. 907\n2. 875\n3. 852\n4. 844",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ग्रामीण, सभी आयु वर्ग — 907; शहरी, सभी आयु वर्ग — 875; ग्रामीण बच्चे — 844; शहरी बच्चे — 852."
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਲਿੰਗ ਅਨੁਪਾਤਾਂ ਦਾ ਮੇਲ ਕਰੋ। ਬੱਚਿਆਂ ਦੀ ਉਮਰ 0–6 ਸਾਲ ਹੈ।\nA. ਪੇਂਡੂ, ਹਰ ਉਮਰ\nB. ਸ਼ਹਿਰੀ, ਹਰ ਉਮਰ\nC. ਪੇਂਡੂ ਬੱਚੇ\nD. ਸ਼ਹਿਰੀ ਬੱਚੇ\n1. 907\n2. 875\n3. 852\n4. 844",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਪੇਂਡੂ, ਹਰ ਉਮਰ — 907; ਸ਼ਹਿਰੀ, ਹਰ ਉਮਰ — 875; ਪੇਂਡੂ ਬੱਚੇ — 844; ਸ਼ਹਿਰੀ ਬੱਚੇ — 852."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 134,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. In 2011 Punjab’s rural child sex ratio was below its urban child sex ratio.\n2. The rural gap between overall and child ratios was smaller than the urban gap.\n3. Both areas had a higher overall ratio than child ratio.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The rural gap was 907 − 844 = 63. The urban gap was 875 − 852 = 23. The rural gap was larger."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 2011 में पंजाब का ग्रामीण बाल लिंगानुपात शहरी बाल लिंगानुपात से कम था।\n2. कुल और बाल लिंगानुपात का अंतर गाँवों में शहरों से कम था।\n3. दोनों क्षेत्रों में कुल लिंगानुपात बाल लिंगानुपात से अधिक था।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "ग्रामीण अंतर 907 − 844 = 63 और शहरी अंतर 875 − 852 = 23 था। ग्रामीण अंतर अधिक था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 2011 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਪੇਂਡੂ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਸ਼ਹਿਰੀ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਤੋਂ ਘੱਟ ਸੀ।\n2. ਕੁੱਲ ਅਤੇ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਦਾ ਫ਼ਰਕ ਪਿੰਡਾਂ ਵਿੱਚ ਸ਼ਹਿਰਾਂ ਨਾਲੋਂ ਘੱਟ ਸੀ।\n3. ਦੋਵਾਂ ਇਲਾਕਿਆਂ ਵਿੱਚ ਕੁੱਲ ਲਿੰਗ ਅਨੁਪਾਤ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ ਤੋਂ ਵੱਧ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਪੇਂਡੂ ਫ਼ਰਕ 907 − 844 = 63 ਅਤੇ ਸ਼ਹਿਰੀ ਫ਼ਰਕ 875 − 852 = 23 ਸੀ। ਪੇਂਡੂ ਫ਼ਰਕ ਵੱਧ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 505,
+    "ql": 135,
+    "difficulty": "Hard",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match Punjab’s population groups with their literacy rates (%) in 2011.\nA. Rural males\nB. Rural females\nC. Urban males\nD. Urban females\n1. 86.67\n2. 65.74\n3. 79.21\n4. 76.62",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Rural males — 76.62; Rural females — 65.74; Urban males — 86.67; Urban females — 79.21."
+    },
+    "hi": {
+      "stem": "पंजाब के जनसमूहों को 2011 की उनकी साक्षरता दर (%) से मिलाइए।\nA. ग्रामीण पुरुष\nB. ग्रामीण महिलाएँ\nC. शहरी पुरुष\nD. शहरी महिलाएँ\n1. 86.67\n2. 65.74\n3. 79.21\n4. 76.62",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ग्रामीण पुरुष — 76.62; ग्रामीण महिलाएँ — 65.74; शहरी पुरुष — 86.67; शहरी महिलाएँ — 79.21."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸਮੂਹਾਂ ਦਾ ਮੇਲ 2011 ਦੀਆਂ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਾਖਰਤਾ ਦਰਾਂ (%) ਨਾਲ ਕਰੋ।\nA. ਪੇਂਡੂ ਮਰਦ\nB. ਪੇਂਡੂ ਔਰਤਾਂ\nC. ਸ਼ਹਿਰੀ ਮਰਦ\nD. ਸ਼ਹਿਰੀ ਔਰਤਾਂ\n1. 86.67\n2. 65.74\n3. 79.21\n4. 76.62",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਪੇਂਡੂ ਮਰਦ — 76.62; ਪੇਂਡੂ ਔਰਤਾਂ — 65.74; ਸ਼ਹਿਰੀ ਮਰਦ — 86.67; ਸ਼ਹਿਰੀ ਔਰਤਾਂ — 79.21."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 506,
+    "ql": 135,
+    "difficulty": "Hard",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. In Punjab in 2011, the rural literacy gap between men and women exceeded ten percentage points.\n2. The corresponding urban gap was below eight percentage points.\n3. Rural female literacy exceeded 70%.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The rural gap was 76.62 − 65.74 = 10.88 points. The urban gap was 86.67 − 79.21 = 7.46 points."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 2011 में पंजाब में ग्रामीण पुरुषों और महिलाओं की साक्षरता का अंतर दस प्रतिशत अंक से अधिक था।\n2. शहरों में यही अंतर आठ प्रतिशत अंक से कम था।\n3. ग्रामीण महिला साक्षरता 70% से अधिक थी।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "ग्रामीण अंतर 76.62 − 65.74 = 10.88 अंक और शहरी अंतर 86.67 − 79.21 = 7.46 अंक था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪੇਂਡੂ ਮਰਦਾਂ ਤੇ ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ ਦਾ ਫ਼ਰਕ ਦਸ ਫ਼ੀਸਦੀ ਅੰਕਾਂ ਤੋਂ ਵੱਧ ਸੀ।\n2. ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਇਹ ਫ਼ਰਕ ਅੱਠ ਫ਼ੀਸਦੀ ਅੰਕਾਂ ਤੋਂ ਘੱਟ ਸੀ।\n3. ਪੇਂਡੂ ਔਰਤਾਂ ਦੀ ਸਾਖਰਤਾ 70% ਤੋਂ ਵੱਧ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਪੇਂਡੂ ਫ਼ਰਕ 76.62 − 65.74 = 10.88 ਅੰਕ ਤੇ ਸ਼ਹਿਰੀ ਫ਼ਰਕ 86.67 − 79.21 = 7.46 ਅੰਕ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 136,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match Punjab’s rural and urban shares and the urban shares of two districts with their approximate percentages in 2011.\nA. Rural residents\nB. Urban residents\nC. Ludhiana\nD. Tarn Taran\n1. 59\n2. 62.52\n3. 37.48\n4. 12.7",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Rural residents — 62.52; Urban residents — 37.48; Ludhiana — 59; Tarn Taran — 12.7."
+    },
+    "hi": {
+      "stem": "2011 में पंजाब के ग्रामीण और शहरी हिस्सों तथा दो ज़िलों के शहरी हिस्सों को उनके लगभग प्रतिशत से मिलाइए।\nA. ग्रामीण आबादी\nB. शहरी आबादी\nC. लुधियाना\nD. तरन तारन\n1. 59\n2. 62.52\n3. 37.48\n4. 12.7",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ग्रामीण आबादी — 62.52; शहरी आबादी — 37.48; लुधियाना — 59; तरन तारन — 12.7."
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪੇਂਡੂ ਤੇ ਸ਼ਹਿਰੀ ਹਿੱਸਿਆਂ ਅਤੇ ਦੋ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਸ਼ਹਿਰੀ ਹਿੱਸਿਆਂ ਦਾ ਮੇਲ ਉਨ੍ਹਾਂ ਦੀ ਲਗਭਗ ਫ਼ੀਸਦੀ ਨਾਲ ਕਰੋ।\nA. ਪੇਂਡੂ ਆਬਾਦੀ\nB. ਸ਼ਹਿਰੀ ਆਬਾਦੀ\nC. ਲੁਧਿਆਣਾ\nD. ਤਰਨ ਤਾਰਨ\n1. 59\n2. 62.52\n3. 37.48\n4. 12.7",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਪੇਂਡੂ ਆਬਾਦੀ — 62.52; ਸ਼ਹਿਰੀ ਆਬਾਦੀ — 37.48; ਲੁਧਿਆਣਾ — 59; ਤਰਨ ਤਾਰਨ — 12.7."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 508,
+    "ql": 136,
+    "difficulty": "Hard",
+    "sources": [
+      "PCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Punjab’s urban share was below 35% in 2001.\n2. The urban population overtook the rural population by 2011.\n3. The rural share fell between 2001 and 2011.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The urban share rose from 33.92% to 37.48%. The rural share fell from 66.08% to 62.52% and remained the majority."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 2001 में पंजाब का शहरी हिस्सा 35% से कम था।\n2. 2011 तक शहरी आबादी ग्रामीण आबादी से अधिक हो गई।\n3. 2001 से 2011 के बीच ग्रामीण हिस्सा घटा।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "शहरी हिस्सा 33.92% से 37.48% हुआ। ग्रामीण हिस्सा 66.08% से घटकर 62.52% हुआ, फिर भी बहुमत ग्रामीण था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 2001 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਸ਼ਹਿਰੀ ਹਿੱਸਾ 35% ਤੋਂ ਘੱਟ ਸੀ।\n2. 2011 ਤੱਕ ਸ਼ਹਿਰੀ ਆਬਾਦੀ ਪੇਂਡੂ ਆਬਾਦੀ ਤੋਂ ਵੱਧ ਹੋ ਗਈ।\n3. 2001 ਤੋਂ 2011 ਵਿਚਕਾਰ ਪੇਂਡੂ ਹਿੱਸਾ ਘਟਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਸ਼ਹਿਰੀ ਹਿੱਸਾ 33.92% ਤੋਂ 37.48% ਹੋਇਆ। ਪੇਂਡੂ ਹਿੱਸਾ 66.08% ਤੋਂ ਘਟ ਕੇ 62.52% ਹੋਇਆ ਪਰ ਬਹੁਗਿਣਤੀ ਪਿੰਡਾਂ ਵਿੱਚ ਹੀ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 509,
+    "ql": 137,
+    "difficulty": "Hard",
+    "sources": [
+      "SC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Punjab district with the Scheduled Caste share (%) of its population in 2011.\nA. Jalandhar\nB. Gurdaspur\nC. Hoshiarpur\nD. Tarn Taran\n1. 38.95\n2. 25.26\n3. 35.14\n4. 33.71",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Jalandhar — 38.95; Gurdaspur — 25.26; Hoshiarpur — 35.14; Tarn Taran — 33.71."
+    },
+    "hi": {
+      "stem": "पंजाब के प्रत्येक ज़िले को 2011 में उसकी आबादी में अनुसूचित जातियों के प्रतिशत से मिलाइए।\nA. जालंधर\nB. गुरदासपुर\nC. होशियारपुर\nD. तरन तारन\n1. 38.95\n2. 25.26\n3. 35.14\n4. 33.71",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "जालंधर — 38.95; गुरदासपुर — 25.26; होशियारपुर — 35.14; तरन तारन — 33.71."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਹਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੇਲ 2011 ਵਿੱਚ ਉਸ ਦੀ ਆਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦੀ ਫ਼ੀਸਦੀ ਨਾਲ ਕਰੋ।\nA. ਜਲੰਧਰ\nB. ਗੁਰਦਾਸਪੁਰ\nC. ਹੁਸ਼ਿਆਰਪੁਰ\nD. ਤਰਨ ਤਾਰਨ\n1. 38.95\n2. 25.26\n3. 35.14\n4. 33.71",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਜਲੰਧਰ — 38.95; ਗੁਰਦਾਸਪੁਰ — 25.26; ਹੁਸ਼ਿਆਰਪੁਰ — 35.14; ਤਰਨ ਤਾਰਨ — 33.71."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 137,
+    "difficulty": "Hard",
+    "sources": [
+      "SC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. In 2011 Amritsar’s Scheduled Caste share exceeded the Punjab average.\n2. Bathinda’s share exceeded the Punjab average.\n3. Barnala’s share was lower than Bathinda’s.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Amritsar recorded 30.95%, below Punjab’s 31.94%. Bathinda recorded 32.44% and Barnala 32.24%."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 2011 में अमृतसर में अनुसूचित जातियों का हिस्सा पंजाब के औसत से अधिक था।\n2. बठिंडा का हिस्सा पंजाब के औसत से अधिक था।\n3. बरनाला का हिस्सा बठिंडा से कम था।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "अमृतसर में 30.95% था जो पंजाब के 31.94% से कम था। बठिंडा में 32.44% और बरनाला में 32.24% था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 2011 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਪੰਜਾਬ ਦੀ ਔਸਤ ਤੋਂ ਵੱਧ ਸੀ।\n2. ਬਠਿੰਡੇ ਦਾ ਹਿੱਸਾ ਪੰਜਾਬ ਦੀ ਔਸਤ ਤੋਂ ਵੱਧ ਸੀ।\n3. ਬਰਨਾਲੇ ਦਾ ਹਿੱਸਾ ਬਠਿੰਡੇ ਤੋਂ ਘੱਟ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ 30.95% ਸੀ ਜੋ ਪੰਜਾਬ ਦੇ 31.94% ਤੋਂ ਘੱਟ ਸੀ। ਬਠਿੰਡੇ ਵਿੱਚ 32.44% ਅਤੇ ਬਰਨਾਲੇ ਵਿੱਚ 32.24% ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 511,
+    "ql": 138,
+    "difficulty": "Hard",
+    "sources": [
+      "DCHB"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each town with its district under the 2011 Census boundaries of Punjab.\nA. Pathankot\nB. Fazilka\nC. Malerkotla\nD. Kharar\n1. Firozpur\n2. Sangrur\n3. Gurdaspur\n4. SAS Nagar",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Pathankot — Gurdaspur; Fazilka — Firozpur; Malerkotla — Sangrur; Kharar — SAS Nagar."
+    },
+    "hi": {
+      "stem": "पंजाब की 2011 की जनगणना की सीमाओं के अनुसार प्रत्येक नगर का उसके ज़िले से मिलान कीजिए।\nA. पठानकोट\nB. फ़ाज़िल्का\nC. मलेरकोटला\nD. खरड़\n1. फ़िरोज़पुर\n2. संगरूर\n3. गुरदासपुर\n4. साहिबज़ादा अजीत सिंह नगर",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "पठानकोट — गुरदासपुर; फ़ाज़िल्का — फ़िरोज़पुर; मलेरकोटला — संगरूर; खरड़ — साहिबज़ादा अजीत सिंह नगर."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ 2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਹੱਦਾਂ ਮੁਤਾਬਕ ਹਰੇਕ ਸ਼ਹਿਰ ਨੂੰ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਪਠਾਨਕੋਟ\nB. ਫ਼ਾਜ਼ਿਲਕਾ\nC. ਮਲੇਰਕੋਟਲਾ\nD. ਖਰੜ\n1. ਫ਼ਿਰੋਜ਼ਪੁਰ\n2. ਸੰਗਰੂਰ\n3. ਗੁਰਦਾਸਪੁਰ\n4. ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ — ਗੁਰਦਾਸਪੁਰ; ਫ਼ਾਜ਼ਿਲਕਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ; ਮਲੇਰਕੋਟਲਾ — ਸੰਗਰੂਰ; ਖਰੜ — ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 512,
+    "ql": 138,
+    "difficulty": "Hard",
+    "sources": [
+      "DCHB"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Punjab districts with their population densities in persons per sq km in 2011.\nA. Ludhiana\nB. SAS Nagar\nC. Firozpur\nD. Muktsar\n1. 382\n2. 978\n3. 909\n4. 348",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "Ludhiana — 978; SAS Nagar — 909; Firozpur — 382; Muktsar — 348."
+    },
+    "hi": {
+      "stem": "पंजाब के ज़िलों का मिलान 2011 के जनसंख्या घनत्व (व्यक्ति प्रति वर्ग किमी) से कीजिए।\nA. लुधियाना\nB. साहिबज़ादा अजीत सिंह नगर\nC. फ़िरोज़पुर\nD. मुक्तसर\n1. 382\n2. 978\n3. 909\n4. 348",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "लुधियाना — 978; साहिबज़ादा अजीत सिंह नगर — 909; फ़िरोज़पुर — 382; मुक्तसर — 348."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦਾ ਮੇਲ 2011 ਦੀ ਆਬਾਦੀ ਦੀ ਘਣਤਾ (ਵਿਅਕਤੀ ਪ੍ਰਤੀ ਵਰਗ ਕਿਲੋਮੀਟਰ) ਨਾਲ ਕਰੋ।\nA. ਲੁਧਿਆਣਾ\nB. ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ\nC. ਫ਼ਿਰੋਜ਼ਪੁਰ\nD. ਮੁਕਤਸਰ\n1. 382\n2. 978\n3. 909\n4. 348",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ — 978; ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ — 909; ਫ਼ਿਰੋਜ਼ਪੁਰ — 382; ਮੁਕਤਸਰ — 348."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 513,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "C01"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each religious community with its share (%) of Punjab’s population in 2011.\nA. Sikh\nB. Hindu\nC. Muslim\nD. Christian\n1. 38.49\n2. 1.26\n3. 1.93\n4. 57.69",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "Sikh — 57.69; Hindu — 38.49; Muslim — 1.93; Christian — 1.26."
+    },
+    "hi": {
+      "stem": "प्रत्येक धार्मिक समुदाय को 2011 में पंजाब की आबादी में उसके हिस्से (%) से मिलाइए।\nA. सिख\nB. हिन्दू\nC. मुस्लिम\nD. ईसाई\n1. 38.49\n2. 1.26\n3. 1.93\n4. 57.69",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "सिख — 57.69; हिन्दू — 38.49; मुस्लिम — 1.93; ईसाई — 1.26."
+    },
+    "pa": {
+      "stem": "ਹਰ ਧਾਰਮਿਕ ਭਾਈਚਾਰੇ ਦਾ ਮੇਲ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਆਬਾਦੀ ਵਿੱਚ ਉਸ ਦੇ ਹਿੱਸੇ (%) ਨਾਲ ਕਰੋ।\nA. ਸਿੱਖ\nB. ਹਿੰਦੂ\nC. ਮੁਸਲਮਾਨ\nD. ਈਸਾਈ\n1. 38.49\n2. 1.26\n3. 1.93\n4. 57.69",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "ਸਿੱਖ — 57.69; ਹਿੰਦੂ — 38.49; ਮੁਸਲਮਾਨ — 1.93; ਈਸਾਈ — 1.26."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 514,
+    "ql": 139,
+    "difficulty": "Hard",
+    "sources": [
+      "DEF"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the four Census 2011 worker categories with examples from Punjab.\nA. Cultivator\nB. Agricultural labourer\nC. Household industry worker\nD. Other worker\n1. Works on another’s farm for wages only\n2. Teaches at a school\n3. Weaves in a family-run household industry\n4. Farms own land",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Cultivator — Farms own land; Agricultural labourer — Works on another’s farm for wages only; Household industry worker — Weaves in a family-run household industry; Other worker — Teaches at a school."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 की चार कामगार श्रेणियों को पंजाब के उदाहरणों से मिलाइए।\nA. काश्तकार\nB. खेतिहर मज़दूर\nC. घरेलू उद्योग कर्मी\nD. अन्य कामगार\n1. दूसरे के खेत पर केवल मज़दूरी के लिए काम\n2. स्कूल में अध्यापन\n3. पारिवारिक घरेलू उद्योग में बुनाई\n4. अपनी भूमि पर खेती",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "काश्तकार — अपनी भूमि पर खेती; खेतिहर मज़दूर — दूसरे के खेत पर केवल मज़दूरी के लिए काम; घरेलू उद्योग कर्मी — पारिवारिक घरेलू उद्योग में बुनाई; अन्य कामगार — स्कूल में अध्यापन."
+    },
+    "pa": {
+      "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਦੀਆਂ ਕਾਮਿਆਂ ਦੀਆਂ ਚਾਰ ਸ਼੍ਰੇਣੀਆਂ ਦਾ ਮੇਲ ਪੰਜਾਬ ਦੀਆਂ ਮਿਸਾਲਾਂ ਨਾਲ ਕਰੋ।\nA. ਕਾਸ਼ਤਕਾਰ\nB. ਖੇਤ ਮਜ਼ਦੂਰ\nC. ਘਰੇਲੂ ਉਦਯੋਗ ਦਾ ਕਾਮਾ\nD. ਹੋਰ ਕਾਮਾ\n1. ਦੂਜੇ ਦੇ ਖੇਤ ਵਿੱਚ ਸਿਰਫ਼ ਮਜ਼ਦੂਰੀ ਲਈ ਕੰਮ\n2. ਸਕੂਲ ਵਿੱਚ ਪੜ੍ਹਾਉਣਾ\n3. ਪਰਿਵਾਰ ਦੇ ਘਰੇਲੂ ਉਦਯੋਗ ਵਿੱਚ ਬੁਣਾਈ\n4. ਆਪਣੀ ਜ਼ਮੀਨ ਉੱਤੇ ਖੇਤੀ",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਕਾਸ਼ਤਕਾਰ — ਆਪਣੀ ਜ਼ਮੀਨ ਉੱਤੇ ਖੇਤੀ; ਖੇਤ ਮਜ਼ਦੂਰ — ਦੂਜੇ ਦੇ ਖੇਤ ਵਿੱਚ ਸਿਰਫ਼ ਮਜ਼ਦੂਰੀ ਲਈ ਕੰਮ; ਘਰੇਲੂ ਉਦਯੋਗ ਦਾ ਕਾਮਾ — ਪਰਿਵਾਰ ਦੇ ਘਰੇਲੂ ਉਦਯੋਗ ਵਿੱਚ ਬੁਣਾਈ; ਹੋਰ ਕਾਮਾ — ਸਕੂਲ ਵਿੱਚ ਪੜ੍ਹਾਉਣਾ."
+    },
+    "correctIndex": 2
+  }
+]

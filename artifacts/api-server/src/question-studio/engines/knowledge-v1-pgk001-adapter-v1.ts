@@ -1,3 +1,5 @@
+import censusRows from "../../knowledge-v1/punjab-gk/pgk-cp020-census-v2.json";
+import polityRows from "../../knowledge-v1/punjab-gk/pgk-cp019-polity-v2.json";
 import partitionRows from "../../knowledge-v1/punjab-gk/pgk-cp018-partition-v2.json";
 import reformRows from "../../knowledge-v1/punjab-gk/pgk-cp017-reform-v2.json";
 import warsRows from "../../knowledge-v1/punjab-gk/pgk-cp016-wars-v2.json";
@@ -456,6 +458,15 @@ const reformCp = "PGK-001-CP-017";
 const reformId = (n: number) => "PGK-001-CP017-Q" + String(n).padStart(3, "0");
 const replacedReformIds = new Set(reformRows.flatMap(row => row.aliases.map(id =>
   /^\d{3}$/.test(id) ? reformId(Number(id)) : "PGK-001-" + id)));
+const polityCp = "PGK-001-CP-019";
+const polityId = (n: number) => "PGK-001-CP019-Q" + String(n).padStart(3, "0");
+const replacedPolityIds = new Set(polityRows.flatMap(row => row.aliases.map(id =>
+  /^\d{3}$/.test(id) ? polityId(Number(id)) : "PGK-001-" + id)));
+const censusCp = "PGK-001-CP-020";
+const censusId = (n: number) => "PGK-001-CP020-Q" + String(n).padStart(3, "0");
+const replacedCensusIds = new Set(censusRows.flatMap(row => row.aliases.map(id =>
+  /^\d{3}$/.test(id) ? censusId(Number(id)) : "PGK-001-" + id)));
+replacedCensusIds.add("PGK-001-QL-137-R01");
 const partitionCp = "PGK-001-CP-018";
 const partitionId = (n: number) => "PGK-001-CP018-Q" + String(n).padStart(3, "0");
 const replacedPartitionIds = new Set(partitionRows.flatMap(row => row.aliases.map(id =>
@@ -513,6 +524,8 @@ function retired(row: RegisteredPgkQuestion) {
     (row.cpId === medievalCp && !bankedMedieval.has(row.englishQuestionId)) ||
     (row.cpId === warsCp && replacedWarsIds.has(row.englishQuestionId)) ||
     (row.cpId === reformCp && replacedReformIds.has(row.englishQuestionId)) ||
+    (row.cpId === polityCp && replacedPolityIds.has(row.englishQuestionId)) ||
+    (row.cpId === censusCp && replacedCensusIds.has(row.englishQuestionId)) ||
     (row.cpId === partitionCp && replacedPartitionIds.has(row.englishQuestionId)) ||
     (row.cpId === ranjitCp && replacedRanjitIds.has(row.englishQuestionId)) ||
     (row.cpId === mislCp && replacedMislIds.has(row.englishQuestionId)) ||
@@ -528,7 +541,7 @@ function retired(row: RegisteredPgkQuestion) {
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
   const register = (
-    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number] | typeof ancientRows[number] | typeof medievalRows[number] | typeof guruRows[number] | typeof bandaRows[number] | typeof mislRows[number] | typeof ranjitRows[number] | typeof warsRows[number] | typeof reformRows[number] | typeof partitionRows[number])[],
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number] | typeof ancientRows[number] | typeof medievalRows[number] | typeof guruRows[number] | typeof bandaRows[number] | typeof mislRows[number] | typeof ranjitRows[number] | typeof warsRows[number] | typeof reformRows[number] | typeof polityRows[number] | typeof censusRows[number] | typeof partitionRows[number])[],
     cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
   ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
@@ -563,6 +576,8 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
     ...register(ancientRows, ancientCp, ancientId, "PGK-ANCIENT-", 63, 69),
     ...register(warsRows, warsCp, warsId, "PGK-WARS-", 105, 111),
     ...register(reformRows, reformCp, reformId, "PGK-REFORM-", 112, 118),
+    ...register(polityRows, polityCp, polityId, "PGK-POLITY-", 126, 132),
+    ...register(censusRows, censusCp, censusId, "PGK-CENSUS-", 133, 139),
     ...register(partitionRows, partitionCp, partitionId, "PGK-PARTITION-", 119, 125),
     ...register(ranjitRows, ranjitCp, ranjitId, "PGK-RANJIT-", 98, 104),
     ...register(mislRows, mislCp, mislId, "PGK-MISLS-", 91, 97),
@@ -646,6 +661,8 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP004-Q012", "GAP-750"],
   ["CP007-Q024", "GAP-972"],
   ["CP018-Q019", "CP018-Q021"],
+  ["QL-130-R06", "CP018-Q312", "CP001-Q055"], // Common High Court under the 1966 Act
+  ["QL-137-R01", "QL-137-R05"], // The banked SC share prompt covers both variants.
   ["QL-177-R02", "QL-180-R04"],
 ];
 const pgkFactIds = new Map<string, string>();
@@ -691,6 +708,8 @@ registerAliases(guruRows, guruId);
 registerAliases(bandaRows, bandaId);
 registerAliases(mislRows, mislId);
 registerAliases(ranjitRows, ranjitId);
+registerAliases(polityRows, polityId);
+registerAliases(censusRows, censusId);
 registerAliases(partitionRows, partitionId);
 registerAliases(reformRows, reformId);
 registerAliases(warsRows, warsId);
@@ -702,6 +721,8 @@ const reviewedFacts = new Set([
   ...ancientRows.map(row => ancientId(row.id)), ...bankedAncient,
   ...warsRows.map(row => warsId(row.id)),
   ...reformRows.map(row => reformId(row.id)),
+  ...polityRows.map(row => polityId(row.id)),
+  ...censusRows.map(row => censusId(row.id)),
   ...partitionRows.map(row => partitionId(row.id)),
   ...ranjitRows.map(row => ranjitId(row.id)),
   ...mislRows.map(row => mislId(row.id)),
@@ -952,6 +973,8 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     warsQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === warsCp).length,
     reformQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === reformCp).length +
       extensionsFor("en").filter(q => pgkReformExtensionQl(q.questionId)).length,
+    polityQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === polityCp).length,
+    censusQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === censusCp).length,
     partitionQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === partitionCp).length +
       extensionsFor("en").filter(q => pgkPartitionExtensionQl(q.questionId)).length,
     ranjitQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === ranjitCp).length +
@@ -1072,6 +1095,8 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       (!cpId || q.cpId === cpId) &&
       (q.cpId !== warsCp || !replacedWarsIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== reformCp || !replacedReformIds.has(pgkBaseId(q.questionId))) &&
+      (q.cpId !== polityCp || !replacedPolityIds.has(pgkBaseId(q.questionId))) &&
+      (q.cpId !== censusCp || !replacedCensusIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== partitionCp || !replacedPartitionIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== ranjitCp || !replacedRanjitIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== mislCp || !replacedMislIds.has(pgkBaseId(q.questionId))) &&
@@ -1100,13 +1125,13 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       : cpId === irrigationCp || (qlId && candidates[0]?.cpId === irrigationCp) ? deterministicShuffle(candidates, seed + ":irrigation")
       : cpId === climateCp || (qlId && candidates[0]?.cpId === climateCp) ? deterministicShuffle(candidates, seed + ":climate")
       : mixedDraw ? deterministicShuffle([...candidates, ...extras], seed + (partitionDraw ? ":partition" : reformDraw ? ":reform" : ranjitDraw ? ":ranjit" : mislDraw ? ":misls" : bandaDraw ? ":banda" : guruDraw ? ":gurus" : riverDraw ? ":rivers" : agricultureDraw ? ":agriculture" : ancientDraw ? ":ancient" : medievalDraw ? ":medieval" : ":wildlife")) : candidates;
-    const unique = ranked.filter(q => (excluded || q.cpId === partitionCp || q.cpId === reformCp || q.cpId === warsCp || q.cpId === ranjitCp || q.cpId === mislCp || q.cpId === bandaCp || q.cpId === guruCp || q.cpId === profileCp || q.cpId === adminCp ||
+    const unique = ranked.filter(q => (excluded || q.cpId === polityCp || q.cpId === censusCp || q.cpId === partitionCp || q.cpId === reformCp || q.cpId === warsCp || q.cpId === ranjitCp || q.cpId === mislCp || q.cpId === bandaCp || q.cpId === guruCp || q.cpId === profileCp || q.cpId === adminCp ||
       q.cpId === regionCp || q.cpId === riverCp || q.cpId === irrigationCp || q.cpId === climateCp || q.cpId === wildlifeCp ||
       q.cpId === agricultureCp || q.cpId === industryCp || q.cpId === ancientCp || q.cpId === medievalCp || isReviewedFact(q.questionId) ||
       regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
     const distinct = unique.filter((q): q is RegisteredPgkQuestion => !("kind" in q));
     const extPool = mixedDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
-      (!excluded && q.cpId !== partitionCp && q.cpId !== reformCp && q.cpId !== warsCp && q.cpId !== ranjitCp && q.cpId !== mislCp && q.cpId !== bandaCp && q.cpId !== guruCp && !isReviewedFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
+      (!excluded && q.cpId !== polityCp && q.cpId !== censusCp && q.cpId !== partitionCp && q.cpId !== reformCp && q.cpId !== warsCp && q.cpId !== ranjitCp && q.cpId !== mislCp && q.cpId !== bandaCp && q.cpId !== guruCp && !isReviewedFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
         `Only ${distinct.length + extPool.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,

@@ -141,8 +141,9 @@ for (const language of languages) {
     for (const q of active(language)) assert.ok(!stems.has(key(q.stem)), q.questionId);
     const history = new Set(others.map(q => q.questionId));
     const first = await adapter.generate({ ...request, language, count: 1, pgkExcludedQuestionIds: history });
-    assert.equal(first.generationContext?.candidateCount, english.length - 6);
+    assert.equal(first.generationContext?.candidateCount, english.length - 7);
     for (const [other, local] of [
+      ["CP001-Q055", "312"], ["CP019-Q130", "312"],
       ["CP001-Q019", "127"], ["CP001-Q081", "128"], ["CP001-Q020", "129"],
       ["QL-140-R03", "180"], ["CP005-Q702", "182"], ["CP005-Q703", "183"],
     ]) {

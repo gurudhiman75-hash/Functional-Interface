@@ -1,0 +1,4005 @@
+[
+  {
+    "id": 101,
+    "ql": 126,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-126-R01"
+    ],
+    "aliases": [
+      "QL-126-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many constituencies are there in the Punjab Legislative Assembly under the current delimitation framework?",
+      "options": [
+        "117",
+        "120",
+        "126",
+        "90"
+      ],
+      "explanation": "Punjab has 117 Assembly constituencies under the current delimitation framework. Each constituency elects one member to the Legislative Assembly."
+    },
+    "hi": {
+      "stem": "वर्तमान परिसीमन के अनुसार पंजाब विधानसभा में कितने निर्वाचन क्षेत्र हैं?",
+      "options": [
+        "117",
+        "120",
+        "126",
+        "90"
+      ],
+      "explanation": "वर्तमान परिसीमन के अनुसार पंजाब में 117 विधानसभा निर्वाचन क्षेत्र हैं। प्रत्येक निर्वाचन क्षेत्र से एक सदस्य विधानसभा के लिए चुना जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਲਈ ਕਿੰਨੇ ਚੋਣ ਹਲਕੇ ਹਨ?",
+      "options": [
+        "117",
+        "120",
+        "126",
+        "90"
+      ],
+      "explanation": "ਮੌਜੂਦਾ ਹਲਕਾਬੰਦੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ 117 ਵਿਧਾਨ ਸਭਾ ਹਲਕੇ ਹਨ। ਹਰ ਹਲਕੇ ਤੋਂ ਇੱਕ ਮੈਂਬਰ ਵਿਧਾਨ ਸਭਾ ਲਈ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 126,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-126-R02"
+    ],
+    "aliases": [
+      "QL-126-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjab has which type of State Legislature?",
+      "options": [
+        "Tricameral",
+        "Unicameral",
+        "Federal council only",
+        "Bicameral"
+      ],
+      "explanation": "Punjab has a unicameral State Legislature with one legislative House. Its Legislative Council was abolished in 1970."
+    },
+    "hi": {
+      "stem": "पंजाब में किस प्रकार का राज्य विधानमंडल है?",
+      "options": [
+        "त्रिसदनीय",
+        "एकसदनीय",
+        "केवल संघीय परिषद",
+        "द्विसदनीय"
+      ],
+      "explanation": "पंजाब का राज्य विधानमंडल एकसदनीय है और इसमें एक ही सदन है। पंजाब विधान परिषद को 1970 में समाप्त कर दिया गया था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿਸ ਕਿਸਮ ਦਾ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਹੈ?",
+      "options": [
+        "ਤਿੰਨ ਸਦਨੀ",
+        "ਇਕ ਸਦਨੀ",
+        "ਸਿਰਫ਼ ਸੰਘੀ ਕੌਂਸਲ",
+        "ਦੋ ਸਦਨੀ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਇਕ ਸਦਨੀ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਇੱਕ ਹੀ ਸਦਨ ਹੈ। ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ 1970 ਵਿੱਚ ਖ਼ਤਮ ਕਰ ਦਿੱਤੀ ਗਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 126,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-126-R03"
+    ],
+    "aliases": [
+      "QL-126-R03"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many Punjab Assembly constituencies are reserved for Scheduled Castes under the current delimitation framework?",
+      "options": [
+        "7",
+        "13",
+        "29",
+        "34"
+      ],
+      "explanation": "Thirty-four of Punjab's 117 Assembly constituencies are reserved for Scheduled Castes. No Assembly constituency in Punjab is reserved for Scheduled Tribes under the same framework."
+    },
+    "hi": {
+      "stem": "वर्तमान परिसीमन के अनुसार पंजाब विधानसभा की कितनी सीटें अनुसूचित जातियों के लिए आरक्षित हैं?",
+      "options": [
+        "7",
+        "13",
+        "29",
+        "34"
+      ],
+      "explanation": "पंजाब की 117 विधानसभा सीटों में से 34 अनुसूचित जातियों के लिए आरक्षित हैं। इसी व्यवस्था में पंजाब की कोई विधानसभा सीट अनुसूचित जनजाति के लिए आरक्षित नहीं है।"
+    },
+    "pa": {
+      "stem": "ਮੌਜੂਦਾ ਹਲਕਾਬੰਦੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਕਿੰਨੇ ਹਲਕੇ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੇਂ ਹਨ?",
+      "options": [
+        "7",
+        "13",
+        "29",
+        "34"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ 117 ਵਿਧਾਨ ਸਭਾ ਹਲਕਿਆਂ ਵਿੱਚੋਂ 34 ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੇਂ ਹਨ। ਇਸੇ ਵਿਵਸਥਾ ਹੇਠ ਪੰਜਾਬ ਦਾ ਕੋਈ ਵਿਧਾਨ ਸਭਾ ਹਲਕਾ ਅਨੁਸੂਚਿਤ ਜਨਜਾਤੀਆਂ ਲਈ ਰਾਖਵਾਂ ਨਹੀਂ ਹੈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 126,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-126-R04"
+    ],
+    "aliases": [
+      "QL-126-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year was the Punjab Legislative Council abolished?",
+      "options": [
+        "1966",
+        "1975",
+        "1970",
+        "1956"
+      ],
+      "explanation": "The Punjab Legislative Council was abolished with effect from 7 January 1970. Punjab has had a unicameral legislature since then."
+    },
+    "hi": {
+      "stem": "पंजाब विधान परिषद किस वर्ष समाप्त हुई?",
+      "options": [
+        "1966",
+        "1975",
+        "1970",
+        "1956"
+      ],
+      "explanation": "पंजाब विधान परिषद 7 जनवरी 1970 से समाप्त कर दी गई। इसके बाद से पंजाब में एकसदनीय विधानमंडल है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਕਿਹੜੇ ਸਾਲ ਖ਼ਤਮ ਹੋਈ?",
+      "options": [
+        "1966",
+        "1975",
+        "1970",
+        "1956"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ 7 ਜਨਵਰੀ 1970 ਤੋਂ ਖ਼ਤਮ ਕਰ ਦਿੱਤੀ ਗਈ। ਉਦੋਂ ਤੋਂ ਪੰਜਾਬ ਦੇ ਵਿਧਾਨ ਮੰਡਲ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਸਦਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 126,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-126-R05"
+    ],
+    "aliases": [
+      "QL-126-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which two components make up the Punjab Legislature under the Constitution?",
+      "options": [
+        "Governor and Legislative Assembly",
+        "Chief Minister and High Court",
+        "Governor and Rajya Sabha",
+        "Legislative Assembly only"
+      ],
+      "explanation": "For a one-House state such as Punjab, the Legislature consists of the Governor and the Legislative Assembly. The Governor is therefore a constitutional part of the State Legislature."
+    },
+    "hi": {
+      "stem": "संविधान के अनुसार पंजाब के राज्य विधानमंडल में कौन शामिल हैं?",
+      "options": [
+        "राज्यपाल और विधानसभा",
+        "मुख्यमंत्री और उच्च न्यायालय",
+        "राज्यपाल और राज्यसभा",
+        "केवल विधानसभा"
+      ],
+      "explanation": "पंजाब जैसे एकसदनीय राज्य में विधानमंडल राज्यपाल और विधानसभा से मिलकर बनता है। इसलिए राज्यपाल भी राज्य विधानमंडल का संवैधानिक अंग हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਹਨ?",
+      "options": [
+        "ਰਾਜਪਾਲ ਅਤੇ ਵਿਧਾਨ ਸਭਾ",
+        "ਮੁੱਖ ਮੰਤਰੀ ਅਤੇ ਹਾਈ ਕੋਰਟ",
+        "ਰਾਜਪਾਲ ਅਤੇ ਰਾਜ ਸਭਾ",
+        "ਸਿਰਫ਼ ਵਿਧਾਨ ਸਭਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵਰਗੇ ਇਕ ਸਦਨੀ ਰਾਜ ਵਿੱਚ ਵਿਧਾਨ ਮੰਡਲ ਰਾਜਪਾਲ ਅਤੇ ਵਿਧਾਨ ਸਭਾ ਤੋਂ ਮਿਲ ਕੇ ਬਣਦਾ ਹੈ। ਇਸ ਲਈ ਰਾਜਪਾਲ ਵੀ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਦਾ ਸੰਵਿਧਾਨਕ ਹਿੱਸਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 126,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-126-R06"
+    ],
+    "aliases": [
+      "QL-126-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Article allows Parliament to abolish a State Legislative Council after a special resolution of the Assembly?",
+      "options": [
+        "Article 174",
+        "Article 169",
+        "Article 171",
+        "Article 356"
+      ],
+      "explanation": "Parliament can abolish or create a Legislative Council by law under Article 169 after the State Assembly passes a resolution by a special majority."
+    },
+    "hi": {
+      "stem": "विधानसभा के विशेष प्रस्ताव के बाद संसद किस अनुच्छेद के तहत राज्य की विधान परिषद समाप्त कर सकती है?",
+      "options": [
+        "अनुच्छेद 174",
+        "अनुच्छेद 169",
+        "अनुच्छेद 171",
+        "अनुच्छेद 356"
+      ],
+      "explanation": "विधानसभा के विशेष बहुमत से प्रस्ताव पारित करने पर संसद अनुच्छेद 169 के तहत कानून बनाकर विधान परिषद समाप्त या गठित कर सकती है।"
+    },
+    "pa": {
+      "stem": "ਵਿਧਾਨ ਸਭਾ ਦੇ ਵਿਸ਼ੇਸ਼ ਮਤੇ ਤੋਂ ਬਾਅਦ ਸੰਸਦ ਕਿਸ ਅਨੁਛੇਦ ਤਹਿਤ ਰਾਜ ਦੀ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਖ਼ਤਮ ਕਰ ਸਕਦੀ ਹੈ?",
+      "options": [
+        "ਧਾਰਾ 174",
+        "ਧਾਰਾ 169",
+        "ਧਾਰਾ 171",
+        "ਧਾਰਾ 356"
+      ],
+      "explanation": "ਵਿਧਾਨ ਸਭਾ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਬਹੁਮਤ ਨਾਲ ਮਤਾ ਪਾਸ ਕਰਨ ਉੱਤੇ ਸੰਸਦ ਧਾਰਾ 169 ਅਧੀਨ ਕਾਨੂੰਨ ਬਣਾ ਕੇ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਖ਼ਤਮ ਜਾਂ ਕਾਇਮ ਕਰ ਸਕਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-127-R01"
+    ],
+    "aliases": [
+      "QL-127-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who appoints the Chief Minister of Punjab?",
+      "options": [
+        "Governor",
+        "Chief Justice",
+        "State Election Commissioner",
+        "Speaker"
+      ],
+      "explanation": "The Chief Minister of a State is appointed by the Governor. Other ministers are then appointed by the Governor on the advice of the Chief Minister."
+    },
+    "hi": {
+      "stem": "पंजाब के मुख्यमंत्री की नियुक्ति कौन करता है?",
+      "options": [
+        "राज्यपाल",
+        "मुख्य न्यायाधीश",
+        "राज्य निर्वाचन आयुक्त",
+        "विधानसभा अध्यक्ष"
+      ],
+      "explanation": "राज्य के मुख्यमंत्री की नियुक्ति राज्यपाल करता है। अन्य मंत्रियों की नियुक्ति मुख्यमंत्री की सलाह पर राज्यपाल द्वारा की जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਨਿਯੁਕਤੀ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜਪਾਲ",
+        "ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨਰ",
+        "ਵਿਧਾਨ ਸਭਾ ਦਾ ਸਪੀਕਰ"
+      ],
+      "explanation": "ਰਾਜ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਨਿਯੁਕਤੀ ਰਾਜਪਾਲ ਕਰਦਾ ਹੈ। ਹੋਰ ਮੰਤਰੀਆਂ ਦੀ ਨਿਯੁਕਤੀ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਸਲਾਹ ਉੱਤੇ ਰਾਜਪਾਲ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-127-R02"
+    ],
+    "aliases": [
+      "QL-127-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In whom does the Constitution vest the executive power of Punjab?",
+      "options": [
+        "State Election Commission",
+        "Governor",
+        "Speaker",
+        "High Court"
+      ],
+      "explanation": "The Constitution vests the executive power of a State in the Governor. That power is exercised within the constitutional system of ministerial advice and responsibility."
+    },
+    "hi": {
+      "stem": "संविधान के अनुसार पंजाब की कार्यपालिका शक्ति किसमें निहित है?",
+      "options": [
+        "राज्य निर्वाचन आयोग",
+        "राज्यपाल",
+        "विधानसभा अध्यक्ष",
+        "उच्च न्यायालय"
+      ],
+      "explanation": "संविधान राज्य की कार्यपालिका शक्ति राज्यपाल में निहित करता है। यह शक्ति मंत्रिपरिषद की सलाह और उत्तरदायित्व वाली संवैधानिक व्यवस्था के अंतर्गत प्रयोग की जाती है।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਕਾਰਜਕਾਰੀ ਸ਼ਕਤੀ ਕਿਸ ਕੋਲ ਹੈ?",
+      "options": [
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਰਾਜਪਾਲ",
+        "ਵਿਧਾਨ ਸਭਾ ਦਾ ਸਪੀਕਰ",
+        "ਹਾਈ ਕੋਰਟ"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਰਾਜ ਦੀ ਕਾਰਜਕਾਰੀ ਸ਼ਕਤੀ ਰਾਜਪਾਲ ਕੋਲ ਹੁੰਦੀ ਹੈ। ਇਹ ਸ਼ਕਤੀ ਮੰਤਰੀ ਮੰਡਲ ਦੀ ਸਲਾਹ ਅਤੇ ਜਵਾਬਦੇਹੀ ਵਾਲੀ ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾ ਅੰਦਰ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-127-R03"
+    ],
+    "aliases": [
+      "QL-127-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who advises the Governor on the appointment of other State ministers?",
+      "options": [
+        "Chief Justice of the High Court",
+        "Speaker",
+        "Chief Minister",
+        "Advocate-General"
+      ],
+      "explanation": "Other ministers are appointed by the Governor on the advice of the Chief Minister. This keeps the Council of Ministers centred on the Chief Minister's leadership."
+    },
+    "hi": {
+      "stem": "राज्य के अन्य मंत्रियों की नियुक्ति के लिए राज्यपाल को कौन सलाह देता है?",
+      "options": [
+        "उच्च न्यायालय के मुख्य न्यायाधीश",
+        "विधानसभा अध्यक्ष",
+        "मुख्यमंत्री",
+        "महाधिवक्ता"
+      ],
+      "explanation": "अन्य मंत्रियों की नियुक्ति राज्यपाल मुख्यमंत्री की सलाह पर करता है। इससे मंत्रिपरिषद मुख्यमंत्री के नेतृत्व में कार्य करती है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਦੇ ਹੋਰ ਮੰਤਰੀਆਂ ਦੀ ਨਿਯੁਕਤੀ ਲਈ ਰਾਜਪਾਲ ਨੂੰ ਕੌਣ ਸਲਾਹ ਦਿੰਦਾ ਹੈ?",
+      "options": [
+        "ਹਾਈ ਕੋਰਟ ਦਾ ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਵਿਧਾਨ ਸਭਾ ਦਾ ਸਪੀਕਰ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਐਡਵੋਕੇਟ ਜਨਰਲ"
+      ],
+      "explanation": "ਹੋਰ ਮੰਤਰੀਆਂ ਦੀ ਨਿਯੁਕਤੀ ਰਾਜਪਾਲ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਸਲਾਹ ਉੱਤੇ ਕਰਦਾ ਹੈ। ਇਸ ਨਾਲ ਮੰਤਰੀ ਮੰਡਲ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਅਗਵਾਈ ਹੇਠ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-127-R04"
+    ],
+    "aliases": [
+      "QL-127-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "To which body is Punjab’s Council of Ministers collectively responsible?",
+      "options": [
+        "High Court",
+        "State Election Commission",
+        "Rajya Sabha",
+        "Legislative Assembly"
+      ],
+      "explanation": "The State Council of Ministers is collectively responsible to the Legislative Assembly. It must retain the confidence of the elected House to continue in office."
+    },
+    "hi": {
+      "stem": "पंजाब की मंत्रिपरिषद सामूहिक रूप से किसके प्रति उत्तरदायी है?",
+      "options": [
+        "उच्च न्यायालय",
+        "राज्य निर्वाचन आयोग",
+        "राज्यसभा",
+        "विधानसभा"
+      ],
+      "explanation": "राज्य मंत्रिपरिषद सामूहिक रूप से विधानसभा के प्रति उत्तरदायी होती है। पद पर बने रहने के लिए उसे निर्वाचित सदन का विश्वास बनाए रखना होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਮੰਤਰੀ ਮੰਡਲ ਸਮੂਹਿਕ ਤੌਰ ਉੱਤੇ ਕਿਸ ਅੱਗੇ ਜਵਾਬਦੇਹ ਹੈ?",
+      "options": [
+        "ਹਾਈ ਕੋਰਟ",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਰਾਜ ਸਭਾ",
+        "ਵਿਧਾਨ ਸਭਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਮੰਤਰੀ ਮੰਡਲ ਸਮੂਹਿਕ ਤੌਰ ਉੱਤੇ ਵਿਧਾਨ ਸਭਾ ਅੱਗੇ ਜਵਾਬਦੇਹ ਹੈ। ਅਹੁਦੇ ਉੱਤੇ ਬਣੇ ਰਹਿਣ ਲਈ ਉਸ ਨੂੰ ਵਿਧਾਨ ਸਭਾ ਦਾ ਭਰੋਸਾ ਕਾਇਮ ਰੱਖਣਾ ਪੈਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-127-R06"
+    ],
+    "aliases": [
+      "QL-127-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sequence correctly describes formation of the State Council of Ministers?",
+      "options": [
+        "Governor appoints Chief Minister → other ministers are appointed on Chief Minister's advice → Council is responsible to Assembly",
+        "Chief Justice appoints Chief Minister → Assembly appoints Governor → Council is responsible to Rajya Sabha",
+        "State Election Commission appoints ministers → Governor chooses Speaker → Council is responsible to Parliament",
+        "Speaker appoints Chief Minister → Governor elects ministers → Council is responsible to High Court"
+      ],
+      "explanation": "The Governor appoints the Chief Minister and appoints other ministers on the Chief Minister's advice. The Council of Ministers is collectively responsible to the Legislative Assembly."
+    },
+    "hi": {
+      "stem": "राज्य मंत्रिपरिषद के गठन का सही क्रम कौन-सा है?",
+      "options": [
+        "राज्यपाल मुख्यमंत्री नियुक्त करता है → मुख्यमंत्री की सलाह पर अन्य मंत्री नियुक्त होते हैं → मंत्रिपरिषद विधानसभा के प्रति उत्तरदायी होती है",
+        "मुख्य न्यायाधीश मुख्यमंत्री नियुक्त करता है → विधानसभा राज्यपाल नियुक्त करती है → मंत्रिपरिषद राज्यसभा के प्रति उत्तरदायी होती है",
+        "राज्य निर्वाचन आयोग मंत्री नियुक्त करता है → राज्यपाल अध्यक्ष चुनता है → मंत्रिपरिषद संसद के प्रति उत्तरदायी होती है",
+        "विधानसभा अध्यक्ष मुख्यमंत्री नियुक्त करता है → राज्यपाल मंत्रियों का चुनाव करता है → मंत्रिपरिषद उच्च न्यायालय के प्रति उत्तरदायी होती है"
+      ],
+      "explanation": "राज्यपाल मुख्यमंत्री की नियुक्ति करता है और मुख्यमंत्री की सलाह पर अन्य मंत्रियों की नियुक्ति करता है। मंत्रिपरिषद सामूहिक रूप से विधानसभा के प्रति उत्तरदायी होती है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਦੇ ਮੰਤਰੀ ਮੰਡਲ ਦੇ ਗਠਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਰਾਜਪਾਲ ਮੁੱਖ ਮੰਤਰੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ → ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਸਲਾਹ ਉੱਤੇ ਹੋਰ ਮੰਤਰੀ ਨਿਯੁਕਤ ਹੁੰਦੇ ਹਨ → ਮੰਤਰੀ ਮੰਡਲ ਵਿਧਾਨ ਸਭਾ ਅੱਗੇ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ",
+        "ਮੁੱਖ ਨਿਆਂਧੀਸ਼ ਮੁੱਖ ਮੰਤਰੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ → ਵਿਧਾਨ ਸਭਾ ਰਾਜਪਾਲ ਨਿਯੁਕਤ ਕਰਦੀ ਹੈ → ਮੰਤਰੀ ਮੰਡਲ ਰਾਜ ਸਭਾ ਦੇ ਪ੍ਰਤੀ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ ਮੰਤਰੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ → ਰਾਜਪਾਲ ਸਪੀਕਰ ਚੁਣਦਾ ਹੈ → ਮੰਤਰੀ ਮੰਡਲ ਸੰਸਦ ਦੇ ਪ੍ਰਤੀ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ",
+        "ਸਪੀਕਰ ਮੁੱਖ ਮੰਤਰੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ → ਰਾਜਪਾਲ ਮੰਤਰੀ ਚੁਣਦਾ ਹੈ → ਮੰਤਰੀ ਮੰਡਲ ਹਾਈ ਕੋਰਟ ਦੇ ਪ੍ਰਤੀ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ"
+      ],
+      "explanation": "ਰਾਜਪਾਲ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਨਿਯੁਕਤੀ ਕਰਦਾ ਹੈ ਅਤੇ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਸਲਾਹ ਉੱਤੇ ਹੋਰ ਮੰਤਰੀ ਨਿਯੁਕਤ ਕਰਦਾ ਹੈ। ਮੰਤਰੀ ਮੰਡਲ ਸਮੂਹਕ ਤੌਰ ਉੱਤੇ ਵਿਧਾਨ ਸਭਾ ਅੱਗੇ ਜਵਾਬਦੇਹ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-680"
+    ],
+    "aliases": [
+      "GAP-680"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who became the first Chief Minister of East Punjab after Partition?",
+      "options": [
+        "Ram Kishan",
+        "Gopi Chand Bhargava",
+        "Partap Singh Kairon",
+        "Bhim Sen Sachar"
+      ],
+      "explanation": "Bhargava took office on 15 August 1947 and served until April 1949."
+    },
+    "hi": {
+      "stem": "बँटवारे के बाद पूर्वी पंजाब के पहले मुख्यमंत्री कौन बने?",
+      "options": [
+        "राम किशन",
+        "गोपी चंद भार्गव",
+        "प्रताप सिंह कैरों",
+        "भीम सेन सच्चर"
+      ],
+      "explanation": "भार्गव ने 15 अगस्त 1947 को पद सँभाला और अप्रैल 1949 तक मुख्यमंत्री रहे।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਪਹਿਲੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਰਾਮ ਕਿਸ਼ਨ",
+        "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ",
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਭੀਮ ਸੈਨ ਸੱਚਰ"
+      ],
+      "explanation": "ਭਾਰਗਵ ਨੇ 15 ਅਗਸਤ 1947 ਨੂੰ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਅਤੇ ਅਪਰੈਲ 1949 ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-681"
+    ],
+    "aliases": [
+      "GAP-681"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who headed the Punjab government after the first Assembly elections of 1952?",
+      "options": [
+        "Partap Singh Kairon",
+        "Gopi Chand Bhargava",
+        "Bhim Sen Sachar",
+        "Ram Kishan"
+      ],
+      "explanation": "Congress won the election and Sachar returned for a second term."
+    },
+    "hi": {
+      "stem": "1952 के पहले विधानसभा चुनाव के बाद पंजाब की सरकार किसने सँभाली?",
+      "options": [
+        "प्रताप सिंह कैरों",
+        "गोपी चंद भार्गव",
+        "भीम सेन सच्चर",
+        "राम किशन"
+      ],
+      "explanation": "कांग्रेस की जीत के बाद सच्चर दूसरी बार मुख्यमंत्री बने।"
+    },
+    "pa": {
+      "stem": "1952 ਦੀਆਂ ਪਹਿਲੀਆਂ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਮਗਰੋਂ ਪੰਜਾਬ ਦੀ ਸਰਕਾਰ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?",
+      "options": [
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ",
+        "ਭੀਮ ਸੈਨ ਸੱਚਰ",
+        "ਰਾਮ ਕਿਸ਼ਨ"
+      ],
+      "explanation": "ਕਾਂਗਰਸ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਸੱਚਰ ਦੂਜੀ ਵਾਰ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-682"
+    ],
+    "aliases": [
+      "GAP-682"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who was Punjab’s Chief Minister when PEPSU merged with the state in November 1956?",
+      "options": [
+        "Partap Singh Kairon",
+        "Ram Kishan",
+        "Bhim Sen Sachar",
+        "Gopi Chand Bhargava"
+      ],
+      "explanation": "Kairon succeeded Sachar in January 1956 and remained in office until June 1964."
+    },
+    "hi": {
+      "stem": "नवंबर 1956 में पेप्सू के पंजाब में विलय के समय मुख्यमंत्री कौन थे?",
+      "options": [
+        "प्रताप सिंह कैरों",
+        "राम किशन",
+        "भीम सेन सच्चर",
+        "गोपी चंद भार्गव"
+      ],
+      "explanation": "जनवरी 1956 में सच्चर की जगह कैरों मुख्यमंत्री बने और जून 1964 तक पद पर रहे।"
+    },
+    "pa": {
+      "stem": "ਨਵੰਬਰ 1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਨਾਲ ਰਲੇਵੇਂ ਵੇਲੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਰਾਮ ਕਿਸ਼ਨ",
+        "ਭੀਮ ਸੈਨ ਸੱਚਰ",
+        "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ"
+      ],
+      "explanation": "ਜਨਵਰੀ 1956 ਵਿੱਚ ਸੱਚਰ ਦੀ ਥਾਂ ਕੈਰੋਂ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ ਅਤੇ ਜੂਨ 1964 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-683"
+    ],
+    "aliases": [
+      "GAP-683"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "When was President’s Rule first imposed in Punjab after Independence?",
+      "options": [
+        "1949",
+        "1956",
+        "1966",
+        "1951"
+      ],
+      "explanation": "It began in June 1951 after Bhargava’s second term and ended in April 1952."
+    },
+    "hi": {
+      "stem": "आजादी के बाद पंजाब में पहली बार राष्ट्रपति शासन किस वर्ष लगा?",
+      "options": [
+        "1949",
+        "1956",
+        "1966",
+        "1951"
+      ],
+      "explanation": "भार्गव के दूसरे कार्यकाल के बाद जून 1951 में राष्ट्रपति शासन लगा। यह अप्रैल 1952 में समाप्त हुआ।"
+    },
+    "pa": {
+      "stem": "ਆਜ਼ਾਦੀ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਕਿਹੜੇ ਸਾਲ ਲੱਗਿਆ?",
+      "options": [
+        "1949",
+        "1956",
+        "1966",
+        "1951"
+      ],
+      "explanation": "ਭਾਰਗਵ ਦੀ ਦੂਜੀ ਪਾਰੀ ਮਗਰੋਂ ਜੂਨ 1951 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਿਆ। ਇਹ ਅਪਰੈਲ 1952 ਵਿੱਚ ਖ਼ਤਮ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-684"
+    ],
+    "aliases": [
+      "GAP-684"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whose term as Chief Minister ended when President’s Rule began in Punjab in July 1966?",
+      "options": [
+        "Gopi Chand Bhargava",
+        "Ram Kishan",
+        "Partap Singh Kairon",
+        "Bhim Sen Sachar"
+      ],
+      "explanation": "Ram Kishan left office in July. Central rule continued until reorganisation in November."
+    },
+    "hi": {
+      "stem": "जुलाई 1966 में पंजाब में राष्ट्रपति शासन लगने से किस मुख्यमंत्री का कार्यकाल समाप्त हुआ?",
+      "options": [
+        "गोपी चंद भार्गव",
+        "राम किशन",
+        "प्रताप सिंह कैरों",
+        "भीम सेन सच्चर"
+      ],
+      "explanation": "राम किशन ने जुलाई में पद छोड़ा। नवंबर में पुनर्गठन तक राष्ट्रपति शासन रहा।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1966 ਵਿੱਚ ਪੰਜਾਬ ’ਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਣ ਨਾਲ ਕਿਸ ਮੁੱਖ ਮੰਤਰੀ ਦਾ ਕਾਰਜਕਾਲ ਮੁੱਕਿਆ?",
+      "options": [
+        "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ",
+        "ਰਾਮ ਕਿਸ਼ਨ",
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਭੀਮ ਸੈਨ ਸੱਚਰ"
+      ],
+      "explanation": "ਰਾਮ ਕਿਸ਼ਨ ਨੇ ਜੁਲਾਈ ਵਿੱਚ ਅਹੁਦਾ ਛੱਡਿਆ। ਨਵੰਬਰ ਵਿੱਚ ਪੁਨਰਗਠਨ ਤੱਕ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਰਿਹਾ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-685"
+    ],
+    "aliases": [
+      "GAP-685"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who took oath as Chief Minister of reorganised Punjab on 1 November 1966?",
+      "options": [
+        "Parkash Singh Badal",
+        "Gurnam Singh",
+        "Giani Gurmukh Singh Musafir",
+        "Lachhman Singh Gill"
+      ],
+      "explanation": "Musafir led the government until the change of ministry in March 1967."
+    },
+    "hi": {
+      "stem": "1 नवंबर 1966 को पुनर्गठित पंजाब के मुख्यमंत्री के रूप में किसने शपथ ली?",
+      "options": [
+        "प्रकाश सिंह बादल",
+        "गुरनाम सिंह",
+        "ज्ञानी गुरमुख सिंह मुसाफिर",
+        "लछमन सिंह गिल"
+      ],
+      "explanation": "मुसाफिर मार्च 1967 में सरकार बदलने तक मुख्यमंत्री रहे।"
+    },
+    "pa": {
+      "stem": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਪੁਨਰਗਠਿਤ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਕਿਸ ਨੇ ਸਹੁੰ ਚੁੱਕੀ?",
+      "options": [
+        "ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ",
+        "ਗੁਰਨਾਮ ਸਿੰਘ",
+        "ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ",
+        "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ"
+      ],
+      "explanation": "ਮੁਸਾਫ਼ਿਰ ਮਾਰਚ 1967 ਵਿੱਚ ਸਰਕਾਰ ਬਦਲਣ ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-686"
+    ],
+    "aliases": [
+      "GAP-686"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who headed Punjab’s first non-Congress coalition government in 1967?",
+      "options": [
+        "Gurnam Singh",
+        "Parkash Singh Badal",
+        "Lachhman Singh Gill",
+        "Giani Gurmukh Singh Musafir"
+      ],
+      "explanation": "Gurnam Singh led the coalition until a split among Akali legislators in November."
+    },
+    "hi": {
+      "stem": "1967 में पंजाब की पहली गैर-कांग्रेसी गठबंधन सरकार का नेतृत्व किसने किया?",
+      "options": [
+        "गुरनाम सिंह",
+        "प्रकाश सिंह बादल",
+        "लछमन सिंह गिल",
+        "ज्ञानी गुरमुख सिंह मुसाफिर"
+      ],
+      "explanation": "नवंबर में अकाली विधायकों में फूट पड़ने तक गुरनाम सिंह गठबंधन सरकार के मुखिया रहे।"
+    },
+    "pa": {
+      "stem": "1967 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਗੁਰਨਾਮ ਸਿੰਘ",
+        "ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ",
+        "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ",
+        "ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ"
+      ],
+      "explanation": "ਨਵੰਬਰ ਵਿੱਚ ਅਕਾਲੀ ਵਿਧਾਇਕਾਂ ਵਿੱਚ ਫੁੱਟ ਪੈਣ ਤੱਕ ਗੁਰਨਾਮ ਸਿੰਘ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-687"
+    ],
+    "aliases": [
+      "GAP-687"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who formed a government with outside support from Congress after the Akali split in 1967?",
+      "options": [
+        "Parkash Singh Badal",
+        "Giani Gurmukh Singh Musafir",
+        "Gurnam Singh",
+        "Lachhman Singh Gill"
+      ],
+      "explanation": "Gill replaced Gurnam Singh. His ministry lasted about nine months."
+    },
+    "hi": {
+      "stem": "1967 में अकाली दल में फूट के बाद कांग्रेस के बाहरी समर्थन से किसने सरकार बनाई?",
+      "options": [
+        "प्रकाश सिंह बादल",
+        "ज्ञानी गुरमुख सिंह मुसाफिर",
+        "गुरनाम सिंह",
+        "लछमन सिंह गिल"
+      ],
+      "explanation": "गुरनाम सिंह की जगह गिल मुख्यमंत्री बने। उनकी सरकार लगभग नौ महीने चली।"
+    },
+    "pa": {
+      "stem": "1967 ਵਿੱਚ ਅਕਾਲੀ ਦਲ ’ਚ ਫੁੱਟ ਮਗਰੋਂ ਕਾਂਗਰਸ ਦੀ ਬਾਹਰੋਂ ਹਮਾਇਤ ਨਾਲ ਕਿਸ ਨੇ ਸਰਕਾਰ ਬਣਾਈ?",
+      "options": [
+        "ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ",
+        "ਗਿਆਨੀ ਗੁਰਮੁਖ ਸਿੰਘ ਮੁਸਾਫ਼ਿਰ",
+        "ਗੁਰਨਾਮ ਸਿੰਘ",
+        "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ"
+      ],
+      "explanation": "ਗੁਰਨਾਮ ਸਿੰਘ ਦੀ ਥਾਂ ਗਿੱਲ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ। ਉਨ੍ਹਾਂ ਦੀ ਸਰਕਾਰ ਲਗਭਗ ਨੌਂ ਮਹੀਨੇ ਚੱਲੀ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-688"
+    ],
+    "aliases": [
+      "GAP-688"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which party joined the Akali Dal in government after Punjab’s 1969 midterm elections?",
+      "options": [
+        "Indian National Congress",
+        "Swatantra Party",
+        "Bharatiya Jana Sangh",
+        "Republican Party of India"
+      ],
+      "explanation": "Gurnam Singh returned as the head of the Akali–Jana Sangh coalition."
+    },
+    "hi": {
+      "stem": "1969 के मध्यावधि चुनाव के बाद पंजाब में किस दल ने अकाली दल के साथ मिलकर सरकार बनाई?",
+      "options": [
+        "भारतीय राष्ट्रीय कांग्रेस",
+        "स्वतंत्र पार्टी",
+        "भारतीय जनसंघ",
+        "रिपब्लिकन पार्टी ऑफ इंडिया"
+      ],
+      "explanation": "अकाली दल और जनसंघ की गठबंधन सरकार के मुखिया गुरनाम सिंह बने।"
+    },
+    "pa": {
+      "stem": "1969 ਦੀਆਂ ਮੱਧਕਾਲੀ ਚੋਣਾਂ ਮਗਰੋਂ ਪੰਜਾਬ ਵਿੱਚ ਕਿਸ ਪਾਰਟੀ ਨੇ ਅਕਾਲੀ ਦਲ ਨਾਲ ਮਿਲ ਕੇ ਸਰਕਾਰ ਬਣਾਈ?",
+      "options": [
+        "ਭਾਰਤੀ ਕੌਮੀ ਕਾਂਗਰਸ",
+        "ਆਜ਼ਾਦ ਪਾਰਟੀ",
+        "ਭਾਰਤੀ ਜਨਸੰਘ",
+        "ਰਿਪਬਲਿਕਨ ਪਾਰਟੀ ਆਫ਼ ਇੰਡੀਆ"
+      ],
+      "explanation": "ਅਕਾਲੀ ਦਲ ਅਤੇ ਜਨਸੰਘ ਦੀ ਗੱਠਜੋੜ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਗੁਰਨਾਮ ਸਿੰਘ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-689"
+    ],
+    "aliases": [
+      "GAP-689"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Parkash Singh Badal first become Chief Minister of Punjab?",
+      "options": [
+        "1969",
+        "1970",
+        "1967",
+        "1977"
+      ],
+      "explanation": "Badal took over from Gurnam Singh in March 1970. His second term began in 1977."
+    },
+    "hi": {
+      "stem": "प्रकाश सिंह बादल पहली बार किस वर्ष पंजाब के मुख्यमंत्री बने?",
+      "options": [
+        "1969",
+        "1970",
+        "1967",
+        "1977"
+      ],
+      "explanation": "मार्च 1970 में बादल ने गुरनाम सिंह की जगह ली। उनका दूसरा कार्यकाल 1977 में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਸਾਲ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ?",
+      "options": [
+        "1969",
+        "1970",
+        "1967",
+        "1977"
+      ],
+      "explanation": "ਮਾਰਚ 1970 ਵਿੱਚ ਬਾਦਲ ਨੇ ਗੁਰਨਾਮ ਸਿੰਘ ਦੀ ਥਾਂ ਲਈ। ਉਨ੍ਹਾਂ ਦੀ ਦੂਜੀ ਪਾਰੀ 1977 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-690"
+    ],
+    "aliases": [
+      "GAP-690"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which former Punjab Chief Minister became India’s seventh President?",
+      "options": [
+        "Giani Zail Singh",
+        "Surjit Singh Barnala",
+        "Beant Singh",
+        "Darbara Singh"
+      ],
+      "explanation": "Giani Zail Singh served as President from 1982 to 1987."
+    },
+    "hi": {
+      "stem": "पंजाब के कौन से पूर्व मुख्यमंत्री भारत के सातवें राष्ट्रपति बने?",
+      "options": [
+        "ज्ञानी जैल सिंह",
+        "सुरजीत सिंह बरनाला",
+        "बेअंत सिंह",
+        "दरबारा सिंह"
+      ],
+      "explanation": "ज्ञानी जैल सिंह 1982 से 1987 तक भारत के राष्ट्रपति रहे।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸਾਬਕਾ ਮੁੱਖ ਮੰਤਰੀ ਭਾਰਤ ਦੇ ਸੱਤਵੇਂ ਰਾਸ਼ਟਰਪਤੀ ਬਣੇ?",
+      "options": [
+        "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ",
+        "ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ",
+        "ਬੇਅੰਤ ਸਿੰਘ",
+        "ਦਰਬਾਰਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ 1982 ਤੋਂ 1987 ਤੱਕ ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-691"
+    ],
+    "aliases": [
+      "GAP-691"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Chief Minister led Punjab from June 1980 until President’s Rule in October 1983?",
+      "options": [
+        "Giani Zail Singh",
+        "Beant Singh",
+        "Surjit Singh Barnala",
+        "Darbara Singh"
+      ],
+      "explanation": "Darbara Singh headed the Congress government between these two dates."
+    },
+    "hi": {
+      "stem": "जून 1980 से अक्तूबर 1983 में राष्ट्रपति शासन लगने तक पंजाब के मुख्यमंत्री कौन थे?",
+      "options": [
+        "ज्ञानी जैल सिंह",
+        "बेअंत सिंह",
+        "सुरजीत सिंह बरनाला",
+        "दरबारा सिंह"
+      ],
+      "explanation": "इस दौरान पंजाब में दरबारा सिंह के नेतृत्व में कांग्रेस की सरकार थी।"
+    },
+    "pa": {
+      "stem": "ਜੂਨ 1980 ਤੋਂ ਅਕਤੂਬਰ 1983 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਲੱਗਣ ਤੱਕ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ",
+        "ਬੇਅੰਤ ਸਿੰਘ",
+        "ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ",
+        "ਦਰਬਾਰਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਇਸ ਸਮੇਂ ਪੰਜਾਬ ਵਿੱਚ ਦਰਬਾਰਾ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ ਕਾਂਗਰਸ ਦੀ ਸਰਕਾਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 127,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-692"
+    ],
+    "aliases": [
+      "GAP-692"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was the first Governor of East Punjab after Independence?",
+      "options": [
+        "C. P. N. Singh",
+        "N. V. Gadgil",
+        "C. M. Trivedi",
+        "Dharam Vira"
+      ],
+      "explanation": "Trivedi assumed office on 15 August 1947 and served until March 1953."
+    },
+    "hi": {
+      "stem": "आजादी के बाद पूर्वी पंजाब के पहले राज्यपाल कौन थे?",
+      "options": [
+        "सी. पी. एन. सिंह",
+        "एन. वी. गाडगिल",
+        "सी. एम. त्रिवेदी",
+        "धर्मवीर"
+      ],
+      "explanation": "त्रिवेदी ने 15 अगस्त 1947 को पद सँभाला और मार्च 1953 तक राज्यपाल रहे।"
+    },
+    "pa": {
+      "stem": "ਆਜ਼ਾਦੀ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਪਹਿਲੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ",
+        "ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ",
+        "ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ",
+        "ਧਰਮਵੀਰ"
+      ],
+      "explanation": "ਤ੍ਰਿਵੇਦੀ ਨੇ 15 ਅਗਸਤ 1947 ਨੂੰ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਅਤੇ ਮਾਰਚ 1953 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-693"
+    ],
+    "aliases": [
+      "GAP-693"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was Governor when PEPSU merged with Punjab in 1956?",
+      "options": [
+        "N. V. Gadgil",
+        "C. P. N. Singh",
+        "C. M. Trivedi",
+        "Dharam Vira"
+      ],
+      "explanation": "C. P. N. Singh’s tenure ran from March 1953 to September 1958."
+    },
+    "hi": {
+      "stem": "1956 में पेप्सू के पंजाब में विलय के समय राज्यपाल कौन थे?",
+      "options": [
+        "एन. वी. गाडगिल",
+        "सी. पी. एन. सिंह",
+        "सी. एम. त्रिवेदी",
+        "धर्मवीर"
+      ],
+      "explanation": "सी. पी. एन. सिंह मार्च 1953 से सितंबर 1958 तक राज्यपाल रहे।"
+    },
+    "pa": {
+      "stem": "1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਨਾਲ ਰਲੇਵੇਂ ਵੇਲੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ",
+        "ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ",
+        "ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ",
+        "ਧਰਮਵੀਰ"
+      ],
+      "explanation": "ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ ਮਾਰਚ 1953 ਤੋਂ ਸਤੰਬਰ 1958 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-694"
+    ],
+    "aliases": [
+      "GAP-694"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who served as Governor of Punjab both before and immediately after the reorganisation of November 1966?",
+      "options": [
+        "C. M. Trivedi",
+        "N. V. Gadgil",
+        "C. P. N. Singh",
+        "Dharam Vira"
+      ],
+      "explanation": "Dharam Vira took office in June 1966 and served until 1967."
+    },
+    "hi": {
+      "stem": "नवंबर 1966 के पुनर्गठन से ठीक पहले और उसके तुरंत बाद पंजाब के राज्यपाल कौन थे?",
+      "options": [
+        "सी. एम. त्रिवेदी",
+        "एन. वी. गाडगिल",
+        "सी. पी. एन. सिंह",
+        "धर्मवीर"
+      ],
+      "explanation": "धर्मवीर ने जून 1966 में पद सँभाला और 1967 तक राज्यपाल रहे।"
+    },
+    "pa": {
+      "stem": "ਨਵੰਬਰ 1966 ਦੇ ਪੁਨਰਗਠਨ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਅਤੇ ਤੁਰੰਤ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ",
+        "ਐੱਨ. ਵੀ. ਗਾਡਗਿਲ",
+        "ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ",
+        "ਧਰਮਵੀਰ"
+      ],
+      "explanation": "ਧਰਮਵੀਰ ਨੇ ਜੂਨ 1966 ਵਿੱਚ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਅਤੇ 1967 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-695"
+    ],
+    "aliases": [
+      "GAP-695"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjab Governor took charge as Administrator of Chandigarh on 1 June 1984?",
+      "options": [
+        "B. D. Pande",
+        "K. T. Satarwala",
+        "Arjun Singh",
+        "S. S. Ray"
+      ],
+      "explanation": "B. D. Pande held this additional charge until early July, when K. T. Satarwala took over."
+    },
+    "hi": {
+      "stem": "1 जून 1984 को पंजाब के किस राज्यपाल ने चंडीगढ़ के प्रशासक का पद सँभाला?",
+      "options": [
+        "बी. डी. पांडे",
+        "के. टी. सतरावाला",
+        "अर्जुन सिंह",
+        "एस. एस. रे"
+      ],
+      "explanation": "बी. डी. पांडे के पास जुलाई के शुरू तक यह अतिरिक्त जिम्मेदारी रही। फिर के. टी. सतरावाला ने पद सँभाला।"
+    },
+    "pa": {
+      "stem": "1 ਜੂਨ 1984 ਨੂੰ ਪੰਜਾਬ ਦੇ ਕਿਸ ਰਾਜਪਾਲ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਪ੍ਰਸ਼ਾਸਕ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਿਆ?",
+      "options": [
+        "ਬੀ. ਡੀ. ਪਾਂਡੇ",
+        "ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ",
+        "ਅਰਜੁਨ ਸਿੰਘ",
+        "ਐੱਸ. ਐੱਸ. ਰੇਅ"
+      ],
+      "explanation": "ਬੀ. ਡੀ. ਪਾਂਡੇ ਕੋਲ ਜੁਲਾਈ ਦੇ ਸ਼ੁਰੂ ਤੱਕ ਇਹ ਵਾਧੂ ਜ਼ਿੰਮੇਵਾਰੀ ਰਹੀ। ਫਿਰ ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ ਨੇ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-696"
+    ],
+    "aliases": [
+      "GAP-696"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was Governor of Punjab when the Rajiv–Longowal Accord was signed in July 1985?",
+      "options": [
+        "B. D. Pande",
+        "Arjun Singh",
+        "S. S. Ray",
+        "K. T. Satarwala"
+      ],
+      "explanation": "Arjun Singh’s term as Governor lasted from March to November 1985."
+    },
+    "hi": {
+      "stem": "जुलाई 1985 में राजीव–लोंगोवाल समझौते के समय पंजाब के राज्यपाल कौन थे?",
+      "options": [
+        "बी. डी. पांडे",
+        "अर्जुन सिंह",
+        "एस. एस. रे",
+        "के. टी. सतरावाला"
+      ],
+      "explanation": "अर्जुन सिंह मार्च से नवंबर 1985 तक पंजाब के राज्यपाल रहे।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1985 ਵਿੱਚ ਰਾਜੀਵ–ਲੌਂਗੋਵਾਲ ਸਮਝੌਤੇ ਵੇਲੇ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਬੀ. ਡੀ. ਪਾਂਡੇ",
+        "ਅਰਜੁਨ ਸਿੰਘ",
+        "ਐੱਸ. ਐੱਸ. ਰੇਅ",
+        "ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ"
+      ],
+      "explanation": "ਅਰਜੁਨ ਸਿੰਘ ਮਾਰਚ ਤੋਂ ਨਵੰਬਰ 1985 ਤੱਕ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-697"
+    ],
+    "aliases": [
+      "GAP-697"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who succeeded Shankar Dayal Sharma as Governor of Punjab in April 1986?",
+      "options": [
+        "K. T. Satarwala",
+        "B. D. Pande",
+        "S. S. Ray",
+        "Arjun Singh"
+      ],
+      "explanation": "Siddhartha Shankar Ray took office in April 1986 and served until December 1989."
+    },
+    "hi": {
+      "stem": "अप्रैल 1986 में शंकर दयाल शर्मा के बाद पंजाब के राज्यपाल कौन बने?",
+      "options": [
+        "के. टी. सतरावाला",
+        "बी. डी. पांडे",
+        "एस. एस. रे",
+        "अर्जुन सिंह"
+      ],
+      "explanation": "सिद्धार्थ शंकर रे अप्रैल 1986 से दिसंबर 1989 तक राज्यपाल रहे।"
+    },
+    "pa": {
+      "stem": "ਅਪਰੈਲ 1986 ਵਿੱਚ ਸ਼ੰਕਰ ਦਿਆਲ ਸ਼ਰਮਾ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਕੇ. ਟੀ. ਸਤਰਾਵਾਲਾ",
+        "ਬੀ. ਡੀ. ਪਾਂਡੇ",
+        "ਐੱਸ. ਐੱਸ. ਰੇਅ",
+        "ਅਰਜੁਨ ਸਿੰਘ"
+      ],
+      "explanation": "ਸਿਧਾਰਥ ਸ਼ੰਕਰ ਰੇਅ ਅਪਰੈਲ 1986 ਤੋਂ ਦਸੰਬਰ 1989 ਤੱਕ ਰਾਜਪਾਲ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 128,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-128-R02"
+    ],
+    "aliases": [
+      "QL-128-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who elects the Deputy Speaker of the Punjab Legislative Assembly?",
+      "options": [
+        "The Election Commission of India",
+        "The Governor alone",
+        "The High Court",
+        "The Legislative Assembly"
+      ],
+      "explanation": "The Assembly chooses both the Speaker and Deputy Speaker from among its members. These offices belong to the internal constitutional organisation of the House."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा के उपाध्यक्ष का चुनाव कौन करता है?",
+      "options": [
+        "भारत निर्वाचन आयोग",
+        "केवल राज्यपाल",
+        "उच्च न्यायालय",
+        "विधानसभा"
+      ],
+      "explanation": "विधानसभा अपने सदस्यों में से अध्यक्ष और उपाध्यक्ष दोनों का चुनाव करती है। ये पद सदन की आंतरिक संवैधानिक व्यवस्था का हिस्सा हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਡਿਪਟੀ ਸਪੀਕਰ ਦੀ ਚੋਣ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਸਿਰਫ਼ ਰਾਜਪਾਲ",
+        "ਹਾਈ ਕੋਰਟ",
+        "ਵਿਧਾਨ ਸਭਾ"
+      ],
+      "explanation": "ਵਿਧਾਨ ਸਭਾ ਆਪਣੇ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਸਪੀਕਰ ਅਤੇ ਡਿਪਟੀ ਸਪੀਕਰ ਦੋਵਾਂ ਨੂੰ ਚੁਣਦੀ ਹੈ। ਇਹ ਅਹੁਦੇ ਸਦਨ ਦੀ ਅੰਦਰੂਨੀ ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾ ਦਾ ਹਿੱਸਾ ਹਨ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 128,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-128-R03"
+    ],
+    "aliases": [
+      "QL-128-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the normal term of a State Legislative Assembly?",
+      "options": [
+        "Five years",
+        "Seven years",
+        "Four years",
+        "Six years"
+      ],
+      "explanation": "A State Legislative Assembly normally continues for five years from its first meeting unless it is dissolved earlier. This rule applies to the Punjab Legislative Assembly as well."
+    },
+    "hi": {
+      "stem": "राज्य विधानसभा का सामान्य कार्यकाल कितना होता है?",
+      "options": [
+        "पाँच वर्ष",
+        "सात वर्ष",
+        "चार वर्ष",
+        "छह वर्ष"
+      ],
+      "explanation": "राज्य विधानसभा सामान्यतः अपनी पहली बैठक से पाँच वर्ष तक चलती है, यदि उसे पहले भंग न किया जाए। यही नियम पंजाब विधानसभा पर भी लागू होता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਵਿਧਾਨ ਸਭਾ ਦਾ ਆਮ ਕਾਰਜਕਾਲ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜ ਸਾਲ",
+        "ਸੱਤ ਸਾਲ",
+        "ਚਾਰ ਸਾਲ",
+        "ਛੇ ਸਾਲ"
+      ],
+      "explanation": "ਰਾਜ ਵਿਧਾਨ ਸਭਾ ਆਮ ਤੌਰ ਉੱਤੇ ਆਪਣੀ ਪਹਿਲੀ ਬੈਠਕ ਤੋਂ ਪੰਜ ਸਾਲ ਤੱਕ ਰਹਿੰਦੀ ਹੈ, ਜੇ ਇਸ ਨੂੰ ਪਹਿਲਾਂ ਭੰਗ ਨਾ ਕੀਤਾ ਜਾਵੇ। ਇਹ ਨਿਯਮ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਉੱਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 128,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-128-R04"
+    ],
+    "aliases": [
+      "QL-128-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who has the constitutional power to summon and prorogue the Punjab Legislative Assembly?",
+      "options": [
+        "Chief Justice",
+        "Speaker alone",
+        "Governor",
+        "State Election Commissioner"
+      ],
+      "explanation": "The Governor summons and prorogues the State Legislature under the Constitution. The Governor can also dissolve the Legislative Assembly within the constitutional framework."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा को बुलाने और सत्रावसान करने की संवैधानिक शक्ति किसके पास है?",
+      "options": [
+        "मुख्य न्यायाधीश",
+        "केवल विधानसभा अध्यक्ष",
+        "राज्यपाल",
+        "राज्य निर्वाचन आयुक्त"
+      ],
+      "explanation": "संविधान के अंतर्गत राज्यपाल राज्य विधानमंडल को बुलाता और उसका सत्रावसान करता है। संवैधानिक व्यवस्था के भीतर राज्यपाल विधानसभा को भंग भी कर सकता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਨੂੰ ਬੁਲਾਉਣ ਅਤੇ ਸੈਸ਼ਨ ਸਮਾਪਤ ਕਰਨ ਦੀ ਸੰਵਿਧਾਨਕ ਸ਼ਕਤੀ ਕਿਸ ਕੋਲ ਹੈ?",
+      "options": [
+        "ਮੁੱਖ ਨਿਆਂਧੀਸ਼",
+        "ਸਿਰਫ਼ ਸਪੀਕਰ",
+        "ਰਾਜਪਾਲ",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨਰ"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਹੇਠ ਰਾਜਪਾਲ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਨੂੰ ਬੁਲਾਉਂਦਾ ਅਤੇ ਸੈਸ਼ਨ ਸਮਾਪਤ ਕਰਦਾ ਹੈ। ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾ ਅੰਦਰ ਰਾਜਪਾਲ ਵਿਧਾਨ ਸਭਾ ਨੂੰ ਭੰਗ ਵੀ ਕਰ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 128,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-128-R06"
+    ],
+    "aliases": [
+      "QL-128-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Under the default rule in Article 189, how many members must be present for a quorum in the 117-member Punjab Assembly?",
+      "options": [
+        "11",
+        "15",
+        "10",
+        "12"
+      ],
+      "explanation": "The greater of ten and one-tenth of 117 applies. At least 12 members are needed to reach 11.7."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 189 के सामान्य नियम के अनुसार पंजाब की 117 सदस्यीय विधानसभा में गणपूर्ति के लिए कम से कम कितने सदस्य उपस्थित होने चाहिए?",
+      "options": [
+        "11",
+        "15",
+        "10",
+        "12"
+      ],
+      "explanation": "दस और 117 के दसवें हिस्से में जो अधिक हो, वही लागू होता है। 11.7 की सीमा पूरी करने के लिए कम से कम 12 सदस्य चाहिए।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 189 ਦੇ ਆਮ ਨਿਯਮ ਮੁਤਾਬਕ ਪੰਜਾਬ ਦੀ 117 ਮੈਂਬਰੀ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਕੋਰਮ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਮੈਂਬਰ ਹਾਜ਼ਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ?",
+      "options": [
+        "11",
+        "15",
+        "10",
+        "12"
+      ],
+      "explanation": "ਦਸ ਅਤੇ 117 ਦੇ ਦਸਵੇਂ ਹਿੱਸੇ ਵਿੱਚੋਂ ਵੱਡੀ ਗਿਣਤੀ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। 11.7 ਦੀ ਹੱਦ ਪੂਰੀ ਕਰਨ ਲਈ ਘੱਟੋ-ਘੱਟ 12 ਮੈਂਬਰ ਚਾਹੀਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 129,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-129-R01"
+    ],
+    "aliases": [
+      "QL-129-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many Lok Sabha constituencies does Punjab have under the current delimitation framework?",
+      "options": [
+        "13",
+        "117",
+        "7",
+        "34"
+      ],
+      "explanation": "Punjab has 13 Lok Sabha constituencies under the current delimitation framework. These constituencies elect Punjab's representatives to the Lok Sabha."
+    },
+    "hi": {
+      "stem": "वर्तमान परिसीमन के अनुसार पंजाब में कितने लोकसभा निर्वाचन क्षेत्र हैं?",
+      "options": [
+        "13",
+        "117",
+        "7",
+        "34"
+      ],
+      "explanation": "वर्तमान परिसीमन के अनुसार पंजाब में 13 लोकसभा निर्वाचन क्षेत्र हैं। इन क्षेत्रों से पंजाब के प्रतिनिधि लोकसभा के लिए चुने जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਮੌਜੂਦਾ ਹਲਕਾਬੰਦੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਕਿੰਨੇ ਲੋਕ ਸਭਾ ਹਲਕੇ ਹਨ?",
+      "options": [
+        "13",
+        "117",
+        "7",
+        "34"
+      ],
+      "explanation": "ਮੌਜੂਦਾ ਹਲਕਾਬੰਦੀ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ 13 ਲੋਕ ਸਭਾ ਹਲਕੇ ਹਨ। ਇਨ੍ਹਾਂ ਹਲਕਿਆਂ ਤੋਂ ਪੰਜਾਬ ਦੇ ਨੁਮਾਇੰਦੇ ਲੋਕ ਸਭਾ ਲਈ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 129,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-129-R03"
+    ],
+    "aliases": [
+      "QL-129-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many seats are allocated to Punjab in the Rajya Sabha?",
+      "options": [
+        "10",
+        "7",
+        "13",
+        "5"
+      ],
+      "explanation": "Punjab is allocated seven seats in the Rajya Sabha. Rajya Sabha members representing a State are elected through the constitutional parliamentary election system."
+    },
+    "hi": {
+      "stem": "राज्यसभा में पंजाब को कितनी सीटें आवंटित हैं?",
+      "options": [
+        "10",
+        "7",
+        "13",
+        "5"
+      ],
+      "explanation": "राज्यसभा में पंजाब को 7 सीटें आवंटित हैं। राज्यसभा में राज्य के प्रतिनिधियों का चुनाव संवैधानिक संसदीय चुनाव व्यवस्था के अंतर्गत होता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਸਭਾ ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਮਿਲੀਆਂ ਹੋਈਆਂ ਹਨ?",
+      "options": [
+        "10",
+        "7",
+        "13",
+        "5"
+      ],
+      "explanation": "ਰਾਜ ਸਭਾ ਵਿੱਚ ਪੰਜਾਬ ਲਈ 7 ਸੀਟਾਂ ਨਿਰਧਾਰਤ ਹਨ। ਰਾਜ ਸਭਾ ਵਿੱਚ ਰਾਜ ਦੇ ਨੁਮਾਇੰਦੇ ਸੰਵਿਧਾਨਕ ਸੰਸਦੀ ਚੋਣ ਪ੍ਰਣਾਲੀ ਰਾਹੀਂ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 129,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-129-R04"
+    ],
+    "aliases": [
+      "QL-129-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which institution conducts elections to Punjab's Lok Sabha and Legislative Assembly constituencies?",
+      "options": [
+        "Punjab and Haryana High Court",
+        "Punjab Vidhan Sabha Secretariat",
+        "Election Commission of India",
+        "Punjab State Election Commission"
+      ],
+      "explanation": "The Election Commission of India conducts elections to Parliament and State Legislative Assemblies. Local-body elections are handled by the State Election Commission under a separate constitutional framework."
+    },
+    "hi": {
+      "stem": "पंजाब के लोकसभा और विधानसभा निर्वाचन कौन-सी संस्था कराती है?",
+      "options": [
+        "पंजाब एवं हरियाणा उच्च न्यायालय",
+        "पंजाब विधानसभा सचिवालय",
+        "भारत निर्वाचन आयोग",
+        "पंजाब राज्य निर्वाचन आयोग"
+      ],
+      "explanation": "भारत निर्वाचन आयोग संसद और राज्य विधानसभाओं के चुनाव कराता है। स्थानीय निकायों के चुनाव राज्य निर्वाचन आयोग अलग संवैधानिक व्यवस्था के अंतर्गत कराता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਲੋਕ ਸਭਾ ਅਤੇ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਕਿਹੜੀ ਸੰਸਥਾ ਕਰਵਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ",
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਸਕੱਤਰੇਤ",
+        "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਪੰਜਾਬ ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ"
+      ],
+      "explanation": "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ ਸੰਸਦ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੀਆਂ ਚੋਣਾਂ ਕਰਵਾਉਂਦਾ ਹੈ। ਸਥਾਨਕ ਸਰਕਾਰਾਂ ਦੀਆਂ ਚੋਣਾਂ ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ ਵੱਖਰੀ ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾ ਹੇਠ ਕਰਵਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 129,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-129-R05"
+    ],
+    "aliases": [
+      "QL-129-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who elects Punjab's members of the Rajya Sabha?",
+      "options": [
+        "Lok Sabha members from Punjab",
+        "Members of Zila Parishads",
+        "Voters of Punjab directly",
+        "Elected members of the Punjab Assembly"
+      ],
+      "explanation": "The elected MLAs choose Rajya Sabha members by proportional representation through the single transferable vote."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्यसभा सदस्यों का चुनाव कौन करता है?",
+      "options": [
+        "पंजाब के लोकसभा सदस्य",
+        "जिला परिषदों के सदस्य",
+        "पंजाब के मतदाता सीधे",
+        "पंजाब विधानसभा के निर्वाचित सदस्य"
+      ],
+      "explanation": "निर्वाचित विधायक एकल संक्रमणीय मत द्वारा आनुपातिक प्रतिनिधित्व से राज्यसभा सदस्य चुनते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਸਭਾ ਮੈਂਬਰਾਂ ਦੀ ਚੋਣ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਦੇ ਲੋਕ ਸਭਾ ਮੈਂਬਰ",
+        "ਜ਼ਿਲ੍ਹਾ ਪਰਿਸ਼ਦਾਂ ਦੇ ਮੈਂਬਰ",
+        "ਪੰਜਾਬ ਦੇ ਵੋਟਰ ਸਿੱਧੇ",
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ"
+      ],
+      "explanation": "ਚੁਣੇ ਹੋਏ ਵਿਧਾਇਕ ਇਕਹਿਰੀ ਤਬਦੀਲਯੋਗ ਵੋਟ ਰਾਹੀਂ ਅਨੁਪਾਤਕ ਨੁਮਾਇੰਦਗੀ ਨਾਲ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਚੁਣਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 129,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-129-R06"
+    ],
+    "aliases": [
+      "QL-129-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of these Lok Sabha seats in Punjab is reserved for Scheduled Castes?",
+      "options": [
+        "Bathinda",
+        "Faridkot",
+        "Sangrur",
+        "Patiala"
+      ],
+      "explanation": "Four of Punjab's 13 seats are reserved for Scheduled Castes: Faridkot, Fatehgarh Sahib, Hoshiarpur and Jalandhar."
+    },
+    "hi": {
+      "stem": "पंजाब की इनमें से कौन-सी लोकसभा सीट अनुसूचित जातियों के लिए आरक्षित है?",
+      "options": [
+        "बठिंडा",
+        "फरीदकोट",
+        "संगरूर",
+        "पटियाला"
+      ],
+      "explanation": "पंजाब की 13 में से चार सीटें अनुसूचित जातियों के लिए आरक्षित हैं: फरीदकोट, फतेहगढ़ साहिब, होशियारपुर और जालंधर।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਲੋਕ ਸਭਾ ਸੀਟ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੀਂ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀਆਂ 13 ਵਿੱਚੋਂ ਚਾਰ ਸੀਟਾਂ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੀਆਂ ਹਨ: ਫ਼ਰੀਦਕੋਟ, ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਹੁਸ਼ਿਆਰਪੁਰ ਅਤੇ ਜਲੰਧਰ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 130,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-130-R01"
+    ],
+    "aliases": [
+      "QL-130-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the name of the High Court that serves Punjab?",
+      "options": [
+        "High Court of Punjab and Haryana",
+        "Himachal Pradesh High Court",
+        "Delhi High Court",
+        "Punjab High Court only"
+      ],
+      "explanation": "Punjab is served by the High Court of Punjab and Haryana. The same High Court also exercises jurisdiction over Haryana and the Union Territory of Chandigarh."
+    },
+    "hi": {
+      "stem": "पंजाब के लिए कार्य करने वाले उच्च न्यायालय का नाम क्या है?",
+      "options": [
+        "पंजाब एवं हरियाणा उच्च न्यायालय",
+        "हिमाचल प्रदेश उच्च न्यायालय",
+        "दिल्ली उच्च न्यायालय",
+        "केवल पंजाब उच्च न्यायालय"
+      ],
+      "explanation": "पंजाब के लिए पंजाब एवं हरियाणा उच्च न्यायालय कार्य करता है। यही उच्च न्यायालय हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर भी अधिकार क्षेत्र रखता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਕਿਹੜੀ ਹਾਈ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਹਾਈ ਕੋਰਟ",
+        "ਦਿੱਲੀ ਹਾਈ ਕੋਰਟ",
+        "ਸਿਰਫ਼ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਦਾ ਅਧਿਕਾਰ ਖੇਤਰ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਤੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 130,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-130-R02"
+    ],
+    "aliases": [
+      "QL-130-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where is the Punjab and Haryana High Court located?",
+      "options": [
+        "Amritsar",
+        "Ludhiana",
+        "Chandigarh",
+        "Patiala"
+      ],
+      "explanation": "The High Court of Punjab and Haryana is located at Chandigarh. Chandigarh also serves as the shared capital of Punjab and Haryana."
+    },
+    "hi": {
+      "stem": "पंजाब एवं हरियाणा उच्च न्यायालय कहाँ स्थित है?",
+      "options": [
+        "अमृतसर",
+        "लुधियाना",
+        "चंडीगढ़",
+        "पटियाला"
+      ],
+      "explanation": "पंजाब एवं हरियाणा उच्च न्यायालय चंडीगढ़ में स्थित है। चंडीगढ़ पंजाब और हरियाणा की साझा राजधानी भी है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਕਿੱਥੇ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਦੀ ਸਾਂਝੀ ਰਾਜਧਾਨੀ ਵੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-130-R03"
+    ],
+    "aliases": [
+      "QL-130-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Over which territories does the Punjab and Haryana High Court exercise jurisdiction?",
+      "options": [
+        "Punjab only",
+        "Punjab, Haryana and Chandigarh",
+        "Punjab and Delhi only",
+        "Punjab and Himachal Pradesh only"
+      ],
+      "explanation": "The High Court has jurisdiction over the States of Punjab and Haryana and the Union Territory of Chandigarh. It is therefore a common High Court for more than one territorial unit."
+    },
+    "hi": {
+      "stem": "पंजाब एवं हरियाणा उच्च न्यायालय का अधिकार क्षेत्र कहाँ तक है?",
+      "options": [
+        "केवल पंजाब",
+        "पंजाब, हरियाणा और चंडीगढ़",
+        "केवल पंजाब और दिल्ली",
+        "केवल पंजाब और हिमाचल प्रदेश"
+      ],
+      "explanation": "इस उच्च न्यायालय का अधिकार क्षेत्र पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ तक है। इसलिए यह एक से अधिक क्षेत्रीय इकाइयों का साझा उच्च न्यायालय है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਦਾ ਅਧਿਕਾਰ ਖੇਤਰ ਕਿੱਥੇ ਤੱਕ ਹੈ?",
+      "options": [
+        "ਸਿਰਫ਼ ਪੰਜਾਬ",
+        "ਪੰਜਾਬ, ਹਰਿਆਣਾ ਅਤੇ ਚੰਡੀਗੜ੍ਹ",
+        "ਸਿਰਫ਼ ਪੰਜਾਬ ਅਤੇ ਦਿੱਲੀ",
+        "ਸਿਰਫ਼ ਪੰਜਾਬ ਅਤੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "ਇਸ ਹਾਈ ਕੋਰਟ ਦਾ ਅਧਿਕਾਰ ਖੇਤਰ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਤੱਕ ਹੈ। ਇਸ ਲਈ ਇਹ ਇੱਕ ਤੋਂ ਵੱਧ ਖੇਤਰੀ ਇਕਾਈਆਂ ਦੀ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-130-R04"
+    ],
+    "aliases": [
+      "QL-130-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How does Article 215 of the Constitution describe every High Court?",
+      "options": [
+        "Local body",
+        "Legislative committee",
+        "Election tribunal only",
+        "Court of record"
+      ],
+      "explanation": "Article 215 declares every High Court to be a court of record. A High Court also has the constitutional power to punish for contempt of itself."
+    },
+    "hi": {
+      "stem": "संविधान के अनुच्छेद 215 के अंतर्गत उच्च न्यायालय क्या होता है?",
+      "options": [
+        "स्थानीय निकाय",
+        "विधायी समिति",
+        "केवल निर्वाचन अधिकरण",
+        "अभिलेख न्यायालय"
+      ],
+      "explanation": "अनुच्छेद 215 प्रत्येक उच्च न्यायालय को अभिलेख न्यायालय घोषित करता है। उच्च न्यायालय को अपनी अवमानना के लिए दंड देने की संवैधानिक शक्ति भी है।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 215 ਹੇਠ ਹਾਈ ਕੋਰਟ ਕੀ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਸਥਾਨਕ ਸਰਕਾਰ",
+        "ਵਿਧਾਨਕ ਕਮੇਟੀ",
+        "ਸਿਰਫ਼ ਚੋਣ ਟ੍ਰਿਬਿਊਨਲ",
+        "ਕੋਰਟ ਆਫ਼ ਰਿਕਾਰਡ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 215 ਹਰ ਹਾਈ ਕੋਰਟ ਨੂੰ ਕੋਰਟ ਆਫ਼ ਰਿਕਾਰਡ ਐਲਾਨਦਾ ਹੈ। ਹਾਈ ਕੋਰਟ ਕੋਲ ਆਪਣੀ ਤੌਹੀਨ ਲਈ ਸਜ਼ਾ ਦੇਣ ਦੀ ਸੰਵਿਧਾਨਕ ਸ਼ਕਤੀ ਵੀ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-130-R05"
+    ],
+    "aliases": [
+      "QL-130-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under which Article can the Punjab and Haryana High Court issue writs?",
+      "options": [
+        "Article 226",
+        "Article 324",
+        "Article 32",
+        "Article 214"
+      ],
+      "explanation": "High Courts issue writs under Article 226. The Supreme Court does so under Article 32."
+    },
+    "hi": {
+      "stem": "पंजाब एवं हरियाणा उच्च न्यायालय किस अनुच्छेद के तहत रिट जारी कर सकता है?",
+      "options": [
+        "अनुच्छेद 226",
+        "अनुच्छेद 324",
+        "अनुच्छेद 32",
+        "अनुच्छेद 214"
+      ],
+      "explanation": "उच्च न्यायालय अनुच्छेद 226 के तहत रिट जारी करते हैं। सर्वोच्च न्यायालय अनुच्छेद 32 के तहत ऐसा करता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਕਿਸ ਧਾਰਾ ਅਧੀਨ ਰਿੱਟ ਜਾਰੀ ਕਰ ਸਕਦੀ ਹੈ?",
+      "options": [
+        "ਧਾਰਾ 226",
+        "ਧਾਰਾ 324",
+        "ਧਾਰਾ 32",
+        "ਧਾਰਾ 214"
+      ],
+      "explanation": "ਹਾਈ ਕੋਰਟਾਂ ਧਾਰਾ 226 ਅਧੀਨ ਰਿੱਟਾਂ ਜਾਰੀ ਕਰਦੀਆਂ ਹਨ। ਸੁਪਰੀਮ ਕੋਰਟ ਧਾਰਾ 32 ਅਧੀਨ ਅਜਿਹਾ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 130,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-130-R06"
+    ],
+    "aliases": [
+      "QL-130-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which law set up a common High Court for Punjab and Haryana?",
+      "options": [
+        "High Courts Act, 1861",
+        "Punjab Courts Act, 1918",
+        "Punjab Reorganisation Act, 1966",
+        "States Reorganisation Act, 1956"
+      ],
+      "explanation": "The 1966 Act created the common High Court when Haryana became a separate State on 1 November 1966."
+    },
+    "hi": {
+      "stem": "पंजाब और हरियाणा के लिए साझा उच्च न्यायालय किस कानून से बना?",
+      "options": [
+        "उच्च न्यायालय अधिनियम, 1861",
+        "पंजाब न्यायालय अधिनियम, 1918",
+        "पंजाब पुनर्गठन अधिनियम, 1966",
+        "राज्य पुनर्गठन अधिनियम, 1956"
+      ],
+      "explanation": "1 नवंबर 1966 को हरियाणा के अलग राज्य बनने पर 1966 के अधिनियम ने साझा उच्च न्यायालय बनाया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਕਿਸ ਕਾਨੂੰਨ ਨਾਲ ਬਣੀ?",
+      "options": [
+        "ਹਾਈ ਕੋਰਟ ਐਕਟ, 1861",
+        "ਪੰਜਾਬ ਅਦਾਲਤਾਂ ਐਕਟ, 1918",
+        "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956"
+      ],
+      "explanation": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਹਰਿਆਣਾ ਦੇ ਵੱਖਰਾ ਰਾਜ ਬਣਨ ਉੱਤੇ 1966 ਦੇ ਐਕਟ ਨੇ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਈ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 131,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-131-R01"
+    ],
+    "aliases": [
+      "QL-131-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which body functions at the village level in Punjab's Panchayati Raj system?",
+      "options": [
+        "Gram Panchayat",
+        "Panchayat Samiti",
+        "Municipal Corporation",
+        "Zila Parishad"
+      ],
+      "explanation": "Gram Panchayat is the village-level rural local-government body. It forms the basic tier of the Panchayati Raj structure."
+    },
+    "hi": {
+      "stem": "पंजाब की पंचायती राज व्यवस्था में गाँव स्तर पर कौन-सी संस्था कार्य करती है?",
+      "options": [
+        "ग्राम पंचायत",
+        "पंचायत समिति",
+        "नगर निगम",
+        "जिला परिषद"
+      ],
+      "explanation": "ग्राम पंचायत गाँव स्तर की ग्रामीण स्थानीय शासन संस्था है। यह पंचायती राज व्यवस्था का बुनियादी स्तर है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਪੰਚਾਇਤੀ ਰਾਜ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਪਿੰਡ ਪੱਧਰ ਉੱਤੇ ਕਿਹੜੀ ਸੰਸਥਾ ਕੰਮ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ",
+        "ਮਿਊਂਸਪਲ ਕਾਰਪੋਰੇਸ਼ਨ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ"
+      ],
+      "explanation": "ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਪਿੰਡ ਪੱਧਰ ਦੀ ਪੇਂਡੂ ਸਥਾਨਕ ਸਰਕਾਰ ਹੈ। ਇਹ ਪੰਚਾਇਤੀ ਰਾਜ ਪ੍ਰਣਾਲੀ ਦਾ ਬੁਨਿਆਦੀ ਪੱਧਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 131,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-131-R02"
+    ],
+    "aliases": [
+      "QL-131-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which body functions at the district level in Punjab's rural Panchayati Raj system?",
+      "options": [
+        "Gram Panchayat",
+        "Zila Parishad",
+        "Municipal Council",
+        "Panchayat Samiti"
+      ],
+      "explanation": "Zila Parishad is the district-level rural local-government body. It stands above the Panchayat Samiti and Gram Panchayat in the three-tier structure."
+    },
+    "hi": {
+      "stem": "पंजाब की ग्रामीण पंचायती राज व्यवस्था में जिला स्तर पर कौन-सी संस्था कार्य करती है?",
+      "options": [
+        "ग्राम पंचायत",
+        "जिला परिषद",
+        "नगर परिषद",
+        "पंचायत समिति"
+      ],
+      "explanation": "जिला परिषद जिला स्तर की ग्रामीण स्थानीय शासन संस्था है। तीन-स्तरीय व्यवस्था में यह पंचायत समिति और ग्राम पंचायत से ऊपर होती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਪੇਂਡੂ ਪੰਚਾਇਤੀ ਰਾਜ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਪੱਧਰ ਉੱਤੇ ਕਿਹੜੀ ਸੰਸਥਾ ਕੰਮ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਮਿਊਂਸਪਲ ਕੌਂਸਲ",
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ ਜ਼ਿਲ੍ਹਾ ਪੱਧਰ ਦੀ ਪੇਂਡੂ ਸਥਾਨਕ ਸਰਕਾਰ ਹੈ। ਤਿੰਨ ਪੱਧਰੀ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਇਹ ਪੰਚਾਇਤ ਸਮਿਤੀ ਅਤੇ ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਤੋਂ ਉੱਪਰ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 131,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-131-R03"
+    ],
+    "aliases": [
+      "QL-131-R03",
+      "GAP-1285"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Panchayat Samiti functions mainly at which level?",
+      "options": [
+        "Village level",
+        "Parliamentary level",
+        "State level",
+        "Intermediate or block level"
+      ],
+      "explanation": "Panchayat Samiti functions at the intermediate or block level. It connects village-level Gram Panchayats with the district-level Zila Parishad."
+    },
+    "hi": {
+      "stem": "पंचायत समिति मुख्य रूप से किस स्तर पर कार्य करती है?",
+      "options": [
+        "गाँव स्तर",
+        "संसदीय स्तर",
+        "राज्य स्तर",
+        "मध्यवर्ती या ब्लॉक स्तर"
+      ],
+      "explanation": "पंचायत समिति मध्यवर्ती या ब्लॉक स्तर पर कार्य करती है। यह गाँव स्तर की ग्राम पंचायतों को जिला स्तर की जिला परिषद से जोड़ती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਚਾਇਤ ਸਮਿਤੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪੱਧਰ ਉੱਤੇ ਕੰਮ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਪਿੰਡ ਪੱਧਰ",
+        "ਸੰਸਦੀ ਪੱਧਰ",
+        "ਰਾਜ ਪੱਧਰ",
+        "ਵਿਚਕਾਰਲੇ ਜਾਂ ਬਲਾਕ ਪੱਧਰ"
+      ],
+      "explanation": "ਪੰਚਾਇਤ ਸਮਿਤੀ ਵਿਚਕਾਰਲੇ ਜਾਂ ਬਲਾਕ ਪੱਧਰ ਉੱਤੇ ਕੰਮ ਕਰਦੀ ਹੈ। ਇਹ ਪਿੰਡ ਪੱਧਰ ਦੀਆਂ ਗ੍ਰਾਮ ਪੰਚਾਇਤਾਂ ਨੂੰ ਜ਼ਿਲ੍ਹਾ ਪੱਧਰ ਦੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ ਨਾਲ ਜੋੜਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-131-R05"
+    ],
+    "aliases": [
+      "QL-131-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which part of the Constitution contains provisions relating to Panchayats?",
+      "options": [
+        "Part VI",
+        "Part IXA",
+        "Part IX",
+        "Part XII"
+      ],
+      "explanation": "Part IX of the Constitution contains provisions relating to Panchayats. The constitutional local-government framework was strengthened through the 73rd Amendment."
+    },
+    "hi": {
+      "stem": "संविधान के किस भाग में पंचायतों से संबंधित प्रावधान हैं?",
+      "options": [
+        "भाग 6",
+        "भाग 9-क",
+        "भाग 9",
+        "भाग 12"
+      ],
+      "explanation": "संविधान के भाग 9 में पंचायतों से संबंधित प्रावधान हैं। 73वें संविधान संशोधन से स्थानीय शासन की संवैधानिक व्यवस्था को मजबूत किया गया।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਕਿਹੜੇ ਭਾਗ ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਹਨ?",
+      "options": [
+        "ਭਾਗ 6",
+        "ਭਾਗ 9-ਕ",
+        "ਭਾਗ 9",
+        "ਭਾਗ 12"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਦੇ ਭਾਗ 9 ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਹਨ। 73ਵੀਂ ਸੰਵਿਧਾਨਕ ਸੋਧ ਨਾਲ ਸਥਾਨਕ ਸਰਕਾਰਾਂ ਦੀ ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾ ਮਜ਼ਬੂਤ ਕੀਤੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 131,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-131-R06"
+    ],
+    "aliases": [
+      "QL-131-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence correctly follows Punjab's rural local-government tiers from village to district?",
+      "options": [
+        "Panchayat Samiti → Gram Panchayat → Zila Parishad",
+        "Gram Panchayat → Municipal Council → Zila Parishad",
+        "Zila Parishad → Gram Panchayat → Panchayat Samiti",
+        "Gram Panchayat → Panchayat Samiti → Zila Parishad"
+      ],
+      "explanation": "The three rural tiers progress from Gram Panchayat at village level to Panchayat Samiti at intermediate level and Zila Parishad at district level. This arrangement separates responsibilities across levels of rural self-government."
+    },
+    "hi": {
+      "stem": "पंजाब में गाँव से जिला स्तर तक ग्रामीण स्थानीय शासन का सही क्रम कौन-सा है?",
+      "options": [
+        "पंचायत समिति → ग्राम पंचायत → जिला परिषद",
+        "ग्राम पंचायत → नगर परिषद → जिला परिषद",
+        "जिला परिषद → ग्राम पंचायत → पंचायत समिति",
+        "ग्राम पंचायत → पंचायत समिति → जिला परिषद"
+      ],
+      "explanation": "ग्रामीण व्यवस्था में गाँव स्तर पर ग्राम पंचायत, मध्यवर्ती स्तर पर पंचायत समिति और जिला स्तर पर जिला परिषद होती है। इससे ग्रामीण स्वशासन की जिम्मेदारियाँ अलग-अलग स्तरों पर बाँटी जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪਿੰਡ ਤੋਂ ਜ਼ਿਲ੍ਹਾ ਪੱਧਰ ਤੱਕ ਪੇਂਡੂ ਸਥਾਨਕ ਸਰਕਾਰਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ → ਗ੍ਰਾਮ ਪੰਚਾਇਤ → ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ → ਮਿਊਂਸਪਲ ਕੌਂਸਲ → ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ → ਗ੍ਰਾਮ ਪੰਚਾਇਤ → ਪੰਚਾਇਤ ਸਮਿਤੀ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ → ਪੰਚਾਇਤ ਸਮਿਤੀ → ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ"
+      ],
+      "explanation": "ਪੇਂਡੂ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਪਿੰਡ ਪੱਧਰ ਉੱਤੇ ਗ੍ਰਾਮ ਪੰਚਾਇਤ, ਵਿਚਕਾਰਲੇ ਪੱਧਰ ਉੱਤੇ ਪੰਚਾਇਤ ਸਮਿਤੀ ਅਤੇ ਜ਼ਿਲ੍ਹਾ ਪੱਧਰ ਉੱਤੇ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ ਹੁੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਪੇਂਡੂ ਸਵੈ-ਸ਼ਾਸਨ ਦੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਵੱਖ-ਵੱਖ ਪੱਧਰਾਂ ਉੱਤੇ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1284"
+    ],
+    "aliases": [
+      "GAP-1284"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "A voter in a Punjab village has never contested a panchayat election. Which body does the voter belong to by registration alone?",
+      "options": [
+        "Gram Sabha",
+        "Zila Parishad",
+        "Gram Panchayat",
+        "Panchayat Samiti"
+      ],
+      "explanation": "The Gram Sabha includes everyone on the electoral roll of its area. The Gram Panchayat consists of elected representatives."
+    },
+    "hi": {
+      "stem": "पंजाब के एक ग्रामीण मतदाता ने कभी पंचायत चुनाव नहीं लड़ा। केवल मतदाता सूची में नाम होने से वह किस संस्था का सदस्य है?",
+      "options": [
+        "ग्राम सभा",
+        "जिला परिषद",
+        "ग्राम पंचायत",
+        "पंचायत समिति"
+      ],
+      "explanation": "ग्राम सभा में उस क्षेत्र के सभी पंजीकृत मतदाता शामिल होते हैं। ग्राम पंचायत में चुने हुए प्रतिनिधि होते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਪਿੰਡ ਦੇ ਵੋਟਰ ਨੇ ਕਦੇ ਪੰਚਾਇਤੀ ਚੋਣ ਨਹੀਂ ਲੜੀ। ਸਿਰਫ਼ ਵੋਟਰ ਸੂਚੀ ਵਿੱਚ ਨਾਂ ਹੋਣ ਕਰਕੇ ਉਹ ਕਿਸ ਸੰਸਥਾ ਦਾ ਮੈਂਬਰ ਹੈ?",
+      "options": [
+        "ਗ੍ਰਾਮ ਸਭਾ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ"
+      ],
+      "explanation": "ਗ੍ਰਾਮ ਸਭਾ ਵਿੱਚ ਉਸ ਇਲਾਕੇ ਦੇ ਸਾਰੇ ਦਰਜ ਵੋਟਰ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ। ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਵਿੱਚ ਚੁਣੇ ਹੋਏ ਨੁਮਾਇੰਦੇ ਹੁੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1314"
+    ],
+    "aliases": [
+      "GAP-1314"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under the Punjab Panchayati Raj Act, 1994, which body approves the village annual budget and development plan?",
+      "options": [
+        "Panchayat Samiti",
+        "Gram Sabha",
+        "Gram Panchayat",
+        "Zila Parishad"
+      ],
+      "explanation": "Section 9 gives the Gram Sabha approval powers. It also reviews the annual accounts and progress report."
+    },
+    "hi": {
+      "stem": "पंजाब पंचायती राज अधिनियम, 1994 के अनुसार गाँव के सालाना बजट और विकास योजना को कौन मंजूरी देता है?",
+      "options": [
+        "पंचायत समिति",
+        "ग्राम सभा",
+        "ग्राम पंचायत",
+        "जिला परिषद"
+      ],
+      "explanation": "धारा 9 में ग्राम सभा को मंजूरी देने का अधिकार है। वह सालाना हिसाब और प्रगति रिपोर्ट की समीक्षा भी करती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੰਚਾਇਤੀ ਰਾਜ ਐਕਟ, 1994 ਅਨੁਸਾਰ ਪਿੰਡ ਦੇ ਸਾਲਾਨਾ ਬਜਟ ਅਤੇ ਵਿਕਾਸ ਯੋਜਨਾ ਨੂੰ ਕੌਣ ਮਨਜ਼ੂਰੀ ਦਿੰਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ",
+        "ਗ੍ਰਾਮ ਸਭਾ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ"
+      ],
+      "explanation": "ਧਾਰਾ 9 ਅਨੁਸਾਰ ਇਹ ਮਨਜ਼ੂਰੀ ਗ੍ਰਾਮ ਸਭਾ ਦਿੰਦੀ ਹੈ। ਇਹ ਸਾਲਾਨਾ ਹਿਸਾਬ ਅਤੇ ਕੰਮਾਂ ਦੀ ਪ੍ਰਗਤੀ ਰਿਪੋਰਟ ਵੀ ਘੋਖਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1315"
+    ],
+    "aliases": [
+      "GAP-1315"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In Punjab, if the Gram Sabha fails to identify beneficiaries of a development scheme within a reasonable time, who must do so?",
+      "options": [
+        "Gram Panchayat",
+        "Panchayat Samiti",
+        "Deputy Commissioner",
+        "Zila Parishad"
+      ],
+      "explanation": "Section 9 places this duty first on the Gram Sabha. If it delays beyond a reasonable time, the Gram Panchayat takes over."
+    },
+    "hi": {
+      "stem": "पंजाब में ग्राम सभा उचित समय में विकास योजना के लाभार्थियों की पहचान न कर पाए तो यह काम कौन करेगा?",
+      "options": [
+        "ग्राम पंचायत",
+        "पंचायत समिति",
+        "उपायुक्त",
+        "जिला परिषद"
+      ],
+      "explanation": "धारा 9 के अनुसार यह काम पहले ग्राम सभा का है। उचित समय में काम न होने पर जिम्मेदारी ग्राम पंचायत को मिलती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਜੇ ਗ੍ਰਾਮ ਸਭਾ ਵਾਜਬ ਸਮੇਂ ਅੰਦਰ ਵਿਕਾਸ ਯੋਜਨਾ ਦੇ ਲਾਭਪਾਤਰੀਆਂ ਦੀ ਪਛਾਣ ਨਾ ਕਰ ਸਕੇ ਤਾਂ ਇਹ ਕੰਮ ਕੌਣ ਕਰੇਗਾ?",
+      "options": [
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ",
+        "ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ"
+      ],
+      "explanation": "ਧਾਰਾ 9 ਅਨੁਸਾਰ ਪਹਿਲੀ ਜ਼ਿੰਮੇਵਾਰੀ ਗ੍ਰਾਮ ਸਭਾ ਦੀ ਹੈ। ਵਾਜਬ ਸਮੇਂ ਵਿੱਚ ਕੰਮ ਨਾ ਹੋਵੇ ਤਾਂ ਗ੍ਰਾਮ ਪੰਚਾਇਤ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀ ਸੰਭਾਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 132,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-132-R01"
+    ],
+    "aliases": [
+      "QL-132-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which of the following is an urban local body in Punjab?",
+      "options": [
+        "Panchayat Samiti",
+        "Gram Panchayat",
+        "Zila Parishad",
+        "Municipal Corporation"
+      ],
+      "explanation": "Municipal Corporation is an urban local-government body. Punjab's urban system also includes Municipal Councils and Nagar Panchayats."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सी पंजाब की शहरी स्थानीय संस्था है?",
+      "options": [
+        "पंचायत समिति",
+        "ग्राम पंचायत",
+        "जिला परिषद",
+        "नगर निगम"
+      ],
+      "explanation": "नगर निगम शहरी स्थानीय शासन संस्था है। पंजाब की शहरी व्यवस्था में नगर परिषद और नगर पंचायत भी शामिल हैं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਪੰਜਾਬ ਦੀ ਸ਼ਹਿਰੀ ਸਥਾਨਕ ਸਰਕਾਰ ਹੈ?",
+      "options": [
+        "ਪੰਚਾਇਤ ਸਮਿਤੀ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+        "ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਮਿਊਂਸਪਲ ਕਾਰਪੋਰੇਸ਼ਨ"
+      ],
+      "explanation": "ਮਿਊਂਸਪਲ ਕਾਰਪੋਰੇਸ਼ਨ ਸ਼ਹਿਰੀ ਸਥਾਨਕ ਸਰਕਾਰ ਹੈ। ਪੰਜਾਬ ਦੀ ਸ਼ਹਿਰੀ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਮਿਊਂਸਪਲ ਕੌਂਸਲਾਂ ਅਤੇ ਨਗਰ ਪੰਚਾਇਤਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 132,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-132-R02"
+    ],
+    "aliases": [
+      "QL-132-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which body conducts elections to Panchayats and Municipalities in Punjab?",
+      "options": [
+        "Election Commission of India",
+        "Punjab and Haryana High Court",
+        "State Election Commission",
+        "Punjab Legislative Assembly"
+      ],
+      "explanation": "The State Election Commission supervises elections to Panchayats and Municipalities. Elections to Parliament and State Legislative Assemblies are handled by the Election Commission of India."
+    },
+    "hi": {
+      "stem": "पंजाब में पंचायतों और नगरपालिकाओं के चुनाव कौन कराता है?",
+      "options": [
+        "भारत निर्वाचन आयोग",
+        "पंजाब एवं हरियाणा उच्च न्यायालय",
+        "राज्य निर्वाचन आयोग",
+        "पंजाब विधानसभा"
+      ],
+      "explanation": "राज्य निर्वाचन आयोग पंचायतों और नगरपालिकाओं के चुनावों की देखरेख करता है। संसद और राज्य विधानसभा के चुनाव भारत निर्वाचन आयोग कराता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਅਤੇ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਦੀਆਂ ਚੋਣਾਂ ਕੌਣ ਕਰਵਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ"
+      ],
+      "explanation": "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ ਪੰਚਾਇਤਾਂ ਅਤੇ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਦੀਆਂ ਚੋਣਾਂ ਦੀ ਨਿਗਰਾਨੀ ਕਰਦਾ ਹੈ। ਸੰਸਦ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੀਆਂ ਚੋਣਾਂ ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ ਕਰਵਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-132-R03"
+    ],
+    "aliases": [
+      "QL-132-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which part of the Constitution contains provisions relating to Municipalities?",
+      "options": [
+        "Part IX",
+        "Part IXA",
+        "Part VI",
+        "Part V"
+      ],
+      "explanation": "Part IXA contains the constitutional provisions relating to Municipalities. Part IX separately deals with Panchayats."
+    },
+    "hi": {
+      "stem": "संविधान के किस भाग में नगरपालिकाओं से संबंधित प्रावधान हैं?",
+      "options": [
+        "भाग 9",
+        "भाग 9-क",
+        "भाग 6",
+        "भाग 5"
+      ],
+      "explanation": "संविधान के भाग 9-क में नगरपालिकाओं से संबंधित प्रावधान हैं। भाग 9 में अलग से पंचायतों के प्रावधान दिए गए हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਕਿਹੜੇ ਭਾਗ ਵਿੱਚ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਹਨ?",
+      "options": [
+        "ਭਾਗ 9",
+        "ਭਾਗ 9-ਕ",
+        "ਭਾਗ 6",
+        "ਭਾਗ 5"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਦੇ ਭਾਗ 9-ਕ ਵਿੱਚ ਨਗਰ ਪਾਲਿਕਾਵਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਹਨ। ਭਾਗ 9 ਵਿੱਚ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਪੰਚਾਇਤਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਹਨ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-132-R04"
+    ],
+    "aliases": [
+      "QL-132-R04"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which set contains only urban local bodies used in Punjab?",
+      "options": [
+        "Municipal Corporation, Municipal Council, Nagar Panchayat",
+        "Gram Panchayat, Panchayat Samiti, Zila Parishad",
+        "High Court, District Court, Gram Sabha",
+        "Lok Sabha, Rajya Sabha, Vidhan Sabha"
+      ],
+      "explanation": "Punjab's urban local-government structure includes Municipal Corporations, Municipal Councils and Nagar Panchayats. Rural local government uses a different three-tier Panchayati Raj structure."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में केवल पंजाब की शहरी स्थानीय संस्थाएँ हैं?",
+      "options": [
+        "नगर निगम, नगर परिषद, नगर पंचायत",
+        "ग्राम पंचायत, पंचायत समिति, जिला परिषद",
+        "उच्च न्यायालय, जिला न्यायालय, ग्राम सभा",
+        "लोकसभा, राज्यसभा, विधानसभा"
+      ],
+      "explanation": "पंजाब की शहरी स्थानीय शासन व्यवस्था में नगर निगम, नगर परिषद और नगर पंचायत शामिल हैं। ग्रामीण स्थानीय शासन के लिए अलग तीन-स्तरीय पंचायती राज व्यवस्था है।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਪੰਜਾਬ ਦੀਆਂ ਸ਼ਹਿਰੀ ਸਥਾਨਕ ਸੰਸਥਾਵਾਂ ਹਨ?",
+      "options": [
+        "ਮਿਊਂਸਪਲ ਕਾਰਪੋਰੇਸ਼ਨ, ਮਿਊਂਸਪਲ ਕੌਂਸਲ, ਨਗਰ ਪੰਚਾਇਤ",
+        "ਗ੍ਰਾਮ ਪੰਚਾਇਤ, ਪੰਚਾਇਤ ਸਮਿਤੀ, ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੀਸ਼ਦ",
+        "ਹਾਈ ਕੋਰਟ, ਜ਼ਿਲ੍ਹਾ ਅਦਾਲਤ, ਗ੍ਰਾਮ ਸਭਾ",
+        "ਲੋਕ ਸਭਾ, ਰਾਜ ਸਭਾ, ਵਿਧਾਨ ਸਭਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਸ਼ਹਿਰੀ ਸਥਾਨਕ ਸਰਕਾਰ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਮਿਊਂਸਪਲ ਕਾਰਪੋਰੇਸ਼ਨ, ਮਿਊਂਸਪਲ ਕੌਂਸਲ ਅਤੇ ਨਗਰ ਪੰਚਾਇਤ ਸ਼ਾਮਲ ਹਨ। ਪੇਂਡੂ ਸਥਾਨਕ ਸਰਕਾਰਾਂ ਲਈ ਵੱਖਰੀ ਤਿੰਨ ਪੱਧਰੀ ਪੰਚਾਇਤੀ ਰਾਜ ਪ੍ਰਣਾਲੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 132,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-132-R05"
+    ],
+    "aliases": [
+      "QL-132-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What proportion of seats filled by direct election in Punjab Gram Panchayats was reserved for women by the 2017 amendment?",
+      "options": [
+        "40 per cent",
+        "25 per cent",
+        "33 per cent",
+        "50 per cent"
+      ],
+      "explanation": "Punjab raised the share from one-third to one-half in 2017 for both Panchayats and urban local bodies."
+    },
+    "hi": {
+      "stem": "2017 के संशोधन ने पंजाब की ग्राम पंचायतों में सीधे चुनाव से भरी जाने वाली कितनी सीटें महिलाओं के लिए आरक्षित कीं?",
+      "options": [
+        "40 प्रतिशत",
+        "25 प्रतिशत",
+        "33 प्रतिशत",
+        "50 प्रतिशत"
+      ],
+      "explanation": "पंजाब ने 2017 में पंचायतों और शहरी निकायों दोनों में यह हिस्सा एक-तिहाई से बढ़ाकर आधा कर दिया।"
+    },
+    "pa": {
+      "stem": "2017 ਦੀ ਸੋਧ ਰਾਹੀਂ ਪੰਜਾਬ ਦੀਆਂ ਗ੍ਰਾਮ ਪੰਚਾਇਤਾਂ ਵਿੱਚ ਸਿੱਧੀ ਚੋਣ ਰਾਹੀਂ ਭਰੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਔਰਤਾਂ ਲਈ ਰਾਖਵੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ?",
+      "options": [
+        "40 ਫ਼ੀਸਦੀ",
+        "25 ਫ਼ੀਸਦੀ",
+        "33 ਫ਼ੀਸਦੀ",
+        "50 ਫ਼ੀਸਦੀ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੇ 2017 ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਅਤੇ ਸ਼ਹਿਰੀ ਸੰਸਥਾਵਾਂ ਦੋਵਾਂ ਵਿੱਚ ਇਹ ਹਿੱਸਾ ਤੀਜੇ ਹਿੱਸੇ ਤੋਂ ਵਧਾ ਕੇ ਅੱਧਾ ਕਰ ਦਿੱਤਾ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 132,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-132-R06"
+    ],
+    "aliases": [
+      "QL-132-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city is the head office of the Punjab Public Service Commission?",
+      "options": [
+        "Chandigarh",
+        "S.A.S. Nagar",
+        "Patiala",
+        "Ludhiana"
+      ],
+      "explanation": "The Commission, which recruits for State civil services, works from Baradari Gardens in Patiala."
+    },
+    "hi": {
+      "stem": "पंजाब लोक सेवा आयोग का मुख्यालय किस शहर में है?",
+      "options": [
+        "चंडीगढ़",
+        "एस.ए.एस. नगर",
+        "पटियाला",
+        "लुधियाना"
+      ],
+      "explanation": "राज्य की सिविल सेवाओं में भर्ती करने वाला यह आयोग पटियाला के बारादरी गार्डन से काम करता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਰਾਜ ਦੀਆਂ ਸਿਵਲ ਸੇਵਾਵਾਂ ਲਈ ਭਰਤੀ ਕਰਨ ਵਾਲਾ ਇਹ ਕਮਿਸ਼ਨ ਪਟਿਆਲੇ ਦੇ ਬਾਰਾਂਦਰੀ ਬਾਗ਼ ਤੋਂ ਕੰਮ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 126,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In Punjab’s 117-member Assembly, 90 members vote on a resolution to create a Legislative Council. What is the minimum number of votes in favour required under Article 169?",
+      "options": [
+        "78",
+        "90",
+        "59",
+        "60"
+      ],
+      "explanation": "A majority of all members requires 59 votes. Two-thirds of those voting requires 60. Both conditions must be met."
+    },
+    "hi": {
+      "stem": "पंजाब की 117 सदस्यीय विधानसभा में विधान परिषद बनाने के प्रस्ताव पर 90 सदस्य मतदान करते हैं। अनुच्छेद 169 के तहत कम से कम कितने मत पक्ष में होने चाहिए?",
+      "options": [
+        "78",
+        "90",
+        "59",
+        "60"
+      ],
+      "explanation": "कुल सदस्यों के बहुमत के लिए 59 और मतदान करने वालों के दो-तिहाई के लिए 60 मत चाहिए। दोनों शर्तें पूरी होनी ज़रूरी हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ 117 ਮੈਂਬਰੀ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਬਣਾਉਣ ਦੇ ਮਤੇ ਉੱਤੇ 90 ਮੈਂਬਰ ਵੋਟ ਪਾਉਂਦੇ ਹਨ। ਅਨੁਛੇਦ 169 ਤਹਿਤ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਹੱਕ ਵਿੱਚ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ?",
+      "options": [
+        "78",
+        "90",
+        "59",
+        "60"
+      ],
+      "explanation": "ਕੁੱਲ ਮੈਂਬਰਾਂ ਦੇ ਬਹੁਮਤ ਲਈ 59 ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲਿਆਂ ਦੇ ਦੋ ਤਿਹਾਈ ਲਈ 60 ਵੋਟਾਂ ਚਾਹੀਦੀਆਂ ਹਨ। ਦੋਵੇਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਹੋਣੀਆਂ ਲਾਜ਼ਮੀ ਹਨ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 126,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "If Punjab were to form a Legislative Council, what minimum membership does Article 171 prescribe for such a Council?",
+      "options": [
+        "39",
+        "58",
+        "40",
+        "78"
+      ],
+      "explanation": "One-third of 117 is 39, but Article 171 sets a minimum of 40. The minimum applies here."
+    },
+    "hi": {
+      "stem": "यदि पंजाब में विधान परिषद बने, तो अनुच्छेद 171 के अनुसार ऐसी परिषद में कम से कम कितने सदस्य होने चाहिए?",
+      "options": [
+        "39",
+        "58",
+        "40",
+        "78"
+      ],
+      "explanation": "117 का एक-तिहाई 39 है, पर अनुच्छेद 171 में न्यूनतम संख्या 40 है। यहाँ यही न्यूनतम संख्या लागू होगी।"
+    },
+    "pa": {
+      "stem": "ਜੇ ਪੰਜਾਬ ਵਿੱਚ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਬਣੇ ਤਾਂ ਅਨੁਛੇਦ 171 ਮੁਤਾਬਕ ਅਜਿਹੀ ਪਰਿਸ਼ਦ ਦੇ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਮੈਂਬਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ?",
+      "options": [
+        "39",
+        "58",
+        "40",
+        "78"
+      ],
+      "explanation": "117 ਦਾ ਤੀਜਾ ਹਿੱਸਾ 39 ਹੈ ਪਰ ਅਨੁਛੇਦ 171 ਮੁਤਾਬਕ ਘੱਟੋ-ਘੱਟ 40 ਮੈਂਬਰ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ। ਇੱਥੇ ਇਹੀ ਗਿਣਤੀ ਲਾਗੂ ਹੋਵੇਗੀ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 126,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "After Punjab passes the required resolution, who can create a Legislative Council for the State by law?",
+      "options": [
+        "Punjab Legislative Assembly",
+        "Parliament",
+        "Governor",
+        "President"
+      ],
+      "explanation": "Article 169 empowers Parliament to pass the law. The Assembly resolution alone does not create the Council."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा में आवश्यक प्रस्ताव पारित होने के बाद कौन कानून बनाकर राज्य में विधान परिषद बना सकता है?",
+      "options": [
+        "पंजाब विधानसभा",
+        "संसद",
+        "राज्यपाल",
+        "राष्ट्रपति"
+      ],
+      "explanation": "अनुच्छेद 169 के तहत संसद कानून बनाती है। केवल विधानसभा का प्रस्ताव पारित होने से परिषद नहीं बनती।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਲੋੜੀਂਦਾ ਮਤਾ ਪਾਸ ਹੋਣ ਮਗਰੋਂ ਕੌਣ ਕਾਨੂੰਨ ਬਣਾ ਕੇ ਰਾਜ ਵਿੱਚ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਬਣਾ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ",
+        "ਸੰਸਦ",
+        "ਰਾਜਪਾਲ",
+        "ਰਾਸ਼ਟਰਪਤੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 169 ਤਹਿਤ ਸੰਸਦ ਕਾਨੂੰਨ ਬਣਾਉਂਦੀ ਹੈ। ਸਿਰਫ਼ ਵਿਧਾਨ ਸਭਾ ਦਾ ਮਤਾ ਪਾਸ ਹੋਣ ਨਾਲ ਪਰਿਸ਼ਦ ਨਹੀਂ ਬਣਦੀ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "With 117 Assembly seats, what is the maximum size of Punjab’s Council of Ministers, including the Chief Minister?",
+      "options": [
+        "17",
+        "19",
+        "12",
+        "18"
+      ],
+      "explanation": "Article 164 limits the total to 15% of 117, or 17.55. An eighteenth minister would exceed the limit."
+    },
+    "hi": {
+      "stem": "117 विधानसभा सीटों के आधार पर मुख्यमंत्री सहित पंजाब के मंत्रिपरिषद में अधिकतम कितने सदस्य हो सकते हैं?",
+      "options": [
+        "17",
+        "19",
+        "12",
+        "18"
+      ],
+      "explanation": "अनुच्छेद 164 में सीमा 117 का 15% यानी 17.55 है। 18 मंत्री होने पर यह सीमा पार हो जाएगी।"
+    },
+    "pa": {
+      "stem": "117 ਵਿਧਾਨ ਸਭਾ ਸੀਟਾਂ ਦੇ ਹਿਸਾਬ ਨਾਲ ਮੁੱਖ ਮੰਤਰੀ ਸਮੇਤ ਪੰਜਾਬ ਦੇ ਮੰਤਰੀ ਮੰਡਲ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਮੈਂਬਰ ਹੋ ਸਕਦੇ ਹਨ?",
+      "options": [
+        "17",
+        "19",
+        "12",
+        "18"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 164 ਅਨੁਸਾਰ ਹੱਦ 117 ਦਾ 15% ਯਾਨੀ 17.55 ਹੈ। 18 ਮੰਤਰੀ ਹੋਣ ਨਾਲ ਇਹ ਹੱਦ ਟੱਪ ਜਾਵੇਗੀ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "For how many consecutive months may a Punjab minister remain outside the State Legislature before having to leave office under Article 164(4)?",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "explanation": "If the minister has not become a member by the end of six consecutive months, the office falls vacant."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 164(4) के अनुसार पंजाब का मंत्री लगातार कितने महीने तक राज्य विधानमंडल का सदस्य बने बिना पद पर रह सकता है?",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "explanation": "लगातार छह महीने पूरे होने तक सदस्य न बनने पर मंत्री का पद छूट जाता है।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 164(4) ਮੁਤਾਬਕ ਪੰਜਾਬ ਦਾ ਮੰਤਰੀ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਦਾ ਮੈਂਬਰ ਬਣੇ ਬਿਨਾਂ ਲਗਾਤਾਰ ਕਿੰਨੇ ਮਹੀਨੇ ਅਹੁਦੇ ਉੱਤੇ ਰਹਿ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "4",
+        "6",
+        "12",
+        "3"
+      ],
+      "explanation": "ਲਗਾਤਾਰ ਛੇ ਮਹੀਨੇ ਪੂਰੇ ਹੋਣ ਤੱਕ ਮੈਂਬਰ ਨਾ ਬਣਨ ਉੱਤੇ ਮੰਤਰੀ ਦਾ ਅਹੁਦਾ ਛੱਡਣਾ ਪੈਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 127,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who normally administers the oath to the Governor of Punjab?",
+      "options": [
+        "Speaker",
+        "Chief Minister",
+        "President",
+        "Chief Justice of the High Court"
+      ],
+      "explanation": "Article 159 names the Chief Justice of the High Court or, in the Chief Justice’s absence, the senior-most available judge of that court."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्यपाल को सामान्यतः कौन शपथ दिलाता है?",
+      "options": [
+        "विधानसभा अध्यक्ष",
+        "मुख्यमंत्री",
+        "राष्ट्रपति",
+        "उच्च न्यायालय के मुख्य न्यायाधीश"
+      ],
+      "explanation": "अनुच्छेद 159 के अनुसार उच्च न्यायालय के मुख्य न्यायाधीश या उनकी अनुपस्थिति में उसी न्यायालय के उपलब्ध वरिष्ठतम न्यायाधीश शपथ दिलाते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ ਸਹੁੰ ਕੌਣ ਚੁਕਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਸਪੀਕਰ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਹਾਈ ਕੋਰਟ ਦੇ ਚੀਫ਼ ਜਸਟਿਸ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 159 ਮੁਤਾਬਕ ਹਾਈ ਕੋਰਟ ਦੇ ਚੀਫ਼ ਜਸਟਿਸ ਜਾਂ ਉਨ੍ਹਾਂ ਦੀ ਗ਼ੈਰਹਾਜ਼ਰੀ ਵਿੱਚ ਉਸੇ ਅਦਾਲਤ ਦੇ ਉਪਲਬਧ ਸਭ ਤੋਂ ਸੀਨੀਅਰ ਜੱਜ ਸਹੁੰ ਚੁਕਾਉਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 128,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "To whom does the Speaker of the Punjab Assembly address a resignation letter?",
+      "options": [
+        "Deputy Speaker",
+        "President",
+        "Chief Minister",
+        "Governor"
+      ],
+      "explanation": "Under Article 179 the Speaker resigns in writing to the Deputy Speaker. The reverse applies to the Deputy Speaker."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा के अध्यक्ष अपना त्यागपत्र किसे संबोधित करते हैं?",
+      "options": [
+        "विधानसभा उपाध्यक्ष",
+        "राष्ट्रपति",
+        "मुख्यमंत्री",
+        "राज्यपाल"
+      ],
+      "explanation": "अनुच्छेद 179 के तहत अध्यक्ष उपाध्यक्ष को और उपाध्यक्ष अध्यक्ष को लिखित त्यागपत्र देते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦਾ ਸਪੀਕਰ ਆਪਣਾ ਅਸਤੀਫ਼ਾ ਕਿਸ ਨੂੰ ਲਿਖਦਾ ਹੈ?",
+      "options": [
+        "ਡਿਪਟੀ ਸਪੀਕਰ",
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਰਾਜਪਾਲ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 179 ਤਹਿਤ ਸਪੀਕਰ ਡਿਪਟੀ ਸਪੀਕਰ ਨੂੰ ਅਤੇ ਡਿਪਟੀ ਸਪੀਕਰ ਸਪੀਕਰ ਨੂੰ ਲਿਖਤੀ ਅਸਤੀਫ਼ਾ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 128,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many days’ notice is required before moving a resolution to remove the Speaker of the Punjab Assembly?",
+      "options": [
+        "30",
+        "14",
+        "10",
+        "7"
+      ],
+      "explanation": "Article 179 requires at least fourteen days’ notice for removing either presiding officer."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा के अध्यक्ष को हटाने का प्रस्ताव रखने से कम से कम कितने दिन पहले सूचना देनी होती है?",
+      "options": [
+        "30",
+        "14",
+        "10",
+        "7"
+      ],
+      "explanation": "अनुच्छेद 179 में अध्यक्ष और उपाध्यक्ष दोनों को हटाने के लिए कम से कम चौदह दिन की सूचना ज़रूरी है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਸਪੀਕਰ ਨੂੰ ਹਟਾਉਣ ਦਾ ਮਤਾ ਪੇਸ਼ ਕਰਨ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਦਿਨ ਪਹਿਲਾਂ ਸੂਚਨਾ ਦੇਣੀ ਪੈਂਦੀ ਹੈ?",
+      "options": [
+        "30",
+        "14",
+        "10",
+        "7"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 179 ਮੁਤਾਬਕ ਸਪੀਕਰ ਜਾਂ ਡਿਪਟੀ ਸਪੀਕਰ ਨੂੰ ਹਟਾਉਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਚੌਦਾਂ ਦਿਨਾਂ ਦੀ ਸੂਚਨਾ ਲਾਜ਼ਮੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 128,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under Article 174, how many months at most may separate the last sitting of a Punjab Assembly session and the first sitting of the next?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "explanation": "The six-month limit runs from the last sitting, rather than the opening date of the earlier session."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 174 के अनुसार पंजाब विधानसभा के एक सत्र की अंतिम बैठक और अगले सत्र की पहली बैठक में अधिकतम कितने महीने का अंतर हो सकता है?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "explanation": "छह महीने की गणना पिछले सत्र की आखिरी बैठक से होती है।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 174 ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਇੱਕ ਇਜਲਾਸ ਦੀ ਆਖ਼ਰੀ ਅਤੇ ਅਗਲੇ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਵਿਚਕਾਰ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਦਾ ਫ਼ਰਕ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "explanation": "ਛੇ ਮਹੀਨੇ ਪਿਛਲੇ ਇਜਲਾਸ ਦੀ ਆਖ਼ਰੀ ਬੈਠਕ ਤੋਂ ਗਿਣੇ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 128,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who has the final say under Article 199 on whether a Bill in the Punjab Assembly is a Money Bill?",
+      "options": [
+        "Governor",
+        "Chief Minister",
+        "Advocate-General",
+        "Speaker"
+      ],
+      "explanation": "Under Article 199(3) and (4), the Speaker decides whether a Bill is a Money Bill and signs the certificate."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 199 के अनुसार पंजाब विधानसभा में किसी विधेयक के धन विधेयक होने पर अंतिम निर्णय कौन देता है?",
+      "options": [
+        "राज्यपाल",
+        "मुख्यमंत्री",
+        "महाधिवक्ता",
+        "विधानसभा अध्यक्ष"
+      ],
+      "explanation": "अनुच्छेद 199(3) और (4) के अनुसार अध्यक्ष तय करते हैं कि विधेयक धन विधेयक है या नहीं। प्रमाणपत्र पर भी अध्यक्ष ही हस्ताक्षर करते हैं।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 199 ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਕੋਈ ਬਿੱਲ ਧਨ ਬਿੱਲ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਸ ਬਾਰੇ ਅੰਤਿਮ ਫ਼ੈਸਲਾ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜਪਾਲ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਐਡਵੋਕੇਟ ਜਨਰਲ",
+        "ਸਪੀਕਰ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 199(3) ਅਤੇ (4) ਮੁਤਾਬਕ ਸਪੀਕਰ ਫ਼ੈਸਲਾ ਕਰਦਾ ਹੈ ਕਿ ਬਿੱਲ ਧਨ ਬਿੱਲ ਹੈ ਜਾਂ ਨਹੀਂ। ਸਰਟੀਫਿਕੇਟ ਉੱਤੇ ਵੀ ਸਪੀਕਰ ਹੀ ਦਸਤਖ਼ਤ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 129,
+    "difficulty": "Medium",
+    "sources": [
+      "ECI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "After excluding SC-reserved seats, how many Punjab Assembly constituencies were unreserved in the 2022 election?",
+      "options": [
+        "87",
+        "93",
+        "83",
+        "84"
+      ],
+      "explanation": "Of 117 constituencies, 34 were reserved. The remaining 117 − 34 = 83 were unreserved."
+    },
+    "hi": {
+      "stem": "2022 के पंजाब विधानसभा चुनाव में अनुसूचित जाति के लिए आरक्षित सीटें निकालकर कितने अनारक्षित निर्वाचन क्षेत्र थे?",
+      "options": [
+        "87",
+        "93",
+        "83",
+        "84"
+      ],
+      "explanation": "117 में से 34 सीटें आरक्षित थीं। शेष 117 − 34 = 83 सीटें अनारक्षित थीं।"
+    },
+    "pa": {
+      "stem": "2022 ਦੀਆਂ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੀਆਂ ਸੀਟਾਂ ਕੱਢ ਕੇ ਕਿੰਨੇ ਹਲਕੇ ਗ਼ੈਰ-ਰਾਖਵੇਂ ਸਨ?",
+      "options": [
+        "87",
+        "93",
+        "83",
+        "84"
+      ],
+      "explanation": "117 ਵਿੱਚੋਂ 34 ਸੀਟਾਂ ਰਾਖਵੀਆਂ ਸਨ। ਬਾਕੀ 117 − 34 = 83 ਸੀਟਾਂ ਗ਼ੈਰ-ਰਾਖਵੀਆਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 312,
+    "ql": 129,
+    "difficulty": "Medium",
+    "sources": [
+      "ECI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under the 2008 delimitation order, how many Assembly segments make up each Punjab Lok Sabha constituency?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "10"
+      ],
+      "explanation": "The order groups Punjab’s 117 Assembly segments into 13 parliamentary constituencies with nine segments each."
+    },
+    "hi": {
+      "stem": "2008 के परिसीमन आदेश के अनुसार पंजाब के प्रत्येक लोकसभा क्षेत्र में कितने विधानसभा क्षेत्र हैं?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "10"
+      ],
+      "explanation": "आदेश में पंजाब के 117 विधानसभा क्षेत्रों को नौ-नौ के समूह में 13 लोकसभा क्षेत्रों में बाँटा गया है।"
+    },
+    "pa": {
+      "stem": "2008 ਦੇ ਹਲਕਾਬੰਦੀ ਹੁਕਮ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਹਰੇਕ ਲੋਕ ਸਭਾ ਹਲਕੇ ਵਿੱਚ ਕਿੰਨੇ ਵਿਧਾਨ ਸਭਾ ਹਲਕੇ ਹਨ?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "10"
+      ],
+      "explanation": "ਹੁਕਮ ਮੁਤਾਬਕ ਪੰਜਾਬ ਦੇ 117 ਵਿਧਾਨ ਸਭਾ ਹਲਕਿਆਂ ਦੇ ਨੌਂ-ਨੌਂ ਦੇ ਗਰੁੱਪ ਬਣਾ ਕੇ 13 ਲੋਕ ਸਭਾ ਹਲਕੇ ਬਣਾਏ ਗਏ ਹਨ।"
+    }
+  },
+  {
+    "id": 313,
+    "ql": 129,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where is a dispute over the election of the President of India involving the votes of Punjab MLAs decided?",
+      "options": [
+        "Speaker",
+        "Supreme Court",
+        "High Court",
+        "Election Commission of India"
+      ],
+      "explanation": "Under Article 71 the Supreme Court decides disputes over presidential and vice-presidential elections."
+    },
+    "hi": {
+      "stem": "पंजाब के विधायकों के मतों से जुड़े भारत के राष्ट्रपति के चुनाव का विवाद कौन तय करता है?",
+      "options": [
+        "विधानसभा अध्यक्ष",
+        "सर्वोच्च न्यायालय",
+        "उच्च न्यायालय",
+        "भारत निर्वाचन आयोग"
+      ],
+      "explanation": "अनुच्छेद 71 के अनुसार राष्ट्रपति और उपराष्ट्रपति के चुनाव के विवाद सर्वोच्च न्यायालय तय करता है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਵਿਧਾਇਕਾਂ ਦੀਆਂ ਵੋਟਾਂ ਸਬੰਧੀ ਵਿਵਾਦ ਦਾ ਫ਼ੈਸਲਾ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਸਪੀਕਰ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ",
+        "ਹਾਈ ਕੋਰਟ",
+        "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 71 ਮੁਤਾਬਕ ਰਾਸ਼ਟਰਪਤੀ ਅਤੇ ਉਪ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਦੇ ਵਿਵਾਦ ਸੁਪਰੀਮ ਕੋਰਟ ਨਿਪਟਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 314,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who formally appoints a judge of the Punjab and Haryana High Court under Article 217?",
+      "options": [
+        "Governor",
+        "Chief Minister",
+        "Chief Justice of the High Court",
+        "President"
+      ],
+      "explanation": "The President issues the warrant of appointment after the required consultations."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 217 के तहत पंजाब एवं हरियाणा उच्च न्यायालय के न्यायाधीश की औपचारिक नियुक्ति कौन करता है?",
+      "options": [
+        "राज्यपाल",
+        "मुख्यमंत्री",
+        "उच्च न्यायालय के मुख्य न्यायाधीश",
+        "राष्ट्रपति"
+      ],
+      "explanation": "आवश्यक परामर्श के बाद राष्ट्रपति नियुक्ति का अधिपत्र जारी करते हैं।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 217 ਤਹਿਤ ਪੰਜਾਬ ਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਦੇ ਜੱਜ ਦੀ ਰਸਮੀ ਨਿਯੁਕਤੀ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਜਪਾਲ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਹਾਈ ਕੋਰਟ ਦੇ ਚੀਫ਼ ਜਸਟਿਸ",
+        "ਰਾਸ਼ਟਰਪਤੀ"
+      ],
+      "explanation": "ਲੋੜੀਂਦੀ ਸਲਾਹ ਮਗਰੋਂ ਰਾਸ਼ਟਰਪਤੀ ਨਿਯੁਕਤੀ ਦਾ ਹੁਕਮ ਜਾਰੀ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 315,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "At what age does a permanent judge of the Punjab and Haryana High Court ordinarily retire?",
+      "options": [
+        "60",
+        "62",
+        "65",
+        "58"
+      ],
+      "explanation": "Article 217 sets the High Court retirement age at 62. Supreme Court judges retire at 65."
+    },
+    "hi": {
+      "stem": "पंजाब एवं हरियाणा उच्च न्यायालय के स्थायी न्यायाधीश की सामान्य सेवानिवृत्ति आयु कितनी है?",
+      "options": [
+        "60",
+        "62",
+        "65",
+        "58"
+      ],
+      "explanation": "अनुच्छेद 217 के अनुसार उच्च न्यायालय के न्यायाधीश 62 वर्ष और सर्वोच्च न्यायालय के न्यायाधीश 65 वर्ष में सेवानिवृत्त होते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਦਾ ਸਥਾਈ ਜੱਜ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿੰਨੇ ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ ਸੇਵਾਮੁਕਤ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "60",
+        "62",
+        "65",
+        "58"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 217 ਮੁਤਾਬਕ ਹਾਈ ਕੋਰਟ ਦੇ ਜੱਜ 62 ਸਾਲ ਅਤੇ ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਜੱਜ 65 ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ ਸੇਵਾਮੁਕਤ ਹੁੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 316,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whom must the Governor consult under Article 233 when appointing district judges in Punjab?",
+      "options": [
+        "Punjab Public Service Commission",
+        "Supreme Court",
+        "High Court",
+        "Election Commission of India"
+      ],
+      "explanation": "The Governor consults the High Court exercising jurisdiction over the State, here the Punjab and Haryana High Court."
+    },
+    "hi": {
+      "stem": "पंजाब में ज़िला न्यायाधीशों की नियुक्ति के लिए अनुच्छेद 233 के तहत राज्यपाल किससे परामर्श करते हैं?",
+      "options": [
+        "पंजाब लोक सेवा आयोग",
+        "सर्वोच्च न्यायालय",
+        "उच्च न्यायालय",
+        "भारत निर्वाचन आयोग"
+      ],
+      "explanation": "राज्यपाल उस राज्य पर अधिकार रखने वाले उच्च न्यायालय यानी पंजाब एवं हरियाणा उच्च न्यायालय से परामर्श करते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਜੱਜਾਂ ਦੀ ਨਿਯੁਕਤੀ ਲਈ ਅਨੁਛੇਦ 233 ਤਹਿਤ ਰਾਜਪਾਲ ਕਿਸ ਨਾਲ ਸਲਾਹ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ",
+        "ਹਾਈ ਕੋਰਟ",
+        "ਭਾਰਤੀ ਚੋਣ ਕਮਿਸ਼ਨ"
+      ],
+      "explanation": "ਰਾਜਪਾਲ ਰਾਜ ਦਾ ਅਧਿਕਾਰ ਖੇਤਰ ਰੱਖਣ ਵਾਲੀ ਪੰਜਾਬ ਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਨਾਲ ਸਲਾਹ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 317,
+    "ql": 130,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "An advocate outside government service seeks direct appointment as district judge in Punjab. What minimum experience in years does Article 233(2) require?",
+      "options": [
+        "7",
+        "5",
+        "10",
+        "12"
+      ],
+      "explanation": "At least seven years as an advocate or pleader and a High Court recommendation are required."
+    },
+    "hi": {
+      "stem": "सरकारी सेवा से बाहर का वकील पंजाब में सीधे ज़िला न्यायाधीश बनना चाहता है। अनुच्छेद 233(2) में वकालत का कम से कम कितने साल का अनुभव चाहिए?",
+      "options": [
+        "7",
+        "5",
+        "10",
+        "12"
+      ],
+      "explanation": "कम से कम सात वर्ष की वकालत और उच्च न्यायालय की सिफ़ारिश आवश्यक हैं।"
+    },
+    "pa": {
+      "stem": "ਸਰਕਾਰੀ ਸੇਵਾ ਤੋਂ ਬਾਹਰ ਦਾ ਵਕੀਲ ਪੰਜਾਬ ਵਿੱਚ ਸਿੱਧਾ ਜ਼ਿਲ੍ਹਾ ਜੱਜ ਬਣਨਾ ਚਾਹੁੰਦਾ ਹੈ। ਅਨੁਛੇਦ 233(2) ਮੁਤਾਬਕ ਵਕਾਲਤ ਦਾ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਸਾਲ ਦਾ ਤਜਰਬਾ ਚਾਹੀਦਾ ਹੈ?",
+      "options": [
+        "7",
+        "5",
+        "10",
+        "12"
+      ],
+      "explanation": "ਘੱਟੋ-ਘੱਟ ਸੱਤ ਸਾਲ ਦੀ ਵਕਾਲਤ ਅਤੇ ਹਾਈ ਕੋਰਟ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਲਾਜ਼ਮੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 318,
+    "ql": 131,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Schedule lists the subjects that may be entrusted to Punjab’s Panchayats under Article 243G?",
+      "options": [
+        "Seventh Schedule",
+        "Tenth Schedule",
+        "Eleventh Schedule",
+        "Twelfth Schedule"
+      ],
+      "explanation": "The Eleventh Schedule lists 29 subjects including minor irrigation and animal husbandry."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 243G के तहत पंजाब की पंचायतों को सौंपे जा सकने वाले विषय किस अनुसूची में हैं?",
+      "options": [
+        "सातवीं अनुसूची",
+        "दसवीं अनुसूची",
+        "ग्यारहवीं अनुसूची",
+        "बारहवीं अनुसूची"
+      ],
+      "explanation": "ग्यारहवीं अनुसूची में लघु सिंचाई और पशुपालन सहित 29 विषय हैं।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 243G ਤਹਿਤ ਪੰਜਾਬ ਦੀਆਂ ਪੰਚਾਇਤਾਂ ਨੂੰ ਸੌਂਪੇ ਜਾ ਸਕਣ ਵਾਲੇ ਵਿਸ਼ੇ ਕਿਸ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਦਸਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਗਿਆਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਬਾਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਗਿਆਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਛੋਟੀ ਸਿੰਚਾਈ ਅਤੇ ਪਸ਼ੂ ਪਾਲਣ ਸਮੇਤ 29 ਵਿਸ਼ੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 319,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At what age does Article 243F protect an otherwise eligible Punjab Panchayat candidate from disqualification solely for being under 25?",
+      "options": [
+        "18",
+        "25",
+        "30",
+        "21"
+      ],
+      "explanation": "The age safeguard applies on completing 21 years. Other eligibility conditions still apply."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 243F के अनुसार अन्यथा योग्य पंचायत उम्मीदवार को किस उम्र से केवल 25 वर्ष से कम होने के आधार पर अयोग्य नहीं ठहराया जा सकता?",
+      "options": [
+        "18",
+        "25",
+        "30",
+        "21"
+      ],
+      "explanation": "21 वर्ष पूरे होने पर यह सुरक्षा मिलती है। पात्रता की बाकी शर्तें लागू रहती हैं।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 243F ਮੁਤਾਬਕ ਹੋਰ ਸਾਰੀਆਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਪੰਚਾਇਤ ਉਮੀਦਵਾਰ ਨੂੰ ਕਿਹੜੀ ਉਮਰ ਤੋਂ ਸਿਰਫ਼ 25 ਸਾਲ ਤੋਂ ਘੱਟ ਹੋਣ ਕਰਕੇ ਅਯੋਗ ਨਹੀਂ ਠਹਿਰਾਇਆ ਜਾ ਸਕਦਾ?",
+      "options": [
+        "18",
+        "25",
+        "30",
+        "21"
+      ],
+      "explanation": "21 ਸਾਲ ਪੂਰੇ ਹੋਣ ਉੱਤੇ ਇਹ ਛੋਟ ਮਿਲਦੀ ਹੈ। ਯੋਗਤਾ ਦੀਆਂ ਬਾਕੀ ਸ਼ਰਤਾਂ ਲਾਗੂ ਰਹਿੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 320,
+    "ql": 131,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "A Panchayat in Punjab is dissolved with two years of its term remaining. Within how many months must elections be completed?",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "12"
+      ],
+      "explanation": "Article 243E requires completion within six months of dissolution. The exception for a remaining term under six months does not apply here."
+    },
+    "hi": {
+      "stem": "पंजाब में एक पंचायत का कार्यकाल दो वर्ष बाकी रहते उसे भंग किया गया। कितने महीनों के भीतर चुनाव पूरा करना होगा?",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "12"
+      ],
+      "explanation": "अनुच्छेद 243E के अनुसार छह महीने में चुनाव पूरा करना होगा। छह महीने से कम अवधि शेष रहने वाली छूट यहाँ लागू नहीं है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਇੱਕ ਪੰਚਾਇਤ ਦਾ ਕਾਰਜਕਾਲ ਦੋ ਸਾਲ ਬਾਕੀ ਰਹਿੰਦਿਆਂ ਉਸ ਨੂੰ ਭੰਗ ਕਰ ਦਿੱਤਾ ਗਿਆ। ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਅੰਦਰ ਚੋਣ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ?",
+      "options": [
+        "9",
+        "6",
+        "3",
+        "12"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 243E ਮੁਤਾਬਕ ਛੇ ਮਹੀਨਿਆਂ ਅੰਦਰ ਚੋਣ ਪੂਰੀ ਕਰਨੀ ਪਵੇਗੀ। ਛੇ ਮਹੀਨਿਆਂ ਤੋਂ ਘੱਟ ਸਮਾਂ ਬਾਕੀ ਹੋਣ ਵਾਲੀ ਛੋਟ ਇੱਥੇ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦੀ।"
+    }
+  },
+  {
+    "id": 321,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which body combines plans prepared by Panchayats and Municipalities into a draft plan for the entire district?",
+      "options": [
+        "District Planning Committee",
+        "State Finance Commission",
+        "State Election Commission",
+        "Metropolitan Planning Committee"
+      ],
+      "explanation": "Article 243ZD assigns district-wide consolidation to the District Planning Committee."
+    },
+    "hi": {
+      "stem": "पंचायतों और नगर निकायों की योजनाएँ मिलाकर पूरे ज़िले के लिए विकास योजना का प्रारूप कौन बनाता है?",
+      "options": [
+        "ज़िला योजना समिति",
+        "राज्य वित्त आयोग",
+        "राज्य निर्वाचन आयोग",
+        "महानगर योजना समिति"
+      ],
+      "explanation": "अनुच्छेद 243ZD यह काम ज़िला योजना समिति को सौंपता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਚਾਇਤਾਂ ਤੇ ਸ਼ਹਿਰੀ ਸੰਸਥਾਵਾਂ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਜੋੜ ਕੇ ਪੂਰੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਵਿਕਾਸ ਯੋਜਨਾ ਦਾ ਖਰੜਾ ਕੌਣ ਬਣਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ",
+        "ਰਾਜ ਵਿੱਤ ਕਮਿਸ਼ਨ",
+        "ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਮਹਾਂਨਗਰ ਯੋਜਨਾ ਕਮੇਟੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 243ZD ਇਹ ਕੰਮ ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ ਨੂੰ ਸੌਂਪਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 322,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What minimum municipal population makes Ward Committees mandatory under Article 243S?",
+      "options": [
+        "100000",
+        "300000",
+        "1000000",
+        "500000"
+      ],
+      "explanation": "The threshold is three lakh for the entire municipality. A committee can cover one or more wards."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 243S के अनुसार नगरपालिका की कितनी आबादी होने पर वार्ड समितियाँ अनिवार्य हो जाती हैं?",
+      "options": [
+        "100000",
+        "300000",
+        "1000000",
+        "500000"
+      ],
+      "explanation": "तीन लाख की सीमा पूरी नगरपालिका के लिए है। एक समिति में एक या अधिक वार्ड हो सकते हैं।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 243S ਅਨੁਸਾਰ ਨਗਰਪਾਲਿਕਾ ਦੀ ਕਿੰਨੀ ਆਬਾਦੀ ਹੋਣ ਉੱਤੇ ਵਾਰਡ ਕਮੇਟੀਆਂ ਲਾਜ਼ਮੀ ਹੋ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "100000",
+        "300000",
+        "1000000",
+        "500000"
+      ],
+      "explanation": "ਤਿੰਨ ਲੱਖ ਦੀ ਹੱਦ ਪੂਰੀ ਨਗਰਪਾਲਿਕਾ ਲਈ ਹੈ। ਇੱਕ ਕਮੇਟੀ ਵਿੱਚ ਇੱਕ ਜਾਂ ਵੱਧ ਵਾਰਡ ਹੋ ਸਕਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 323,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Schedule includes urban forestry and fire services among municipal functions?",
+      "options": [
+        "Tenth Schedule",
+        "Seventh Schedule",
+        "Eleventh Schedule",
+        "Twelfth Schedule"
+      ],
+      "explanation": "The Twelfth Schedule lists 18 municipal subjects under Article 243W."
+    },
+    "hi": {
+      "stem": "नगर निकायों के कार्यों में शहरी वानिकी और अग्निशमन सेवाएँ किस अनुसूची में दी गई हैं?",
+      "options": [
+        "दसवीं अनुसूची",
+        "सातवीं अनुसूची",
+        "ग्यारहवीं अनुसूची",
+        "बारहवीं अनुसूची"
+      ],
+      "explanation": "अनुच्छेद 243W से जुड़ी बारहवीं अनुसूची में नगर निकायों के 18 विषय हैं।"
+    },
+    "pa": {
+      "stem": "ਨਗਰਪਾਲਿਕਾ ਦੇ ਕੰਮਾਂ ਵਿੱਚ ਸ਼ਹਿਰੀ ਵਣ ਵਿਕਾਸ ਅਤੇ ਅੱਗ ਬੁਝਾਉਣ ਦੀਆਂ ਸੇਵਾਵਾਂ ਕਿਸ ਅਨੁਸੂਚੀ ਵਿੱਚ ਦਰਜ ਹਨ?",
+      "options": [
+        "ਦਸਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਗਿਆਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਬਾਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 243W ਨਾਲ ਜੁੜੀ ਬਾਰ੍ਹਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਨਗਰਪਾਲਿਕਾ ਦੇ 18 ਵਿਸ਼ੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 324,
+    "ql": 132,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who can issue an order removing a member of the Punjab Public Service Commission under Article 317?",
+      "options": [
+        "President",
+        "Chief Minister",
+        "Speaker",
+        "Governor"
+      ],
+      "explanation": "The Governor appoints State Commission members under Article 316. The power of removal under Article 317 belongs to the President."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 317 के तहत पंजाब लोक सेवा आयोग के सदस्य को हटाने का आदेश कौन दे सकता है?",
+      "options": [
+        "राष्ट्रपति",
+        "मुख्यमंत्री",
+        "विधानसभा अध्यक्ष",
+        "राज्यपाल"
+      ],
+      "explanation": "अनुच्छेद 316 के तहत राज्यपाल नियुक्ति करते हैं। अनुच्छेद 317 में हटाने का अधिकार राष्ट्रपति के पास है।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 317 ਤਹਿਤ ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਦੇ ਮੈਂਬਰ ਨੂੰ ਹਟਾਉਣ ਦਾ ਹੁਕਮ ਕੌਣ ਦੇ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਸ਼ਟਰਪਤੀ",
+        "ਮੁੱਖ ਮੰਤਰੀ",
+        "ਸਪੀਕਰ",
+        "ਰਾਜਪਾਲ"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 316 ਤਹਿਤ ਰਾਜਪਾਲ ਨਿਯੁਕਤੀ ਕਰਦਾ ਹੈ। ਅਨੁਛੇਦ 317 ਤਹਿਤ ਹਟਾਉਣ ਦਾ ਹੱਕ ਰਾਸ਼ਟਰਪਤੀ ਕੋਲ ਹੈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 126,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each provision on State Legislatures with its Article.\nA. Composition of the Assembly\nB. Qualifications for membership\nC. Duration of the Assembly\nD. Sessions of the Legislature\n1. 174\n2. 173\n3. 170\n4. 172",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "Composition of the Assembly — 170; Qualifications for membership — 173; Duration of the Assembly — 172; Sessions of the Legislature — 174."
+    },
+    "hi": {
+      "stem": "राज्य विधानमंडल के प्रत्येक प्रावधान को उसके अनुच्छेद से मिलाइए।\nA. विधानसभा की संरचना\nB. सदस्यता की योग्यताएँ\nC. विधानसभा का कार्यकाल\nD. विधानमंडल के सत्र\n1. 174\n2. 173\n3. 170\n4. 172",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "विधानसभा की संरचना — 170; सदस्यता की योग्यताएँ — 173; विधानसभा का कार्यकाल — 172; विधानमंडल के सत्र — 174."
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਦੀ ਹਰ ਵਿਵਸਥਾ ਨੂੰ ਉਸ ਦੇ ਅਨੁਛੇਦ ਨਾਲ ਮਿਲਾਓ।\nA. ਵਿਧਾਨ ਸਭਾ ਦੀ ਬਣਤਰ\nB. ਮੈਂਬਰੀ ਲਈ ਯੋਗਤਾਵਾਂ\nC. ਵਿਧਾਨ ਸਭਾ ਦਾ ਕਾਰਜਕਾਲ\nD. ਵਿਧਾਨ ਮੰਡਲ ਦੇ ਇਜਲਾਸ\n1. 174\n2. 173\n3. 170\n4. 172",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "ਵਿਧਾਨ ਸਭਾ ਦੀ ਬਣਤਰ — 170; ਮੈਂਬਰੀ ਲਈ ਯੋਗਤਾਵਾਂ — 173; ਵਿਧਾਨ ਸਭਾ ਦਾ ਕਾਰਜਕਾਲ — 172; ਵਿਧਾਨ ਮੰਡਲ ਦੇ ਇਜਲਾਸ — 174."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 126,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the financial and legislative provisions applicable to Punjab with their Articles.\nA. Governor’s ordinances\nB. Assent to Bills\nC. Definition of Money Bill\nD. Annual financial statement\n1. 213\n2. 202\n3. 200\n4. 199",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Governor’s ordinances — 213; Assent to Bills — 200; Definition of Money Bill — 199; Annual financial statement — 202."
+    },
+    "hi": {
+      "stem": "पंजाब पर लागू वित्तीय और विधायी प्रावधानों को उनके अनुच्छेदों से मिलाइए।\nA. राज्यपाल के अध्यादेश\nB. विधेयकों पर अनुमति\nC. धन विधेयक की परिभाषा\nD. वार्षिक वित्तीय विवरण\n1. 213\n2. 202\n3. 200\n4. 199",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "राज्यपाल के अध्यादेश — 213; विधेयकों पर अनुमति — 200; धन विधेयक की परिभाषा — 199; वार्षिक वित्तीय विवरण — 202."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਉੱਤੇ ਲਾਗੂ ਵਿੱਤੀ ਅਤੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਸਬੰਧੀ ਵਿਵਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਅਨੁਛੇਦਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਰਾਜਪਾਲ ਦੇ ਆਰਡੀਨੈਂਸ\nB. ਬਿੱਲਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ\nC. ਧਨ ਬਿੱਲ ਦੀ ਪਰਿਭਾਸ਼ਾ\nD. ਸਾਲਾਨਾ ਵਿੱਤੀ ਵੇਰਵਾ\n1. 213\n2. 202\n3. 200\n4. 199",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਰਾਜਪਾਲ ਦੇ ਆਰਡੀਨੈਂਸ — 213; ਬਿੱਲਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ — 200; ਧਨ ਬਿੱਲ ਦੀ ਪਰਿਭਾਸ਼ਾ — 199; ਸਾਲਾਨਾ ਵਿੱਤੀ ਵੇਰਵਾ — 202."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each provision on the State executive with its Article.\nA. Governor’s oath\nB. Governor’s clemency powers\nC. Advocate-General\nD. Duties of the Chief Minister towards the Governor\n1. 159\n2. 161\n3. 167\n4. 165",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Governor’s oath — 159; Governor’s clemency powers — 161; Advocate-General — 165; Duties of the Chief Minister towards the Governor — 167."
+    },
+    "hi": {
+      "stem": "राज्य कार्यपालिका के प्रावधानों को उनके अनुच्छेदों से मिलाइए।\nA. राज्यपाल की शपथ\nB. राज्यपाल की क्षमादान शक्ति\nC. महाधिवक्ता\nD. राज्यपाल के प्रति मुख्यमंत्री के कर्तव्य\n1. 159\n2. 161\n3. 167\n4. 165",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "राज्यपाल की शपथ — 159; राज्यपाल की क्षमादान शक्ति — 161; महाधिवक्ता — 165; राज्यपाल के प्रति मुख्यमंत्री के कर्तव्य — 167."
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਦੀ ਕਾਰਜਪਾਲਿਕਾ ਬਾਰੇ ਵਿਵਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਅਨੁਛੇਦਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਰਾਜਪਾਲ ਦੀ ਸਹੁੰ\nB. ਰਾਜਪਾਲ ਦੀ ਮਾਫ਼ੀ ਦੇਣ ਦੀ ਸ਼ਕਤੀ\nC. ਐਡਵੋਕੇਟ ਜਨਰਲ\nD. ਰਾਜਪਾਲ ਪ੍ਰਤੀ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਫ਼ਰਜ਼\n1. 159\n2. 161\n3. 167\n4. 165",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਰਾਜਪਾਲ ਦੀ ਸਹੁੰ — 159; ਰਾਜਪਾਲ ਦੀ ਮਾਫ਼ੀ ਦੇਣ ਦੀ ਸ਼ਕਤੀ — 161; ਐਡਵੋਕੇਟ ਜਨਰਲ — 165; ਰਾਜਪਾਲ ਪ੍ਰਤੀ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਫ਼ਰਜ਼ — 167."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 504,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-680",
+      "GAP-683",
+      "GAP-686",
+      "GAP-689"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. First East Punjab ministry after Partition\n2. First spell of President’s Rule in Punjab\n3. First non-Congress coalition in Punjab\n4. Parkash Singh Badal’s first term as CM",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "First East Punjab ministry after Partition (1947) → First spell of President’s Rule in Punjab (1951) → First non-Congress coalition in Punjab (1967) → Parkash Singh Badal’s first term as CM (1970)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. विभाजन के बाद पूर्वी पंजाब का पहला मंत्रिमंडल\n2. पंजाब में पहली बार राष्ट्रपति शासन\n3. पंजाब में पहली गैर-कांग्रेसी गठबंधन सरकार\n4. प्रकाश सिंह बादल का मुख्यमंत्री के रूप में पहला कार्यकाल",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "विभाजन के बाद पूर्वी पंजाब का पहला मंत्रिमंडल (1947) → पंजाब में पहली बार राष्ट्रपति शासन (1951) → पंजाब में पहली गैर-कांग्रेसी गठबंधन सरकार (1967) → प्रकाश सिंह बादल का मुख्यमंत्री के रूप में पहला कार्यकाल (1970)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦਾ ਪਹਿਲਾ ਮੰਤਰੀ ਮੰਡਲ\n2. ਪੰਜਾਬ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ\n3. ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਗੱਠਜੋੜ ਸਰਕਾਰ\n4. ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਦਾ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਪਹਿਲਾ ਕਾਰਜਕਾਲ",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦਾ ਪਹਿਲਾ ਮੰਤਰੀ ਮੰਡਲ (1947) → ਪੰਜਾਬ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ (1951) → ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਗੱਠਜੋੜ ਸਰਕਾਰ (1967) → ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਦਾ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਪਹਿਲਾ ਕਾਰਜਕਾਲ (1970)."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 127,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-692",
+      "GAP-693",
+      "GAP-694",
+      "GAP-696"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each date with the Governor of Punjab (East Punjab in 1947).\nA. 1 November 1947\nB. 1 November 1956\nC. 1 November 1966\nD. 24 July 1985\n1. Dharam Vira\n2. C. P. N. Singh\n3. Arjun Singh\n4. C. M. Trivedi",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "1 November 1947 — C. M. Trivedi; 1 November 1956 — C. P. N. Singh; 1 November 1966 — Dharam Vira; 24 July 1985 — Arjun Singh."
+    },
+    "hi": {
+      "stem": "प्रत्येक तारीख को उस समय के पंजाब के राज्यपाल से मिलाइए। 1947 के लिए पूर्वी पंजाब लें।\nA. 1 नवंबर 1947\nB. 1 नवंबर 1956\nC. 1 नवंबर 1966\nD. 24 जुलाई 1985\n1. धर्मवीर\n2. सी. पी. एन. सिंह\n3. अर्जुन सिंह\n4. सी. एम. त्रिवेदी",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "1 नवंबर 1947 — सी. एम. त्रिवेदी; 1 नवंबर 1956 — सी. पी. एन. सिंह; 1 नवंबर 1966 — धर्मवीर; 24 जुलाई 1985 — अर्जुन सिंह."
+    },
+    "pa": {
+      "stem": "ਹਰ ਤਾਰੀਖ਼ ਦਾ ਮੇਲ ਉਸ ਸਮੇਂ ਦੇ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨਾਲ ਕਰੋ। 1947 ਲਈ ਪੂਰਬੀ ਪੰਜਾਬ ਲਓ।\nA. 1 ਨਵੰਬਰ 1947\nB. 1 ਨਵੰਬਰ 1956\nC. 1 ਨਵੰਬਰ 1966\nD. 24 ਜੁਲਾਈ 1985\n1. ਧਰਮਵੀਰ\n2. ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ\n3. ਅਰਜੁਨ ਸਿੰਘ\n4. ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "1 ਨਵੰਬਰ 1947 — ਸੀ. ਐੱਮ. ਤ੍ਰਿਵੇਦੀ; 1 ਨਵੰਬਰ 1956 — ਸੀ. ਪੀ. ਐੱਨ. ਸਿੰਘ; 1 ਨਵੰਬਰ 1966 — ਧਰਮਵੀਰ; 24 ਜੁਲਾਈ 1985 — ਅਰਜੁਨ ਸਿੰਘ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 128,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The Speaker normally votes only to break a tie.\n2. The Speaker must preside when the House considers a resolution for the Speaker’s removal.\n3. The Speaker may speak during that discussion.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Article 189 provides for a casting vote. Under Article 181 the Speaker may speak and vote in the first instance on removal but cannot preside."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. अध्यक्ष सामान्यतः मत बराबर होने पर ही मतदान करते हैं।\n2. अध्यक्ष को अपने विरुद्ध हटाने के प्रस्ताव पर चर्चा की अध्यक्षता करनी होती है।\n3. अध्यक्ष उस चर्चा में बोल सकते हैं।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "अनुच्छेद 189 निर्णायक मत की व्यवस्था करता है। अनुच्छेद 181 के तहत हटाने के प्रस्ताव पर अध्यक्ष बोल सकते हैं और पहली बार में मत दे सकते हैं, पर अध्यक्षता नहीं कर सकते।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਪੀਕਰ ਆਮ ਤੌਰ ਉੱਤੇ ਵੋਟਾਂ ਬਰਾਬਰ ਹੋਣ ਉੱਤੇ ਹੀ ਵੋਟ ਪਾਉਂਦਾ ਹੈ।\n2. ਸਪੀਕਰ ਨੂੰ ਆਪਣੇ ਆਪ ਨੂੰ ਹਟਾਉਣ ਦੇ ਮਤੇ ਉੱਤੇ ਚਰਚਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।\n3. ਸਪੀਕਰ ਉਸ ਚਰਚਾ ਵਿੱਚ ਬੋਲ ਸਕਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 189 ਵਿੱਚ ਫ਼ੈਸਲਾਕੁਨ ਵੋਟ ਦੀ ਵਿਵਸਥਾ ਹੈ। ਅਨੁਛੇਦ 181 ਤਹਿਤ ਹਟਾਉਣ ਦੇ ਮਤੇ ਉੱਤੇ ਸਪੀਕਰ ਬੋਲ ਸਕਦਾ ਹੈ ਤੇ ਪਹਿਲੇ ਗੇੜ ਵਿੱਚ ਵੋਟ ਪਾ ਸਕਦਾ ਹੈ ਪਰ ਪ੍ਰਧਾਨਗੀ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 129,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each role in Punjab with its minimum constitutional age in years.\nA. Registration as a voter\nB. Lok Sabha membership\nC. Rajya Sabha membership\nD. Governor’s office\n1. 30\n2. 18\n3. 25\n4. 35",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "Registration as a voter — 18; Lok Sabha membership — 25; Rajya Sabha membership — 30; Governor’s office — 35."
+    },
+    "hi": {
+      "stem": "पंजाब में प्रत्येक भूमिका का मिलान उसकी न्यूनतम संवैधानिक आयु से कीजिए।\nA. मतदाता पंजीकरण\nB. लोकसभा सदस्यता\nC. राज्यसभा सदस्यता\nD. राज्यपाल का पद\n1. 30\n2. 18\n3. 25\n4. 35",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "मतदाता पंजीकरण — 18; लोकसभा सदस्यता — 25; राज्यसभा सदस्यता — 30; राज्यपाल का पद — 35."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਹਰੇਕ ਭੂਮਿਕਾ ਦਾ ਮੇਲ ਉਸ ਲਈ ਲੋੜੀਂਦੀ ਘੱਟੋ-ਘੱਟ ਸੰਵਿਧਾਨਕ ਉਮਰ ਨਾਲ ਕਰੋ।\nA. ਵੋਟਰ ਵਜੋਂ ਰਜਿਸਟਰੇਸ਼ਨ\nB. ਲੋਕ ਸਭਾ ਦੀ ਮੈਂਬਰੀ\nC. ਰਾਜ ਸਭਾ ਦੀ ਮੈਂਬਰੀ\nD. ਰਾਜਪਾਲ ਦਾ ਅਹੁਦਾ\n1. 30\n2. 18\n3. 25\n4. 35",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਵੋਟਰ ਵਜੋਂ ਰਜਿਸਟਰੇਸ਼ਨ — 18; ਲੋਕ ਸਭਾ ਦੀ ਮੈਂਬਰੀ — 25; ਰਾਜ ਸਭਾ ਦੀ ਮੈਂਬਰੀ — 30; ਰਾਜਪਾਲ ਦਾ ਅਹੁਦਾ — 35."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 508,
+    "ql": 129,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each electoral matter with its constitutional Article.\nA. Panchayat elections\nB. Municipal elections\nC. Assembly elections\nD. Delimitation and seat readjustment after a census for State Assemblies\n1. 324\n2. 243K\n3. 243ZA\n4. 170",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Panchayat elections — 243K; Municipal elections — 243ZA; Assembly elections — 324; Delimitation and seat readjustment after a census for State Assemblies — 170."
+    },
+    "hi": {
+      "stem": "चुनाव संबंधी प्रत्येक विषय को उसके संवैधानिक अनुच्छेद से मिलाइए।\nA. पंचायत चुनाव\nB. नगर निकाय चुनाव\nC. विधानसभा चुनाव\nD. जनगणना के बाद विधानसभा सीटों का पुनर्समायोजन और परिसीमन\n1. 324\n2. 243K\n3. 243ZA\n4. 170",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "पंचायत चुनाव — 243K; नगर निकाय चुनाव — 243ZA; विधानसभा चुनाव — 324; जनगणना के बाद विधानसभा सीटों का पुनर्समायोजन और परिसीमन — 170."
+    },
+    "pa": {
+      "stem": "ਚੋਣਾਂ ਦੇ ਹਰੇਕ ਵਿਸ਼ੇ ਨੂੰ ਉਸ ਦੇ ਸੰਵਿਧਾਨਕ ਅਨੁਛੇਦ ਨਾਲ ਮਿਲਾਓ।\nA. ਪੰਚਾਇਤ ਚੋਣਾਂ\nB. ਨਗਰ ਨਿਗਮਾਂ ਤੇ ਕੌਂਸਲਾਂ ਦੀਆਂ ਚੋਣਾਂ\nC. ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ\nD. ਮਰਦਮਸ਼ੁਮਾਰੀ ਮਗਰੋਂ ਵਿਧਾਨ ਸਭਾ ਸੀਟਾਂ ਦੀ ਮੁੜ ਵੰਡ ਤੇ ਹਲਕਾਬੰਦੀ\n1. 324\n2. 243K\n3. 243ZA\n4. 170",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਪੰਚਾਇਤ ਚੋਣਾਂ — 243K; ਨਗਰ ਨਿਗਮਾਂ ਤੇ ਕੌਂਸਲਾਂ ਦੀਆਂ ਚੋਣਾਂ — 243ZA; ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ — 324; ਮਰਦਮਸ਼ੁਮਾਰੀ ਮਗਰੋਂ ਵਿਧਾਨ ਸਭਾ ਸੀਟਾਂ ਦੀ ਮੁੜ ਵੰਡ ਤੇ ਹਲਕਾਬੰਦੀ — 170."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 509,
+    "ql": 129,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Elected Punjab MLAs vote in the presidential election.\n2. Elected Rajya Sabha members from Punjab vote in the vice-presidential election.\n3. Punjab MLAs also vote in the vice-presidential election as MLAs.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Article 54 includes elected MLAs in the presidential electorate. Article 66 limits the vice-presidential electorate to members of both Houses of Parliament."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पंजाब के निर्वाचित विधायक राष्ट्रपति चुनाव में वोट देते हैं।\n2. पंजाब से निर्वाचित राज्यसभा सदस्य उपराष्ट्रपति चुनाव में वोट देते हैं।\n3. पंजाब के विधायक बतौर विधायक उपराष्ट्रपति चुनाव में भी मतदान करते हैं।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "अनुच्छेद 54 में निर्वाचित विधायक राष्ट्रपति के निर्वाचक मंडल में हैं। अनुच्छेद 66 में उपराष्ट्रपति के लिए संसद के दोनों सदनों के सदस्य ही मतदाता हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੰਜਾਬ ਦੇ ਚੁਣੇ ਵਿਧਾਇਕ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਵੋਟ ਪਾਉਂਦੇ ਹਨ।\n2. ਪੰਜਾਬ ਤੋਂ ਚੁਣੇ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਉਪ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਵੋਟ ਪਾਉਂਦੇ ਹਨ।\n3. ਪੰਜਾਬ ਦੇ ਵਿਧਾਇਕ ਬਤੌਰ ਵਿਧਾਇਕ ਉਪ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਵੀ ਵੋਟ ਪਾਉਂਦੇ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 54 ਮੁਤਾਬਕ ਚੁਣੇ ਵਿਧਾਇਕ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ। ਅਨੁਛੇਦ 66 ਮੁਤਾਬਕ ਉਪ ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਸੰਸਦ ਦੇ ਦੋਵਾਂ ਸਦਨਾਂ ਦੇ ਮੈਂਬਰ ਹੀ ਚੁਣਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 510,
+    "ql": 130,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the judicial provisions with the corresponding Articles.\nA. Transfer of a High Court judge\nB. Superintendence over subordinate courts\nC. Common High Court for two or more States\nD. Appointment of district judges\n1. 233\n2. 227\n3. 231\n4. 222",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–3, D–1",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "Transfer of a High Court judge — 222; Superintendence over subordinate courts — 227; Common High Court for two or more States — 231; Appointment of district judges — 233."
+    },
+    "hi": {
+      "stem": "न्यायपालिका संबंधी प्रावधानों को उनके अनुच्छेदों से मिलाइए।\nA. उच्च न्यायालय के न्यायाधीश का स्थानांतरण\nB. अधीनस्थ न्यायालयों का अधीक्षण\nC. दो या अधिक राज्यों के लिए साझा उच्च न्यायालय\nD. ज़िला न्यायाधीशों की नियुक्ति\n1. 233\n2. 227\n3. 231\n4. 222",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–3, D–1",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "उच्च न्यायालय के न्यायाधीश का स्थानांतरण — 222; अधीनस्थ न्यायालयों का अधीक्षण — 227; दो या अधिक राज्यों के लिए साझा उच्च न्यायालय — 231; ज़िला न्यायाधीशों की नियुक्ति — 233."
+    },
+    "pa": {
+      "stem": "ਨਿਆਂਪਾਲਿਕਾ ਬਾਰੇ ਵਿਵਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਅਨੁਛੇਦਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਹਾਈ ਕੋਰਟ ਦੇ ਜੱਜ ਦਾ ਤਬਾਦਲਾ\nB. ਮਾਤਹਿਤ ਅਦਾਲਤਾਂ ਦੀ ਨਿਗਰਾਨੀ\nC. ਦੋ ਜਾਂ ਵੱਧ ਰਾਜਾਂ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ\nD. ਜ਼ਿਲ੍ਹਾ ਜੱਜਾਂ ਦੀ ਨਿਯੁਕਤੀ\n1. 233\n2. 227\n3. 231\n4. 222",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–3, D–1",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "ਹਾਈ ਕੋਰਟ ਦੇ ਜੱਜ ਦਾ ਤਬਾਦਲਾ — 222; ਮਾਤਹਿਤ ਅਦਾਲਤਾਂ ਦੀ ਨਿਗਰਾਨੀ — 227; ਦੋ ਜਾਂ ਵੱਧ ਰਾਜਾਂ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ — 231; ਜ਼ਿਲ੍ਹਾ ਜੱਜਾਂ ਦੀ ਨਿਯੁਕਤੀ — 233."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 511,
+    "ql": 130,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each writ available under Article 226 with its purpose.\nA. Habeas corpus\nB. Mandamus\nC. Quo warranto\nD. Prohibition\n1. Enforce a public duty\n2. Challenge authority to hold public office\n3. Test the legality of detention\n4. Stop a lower court from exceeding its jurisdiction",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Habeas corpus — Test the legality of detention; Mandamus — Enforce a public duty; Quo warranto — Challenge authority to hold public office; Prohibition — Stop a lower court from exceeding its jurisdiction."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 226 की प्रत्येक रिट को उसके उद्देश्य से मिलाइए।\nA. बंदी प्रत्यक्षीकरण\nB. परमादेश\nC. अधिकार पृच्छा\nD. प्रतिषेध\n1. सार्वजनिक कर्तव्य का पालन कराना\n2. सार्वजनिक पद पर रहने के अधिकार को चुनौती देना\n3. हिरासत की वैधता जाँचना\n4. निचले न्यायालय को अधिकार क्षेत्र से बाहर जाने से रोकना",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "बंदी प्रत्यक्षीकरण — हिरासत की वैधता जाँचना; परमादेश — सार्वजनिक कर्तव्य का पालन कराना; अधिकार पृच्छा — सार्वजनिक पद पर रहने के अधिकार को चुनौती देना; प्रतिषेध — निचले न्यायालय को अधिकार क्षेत्र से बाहर जाने से रोकना."
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 226 ਹੇਠ ਜਾਰੀ ਹੁੰਦੀ ਹਰ ਰਿੱਟ ਨੂੰ ਉਸ ਦੇ ਮਕਸਦ ਨਾਲ ਮਿਲਾਓ।\nA. ਹੈਬੀਅਸ ਕਾਰਪਸ\nB. ਮੈਂਡੇਮਸ\nC. ਕੋ ਵਾਰੰਟੋ\nD. ਪ੍ਰੋਹਿਬਿਸ਼ਨ\n1. ਜਨਤਕ ਫ਼ਰਜ਼ ਦੀ ਪਾਲਣਾ ਕਰਵਾਉਣਾ\n2. ਜਨਤਕ ਅਹੁਦਾ ਰੱਖਣ ਦੇ ਹੱਕ ਨੂੰ ਚੁਣੌਤੀ ਦੇਣਾ\n3. ਹਿਰਾਸਤ ਦੀ ਕਾਨੂੰਨੀ ਜਾਇਜ਼ਤਾ ਪਰਖਣਾ\n4. ਹੇਠਲੀ ਅਦਾਲਤ ਨੂੰ ਅਧਿਕਾਰ ਖੇਤਰ ਤੋਂ ਬਾਹਰ ਜਾਣ ਤੋਂ ਰੋਕਣਾ",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਹੈਬੀਅਸ ਕਾਰਪਸ — ਹਿਰਾਸਤ ਦੀ ਕਾਨੂੰਨੀ ਜਾਇਜ਼ਤਾ ਪਰਖਣਾ; ਮੈਂਡੇਮਸ — ਜਨਤਕ ਫ਼ਰਜ਼ ਦੀ ਪਾਲਣਾ ਕਰਵਾਉਣਾ; ਕੋ ਵਾਰੰਟੋ — ਜਨਤਕ ਅਹੁਦਾ ਰੱਖਣ ਦੇ ਹੱਕ ਨੂੰ ਚੁਣੌਤੀ ਦੇਣਾ; ਪ੍ਰੋਹਿਬਿਸ਼ਨ — ਹੇਠਲੀ ਅਦਾਲਤ ਨੂੰ ਅਧਿਕਾਰ ਖੇਤਰ ਤੋਂ ਬਾਹਰ ਜਾਣ ਤੋਂ ਰੋਕਣਾ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 512,
+    "ql": 131,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Panchayat provisions with their Articles.\nA. Gram Sabha\nB. Reservation in Panchayats\nC. Panchayat term\nD. Review of Panchayat finances\n1. 243E\n2. 243A\n3. 243D\n4. 243I",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "Gram Sabha — 243A; Reservation in Panchayats — 243D; Panchayat term — 243E; Review of Panchayat finances — 243I."
+    },
+    "hi": {
+      "stem": "पंचायत संबंधी प्रावधानों को उनके अनुच्छेदों से मिलाइए।\nA. ग्राम सभा\nB. पंचायतों में आरक्षण\nC. पंचायत का कार्यकाल\nD. पंचायतों की वित्तीय स्थिति की समीक्षा\n1. 243E\n2. 243A\n3. 243D\n4. 243I",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ग्राम सभा — 243A; पंचायतों में आरक्षण — 243D; पंचायत का कार्यकाल — 243E; पंचायतों की वित्तीय स्थिति की समीक्षा — 243I."
+    },
+    "pa": {
+      "stem": "ਪੰਚਾਇਤਾਂ ਬਾਰੇ ਵਿਵਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਅਨੁਛੇਦਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਗ੍ਰਾਮ ਸਭਾ\nB. ਪੰਚਾਇਤਾਂ ਵਿੱਚ ਰਾਖਵਾਂਕਰਨ\nC. ਪੰਚਾਇਤ ਦਾ ਕਾਰਜਕਾਲ\nD. ਪੰਚਾਇਤਾਂ ਦੀ ਵਿੱਤੀ ਹਾਲਤ ਦੀ ਸਮੀਖਿਆ\n1. 243E\n2. 243A\n3. 243D\n4. 243I",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ਗ੍ਰਾਮ ਸਭਾ — 243A; ਪੰਚਾਇਤਾਂ ਵਿੱਚ ਰਾਖਵਾਂਕਰਨ — 243D; ਪੰਚਾਇਤ ਦਾ ਕਾਰਜਕਾਲ — 243E; ਪੰਚਾਇਤਾਂ ਦੀ ਵਿੱਤੀ ਹਾਲਤ ਦੀ ਸਮੀਖਿਆ — 243I."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 513,
+    "ql": 131,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. A Panchayat elected after early dissolution always gets five fresh years.\n2. An ordinary Panchayat term runs from the date fixed for its first meeting.\n3. A replacement Panchayat serves only the unexpired term.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Article 243E distinguishes the ordinary five-year term from the remaining term after dissolution."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. समय से पहले भंग होने पर नई पंचायत को हमेशा पूरे पाँच साल मिलते हैं।\n2. सामान्य कार्यकाल पहली बैठक के लिए तय तारीख से गिना जाता है।\n3. भंग पंचायत की जगह बनी पंचायत केवल बची अवधि पूरी करती है।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "अनुच्छेद 243E सामान्य पाँच वर्ष के कार्यकाल और भंग होने के बाद बची अवधि में अंतर करता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਮੇਂ ਤੋਂ ਪਹਿਲਾਂ ਭੰਗ ਹੋਣ ਮਗਰੋਂ ਨਵੀਂ ਪੰਚਾਇਤ ਨੂੰ ਹਮੇਸ਼ਾ ਪੂਰੇ ਪੰਜ ਸਾਲ ਮਿਲਦੇ ਹਨ।\n2. ਆਮ ਕਾਰਜਕਾਲ ਪਹਿਲੀ ਬੈਠਕ ਲਈ ਮਿੱਥੀ ਤਾਰੀਖ਼ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\n3. ਭੰਗ ਕੀਤੀ ਪੰਚਾਇਤ ਦੀ ਥਾਂ ਬਣੀ ਪੰਚਾਇਤ ਸਿਰਫ਼ ਬਾਕੀ ਮਿਆਦ ਪੂਰੀ ਕਰਦੀ ਹੈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 243E ਆਮ ਪੰਜ ਸਾਲ ਦੀ ਮਿਆਦ ਅਤੇ ਭੰਗ ਹੋਣ ਮਗਰੋਂ ਬਚੀ ਮਿਆਦ ਵਿਚਲਾ ਫ਼ਰਕ ਦੱਸਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 514,
+    "ql": 132,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each urban institution with its area under Articles 243Q and 243S.\nA. Nagar Panchayat\nB. Municipal Council\nC. Municipal Corporation\nD. Ward Committee\n1. Smaller urban area\n2. One or more wards\n3. Larger urban area\n4. Transitional area",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Nagar Panchayat — Transitional area; Municipal Council — Smaller urban area; Municipal Corporation — Larger urban area; Ward Committee — One or more wards."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 243Q और 243S के अनुसार शहरी संस्थाओं को उनके क्षेत्रों से मिलाइए।\nA. नगर पंचायत\nB. नगर परिषद\nC. नगर निगम\nD. वार्ड समिति\n1. छोटा शहरी क्षेत्र\n2. एक या अधिक वार्ड\n3. बड़ा शहरी क्षेत्र\n4. संक्रमणशील क्षेत्र",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "नगर पंचायत — संक्रमणशील क्षेत्र; नगर परिषद — छोटा शहरी क्षेत्र; नगर निगम — बड़ा शहरी क्षेत्र; वार्ड समिति — एक या अधिक वार्ड."
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 243Q ਅਤੇ 243S ਅਨੁਸਾਰ ਸ਼ਹਿਰੀ ਸੰਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਇਲਾਕਿਆਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਨਗਰ ਪੰਚਾਇਤ\nB. ਨਗਰ ਕੌਂਸਲ\nC. ਨਗਰ ਨਿਗਮ\nD. ਵਾਰਡ ਕਮੇਟੀ\n1. ਛੋਟਾ ਸ਼ਹਿਰੀ ਇਲਾਕਾ\n2. ਇੱਕ ਜਾਂ ਵੱਧ ਵਾਰਡ\n3. ਵੱਡਾ ਸ਼ਹਿਰੀ ਇਲਾਕਾ\n4. ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਬਣ ਰਿਹਾ ਇਲਾਕਾ",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਨਗਰ ਪੰਚਾਇਤ — ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਬਣ ਰਿਹਾ ਇਲਾਕਾ; ਨਗਰ ਕੌਂਸਲ — ਛੋਟਾ ਸ਼ਹਿਰੀ ਇਲਾਕਾ; ਨਗਰ ਨਿਗਮ — ਵੱਡਾ ਸ਼ਹਿਰੀ ਇਲਾਕਾ; ਵਾਰਡ ਕਮੇਟੀ — ਇੱਕ ਜਾਂ ਵੱਧ ਵਾਰਡ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 515,
+    "ql": 132,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each institution in Punjab with its function.\nA. Punjab Public Service Commission\nB. District Planning Committee\nC. State Finance Commission\nD. State Election Commission\n1. Advice on State recruitment\n2. Local electoral rolls\n3. Recommendations on sharing State taxes with local bodies\n4. Consolidated district development plan",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Punjab Public Service Commission — Advice on State recruitment; District Planning Committee — Consolidated district development plan; State Finance Commission — Recommendations on sharing State taxes with local bodies; State Election Commission — Local electoral rolls."
+    },
+    "hi": {
+      "stem": "पंजाब की प्रत्येक संस्था को उसके कार्य से मिलाइए।\nA. पंजाब लोक सेवा आयोग\nB. ज़िला योजना समिति\nC. राज्य वित्त आयोग\nD. राज्य निर्वाचन आयोग\n1. राज्य भर्ती पर परामर्श\n2. स्थानीय चुनावों की मतदाता सूचियाँ\n3. स्थानीय निकायों के साथ राज्य करों के बँटवारे की सिफ़ारिशें\n4. समेकित ज़िला विकास योजना",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "पंजाब लोक सेवा आयोग — राज्य भर्ती पर परामर्श; ज़िला योजना समिति — समेकित ज़िला विकास योजना; राज्य वित्त आयोग — स्थानीय निकायों के साथ राज्य करों के बँटवारे की सिफ़ारिशें; राज्य निर्वाचन आयोग — स्थानीय चुनावों की मतदाता सूचियाँ."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਹਰ ਸੰਸਥਾ ਦਾ ਮੇਲ ਉਸ ਦੇ ਕੰਮ ਨਾਲ ਕਰੋ।\nA. ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ\nB. ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ\nC. ਰਾਜ ਵਿੱਤ ਕਮਿਸ਼ਨ\nD. ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ\n1. ਰਾਜ ਦੀਆਂ ਭਰਤੀਆਂ ਬਾਰੇ ਸਲਾਹ\n2. ਸਥਾਨਕ ਚੋਣਾਂ ਦੀਆਂ ਵੋਟਰ ਸੂਚੀਆਂ\n3. ਸਥਾਨਕ ਸੰਸਥਾਵਾਂ ਨਾਲ ਰਾਜ ਦੇ ਕਰਾਂ ਦੀ ਵੰਡ ਬਾਰੇ ਸਿਫ਼ਾਰਸ਼ਾਂ\n4. ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਾਂਝੀ ਵਿਕਾਸ ਯੋਜਨਾ",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ — ਰਾਜ ਦੀਆਂ ਭਰਤੀਆਂ ਬਾਰੇ ਸਲਾਹ; ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ — ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਾਂਝੀ ਵਿਕਾਸ ਯੋਜਨਾ; ਰਾਜ ਵਿੱਤ ਕਮਿਸ਼ਨ — ਸਥਾਨਕ ਸੰਸਥਾਵਾਂ ਨਾਲ ਰਾਜ ਦੇ ਕਰਾਂ ਦੀ ਵੰਡ ਬਾਰੇ ਸਿਫ਼ਾਰਸ਼ਾਂ; ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ — ਸਥਾਨਕ ਚੋਣਾਂ ਦੀਆਂ ਵੋਟਰ ਸੂਚੀਆਂ."
+    },
+    "correctIndex": 1
+  }
+]
