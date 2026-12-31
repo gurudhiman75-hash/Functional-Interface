@@ -1,0 +1,5235 @@
+[
+  {
+    "id": 101,
+    "ql": 175,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-175-R01"
+    ],
+    "aliases": [
+      "QL-175-R01"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Sri Harmandir Sahib (Golden Temple) is in which Punjab district?",
+      "options": [
+        "Gurdaspur",
+        "Tarn Taran",
+        "Amritsar",
+        "Kapurthala"
+      ],
+      "explanation": "Sri Harmandir Sahib is in Amritsar. The district is one of Punjab's major centres of Sikh heritage."
+    },
+    "hi": {
+      "stem": "श्री हरमंदिर साहिब किस पंजाब जिले में स्थित है?",
+      "options": [
+        "गुरदासपुर",
+        "तरनतारन",
+        "अमृतसर",
+        "कपूरथला"
+      ],
+      "explanation": "श्री हरमंदिर साहिब अमृतसर जिले में स्थित है। यह जिला सिख विरासत के प्रमुख केंद्रों में से एक है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਜ਼ਿਲ੍ਹਾ ਸਿੱਖ ਵਿਰਾਸਤ ਦੇ ਮੁੱਖ ਕੇਂਦਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 175,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-175-R02"
+    ],
+    "aliases": [
+      "QL-175-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Goindwal Sahib is in which Punjab district?",
+      "options": [
+        "Gurdaspur",
+        "Kapurthala",
+        "Amritsar",
+        "Tarn Taran"
+      ],
+      "explanation": "Goindwal Sahib is in Tarn Taran district. It became an important Sikh centre during the time of Guru Amar Das."
+    },
+    "hi": {
+      "stem": "गोइंदवाल साहिब किस पंजाब जिले में स्थित है?",
+      "options": [
+        "गुरदासपुर",
+        "कपूरथला",
+        "अमृतसर",
+        "तरनतारन"
+      ],
+      "explanation": "गोइंदवाल साहिब तरनतारन जिले में स्थित है। गुरु अमर दास के समय यह एक महत्वपूर्ण सिख केंद्र बना।"
+    },
+    "pa": {
+      "stem": "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਤਰਨ ਤਾਰਨ"
+      ],
+      "explanation": "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਗੁਰੂ ਅਮਰ ਦਾਸ ਦੇ ਸਮੇਂ ਇਹ ਇੱਕ ਅਹਿਮ ਸਿੱਖ ਕੇਂਦਰ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-175-R04"
+    ],
+    "aliases": [
+      "QL-175-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which Punjab district is the Ranjit Sagar Dam, also called the Thein Dam, located?",
+      "options": [
+        "Hoshiarpur",
+        "Pathankot",
+        "Gurdaspur",
+        "Rupnagar"
+      ],
+      "explanation": "Pathankot district lists Ranjit Sagar Dam on the Ravi. Shahpurkandi is a separate project downstream."
+    },
+    "hi": {
+      "stem": "थीन बाँध के नाम से भी जाना जाने वाला रणजीत सागर बाँध पंजाब के किस ज़िले में है?",
+      "options": [
+        "होशियारपुर",
+        "पठानकोट",
+        "गुरदासपुर",
+        "रूपनगर"
+      ],
+      "explanation": "पठानकोट ज़िले में रणजीत सागर बाँध रावी पर है। शाहपुरकंडी इससे नीचे की ओर अलग परियोजना है।"
+    },
+    "pa": {
+      "stem": "ਥੀਨ ਡੈਮ ਵਜੋਂ ਜਾਣਿਆ ਜਾਂਦਾ ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਰਾਵੀ ਉੱਤੇ ਹੈ। ਸ਼ਾਹਪੁਰਕੰਡੀ ਇਸ ਤੋਂ ਹੇਠਾਂ ਵੱਲ ਵੱਖਰਾ ਪ੍ਰਾਜੈਕਟ ਹੈ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-175-R05"
+    ],
+    "aliases": [
+      "QL-175-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which university was set up in 1969 to mark the 500th birth anniversary of Guru Nanak Dev?",
+      "options": [
+        "Punjabi University, Patiala",
+        "Panjab University, Chandigarh",
+        "Guru Nanak Dev University, Amritsar",
+        "Central University of Punjab, Bathinda"
+      ],
+      "explanation": "It was founded on 24 November 1969 at Amritsar, near the historic Khalsa College."
+    },
+    "hi": {
+      "stem": "गुरु नानक देव की 500वीं जयंती पर 1969 में कौन-सा विश्वविद्यालय स्थापित हुआ?",
+      "options": [
+        "पंजाबी विश्वविद्यालय, पटियाला",
+        "पंजाब विश्वविद्यालय, चंडीगढ़",
+        "गुरु नानक देव विश्वविद्यालय, अमृतसर",
+        "पंजाब केंद्रीय विश्वविद्यालय, बठिंडा"
+      ],
+      "explanation": "इसकी स्थापना 24 नवंबर 1969 को अमृतसर में ऐतिहासिक खालसा कॉलेज के निकट हुई।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ 500ਵੇਂ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਉੱਤੇ 1969 ਵਿੱਚ ਕਿਹੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਾਇਮ ਹੋਈ?",
+      "options": [
+        "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ, ਪਟਿਆਲਾ",
+        "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ, ਚੰਡੀਗੜ੍ਹ",
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ, ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਇਹ 24 ਨਵੰਬਰ 1969 ਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਇਤਿਹਾਸਕ ਖ਼ਾਲਸਾ ਕਾਲਜ ਦੇ ਨੇੜੇ ਕਾਇਮ ਕੀਤੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 175,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-175-R06"
+    ],
+    "aliases": [
+      "QL-175-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which Punjab city is the State's Indian Institute of Management?",
+      "options": [
+        "Jalandhar",
+        "Ludhiana",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "IIM Amritsar, set up in 2015, is the only IIM in Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब का भारतीय प्रबंध संस्थान किस शहर में है?",
+      "options": [
+        "जालंधर",
+        "लुधियाना",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "2015 में स्थापित आईआईएम अमृतसर पंजाब का एकमात्र भारतीय प्रबंध संस्थान है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਭਾਰਤੀ ਪ੍ਰਬੰਧਨ ਸੰਸਥਾਨ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "2015 ਵਿੱਚ ਕਾਇਮ ਹੋਇਆ ਆਈ.ਆਈ.ਐੱਮ. ਅੰਮ੍ਰਿਤਸਰ ਪੰਜਾਬ ਦਾ ਇੱਕੋ-ਇੱਕ ਭਾਰਤੀ ਪ੍ਰਬੰਧਨ ਸੰਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-181-R03"
+    ],
+    "aliases": [
+      "QL-181-R03",
+      "QL-175-R03",
+      "GAP-1031"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab district contains Kalanaur and Dera Baba Nanak?",
+      "options": [
+        "Amritsar",
+        "Gurdaspur",
+        "Tarn Taran",
+        "Pathankot"
+      ],
+      "explanation": "Kalanaur and Dera Baba Nanak are in Gurdaspur district. Kalanaur records Akbar's 1556 installation."
+    },
+    "hi": {
+      "stem": "कलानौर और डेरा बाबा नानक किस पंजाब जिले में हैं?",
+      "options": [
+        "अमृतसर",
+        "गुरदासपुर",
+        "तरनतारन",
+        "पठानकोट"
+      ],
+      "explanation": "कलानौर और डेरा बाबा नानक दोनों गुरदासपुर जिले में हैं। कलानौर 1556 में अकबर के राज्यारोहण की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਕਲਾਨੌਰ ਅਤੇ ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਕਲਾਨੌਰ ਅਤੇ ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਦੋਵੇਂ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਕਲਾਨੌਰ 1556 ਵਿੱਚ ਅਕਬਰ ਦੇ ਤਖ਼ਤਨਸ਼ੀਨ ਹੋਣ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 175,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-043"
+    ],
+    "aliases": [
+      "GAP-043"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who designed the Saragarhi memorial in Amritsar?",
+      "options": [
+        "Bhai Ram Singh",
+        "Sardar Bahadur Sobha Singh",
+        "Le Corbusier",
+        "Edwin Lutyens"
+      ],
+      "explanation": "Bhai Ram Singh designed the Amritsar memorial. It was unveiled on 14 February 1902."
+    },
+    "hi": {
+      "stem": "अमृतसर में सारागढ़ी के शहीदों के स्मारक का नक्शा किसने बनाया था?",
+      "options": [
+        "भाई राम सिंह",
+        "सरदार बहादुर सोभा सिंह",
+        "ली कोर्बुजिए",
+        "एडविन लुटियंस"
+      ],
+      "explanation": "इस स्मारक का नक्शा भाई राम सिंह ने बनाया था। इसका उद्घाटन 14 फरवरी 1902 को हुआ था।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸਾਰਾਗੜ੍ਹੀ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦਗਾਰ ਦਾ ਨਕਸ਼ਾ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ ਸੀ?",
+      "options": [
+        "ਭਾਈ ਰਾਮ ਸਿੰਘ",
+        "ਸਰਦਾਰ ਬਹਾਦਰ ਸੋਭਾ ਸਿੰਘ",
+        "ਲੀ ਕਾਰਬੂਜ਼ੀਏ",
+        "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼"
+      ],
+      "explanation": "ਇਸ ਯਾਦਗਾਰ ਦਾ ਨਕਸ਼ਾ ਭਾਈ ਰਾਮ ਸਿੰਘ ਨੇ ਤਿਆਰ ਕੀਤਾ ਸੀ। ਇਸ ਦਾ ਉਦਘਾਟਨ 14 ਫ਼ਰਵਰੀ 1902 ਨੂੰ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1024"
+    ],
+    "aliases": [
+      "GAP-1024"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which of these is a tehsil of Gurdaspur rather than Amritsar?",
+      "options": [
+        "Ajnala",
+        "Majitha",
+        "Batala",
+        "Baba Bakala"
+      ],
+      "explanation": "Batala is in Gurdaspur district. Ajnala, Baba Bakala and Majitha are in Amritsar district."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सी तहसील अमृतसर के बजाय गुरदासपुर जिले में है?",
+      "options": [
+        "अजनाला",
+        "मजीठा",
+        "बटाला",
+        "बाबा बकाला"
+      ],
+      "explanation": "बटाला गुरदासपुर जिले में है। अजनाला, बाबा बकाला और मजीठा अमृतसर जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਥਾਂ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅਜਨਾਲਾ",
+        "ਮਜੀਠਾ",
+        "ਬਟਾਲਾ",
+        "ਬਾਬਾ ਬਕਾਲਾ"
+      ],
+      "explanation": "ਬਟਾਲਾ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਅਜਨਾਲਾ, ਬਾਬਾ ਬਕਾਲਾ ਅਤੇ ਮਜੀਠਾ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 173,
+    "ql": 175,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1039"
+    ],
+    "aliases": [
+      "GAP-1039"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Dhar Kalan subdivision and Bamial block belong to which district?",
+      "options": [
+        "Amritsar",
+        "Hoshiarpur",
+        "Gurdaspur",
+        "Pathankot"
+      ],
+      "explanation": "Dhar Kalan is one of Pathankot’s two subdivisions. Bamial is a development block in the same district."
+    },
+    "hi": {
+      "stem": "धार कलाँ उपमंडल और बमियाल ब्लॉक किस जिले में हैं?",
+      "options": [
+        "अमृतसर",
+        "होशियारपुर",
+        "गुरदासपुर",
+        "पठानकोट"
+      ],
+      "explanation": "धार कलाँ पठानकोट के दो उपमंडलों में से एक है। बमियाल इसी जिले का विकास खंड है।"
+    },
+    "pa": {
+      "stem": "ਧਾਰ ਕਲਾਂ ਸਬ-ਡਿਵੀਜ਼ਨ ਅਤੇ ਬਮਿਆਲ ਬਲਾਕ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਧਾਰ ਕਲਾਂ ਪਠਾਨਕੋਟ ਦੀਆਂ ਦੋ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਬਮਿਆਲ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਵਿਕਾਸ ਬਲਾਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 180,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1046"
+    ],
+    "aliases": [
+      "GAP-1046"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of these is not among the tehsils of Tarn Taran district?",
+      "options": [
+        "Bhikhiwind",
+        "Ajnala",
+        "Khadur Sahib",
+        "Patti"
+      ],
+      "explanation": "Ajnala is in Amritsar district. Patti, Khadur Sahib and Bhikhiwind are in Tarn Taran district."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सी तहसील तरन तारन जिले में नहीं है?",
+      "options": [
+        "भिखीविंड",
+        "अजनाला",
+        "खडूर साहिब",
+        "पट्टी"
+      ],
+      "explanation": "अजनाला अमृतसर जिले में है। पट्टी, खडूर साहिब और भिखीविंड तरन तारन जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਭਿੱਖੀਵਿੰਡ",
+        "ਅਜਨਾਲਾ",
+        "ਖਡੂਰ ਸਾਹਿਬ",
+        "ਪੱਟੀ"
+      ],
+      "explanation": "ਅਜਨਾਲਾ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਪੱਟੀ, ਖਡੂਰ ਸਾਹਿਬ ਅਤੇ ਭਿੱਖੀਵਿੰਡ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-176-R03"
+    ],
+    "aliases": [
+      "QL-176-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Wood inlay work is a prominent handicraft of which Punjab district?",
+      "options": [
+        "Hoshiarpur",
+        "Rupnagar",
+        "Jalandhar",
+        "Kapurthala"
+      ],
+      "explanation": "Hoshiarpur is a major centre of decorative wood inlay work. The craft uses engraved and inlaid patterns on wood."
+    },
+    "hi": {
+      "stem": "लकड़ी की जड़ाई का काम पंजाब के किस जिले का प्रमुख हस्तशिल्प है?",
+      "options": [
+        "होशियारपुर",
+        "रूपनगर",
+        "जालंधर",
+        "कपूरथला"
+      ],
+      "explanation": "होशियारपुर सजावटी लकड़ी की जड़ाई के काम का प्रमुख केंद्र है। इस शिल्प में लकड़ी पर नक्काशी और जड़ाई के नमूने बनाए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਲੱਕੜ ਉੱਤੇ ਜੜਾਈ ਦੇ ਕੰਮ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਸਜਾਵਟੀ ਲੱਕੜ ਦੀ ਜੜਾਈ ਦੇ ਕੰਮ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਹੈ। ਇਸ ਹਸਤਕਲਾ ਵਿੱਚ ਲੱਕੜ ਉੱਤੇ ਨੱਕਾਸ਼ੀ ਅਤੇ ਜੜਾਈ ਦੇ ਨਮੂਨੇ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-176-R04"
+    ],
+    "aliases": [
+      "QL-176-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Khatkar Kalan, the ancestral village of Shaheed Bhagat Singh, is in which district?",
+      "options": [
+        "Hoshiarpur",
+        "Kapurthala",
+        "Jalandhar",
+        "Shaheed Bhagat Singh Nagar"
+      ],
+      "explanation": "Khatkar Kalan lies in Shaheed Bhagat Singh Nagar district. It is the ancestral village of Shaheed Bhagat Singh."
+    },
+    "hi": {
+      "stem": "शहीद भगत सिंह का पैतृक गाँव खटकड़ कलां किस जिले में है?",
+      "options": [
+        "होशियारपुर",
+        "कपूरथला",
+        "जालंधर",
+        "शहीद भगत सिंह नगर"
+      ],
+      "explanation": "खटकड़ कलां शहीद भगत सिंह नगर जिले में है। यह शहीद भगत सिंह का पैतृक गाँव है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਦਾ ਜੱਦੀ ਪਿੰਡ ਖਟਕੜ ਕਲਾਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਜਲੰਧਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਖਟਕੜ ਕਲਾਂ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਇਹ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਦਾ ਜੱਦੀ ਪਿੰਡ ਹੈ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-176-R05"
+    ],
+    "aliases": [
+      "QL-176-R05",
+      "QL-176-R02",
+      "QL-181-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Punjab district includes Sultanpur Lodhi, Jagatjit Palace and Pushpa Gujral Science City?",
+      "options": [
+        "Jalandhar",
+        "Shaheed Bhagat Singh Nagar",
+        "Kapurthala",
+        "Hoshiarpur"
+      ],
+      "explanation": "Sultanpur Lodhi and Pushpa Gujral Science City are both in Kapurthala district. The district also includes heritage sites such as Jagatjit Palace."
+    },
+    "hi": {
+      "stem": "सुल्तानपुर लोधी, जगतजीत महल और पुष्पा गुजराल साइंस सिटी पंजाब के किस ज़िले में हैं?",
+      "options": [
+        "जालंधर",
+        "शहीद भगत सिंह नगर",
+        "कपूरथला",
+        "होशियारपुर"
+      ],
+      "explanation": "सुल्तानपुर लोधी और पुष्पा गुजराल साइंस सिटी दोनों कपूरथला जिले में हैं। जिले में जगतजीत पैलेस जैसे अन्य विरासत स्थल भी हैं।"
+    },
+    "pa": {
+      "stem": "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ, ਜਗਤਜੀਤ ਮਹਿਲ ਅਤੇ ਪੁਸ਼ਪਾ ਗੁਜਰਾਲ ਸਾਇੰਸ ਸਿਟੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਅਤੇ ਪੁਸ਼ਪਾ ਗੁਜਰਾਲ ਸਾਇੰਸ ਸਿਟੀ ਦੋਵੇਂ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਜਗਤਜੀਤ ਪੈਲੇਸ ਵਰਗੇ ਹੋਰ ਵਿਰਾਸਤੀ ਸਥਾਨ ਵੀ ਹਨ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 176,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-176-R06"
+    ],
+    "aliases": [
+      "QL-176-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The National Institute of Technology at Jalandhar is named after whom?",
+      "options": [
+        "I. K. Gujral",
+        "Dr B. R. Ambedkar",
+        "Shaheed Bhagat Singh",
+        "Lala Lajpat Rai"
+      ],
+      "explanation": "It began in 1987 as a Regional Engineering College and became a National Institute of Technology in 2002."
+    },
+    "hi": {
+      "stem": "जालंधर का राष्ट्रीय प्रौद्योगिकी संस्थान किसके नाम पर है?",
+      "options": [
+        "आई. के. गुजराल",
+        "डॉ. बी. आर. आंबेडकर",
+        "शहीद भगत सिंह",
+        "लाला लाजपत राय"
+      ],
+      "explanation": "यह 1987 में क्षेत्रीय इंजीनियरिंग कॉलेज के रूप में शुरू हुआ और 2002 में राष्ट्रीय प्रौद्योगिकी संस्थान बना।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦਾ ਕੌਮੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਆਈ. ਕੇ. ਗੁਜਰਾਲ",
+        "ਡਾ. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ",
+        "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ"
+      ],
+      "explanation": "ਇਹ 1987 ਵਿੱਚ ਖੇਤਰੀ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਲਜ ਵਜੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਅਤੇ 2002 ਵਿੱਚ ਕੌਮੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1032"
+    ],
+    "aliases": [
+      "GAP-1032"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which subdivision is in the same district as Dasuya?",
+      "options": [
+        "Garhshankar",
+        "Banga",
+        "Phillaur",
+        "Bholath"
+      ],
+      "explanation": "Dasuya and Garhshankar are in Hoshiarpur district. Banga is in Shaheed Bhagat Singh Nagar district."
+    },
+    "hi": {
+      "stem": "दसूहा और कौन-सा उपमंडल एक ही जिले में हैं?",
+      "options": [
+        "गढ़शंकर",
+        "बंगा",
+        "फिल्लौर",
+        "भुलत्थ"
+      ],
+      "explanation": "दसूहा और गढ़शंकर होशियारपुर जिले में हैं। बंगा शहीद भगत सिंह नगर जिले में है।"
+    },
+    "pa": {
+      "stem": "ਦਸੂਹਾ ਅਤੇ ਕਿਹੜੀ ਹੋਰ ਸਬ-ਡਿਵੀਜ਼ਨ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਗੜ੍ਹਸ਼ੰਕਰ",
+        "ਬੰਗਾ",
+        "ਫਿਲੌਰ",
+        "ਭੁਲੱਥ"
+      ],
+      "explanation": "ਦਸੂਹਾ ਅਤੇ ਗੜ੍ਹਸ਼ੰਕਰ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਬੰਗਾ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1033"
+    ],
+    "aliases": [
+      "GAP-1033"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which town is outside Jalandhar district?",
+      "options": [
+        "Nakodar",
+        "Phillaur",
+        "Bholath",
+        "Shahkot"
+      ],
+      "explanation": "Bholath is in Kapurthala district. Nakodar, Phillaur and Shahkot are in Jalandhar district."
+    },
+    "hi": {
+      "stem": "कौन-सा कस्बा जालंधर जिले में नहीं है?",
+      "options": [
+        "नकोदर",
+        "फिल्लौर",
+        "भुलत्थ",
+        "शाहकोट"
+      ],
+      "explanation": "भुलत्थ कपूरथला जिले में है। नकोदर, फिल्लौर और शाहकोट जालंधर जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਕਸਬਾ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦਾ?",
+      "options": [
+        "ਨਕੋਦਰ",
+        "ਫਿਲੌਰ",
+        "ਭੁਲੱਥ",
+        "ਸ਼ਾਹਕੋਟ"
+      ],
+      "explanation": "ਭੁਲੱਥ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਨਕੋਦਰ, ਫਿਲੌਰ ਅਤੇ ਸ਼ਾਹਕੋਟ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 168,
+    "ql": 176,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1034"
+    ],
+    "aliases": [
+      "GAP-1034"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "A traveller goes from Phagwara to Nakodar. In which districts does the journey begin and end, respectively?",
+      "options": [
+        "Kapurthala – Shaheed Bhagat Singh Nagar",
+        "Hoshiarpur – Jalandhar",
+        "Jalandhar – Kapurthala",
+        "Kapurthala – Jalandhar"
+      ],
+      "explanation": "Phagwara and Bholath are in Kapurthala district. Nakodar is in Jalandhar district."
+    },
+    "hi": {
+      "stem": "फगवाड़ा से नकोदर जाने वाले यात्री की यात्रा क्रमशः किन जिलों में शुरू और समाप्त होती है?",
+      "options": [
+        "कपूरथला – शहीद भगत सिंह नगर",
+        "होशियारपुर – जालंधर",
+        "जालंधर – कपूरथला",
+        "कपूरथला – जालंधर"
+      ],
+      "explanation": "फगवाड़ा और भुलत्थ कपूरथला जिले में हैं। नकोदर जालंधर जिले में है।"
+    },
+    "pa": {
+      "stem": "ਫਗਵਾੜੇ ਤੋਂ ਨਕੋਦਰ ਜਾਣ ਵਾਲੇ ਯਾਤਰੀ ਦਾ ਸਫ਼ਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕਿਹੜੇ ਵਿੱਚ ਮੁੱਕਦਾ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ – ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ – ਜਲੰਧਰ",
+        "ਜਲੰਧਰ – ਕਪੂਰਥਲਾ",
+        "ਕਪੂਰਥਲਾ – ਜਲੰਧਰ"
+      ],
+      "explanation": "ਫਗਵਾੜਾ ਅਤੇ ਭੁਲੱਥ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਨਕੋਦਰ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 178,
+    "ql": 176,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1044"
+    ],
+    "aliases": [
+      "GAP-1044"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which district has Nawanshahr, Balachaur and Banga as its three subdivisions?",
+      "options": [
+        "Jalandhar",
+        "Shaheed Bhagat Singh Nagar",
+        "Hoshiarpur",
+        "Kapurthala"
+      ],
+      "explanation": "Nawanshahr is the district headquarters of Shaheed Bhagat Singh Nagar. Balachaur and Banga are its other two subdivisions."
+    },
+    "hi": {
+      "stem": "नवाँशहर, बलाचौर और बंगा किस जिले के तीन उपमंडल हैं?",
+      "options": [
+        "जालंधर",
+        "शहीद भगत सिंह नगर",
+        "होशियारपुर",
+        "कपूरथला"
+      ],
+      "explanation": "नवाँशहर शहीद भगत सिंह नगर जिले का मुख्यालय है। बलाचौर और बंगा इसके अन्य दो उपमंडल हैं।"
+    },
+    "pa": {
+      "stem": "ਨਵਾਂਸ਼ਹਿਰ, ਬਲਾਚੌਰ ਅਤੇ ਬੰਗਾ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਿੰਨ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਨਵਾਂਸ਼ਹਿਰ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਸ਼ਹਿਰ ਹੈ। ਬਲਾਚੌਰ ਅਤੇ ਬੰਗਾ ਇਸ ਦੀਆਂ ਦੋ ਹੋਰ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 181,
+    "ql": 176,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1187"
+    ],
+    "aliases": [
+      "GAP-1187"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which former princely capital is called the Paris of Punjab for its French-inspired architecture?",
+      "options": [
+        "Kapurthala",
+        "Chandigarh",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "Maharaja Jagatjit Singh’s interest in French architecture shaped Kapurthala’s palaces and public buildings."
+    },
+    "hi": {
+      "stem": "फ्रांसीसी शैली की इमारतों के कारण किस पूर्व रियासत की राजधानी को पंजाब का पेरिस कहते हैं?",
+      "options": [
+        "कपूरथला",
+        "चंडीगढ़",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "फ्रांसीसी वास्तुकला में महाराजा जगतजीत सिंह की रुचि कपूरथला के महलों और सार्वजनिक इमारतों में झलकती है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰਾਂਸੀਸੀ ਸ਼ੈਲੀ ਦੀਆਂ ਇਮਾਰਤਾਂ ਕਰਕੇ ਕਿਹੜੀ ਸਾਬਕਾ ਰਿਆਸਤੀ ਰਾਜਧਾਨੀ ਨੂੰ ਪੰਜਾਬ ਦਾ ਪੈਰਿਸ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਜਗਤਜੀਤ ਸਿੰਘ ਦੀ ਫ਼ਰਾਂਸੀਸੀ ਇਮਾਰਤਸਾਜ਼ੀ ਵਿੱਚ ਰੁਚੀ ਕਪੂਰਥਲੇ ਦੇ ਮਹਿਲਾਂ ਅਤੇ ਜਨਤਕ ਇਮਾਰਤਾਂ ਵਿੱਚ ਝਲਕਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 186,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1263"
+    ],
+    "aliases": [
+      "GAP-1263"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which district is the civilian terminal adjoining Adampur Air Force Station located?",
+      "options": [
+        "Hoshiarpur",
+        "Pathankot",
+        "Jalandhar",
+        "Kapurthala"
+      ],
+      "explanation": "Adampur Airport serves the Doaba region from Jalandhar district, close to the Hoshiarpur district boundary."
+    },
+    "hi": {
+      "stem": "आदमपुर वायुसेना स्टेशन से सटा यात्री टर्मिनल किस जिले में है?",
+      "options": [
+        "होशियारपुर",
+        "पठानकोट",
+        "जालंधर",
+        "कपूरथला"
+      ],
+      "explanation": "दोआबा क्षेत्र का आदमपुर हवाई अड्डा जालंधर जिले में है। पास ही होशियारपुर जिले की सीमा है।"
+    },
+    "pa": {
+      "stem": "ਆਦਮਪੁਰ ਹਵਾਈ ਫ਼ੌਜ ਦੇ ਅੱਡੇ ਨਾਲ ਲੱਗਦਾ ਯਾਤਰੀ ਟਰਮੀਨਲ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਦੁਆਬੇ ਦਾ ਆਦਮਪੁਰ ਹਵਾਈ ਅੱਡਾ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਨੇੜੇ ਹੀ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਹੈ।"
+    }
+  },
+  {
+    "id": 189,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1329"
+    ],
+    "aliases": [
+      "GAP-1329"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "After which former Prime Minister is Punjab Technical University at Kapurthala named?",
+      "options": [
+        "Rajiv Gandhi",
+        "Manmohan Singh",
+        "Gulzarilal Nanda",
+        "I. K. Gujral"
+      ],
+      "explanation": "The university was renamed after Inder Kumar Gujral, who once represented Jalandhar in the Lok Sabha."
+    },
+    "hi": {
+      "stem": "कपूरथला की पंजाब तकनीकी विश्वविद्यालय का नाम किस पूर्व प्रधानमंत्री पर है?",
+      "options": [
+        "राजीव गांधी",
+        "मनमोहन सिंह",
+        "गुलजारीलाल नंदा",
+        "आई. के. गुजराल"
+      ],
+      "explanation": "इस विश्वविद्यालय का नाम इंदर कुमार गुजराल पर रखा गया, जो कभी लोकसभा में जालंधर के प्रतिनिधि थे।"
+    },
+    "pa": {
+      "stem": "ਕਪੂਰਥਲੇ ਦੀ ਪੰਜਾਬ ਤਕਨੀਕੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਨਾਂ ਕਿਸ ਸਾਬਕਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਰਾਜੀਵ ਗਾਂਧੀ",
+        "ਮਨਮੋਹਨ ਸਿੰਘ",
+        "ਗੁਲਜ਼ਾਰੀ ਲਾਲ ਨੰਦਾ",
+        "ਆਈ. ਕੇ. ਗੁਜਰਾਲ"
+      ],
+      "explanation": "ਇਸ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਨਾਂ ਇੰਦਰ ਕੁਮਾਰ ਗੁਜਰਾਲ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ, ਜੋ ਕਦੇ ਲੋਕ ਸਭਾ ਵਿੱਚ ਜਲੰਧਰ ਦੇ ਨੁਮਾਇੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 177,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-177-R01"
+    ],
+    "aliases": [
+      "QL-177-R01"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which Punjab city is the Christian Medical College, founded by Dame Edith Brown?",
+      "options": [
+        "Patiala",
+        "Ludhiana",
+        "Amritsar",
+        "Jalandhar"
+      ],
+      "explanation": "Edith Brown began a medical school for women at Ludhiana in 1894, which grew into the present college."
+    },
+    "hi": {
+      "stem": "डेम एडिथ ब्राउन द्वारा स्थापित क्रिश्चियन मेडिकल कॉलेज पंजाब के किस शहर में है?",
+      "options": [
+        "पटियाला",
+        "लुधियाना",
+        "अमृतसर",
+        "जालंधर"
+      ],
+      "explanation": "एडिथ ब्राउन ने 1894 में लुधियाना में महिलाओं के लिए चिकित्सा विद्यालय शुरू किया, जो आगे चलकर वर्तमान कॉलेज बना।"
+    },
+    "pa": {
+      "stem": "ਡੇਮ ਐਡਿਥ ਬ੍ਰਾਊਨ ਵੱਲੋਂ ਕਾਇਮ ਕੀਤਾ ਕ੍ਰਿਸ਼ਚੀਅਨ ਮੈਡੀਕਲ ਕਾਲਜ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਐਡਿਥ ਬ੍ਰਾਊਨ ਨੇ 1894 ਵਿੱਚ ਲੁਧਿਆਣੇ ਵਿੱਚ ਔਰਤਾਂ ਲਈ ਮੈਡੀਕਲ ਸਕੂਲ ਸ਼ੁਰੂ ਕੀਤਾ, ਜੋ ਅੱਗੇ ਚੱਲ ਕੇ ਅੱਜ ਦਾ ਕਾਲਜ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-177-R03"
+    ],
+    "aliases": [
+      "QL-177-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Trident's towel industry and a major combine-manufacturing unit are identified with which district?",
+      "options": [
+        "Barnala",
+        "Sangrur",
+        "Malerkotla",
+        "Moga"
+      ],
+      "explanation": "Barnala has major textile and agricultural-machinery industries. Towel production and combine manufacturing are important parts of its industrial profile."
+    },
+    "hi": {
+      "stem": "ट्राइडेंट का तौलिया उद्योग और प्रमुख कंबाइन निर्माण इकाई किस जिले से जुड़ी हैं?",
+      "options": [
+        "बरनाला",
+        "संगरूर",
+        "मलेरकोटला",
+        "मोगा"
+      ],
+      "explanation": "बरनाला में प्रमुख वस्त्र और कृषि-मशीनरी उद्योग हैं। तौलिया उत्पादन और कंबाइन निर्माण जिले की औद्योगिक पहचान का हिस्सा हैं।"
+    },
+    "pa": {
+      "stem": "ਟਰਾਈਡੈਂਟ ਦਾ ਤੌਲੀਏ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰਖ਼ਾਨਾ ਅਤੇ ਕੰਬਾਈਨਾਂ ਬਣਾਉਣ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਬਰਨਾਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਟਰਾਈਡੈਂਟ ਦੇ ਕਾਰਖ਼ਾਨੇ ਵਿੱਚ ਤੌਲੀਏ ਬਣਦੇ ਹਨ। ਇਹ ਜ਼ਿਲ੍ਹਾ ਫ਼ਸਲਾਂ ਵੱਢਣ ਵਾਲੀਆਂ ਕੰਬਾਈਨਾਂ ਬਣਾਉਣ ਲਈ ਵੀ ਮਸ਼ਹੂਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-177-R04"
+    ],
+    "aliases": [
+      "QL-177-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Sunam, the birthplace of Shaheed Udham Singh, lies in which district?",
+      "options": [
+        "Malerkotla",
+        "Patiala",
+        "Sangrur",
+        "Barnala"
+      ],
+      "explanation": "Sunam is in Sangrur district. It is the birthplace of Shaheed Udham Singh."
+    },
+    "hi": {
+      "stem": "शहीद ऊधम सिंह का जन्मस्थान सुनाम किस जिले में है?",
+      "options": [
+        "मलेरकोटला",
+        "पटियाला",
+        "संगरूर",
+        "बरनाला"
+      ],
+      "explanation": "सुनाम संगरूर जिले में है। यह शहीद ऊधम सिंह का जन्मस्थान है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਹੀਦ ਊਧਮ ਸਿੰਘ ਦਾ ਜਨਮਸਥਾਨ ਸੁਨਾਮ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਪਟਿਆਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਸੁਨਾਮ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਇਹ ਸ਼ਹੀਦ ਊਧਮ ਸਿੰਘ ਦਾ ਜਨਮਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-177-R05"
+    ],
+    "aliases": [
+      "QL-177-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which former princely state became a tehsil of Sangrur when PEPSU merged with Punjab and a separate district in 2021?",
+      "options": [
+        "Sangrur",
+        "Patiala",
+        "Barnala",
+        "Malerkotla"
+      ],
+      "explanation": "Malerkotla joined PEPSU and later became a tehsil of Sangrur. It became a separate district on 2 June 2021."
+    },
+    "hi": {
+      "stem": "पेप्सू के पंजाब में विलय पर कौन-सी पूर्व रियासत संगरूर की तहसील बनी और 2021 में अलग जिला बनी?",
+      "options": [
+        "संगरूर",
+        "पटियाला",
+        "बरनाला",
+        "मलेरकोटला"
+      ],
+      "explanation": "मलेरकोटला रियासत पहले पेप्सू में शामिल हुई और बाद में संगरूर की तहसील बनी। इसे 2 जून 2021 को अलग जिला बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਲੇਵੇਂ ਵੇਲੇ ਕਿਹੜੀ ਪੁਰਾਣੀ ਰਿਆਸਤ ਸੰਗਰੂਰ ਦੀ ਤਹਿਸੀਲ ਬਣੀ ਅਤੇ 2021 ਵਿੱਚ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣੀ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਬਰਨਾਲਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲਾ ਰਿਆਸਤ ਪਹਿਲਾਂ ਪੈਪਸੂ ਵਿੱਚ ਰਲੀ ਅਤੇ ਫਿਰ ਸੰਗਰੂਰ ਦੀ ਤਹਿਸੀਲ ਬਣੀ। 2 ਜੂਨ 2021 ਨੂੰ ਮਾਲੇਰਕੋਟਲਾ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-177-R06"
+    ],
+    "aliases": [
+      "QL-177-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "The only Indian Air Force officer to receive the Param Vir Chakra came from which Punjab district?",
+      "options": [
+        "Barnala",
+        "Gurdaspur",
+        "Moga",
+        "Ludhiana"
+      ],
+      "explanation": "Flying Officer Nirmal Jit Singh Sekhon of Isewal village died defending Srinagar airfield on 14 December 1971."
+    },
+    "hi": {
+      "stem": "परमवीर चक्र पाने वाले भारतीय वायु सेना के एकमात्र अधिकारी पंजाब के किस जिले से थे?",
+      "options": [
+        "बरनाला",
+        "गुरदासपुर",
+        "मोगा",
+        "लुधियाना"
+      ],
+      "explanation": "इसेवाल गाँव के फ्लाइंग ऑफिसर निर्मलजीत सिंह सेखों 14 दिसंबर 1971 को श्रीनगर हवाई अड्डे की रक्षा करते हुए शहीद हुए।"
+    },
+    "pa": {
+      "stem": "ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਭਾਰਤੀ ਹਵਾਈ ਫ਼ੌਜ ਦੇ ਇੱਕੋ-ਇੱਕ ਅਫ਼ਸਰ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+      "options": [
+        "ਬਰਨਾਲਾ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਮੋਗਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਈਸੇਵਾਲ ਪਿੰਡ ਦੇ ਫਲਾਇੰਗ ਅਫ਼ਸਰ ਨਿਰਮਲਜੀਤ ਸਿੰਘ ਸੇਖੋਂ 14 ਦਸੰਬਰ 1971 ਨੂੰ ਸ੍ਰੀਨਗਰ ਹਵਾਈ ਅੱਡੇ ਦੀ ਰਾਖੀ ਕਰਦੇ ਸ਼ਹੀਦ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-181-R06"
+    ],
+    "aliases": [
+      "QL-181-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Subedar Joginder Singh, awarded the Param Vir Chakra in the 1962 war, was from which district?",
+      "options": [
+        "Moga",
+        "Amritsar",
+        "Hoshiarpur",
+        "Ludhiana"
+      ],
+      "explanation": "He belonged to Mahla Kalan village and fought the Chinese near Bum La in present-day Arunachal Pradesh."
+    },
+    "hi": {
+      "stem": "1962 के युद्ध में परमवीर चक्र पाने वाले सूबेदार जोगिंदर सिंह किस जिले से थे?",
+      "options": [
+        "मोगा",
+        "अमृतसर",
+        "होशियारपुर",
+        "लुधियाना"
+      ],
+      "explanation": "वे माहला कलाँ गाँव के थे और वर्तमान अरुणाचल प्रदेश में बुम ला के निकट चीनी सेना से लड़े।"
+    },
+    "pa": {
+      "stem": "1962 ਦੀ ਜੰਗ ਵਿੱਚ ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਸੂਬੇਦਾਰ ਜੋਗਿੰਦਰ ਸਿੰਘ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+      "options": [
+        "ਮੋਗਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਉਹ ਮਾਹਲਾ ਕਲਾਂ ਪਿੰਡ ਦੇ ਸਨ ਅਤੇ ਅੱਜ ਦੇ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਬੁਮ ਲਾ ਦੇ ਨੇੜੇ ਚੀਨੀ ਫ਼ੌਜ ਨਾਲ ਲੜੇ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R01"
+    ],
+    "aliases": [
+      "QL-182-R01"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Lance Naik Karam Singh, the first living recipient of the Param Vir Chakra, was from which present district?",
+      "options": [
+        "Tarn Taran",
+        "Barnala",
+        "Pathankot",
+        "Kapurthala"
+      ],
+      "explanation": "He was from Sehna village and earned the award in the Battle of Tithwal in 1948."
+    },
+    "hi": {
+      "stem": "परमवीर चक्र पाने वाले पहले जीवित सैनिक लांस नायक करम सिंह वर्तमान में किस जिले से थे?",
+      "options": [
+        "तरनतारन",
+        "बरनाला",
+        "पठानकोट",
+        "कपूरथला"
+      ],
+      "explanation": "वे सेहना गाँव के थे और उन्हें 1948 की तिथवाल की लड़ाई के लिए यह सम्मान मिला।"
+    },
+    "pa": {
+      "stem": "ਜਿਉਂਦੇ ਜੀਅ ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਪਹਿਲੇ ਸੈਨਿਕ ਲਾਂਸ ਨਾਇਕ ਕਰਮ ਸਿੰਘ ਅੱਜ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ",
+        "ਬਰਨਾਲਾ",
+        "ਪਠਾਨਕੋਟ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਉਹ ਸਹਿਣਾ ਪਿੰਡ ਦੇ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ 1948 ਦੀ ਤਿਥਵਾਲ ਦੀ ਲੜਾਈ ਲਈ ਇਹ ਸਨਮਾਨ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1022"
+    ],
+    "aliases": [
+      "GAP-1022"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which district headquarters is home to the marble baradari in Banasar Bagh?",
+      "options": [
+        "Bathinda",
+        "Mansa",
+        "Sangrur",
+        "Barnala"
+      ],
+      "explanation": "Banasar Bagh is in Sangrur city. The marble baradari is a landmark within the garden."
+    },
+    "hi": {
+      "stem": "बनासर बाग की संगमरमर की बारादरी किस जिला मुख्यालय में है?",
+      "options": [
+        "बठिंडा",
+        "मानसा",
+        "संगरूर",
+        "बरनाला"
+      ],
+      "explanation": "बनासर बाग संगरूर शहर में है। बाग के अंदर संगमरमर की बारादरी इसकी प्रमुख पहचान है।"
+    },
+    "pa": {
+      "stem": "ਬਨਾਸਰ ਬਾਗ਼ ਦੀ ਸੰਗਮਰਮਰ ਦੀ ਬਾਰਾਂਦਰੀ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮੁੱਖ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਮਾਨਸਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਬਨਾਸਰ ਬਾਗ਼ ਸੰਗਰੂਰ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ। ਬਾਗ਼ ਅੰਦਰ ਬਣੀ ਸੰਗਮਰਮਰ ਦੀ ਬਾਰਾਂਦਰੀ ਇਸ ਦੀ ਖ਼ਾਸ ਪਛਾਣ ਹੈ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 177,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1025"
+    ],
+    "aliases": [
+      "GAP-1025"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Tapa and Mehal Kalan are subdivisions of which district?",
+      "options": [
+        "Bathinda",
+        "Moga",
+        "Sangrur",
+        "Barnala"
+      ],
+      "explanation": "Barnala has three subdivisions. They are Barnala, Tapa and Mehal Kalan."
+    },
+    "hi": {
+      "stem": "तपा और महल कलाँ किस जिले के उपमंडल हैं?",
+      "options": [
+        "बठिंडा",
+        "मोगा",
+        "संगरूर",
+        "बरनाला"
+      ],
+      "explanation": "बरनाला जिले के तीन उपमंडल बरनाला, तपा और महल कलाँ हैं।"
+    },
+    "pa": {
+      "stem": "ਤਪਾ ਅਤੇ ਮਹਿਲ ਕਲਾਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਮੋਗਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਿੰਨ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਬਰਨਾਲਾ, ਤਪਾ ਅਤੇ ਮਹਿਲ ਕਲਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 169,
+    "ql": 177,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1035"
+    ],
+    "aliases": [
+      "GAP-1035"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which pair of towns is in Ludhiana district?",
+      "options": [
+        "Raikot – Samrala",
+        "Raikot – Nihal Singh Wala",
+        "Amargarh – Samrala",
+        "Amloh – Ahmedgarh"
+      ],
+      "explanation": "Raikot and Samrala are both in Ludhiana district. Nihal Singh Wala belongs to Moga and Amargarh to Malerkotla."
+    },
+    "hi": {
+      "stem": "कौन-से दोनों कस्बे लुधियाना जिले में हैं?",
+      "options": [
+        "रायकोट – समराला",
+        "रायकोट – निहाल सिंह वाला",
+        "अमरगढ़ – समराला",
+        "अमलोह – अहमदगढ़"
+      ],
+      "explanation": "रायकोट और समराला दोनों लुधियाना जिले में हैं। निहाल सिंह वाला मोगा में और अमरगढ़ मालेरकोटला में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੋਵੇਂ ਕਸਬੇ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਰਾਏਕੋਟ – ਸਮਰਾਲਾ",
+        "ਰਾਏਕੋਟ – ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ",
+        "ਅਮਰਗੜ੍ਹ – ਸਮਰਾਲਾ",
+        "ਅਮਲੋਹ – ਅਹਿਮਦਗੜ੍ਹ"
+      ],
+      "explanation": "ਰਾਏਕੋਟ ਅਤੇ ਸਮਰਾਲਾ ਦੋਵੇਂ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ ਮੋਗਾ ਵਿੱਚ ਅਤੇ ਅਮਰਗੜ੍ਹ ਮਾਲੇਰਕੋਟਲਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 170,
+    "ql": 177,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1036"
+    ],
+    "aliases": [
+      "GAP-1036"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Amargarh and Ahmedgarh are subdivisions of which district?",
+      "options": [
+        "Sangrur",
+        "Patiala",
+        "Malerkotla",
+        "Ludhiana"
+      ],
+      "explanation": "Amargarh and Ahmedgarh, together with Malerkotla, make up the three subdivisions of Malerkotla district."
+    },
+    "hi": {
+      "stem": "अमरगढ़ और अहमदगढ़ किस जिले के उपमंडल हैं?",
+      "options": [
+        "संगरूर",
+        "पटियाला",
+        "मालेरकोटला",
+        "लुधियाना"
+      ],
+      "explanation": "अमरगढ़, अहमदगढ़ और मालेरकोटला इस जिले के तीन उपमंडल हैं।"
+    },
+    "pa": {
+      "stem": "ਅਮਰਗੜ੍ਹ ਅਤੇ ਅਹਿਮਦਗੜ੍ਹ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਅਮਰਗੜ੍ਹ, ਅਹਿਮਦਗੜ੍ਹ ਅਤੇ ਮਾਲੇਰਕੋਟਲਾ ਇਸ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਿੰਨ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 172,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1038"
+    ],
+    "aliases": [
+      "GAP-1038"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which town is outside Moga district?",
+      "options": [
+        "Nihal Singh Wala",
+        "Jaitu",
+        "Dharamkot",
+        "Bagha Purana"
+      ],
+      "explanation": "Jaitu is in Faridkot district. Bagha Purana, Nihal Singh Wala and Dharamkot are in Moga district."
+    },
+    "hi": {
+      "stem": "कौन-सा कस्बा मोगा जिले में नहीं है?",
+      "options": [
+        "निहाल सिंह वाला",
+        "जैतो",
+        "धर्मकोट",
+        "बाघा पुराना"
+      ],
+      "explanation": "जैतो फरीदकोट जिले में है। बाघा पुराना, निहाल सिंह वाला और धर्मकोट मोगा जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਕਸਬਾ ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦਾ?",
+      "options": [
+        "ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ",
+        "ਜੈਤੋ",
+        "ਧਰਮਕੋਟ",
+        "ਬਾਘਾ ਪੁਰਾਣਾ"
+      ],
+      "explanation": "ਜੈਤੋ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਬਾਘਾ ਪੁਰਾਣਾ, ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ ਅਤੇ ਧਰਮਕੋਟ ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 177,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1043"
+    ],
+    "aliases": [
+      "GAP-1043"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which of these is a subdivision of Sangrur district along with Sunam?",
+      "options": [
+        "Sardulgarh",
+        "Ahmedgarh",
+        "Dhuri",
+        "Mehal Kalan"
+      ],
+      "explanation": "Sunam and Dhuri are in Sangrur district. Ahmedgarh is in Malerkotla district."
+    },
+    "hi": {
+      "stem": "सुनाम के साथ इनमें से कौन-सा उपमंडल संगरूर जिले में है?",
+      "options": [
+        "सरदूलगढ़",
+        "अहमदगढ़",
+        "धूरी",
+        "महल कलाँ"
+      ],
+      "explanation": "सुनाम और धूरी संगरूर जिले में हैं। अहमदगढ़ मालेरकोटला जिले में है।"
+    },
+    "pa": {
+      "stem": "ਸੁਨਾਮ ਤੋਂ ਇਲਾਵਾ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਸਬ-ਡਿਵੀਜ਼ਨ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਸਰਦੂਲਗੜ੍ਹ",
+        "ਅਹਿਮਦਗੜ੍ਹ",
+        "ਧੂਰੀ",
+        "ਮਹਿਲ ਕਲਾਂ"
+      ],
+      "explanation": "ਸੁਨਾਮ ਅਤੇ ਧੂਰੀ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਅਹਿਮਦਗੜ੍ਹ ਮਾਲੇਰਕੋਟਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 182,
+    "ql": 177,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1188"
+    ],
+    "aliases": [
+      "GAP-1188"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab city is often called the Manchester of India for its hosiery industry?",
+      "options": [
+        "Phagwara",
+        "Ludhiana",
+        "Jalandhar",
+        "Amritsar"
+      ],
+      "explanation": "Ludhiana’s large knitwear and woollen garment industry explains the comparison with the English textile centre."
+    },
+    "hi": {
+      "stem": "होजरी उद्योग के कारण पंजाब के किस शहर को अक्सर भारत का मैनचेस्टर कहा जाता है?",
+      "options": [
+        "फगवाड़ा",
+        "लुधियाना",
+        "जालंधर",
+        "अमृतसर"
+      ],
+      "explanation": "लुधियाना में बुने हुए और ऊनी कपड़ों का बड़ा उद्योग है। इसी कारण इसकी तुलना इंग्लैंड के कपड़ा केंद्र मैनचेस्टर से होती है।"
+    },
+    "pa": {
+      "stem": "ਹੌਜ਼ਰੀ ਉਦਯੋਗ ਕਰਕੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਅਕਸਰ ਭਾਰਤ ਦਾ ਮੈਨਚੈਸਟਰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਫਗਵਾੜਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਬੁਣੇ ਹੋਏ ਅਤੇ ਉੱਨੀ ਕੱਪੜਿਆਂ ਦਾ ਵੱਡਾ ਉਦਯੋਗ ਹੈ। ਇਸੇ ਕਰਕੇ ਇਸ ਦੀ ਤੁਲਨਾ ਇੰਗਲੈਂਡ ਦੇ ਕੱਪੜਾ ਕੇਂਦਰ ਮੈਨਚੈਸਟਰ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 178,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-178-R01"
+    ],
+    "aliases": [
+      "QL-178-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Netaji Subhas National Institute of Sports is located in which Punjab district?",
+      "options": [
+        "Fatehgarh Sahib",
+        "Rupnagar",
+        "S.A.S. Nagar",
+        "Patiala"
+      ],
+      "explanation": "Netaji Subhas National Institute of Sports is in Patiala. It operates from the Old Moti Bagh Palace complex."
+    },
+    "hi": {
+      "stem": "नेताजी सुभाष राष्ट्रीय खेल संस्थान किस पंजाब जिले में स्थित है?",
+      "options": [
+        "फतेहगढ़ साहिब",
+        "रूपनगर",
+        "एस.ए.एस. नगर",
+        "पटियाला"
+      ],
+      "explanation": "नेताजी सुभाष राष्ट्रीय खेल संस्थान पटियाला में स्थित है। यह पुराने मोती बाग पैलेस परिसर से संचालित होता है।"
+    },
+    "pa": {
+      "stem": "ਨੇਤਾਜੀ ਸੁਭਾਸ਼ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਰੂਪਨਗਰ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਨੇਤਾਜੀ ਸੁਭਾਸ਼ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਪਟਿਆਲਾ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਪੁਰਾਣੇ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਕੰਪਲੈਕਸ ਤੋਂ ਚੱਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 178,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-178-R02"
+    ],
+    "aliases": [
+      "QL-178-R02",
+      "GAP-1190"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Mandi Gobindgarh, the Steel Town of India, is in which district?",
+      "options": [
+        "Fatehgarh Sahib",
+        "Ludhiana",
+        "Patiala",
+        "S.A.S. Nagar"
+      ],
+      "explanation": "Mandi Gobindgarh is in Fatehgarh Sahib district. Its economy includes a large concentration of steel rolling mills."
+    },
+    "hi": {
+      "stem": "भारत का स्टील टाउन कहे जाने वाला मंडी गोबिंदगढ़ किस जिले में है?",
+      "options": [
+        "फतेहगढ़ साहिब",
+        "लुधियाना",
+        "पटियाला",
+        "एस.ए.एस. नगर"
+      ],
+      "explanation": "मंडी गोबिंदगढ़ फतेहगढ़ साहिब जिले में है। यहाँ बड़ी संख्या में स्टील रोलिंग मिलें हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦਾ ਸਟੀਲ ਟਾਊਨ ਕਿਹਾ ਜਾਣ ਵਾਲਾ ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+      ],
+      "explanation": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਸਟੀਲ ਰੋਲਿੰਗ ਮਿਲਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-178-R03"
+    ],
+    "aliases": [
+      "QL-178-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "IISER Mohali is located in which district?",
+      "options": [
+        "Fatehgarh Sahib",
+        "Patiala",
+        "S.A.S. Nagar",
+        "Rupnagar"
+      ],
+      "explanation": "IISER Mohali is in S.A.S. Nagar district. Its campus is in Sector 81, Sahibzada Ajit Singh Nagar."
+    },
+    "hi": {
+      "stem": "आईआईएसईआर मोहाली किस जिले में स्थित है?",
+      "options": [
+        "फतेहगढ़ साहिब",
+        "पटियाला",
+        "एस.ए.एस. नगर",
+        "रूपनगर"
+      ],
+      "explanation": "आईआईएसईआर मोहाली एस.ए.एस. नगर जिले में स्थित है। इसका परिसर साहिबजादा अजीत सिंह नगर के सेक्टर 81 में है।"
+    },
+    "pa": {
+      "stem": "ਆਈਆਈਐੱਸਈਆਰ ਮੋਹਾਲੀ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਪਟਿਆਲਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਆਈਆਈਐੱਸਈਆਰ ਮੋਹਾਲੀ ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਸ ਦਾ ਕੈਂਪਸ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦੇ ਸੈਕਟਰ 81 ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-178-R04"
+    ],
+    "aliases": [
+      "QL-178-R04",
+      "QL-181-R05"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which district has an archaeological museum displaying finds from the first Harappan site excavated in independent India?",
+      "options": [
+        "Fatehgarh Sahib",
+        "Rupnagar",
+        "Hoshiarpur",
+        "S.A.S. Nagar"
+      ],
+      "explanation": "The excavated Ropar site is in Rupnagar district. Its archaeological sequence begins with the Harappan period."
+    },
+    "hi": {
+      "stem": "स्वतंत्र भारत में सबसे पहले खोदे गए हड़प्पाई स्थल की वस्तुएँ किस ज़िले के पुरातत्व संग्रहालय में हैं?",
+      "options": [
+        "फतेहगढ़ साहिब",
+        "रूपनगर",
+        "होशियारपुर",
+        "एस.ए.एस. नगर"
+      ],
+      "explanation": "रोपड़ का उत्खनित पुरातात्त्विक स्थल रूपनगर जिले में है। इसकी सांस्कृतिक परतों का क्रम हड़प्पा काल से शुरू होता है।"
+    },
+    "pa": {
+      "stem": "ਆਜ਼ਾਦ ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪੁੱਟੇ ਗਏ ਹੜੱਪਾ ਸੱਭਿਅਤਾ ਦੇ ਸਥਾਨ ਦੀਆਂ ਵਸਤਾਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪੁਰਾਤੱਤਵ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਰੂਪਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਦਾ ਪੁਰਾਤੱਤਵ ਸਥਾਨ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਮਿਲੀਆਂ ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਪਰਤਾਂ ਹੜੱਪਾ ਦੌਰ ਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-178-R05"
+    ],
+    "aliases": [
+      "QL-178-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Qila Mubarak and the Old Moti Bagh Palace are major heritage sites of which district?",
+      "options": [
+        "Fatehgarh Sahib",
+        "S.A.S. Nagar",
+        "Rupnagar",
+        "Patiala"
+      ],
+      "explanation": "Qila Mubarak and Old Moti Bagh Palace are in Patiala. The latter houses the National Institute of Sports."
+    },
+    "hi": {
+      "stem": "किला मुबारक और पुराना मोती बाग पैलेस किस जिले के प्रमुख विरासत स्थल हैं?",
+      "options": [
+        "फतेहगढ़ साहिब",
+        "एस.ए.एस. नगर",
+        "रूपनगर",
+        "पटियाला"
+      ],
+      "explanation": "किला मुबारक और पुराना मोती बाग पैलेस पटियाला में हैं। पुराने मोती बाग पैलेस में राष्ट्रीय खेल संस्थान स्थित है।"
+    },
+    "pa": {
+      "stem": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਅਤੇ ਪੁਰਾਣਾ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮੁੱਖ ਵਿਰਾਸਤੀ ਸਥਾਨ ਹਨ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+        "ਰੂਪਨਗਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਅਤੇ ਪੁਰਾਣਾ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਪਟਿਆਲਾ ਵਿੱਚ ਹਨ। ਪੁਰਾਣੇ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਵਿੱਚ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਸਥਿਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 178,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-178-R06"
+    ],
+    "aliases": [
+      "QL-178-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which year was the Indian Institute of Technology at Ropar established?",
+      "options": [
+        "2008",
+        "1998",
+        "2003",
+        "2015"
+      ],
+      "explanation": "IIT Ropar in Rupnagar district is one of the eight IITs started in 2008 and 2009."
+    },
+    "hi": {
+      "stem": "रोपड़ का भारतीय प्रौद्योगिकी संस्थान किस वर्ष स्थापित हुआ?",
+      "options": [
+        "2008",
+        "1998",
+        "2003",
+        "2015"
+      ],
+      "explanation": "रूपनगर जिले का आईआईटी रोपड़ 2008 और 2009 में शुरू हुए आठ आईआईटी में से एक है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਦਾ ਭਾਰਤੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਸਾਲ ਕਾਇਮ ਹੋਇਆ?",
+      "options": [
+        "2008",
+        "1998",
+        "2003",
+        "2015"
+      ],
+      "explanation": "ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਆਈ.ਆਈ.ਟੀ. ਰੋਪੜ 2008 ਅਤੇ 2009 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਏ ਅੱਠ ਆਈ.ਆਈ.ਟੀ. ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1028"
+    ],
+    "aliases": [
+      "GAP-1028"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of these is not a tehsil of Fatehgarh Sahib district?",
+      "options": [
+        "Khamano",
+        "Nabha",
+        "Bassi Pathana",
+        "Amloh"
+      ],
+      "explanation": "Nabha is in Patiala district. Amloh, Bassi Pathana and Khamano are in Fatehgarh Sahib district."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सी फतेहगढ़ साहिब जिले की तहसील नहीं है?",
+      "options": [
+        "खमाणों",
+        "नाभा",
+        "बस्सी पठानाँ",
+        "अमलोह"
+      ],
+      "explanation": "नाभा पटियाला जिले में है। अमलोह, बस्सी पठानाँ और खमाणों फतेहगढ़ साहिब जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਖਮਾਣੋਂ",
+        "ਨਾਭਾ",
+        "ਬੱਸੀ ਪਠਾਣਾਂ",
+        "ਅਮਲੋਹ"
+      ],
+      "explanation": "ਨਾਭਾ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਅਮਲੋਹ, ਬੱਸੀ ਪਠਾਣਾਂ ਅਤੇ ਖਮਾਣੋਂ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 174,
+    "ql": 178,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1040"
+    ],
+    "aliases": [
+      "GAP-1040"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which subdivision is correctly paired with its district?",
+      "options": [
+        "Amloh – Sangrur",
+        "Sunam – Sahibzada Ajit Singh Nagar",
+        "Nabha – Patiala",
+        "Kharar – Fatehgarh Sahib"
+      ],
+      "explanation": "Nabha is in Patiala district. The other correct matches are Amloh – Fatehgarh Sahib, Sunam – Sangrur, Kharar – Sahibzada Ajit Singh Nagar."
+    },
+    "hi": {
+      "stem": "किस उपमंडल का उसके जिले से सही मिलान हुआ है?",
+      "options": [
+        "अमलोह – संगरूर",
+        "सुनाम – साहिबजादा अजीत सिंह नगर",
+        "नाभा – पटियाला",
+        "खरड़ – फतेहगढ़ साहिब"
+      ],
+      "explanation": "नाभा पटियाला जिले में है। बाकी सही जोड़ियाँ हैं अमलोह – फतेहगढ़ साहिब, सुनाम – संगरूर, खरड़ – साहिबजादा अजीत सिंह नगर।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਸਬ-ਡਿਵੀਜ਼ਨ ਦਾ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?",
+      "options": [
+        "ਅਮਲੋਹ – ਸੰਗਰੂਰ",
+        "ਸੁਨਾਮ – ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਨਾਭਾ – ਪਟਿਆਲਾ",
+        "ਖਰੜ – ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਨਾਭਾ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਬਾਕੀ ਸਹੀ ਜੋੜੇ ਹਨ ਅਮਲੋਹ – ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਸੁਨਾਮ – ਸੰਗਰੂਰ, ਖਰੜ – ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ।"
+    }
+  },
+  {
+    "id": 175,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1041"
+    ],
+    "aliases": [
+      "GAP-1041"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which subdivision is outside Rupnagar district?",
+      "options": [
+        "Kharar",
+        "Sri Anandpur Sahib",
+        "Morinda",
+        "Nangal"
+      ],
+      "explanation": "Kharar is in Sahibzada Ajit Singh Nagar district. Nangal, Sri Anandpur Sahib and Morinda are in Rupnagar district."
+    },
+    "hi": {
+      "stem": "कौन-सा उपमंडल रूपनगर जिले से बाहर है?",
+      "options": [
+        "खरड़",
+        "श्री आनंदपुर साहिब",
+        "मोरिंडा",
+        "नंगल"
+      ],
+      "explanation": "खरड़ साहिबजादा अजीत सिंह नगर जिले में है। नंगल, श्री आनंदपुर साहिब और मोरिंडा रूपनगर जिले में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਸਬ-ਡਿਵੀਜ਼ਨ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੀ?",
+      "options": [
+        "ਖਰੜ",
+        "ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਮੋਰਿੰਡਾ",
+        "ਨੰਗਲ"
+      ],
+      "explanation": "ਖਰੜ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਨੰਗਲ, ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਅਤੇ ਮੋਰਿੰਡਾ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 176,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1042"
+    ],
+    "aliases": [
+      "GAP-1042"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which two tehsils are in Sahibzada Ajit Singh Nagar district?",
+      "options": [
+        "Nabha – Dera Bassi",
+        "Kharar – Sri Anandpur Sahib",
+        "Amloh – Rajpura",
+        "Kharar – Dera Bassi"
+      ],
+      "explanation": "Kharar and Dera Bassi are both in Sahibzada Ajit Singh Nagar district. Sri Anandpur Sahib belongs to Rupnagar and Nabha to Patiala."
+    },
+    "hi": {
+      "stem": "कौन-सी दो तहसीलें साहिबजादा अजीत सिंह नगर जिले में हैं?",
+      "options": [
+        "नाभा – डेरा बस्सी",
+        "खरड़ – श्री आनंदपुर साहिब",
+        "अमलोह – राजपुरा",
+        "खरड़ – डेरा बस्सी"
+      ],
+      "explanation": "खरड़ और डेरा बस्सी दोनों साहिबजादा अजीत सिंह नगर जिले में हैं। श्री आनंदपुर साहिब रूपनगर में और नाभा पटियाला में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀਆਂ ਦੋ ਤਹਿਸੀਲਾਂ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਨਾਭਾ – ਡੇਰਾਬੱਸੀ",
+        "ਖਰੜ – ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਅਮਲੋਹ – ਰਾਜਪੁਰਾ",
+        "ਖਰੜ – ਡੇਰਾਬੱਸੀ"
+      ],
+      "explanation": "ਖਰੜ ਅਤੇ ਡੇਰਾਬੱਸੀ ਦੋਵੇਂ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਰੂਪਨਗਰ ਵਿੱਚ ਅਤੇ ਨਾਭਾ ਪਟਿਆਲਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 185,
+    "ql": 178,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1191"
+    ],
+    "aliases": [
+      "GAP-1191"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which planned city is popularly known as the City Beautiful?",
+      "options": [
+        "Patiala",
+        "Mohali",
+        "Chandigarh",
+        "Kapurthala"
+      ],
+      "explanation": "Chandigarh is the shared capital of Punjab and Haryana. It is administered separately as a Union Territory."
+    },
+    "hi": {
+      "stem": "कौन सा नियोजित शहर सिटी ब्यूटीफुल के नाम से प्रसिद्ध है?",
+      "options": [
+        "पटियाला",
+        "मोहाली",
+        "चंडीगढ़",
+        "कपूरथला"
+      ],
+      "explanation": "चंडीगढ़ पंजाब और हरियाणा की साझा राजधानी है। इसका प्रशासन अलग केंद्रशासित प्रदेश के रूप में होता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਯੋਜਨਾਬੱਧ ਸ਼ਹਿਰ ਸਿਟੀ ਬਿਊਟੀਫੁਲ ਦੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਮੋਹਾਲੀ",
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਦੀ ਸਾਂਝੀ ਰਾਜਧਾਨੀ ਹੈ। ਇਸ ਦਾ ਪ੍ਰਬੰਧ ਵੱਖਰੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਵਜੋਂ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 179,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-179-R01"
+    ],
+    "aliases": [
+      "QL-179-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Qila Mubarak and Takht Sri Damdama Sahib are in which Punjab district?",
+      "options": [
+        "Faridkot",
+        "Mansa",
+        "Sri Muktsar Sahib",
+        "Bathinda"
+      ],
+      "explanation": "Qila Mubarak is in Bathinda city and Takht Sri Damdama Sahib is at Talwandi Sabo in Bathinda district. Both are major historic sites of the district."
+    },
+    "hi": {
+      "stem": "किला मुबारक और तख्त श्री दमदमा साहिब किस पंजाब जिले में हैं?",
+      "options": [
+        "फरीदकोट",
+        "मानसा",
+        "श्री मुक्तसर साहिब",
+        "बठिंडा"
+      ],
+      "explanation": "किला मुबारक बठिंडा शहर में और तख्त श्री दमदमा साहिब बठिंडा जिले के तलवंडी साबो में है। दोनों जिले के प्रमुख ऐतिहासिक स्थल हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਅਤੇ ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਮਾਨਸਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਬਠਿੰਡਾ ਸ਼ਹਿਰ ਵਿੱਚ ਅਤੇ ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਤਲਵੰਡੀ ਸਾਬੋ ਵਿੱਚ ਹੈ। ਦੋਵੇਂ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮੁੱਖ ਇਤਿਹਾਸਕ ਸਥਾਨ ਹਨ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 179,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-179-R02",
+      "MAN"
+    ],
+    "aliases": [
+      "QL-179-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which cotton-growing district of Punjab includes both Budhlada and Sardulgarh tehsils?",
+      "options": [
+        "Bathinda",
+        "Mansa",
+        "Faridkot",
+        "Fazilka"
+      ],
+      "explanation": "Mansa has three tehsils, namely Mansa, Budhlada and Sardulgarh. Several other districts also grow cotton."
+    },
+    "hi": {
+      "stem": "पंजाब के किस कपास उत्पादक ज़िले में बुढलाडा और सरदूलगढ़ दोनों तहसीलें हैं?",
+      "options": [
+        "बठिंडा",
+        "मानसा",
+        "फरीदकोट",
+        "फाजिल्का"
+      ],
+      "explanation": "मानसा की तीन तहसीलें मानसा, बुढलाडा और सरदूलगढ़ हैं। कपास कई अन्य ज़िलों में भी उगाई जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਨਰਮਾ ਪੱਟੀ ਵਾਲੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਬੁਢਲਾਡਾ ਤੇ ਸਰਦੂਲਗੜ੍ਹ ਦੋਵੇਂ ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਮਾਨਸਾ ਦੀਆਂ ਤਿੰਨ ਤਹਿਸੀਲਾਂ ਮਾਨਸਾ, ਬੁਢਲਾਡਾ ਅਤੇ ਸਰਦੂਲਗੜ੍ਹ ਹਨ। ਨਰਮਾ ਕਈ ਹੋਰ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਵੀ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-179-R03"
+    ],
+    "aliases": [
+      "QL-179-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Faridkot takes its present name from which Sufi saint?",
+      "options": [
+        "Sultan Bahu",
+        "Shah Hussain",
+        "Baba Farid",
+        "Bulleh Shah"
+      ],
+      "explanation": "The town was renamed Faridkot in honour of Baba Farid. District tradition connects the saint with the construction of the old fort."
+    },
+    "hi": {
+      "stem": "फरीदकोट का वर्तमान नाम किस सूफी संत के सम्मान में पड़ा?",
+      "options": [
+        "सुल्तान बाहू",
+        "शाह हुसैन",
+        "बाबा फरीद",
+        "बुल्ले शाह"
+      ],
+      "explanation": "नगर का नाम बाबा फरीद के सम्मान में फरीदकोट पड़ा। जिला परंपरा बाबा फरीद को पुराने किले के निर्माण से भी जोड़ती है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰੀਦਕੋਟ ਦਾ ਮੌਜੂਦਾ ਨਾਂ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਦੇ ਸਨਮਾਨ ਵਿੱਚ ਪਿਆ?",
+      "options": [
+        "ਸੁਲਤਾਨ ਬਾਹੂ",
+        "ਸ਼ਾਹ ਹੁਸੈਨ",
+        "ਬਾਬਾ ਫ਼ਰੀਦ",
+        "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ"
+      ],
+      "explanation": "ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਸਨਮਾਨ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਪਿਆ। ਜ਼ਿਲ੍ਹਾ ਪਰੰਪਰਾ ਬਾਬਾ ਫ਼ਰੀਦ ਨੂੰ ਪੁਰਾਣੇ ਕਿਲ੍ਹੇ ਦੇ ਨਿਰਮਾਣ ਨਾਲ ਵੀ ਜੋੜਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-179-R04"
+    ],
+    "aliases": [
+      "QL-179-R04"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "The National Martyrs Memorial at Hussainiwala is in which district?",
+      "options": [
+        "Ferozepur",
+        "Faridkot",
+        "Fazilka",
+        "Sri Muktsar Sahib"
+      ],
+      "explanation": "The National Martyrs Memorial at Hussainiwala is in Ferozepur district. It commemorates Bhagat Singh, Rajguru and Sukhdev."
+    },
+    "hi": {
+      "stem": "हुसैनीवाला का राष्ट्रीय शहीद स्मारक किस जिले में है?",
+      "options": [
+        "फिरोजपुर",
+        "फरीदकोट",
+        "फाजिल्का",
+        "श्री मुक्तसर साहिब"
+      ],
+      "explanation": "हुसैनीवाला का राष्ट्रीय शहीद स्मारक फिरोजपुर जिले में है। यह भगत सिंह, राजगुरु और सुखदेव की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਹੁਸੈਨੀਵਾਲਾ ਦਾ ਕੌਮੀ ਸ਼ਹੀਦ ਸਮਾਰਕ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਹੁਸੈਨੀਵਾਲਾ ਦਾ ਕੌਮੀ ਸ਼ਹੀਦ ਸਮਾਰਕ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਇਹ ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਅਤੇ ਸੁਖਦੇਵ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 179,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-179-R06"
+    ],
+    "aliases": [
+      "QL-179-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The battle of Khidrana and the Chali Mukte are directly connected with which present district?",
+      "options": [
+        "Ferozepur",
+        "Sri Muktsar Sahib",
+        "Bathinda",
+        "Faridkot"
+      ],
+      "explanation": "Khidrana became Sri Muktsar Sahib after the battle connected with the Chali Mukte. The district's Sikh heritage centres on this event."
+    },
+    "hi": {
+      "stem": "खिदराणा की लड़ाई और चाली मुक्ते किस वर्तमान जिले से सीधे जुड़े हैं?",
+      "options": [
+        "फिरोजपुर",
+        "श्री मुक्तसर साहिब",
+        "बठिंडा",
+        "फरीदकोट"
+      ],
+      "explanation": "चाली मुक्तों से जुड़ी लड़ाई के बाद खिदराणा श्री मुक्तसर साहिब के नाम से जाना गया। जिले की सिख विरासत इस घटना से गहराई से जुड़ी है।"
+    },
+    "pa": {
+      "stem": "ਖਿਦਰਾਣਾ ਦੀ ਜੰਗ ਅਤੇ ਚਾਲੀ ਮੁਕਤੇ ਕਿਹੜੇ ਮੌਜੂਦਾ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਸਿੱਧੇ ਜੁੜੇ ਹਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਚਾਲੀ ਮੁਕਤਿਆਂ ਨਾਲ ਜੁੜੀ ਜੰਗ ਤੋਂ ਬਾਅਦ ਖਿਦਰਾਣਾ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਦੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਗਿਆ। ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਿੱਖ ਵਿਰਾਸਤ ਇਸ ਘਟਨਾ ਨਾਲ ਗਹਿਰਾਈ ਨਾਲ ਜੁੜੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 179,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1020"
+    ],
+    "aliases": [
+      "GAP-1020"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Kotkapura and Jaitu are both in which Punjab district?",
+      "options": [
+        "Ferozepur",
+        "Barnala",
+        "Bathinda",
+        "Faridkot"
+      ],
+      "explanation": "Both towns are in Faridkot district. They are linked to Faridkot city by road and rail."
+    },
+    "hi": {
+      "stem": "कोटकपूरा और जैतो दोनों पंजाब के किस जिले में हैं?",
+      "options": [
+        "फिरोजपुर",
+        "बरनाला",
+        "बठिंडा",
+        "फरीदकोट"
+      ],
+      "explanation": "दोनों कस्बे फरीदकोट जिले में हैं। ये फरीदकोट शहर से सड़क और रेल दोनों से जुड़े हैं।"
+    },
+    "pa": {
+      "stem": "ਕੋਟਕਪੂਰਾ ਅਤੇ ਜੈਤੋ ਦੋਵੇਂ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਬਰਨਾਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਕਸਬੇ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਇਹ ਫ਼ਰੀਦਕੋਟ ਸ਼ਹਿਰ ਨਾਲ ਸੜਕ ਅਤੇ ਰੇਲ ਦੋਵਾਂ ਰਾਹੀਂ ਜੁੜੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1021"
+    ],
+    "aliases": [
+      "GAP-1021"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Punjab district is the Sadqi border post where the retreat ceremony is held?",
+      "options": [
+        "Tarn Taran",
+        "Ferozepur",
+        "Fazilka",
+        "Amritsar"
+      ],
+      "explanation": "Sadqi is on the international border in Fazilka district. Hussainiwala is a separate crossing in Ferozepur district."
+    },
+    "hi": {
+      "stem": "रिट्रीट समारोह वाली सादकी सीमा चौकी पंजाब के किस जिले में है?",
+      "options": [
+        "तरन तारन",
+        "फिरोजपुर",
+        "फाजिल्का",
+        "अमृतसर"
+      ],
+      "explanation": "सादकी फाजिल्का जिले में अंतरराष्ट्रीय सीमा पर है। हुसैनीवाला की चौकी फिरोजपुर जिले में है।"
+    },
+    "pa": {
+      "stem": "ਰੀਟਰੀਟ ਸਮਾਗਮ ਵਾਲੀ ਸਾਦਕੀ ਸਰਹੱਦੀ ਚੌਕੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਸਾਦਕੀ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ। ਹੁਸੈਨੀਵਾਲਾ ਚੌਕੀ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1026"
+    ],
+    "aliases": [
+      "GAP-1026"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which pair consists of two tehsils of Bathinda district?",
+      "options": [
+        "Rampura Phul – Maur",
+        "Rampura Phul – Sardulgarh",
+        "Sadiq – Mehal Kalan",
+        "Tapa – Maur"
+      ],
+      "explanation": "Rampura Phul and Maur are both in Bathinda district. Sardulgarh belongs to Mansa and Tapa to Barnala."
+    },
+    "hi": {
+      "stem": "किस जोड़ी में दोनों तहसीलें बठिंडा जिले की हैं?",
+      "options": [
+        "रामपुरा फूल – मौड़",
+        "रामपुरा फूल – सरदूलगढ़",
+        "सादिक – महल कलाँ",
+        "तपा – मौड़"
+      ],
+      "explanation": "रामपुरा फूल और मौड़ दोनों बठिंडा जिले में हैं। सरदूलगढ़ मानसा में और तपा बरनाला में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜੋੜੇ ਦੀਆਂ ਦੋਵੇਂ ਤਹਿਸੀਲਾਂ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਰਾਮਪੁਰਾ ਫੂਲ – ਮੌੜ",
+        "ਰਾਮਪੁਰਾ ਫੂਲ – ਸਰਦੂਲਗੜ੍ਹ",
+        "ਸਾਦਿਕ – ਮਹਿਲ ਕਲਾਂ",
+        "ਤਪਾ – ਮੌੜ"
+      ],
+      "explanation": "ਰਾਮਪੁਰਾ ਫੂਲ ਅਤੇ ਮੌੜ ਦੋਵੇਂ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਸਰਦੂਲਗੜ੍ਹ ਮਾਨਸਾ ਵਿੱਚ ਅਤੇ ਤਪਾ ਬਰਨਾਲਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1029"
+    ],
+    "aliases": [
+      "GAP-1029"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which town is in the same district as Jalalabad (West)?",
+      "options": [
+        "Gidderbaha",
+        "Jaitu",
+        "Guru Har Sahai",
+        "Abohar"
+      ],
+      "explanation": "Jalalabad and Abohar are in Fazilka district. Guru Har Sahai is in Ferozepur district."
+    },
+    "hi": {
+      "stem": "जलालाबाद (पश्चिम) और कौन-सा शहर एक ही जिले में हैं?",
+      "options": [
+        "गिद्दड़बाहा",
+        "जैतो",
+        "गुरु हर सहाय",
+        "अबोहर"
+      ],
+      "explanation": "जलालाबाद और अबोहर फाजिल्का जिले में हैं। गुरु हर सहाय फिरोजपुर जिले में है।"
+    },
+    "pa": {
+      "stem": "ਜਲਾਲਾਬਾਦ (ਪੱਛਮੀ) ਅਤੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੈਂਦੇ ਹਨ?",
+      "options": [
+        "ਗਿੱਦੜਬਾਹਾ",
+        "ਜੈਤੋ",
+        "ਗੁਰੂ ਹਰਸਹਾਏ",
+        "ਅਬੋਹਰ"
+      ],
+      "explanation": "ਜਲਾਲਾਬਾਦ ਅਤੇ ਅਬੋਹਰ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਗੁਰੂ ਹਰਸਹਾਏ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 179,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1030"
+    ],
+    "aliases": [
+      "GAP-1030"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which district includes the subdivisions of Zira and Guru Har Sahai?",
+      "options": [
+        "Fazilka",
+        "Ferozepur",
+        "Moga",
+        "Faridkot"
+      ],
+      "explanation": "Zira and Guru Har Sahai are in Ferozepur district. Jalalabad is in Fazilka district."
+    },
+    "hi": {
+      "stem": "जीरा और गुरु हर सहाय किस जिले के उपमंडल हैं?",
+      "options": [
+        "फाजिल्का",
+        "फिरोजपुर",
+        "मोगा",
+        "फरीदकोट"
+      ],
+      "explanation": "जीरा और गुरु हर सहाय फिरोजपुर जिले में हैं। जलालाबाद फाजिल्का जिले में है।"
+    },
+    "pa": {
+      "stem": "ਜ਼ੀਰਾ ਅਤੇ ਗੁਰੂ ਹਰਸਹਾਏ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਸਬ-ਡਿਵੀਜ਼ਨਾਂ ਹਨ?",
+      "options": [
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਮੋਗਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਜ਼ੀਰਾ ਅਤੇ ਗੁਰੂ ਹਰਸਹਾਏ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਜਲਾਲਾਬਾਦ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 171,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1037"
+    ],
+    "aliases": [
+      "GAP-1037"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which tehsil of Mansa district includes Jhunir block?",
+      "options": [
+        "Budhlada",
+        "Maur",
+        "Sardulgarh",
+        "Mansa"
+      ],
+      "explanation": "Budhlada and Sardulgarh are separate tehsils of Mansa. Jhunir and Sardulgarh blocks both fall under Sardulgarh tehsil."
+    },
+    "hi": {
+      "stem": "मानसा जिले की किस तहसील में झुनीर ब्लॉक है?",
+      "options": [
+        "बुढलाडा",
+        "मौड़",
+        "सरदूलगढ़",
+        "मानसा"
+      ],
+      "explanation": "बुढलाडा और सरदूलगढ़ मानसा की अलग-अलग तहसीलें हैं। झुनीर और सरदूलगढ़ दोनों ब्लॉक सरदूलगढ़ तहसील में आते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਕਿਹੜੀ ਤਹਿਸੀਲ ਵਿੱਚ ਝੁਨੀਰ ਬਲਾਕ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਬੁਢਲਾਡਾ",
+        "ਮੌੜ",
+        "ਸਰਦੂਲਗੜ੍ਹ",
+        "ਮਾਨਸਾ"
+      ],
+      "explanation": "ਬੁਢਲਾਡਾ ਅਤੇ ਸਰਦੂਲਗੜ੍ਹ ਮਾਨਸਾ ਦੀਆਂ ਵੱਖ-ਵੱਖ ਤਹਿਸੀਲਾਂ ਹਨ। ਝੁਨੀਰ ਅਤੇ ਸਰਦੂਲਗੜ੍ਹ ਦੋਵੇਂ ਬਲਾਕ ਸਰਦੂਲਗੜ੍ਹ ਤਹਿਸੀਲ ਵਿੱਚ ਪੈਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 183,
+    "ql": 179,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1189"
+    ],
+    "aliases": [
+      "GAP-1189"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjab city, historically known as Tabarhind, is also called the City of Lakes?",
+      "options": [
+        "Bathinda",
+        "Sangrur",
+        "Patiala",
+        "Rajpura"
+      ],
+      "explanation": "Tabarhind is an older name for Bathinda. City of Lakes is a modern nickname for the same city."
+    },
+    "hi": {
+      "stem": "इतिहास में तबरहिंद नाम से प्रसिद्ध पंजाब के किस शहर को झीलों का शहर भी कहते हैं?",
+      "options": [
+        "बठिंडा",
+        "संगरूर",
+        "पटियाला",
+        "राजपुरा"
+      ],
+      "explanation": "तबरहिंद बठिंडा का पुराना नाम है। झीलों का शहर इसी नगर का आधुनिक उपनाम है।"
+    },
+    "pa": {
+      "stem": "ਇਤਿਹਾਸ ਵਿੱਚ ਤਬਰਹਿੰਦ ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਝੀਲਾਂ ਦਾ ਸ਼ਹਿਰ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਰਾਜਪੁਰਾ"
+      ],
+      "explanation": "ਤਬਰਹਿੰਦ ਬਠਿੰਡੇ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਹੈ। ਝੀਲਾਂ ਦਾ ਸ਼ਹਿਰ ਇਸੇ ਸ਼ਹਿਰ ਨੂੰ ਅੱਜਕੱਲ੍ਹ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 187,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1264"
+    ],
+    "aliases": [
+      "GAP-1264"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Bathinda Airport’s civilian terminal near Virk Kalan uses the runway of which air force station?",
+      "options": [
+        "Pathankot",
+        "Bhisiana",
+        "Halwara",
+        "Adampur"
+      ],
+      "explanation": "The passenger terminal near Virk Kalan is part of the civil enclave at Bhisiana Air Force Station."
+    },
+    "hi": {
+      "stem": "विर्क कलाँ के पास बठिंडा हवाई अड्डे का यात्री टर्मिनल किस वायुसेना स्टेशन की हवाई पट्टी का उपयोग करता है?",
+      "options": [
+        "पठानकोट",
+        "भिसियाना",
+        "हलवारा",
+        "आदमपुर"
+      ],
+      "explanation": "विर्क कलाँ के पास बना यात्री टर्मिनल भिसियाना वायुसेना स्टेशन के नागरिक क्षेत्र में है।"
+    },
+    "pa": {
+      "stem": "ਵਿਰਕ ਕਲਾਂ ਨੇੜੇ ਬਠਿੰਡਾ ਹਵਾਈ ਅੱਡੇ ਤੋਂ ਉੱਡਣ ਵਾਲੇ ਯਾਤਰੀ ਜਹਾਜ਼ ਕਿਹੜੇ ਹਵਾਈ ਫ਼ੌਜ ਦੇ ਅੱਡੇ ਦੀ ਪੱਟੀ ਵਰਤਦੇ ਹਨ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਭਿਸੀਆਣਾ",
+        "ਹਲਵਾਰਾ",
+        "ਆਦਮਪੁਰ"
+      ],
+      "explanation": "ਵਿਰਕ ਕਲਾਂ ਨੇੜੇ ਬਣਿਆ ਯਾਤਰੀ ਟਰਮੀਨਲ ਭਿਸੀਆਣਾ ਹਵਾਈ ਅੱਡੇ ਦੇ ਉਸ ਹਿੱਸੇ ਵਿੱਚ ਹੈ ਜੋ ਆਮ ਯਾਤਰੀਆਂ ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 180,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-180-R01"
+    ],
+    "aliases": [
+      "QL-180-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which Punjab city is the All India Institute of Medical Sciences (AIIMS)?",
+      "options": [
+        "Bathinda",
+        "Amritsar",
+        "Ludhiana",
+        "Patiala"
+      ],
+      "explanation": "The foundation stone of AIIMS Bathinda was laid in 2016 and the institute was dedicated to the nation in February 2024."
+    },
+    "hi": {
+      "stem": "पंजाब का अखिल भारतीय आयुर्विज्ञान संस्थान (एम्स) किस शहर में है?",
+      "options": [
+        "बठिंडा",
+        "अमृतसर",
+        "लुधियाना",
+        "पटियाला"
+      ],
+      "explanation": "एम्स बठिंडा की आधारशिला 2016 में रखी गई और फरवरी 2024 में इसे राष्ट्र को समर्पित किया गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਸਰਬ ਭਾਰਤੀ ਮੈਡੀਕਲ ਵਿਗਿਆਨ ਸੰਸਥਾਨ (ਏਮਜ਼) ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਏਮਜ਼ ਬਠਿੰਡਾ ਦਾ ਨੀਂਹ ਪੱਥਰ 2016 ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਅਤੇ ਫ਼ਰਵਰੀ 2024 ਵਿੱਚ ਇਹ ਦੇਸ਼ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 180,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-180-R02"
+    ],
+    "aliases": [
+      "QL-180-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where is the Baba Farid University of Health Sciences?",
+      "options": [
+        "Ferozepur",
+        "Bathinda",
+        "Patiala",
+        "Faridkot"
+      ],
+      "explanation": "Set up in 1998, it conducts medical education and entrance examinations in Punjab."
+    },
+    "hi": {
+      "stem": "बाबा फरीद स्वास्थ्य विज्ञान विश्वविद्यालय कहाँ है?",
+      "options": [
+        "फिरोजपुर",
+        "बठिंडा",
+        "पटियाला",
+        "फरीदकोट"
+      ],
+      "explanation": "1998 में स्थापित यह विश्वविद्यालय पंजाब में चिकित्सा शिक्षा और प्रवेश परीक्षाएँ संचालित करता है।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਫ਼ਰੀਦ ਸਿਹਤ ਵਿਗਿਆਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਬਠਿੰਡਾ",
+        "ਪਟਿਆਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "1998 ਵਿੱਚ ਕਾਇਮ ਹੋਈ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬ ਵਿੱਚ ਮੈਡੀਕਲ ਸਿੱਖਿਆ ਅਤੇ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆਵਾਂ ਕਰਵਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-180-R03"
+    ],
+    "aliases": [
+      "QL-180-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which district is the Central University of Punjab?",
+      "options": [
+        "Sangrur",
+        "Patiala",
+        "Bathinda",
+        "Mansa"
+      ],
+      "explanation": "It was established in 2009 and its main campus is at Ghudda village in Bathinda district."
+    },
+    "hi": {
+      "stem": "पंजाब केंद्रीय विश्वविद्यालय किस जिले में है?",
+      "options": [
+        "संगरूर",
+        "पटियाला",
+        "बठिंडा",
+        "मानसा"
+      ],
+      "explanation": "इसकी स्थापना 2009 में हुई और इसका मुख्य परिसर बठिंडा जिले के घुद्दा गाँव में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਮਾਨਸਾ"
+      ],
+      "explanation": "ਇਹ 2009 ਵਿੱਚ ਕਾਇਮ ਹੋਈ ਅਤੇ ਇਸ ਦਾ ਮੁੱਖ ਕੈਂਪਸ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਘੁੱਦਾ ਪਿੰਡ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-180-R05"
+    ],
+    "aliases": [
+      "QL-180-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which place is the Punjab Police Academy?",
+      "options": [
+        "Nabha",
+        "Kapurthala",
+        "Khanna",
+        "Phillaur"
+      ],
+      "explanation": "The academy, named after Maharaja Ranjit Singh, works from the old fort at Phillaur in Jalandhar district."
+    },
+    "hi": {
+      "stem": "पंजाब पुलिस अकादमी कहाँ है?",
+      "options": [
+        "नाभा",
+        "कपूरथला",
+        "खन्ना",
+        "फिल्लौर"
+      ],
+      "explanation": "महाराजा रणजीत सिंह के नाम वाली यह अकादमी जालंधर जिले में फिल्लौर के पुराने किले में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਲਿਸ ਅਕਾਦਮੀ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਨਾਭਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਖੰਨਾ",
+        "ਫਿਲੌਰ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਨਾਂ ਵਾਲੀ ਇਹ ਅਕਾਦਮੀ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਫਿਲੌਰ ਦੇ ਪੁਰਾਣੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 180,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-180-R06"
+    ],
+    "aliases": [
+      "QL-180-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab city has a Sainik School in the former palace of its Maharaja?",
+      "options": [
+        "Nabha",
+        "Kapurthala",
+        "Faridkot",
+        "Patiala"
+      ],
+      "explanation": "Sainik School Kapurthala opened in 1961 in the Jagatjit Palace, built in the French style."
+    },
+    "hi": {
+      "stem": "पंजाब के किस शहर में सैनिक स्कूल वहाँ के महाराजा के पुराने महल में है?",
+      "options": [
+        "नाभा",
+        "कपूरथला",
+        "फरीदकोट",
+        "पटियाला"
+      ],
+      "explanation": "सैनिक स्कूल कपूरथला 1961 में फ्रांसीसी शैली के जगतजीत महल में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਸੈਨਿਕ ਸਕੂਲ ਉੱਥੋਂ ਦੇ ਮਹਾਰਾਜੇ ਦੇ ਪੁਰਾਣੇ ਮਹਿਲ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਨਾਭਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਸੈਨਿਕ ਸਕੂਲ ਕਪੂਰਥਲਾ 1961 ਵਿੱਚ ਫ਼ਰਾਂਸੀਸੀ ਸ਼ੈਲੀ ਦੇ ਜਗਤਜੀਤ ਮਹਿਲ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1019"
+    ],
+    "aliases": [
+      "GAP-1019"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "For which field is NIPER at S.A.S. Nagar (Mohali) a national institute?",
+      "options": [
+        "Pharmaceutical education and research",
+        "Primary education and research",
+        "Petroleum engineering",
+        "Power engineering"
+      ],
+      "explanation": "NIPER Mohali was India's first national institute for pharmaceutical sciences."
+    },
+    "hi": {
+      "stem": "एस.ए.एस. नगर (मोहाली) का नाइपर किस क्षेत्र का राष्ट्रीय संस्थान है?",
+      "options": [
+        "औषधि शिक्षा और अनुसंधान",
+        "प्राथमिक शिक्षा और अनुसंधान",
+        "पेट्रोलियम इंजीनियरिंग",
+        "विद्युत इंजीनियरिंग"
+      ],
+      "explanation": "नाइपर मोहाली औषधि विज्ञान का भारत का पहला राष्ट्रीय संस्थान था।"
+    },
+    "pa": {
+      "stem": "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ) ਦਾ ਨਾਈਪਰ ਕਿਸ ਖੇਤਰ ਦਾ ਕੌਮੀ ਸੰਸਥਾਨ ਹੈ?",
+      "options": [
+        "ਦਵਾਈ ਵਿਗਿਆਨ ਦੀ ਸਿੱਖਿਆ ਅਤੇ ਖੋਜ",
+        "ਮੁੱਢਲੀ ਸਿੱਖਿਆ ਅਤੇ ਖੋਜ",
+        "ਪੈਟਰੋਲੀਅਮ ਇੰਜੀਨੀਅਰਿੰਗ",
+        "ਬਿਜਲੀ ਇੰਜੀਨੀਅਰਿੰਗ"
+      ],
+      "explanation": "ਨਾਈਪਰ ਮੋਹਾਲੀ ਦਵਾਈ ਵਿਗਿਆਨ ਦਾ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਕੌਮੀ ਸੰਸਥਾਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 180,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1023"
+    ],
+    "aliases": [
+      "GAP-1023"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city does Punjab run the Maharaja Ranjit Singh Armed Forces Preparatory Institute?",
+      "options": [
+        "Jalandhar",
+        "Kapurthala",
+        "S.A.S. Nagar (Mohali)",
+        "Ferozepur"
+      ],
+      "explanation": "The State opened it in 2011 to train boys from Punjab for entry to the National Defence Academy."
+    },
+    "hi": {
+      "stem": "पंजाब महाराजा रणजीत सिंह सशस्त्र बल तैयारी संस्थान किस शहर में चलाता है?",
+      "options": [
+        "जालंधर",
+        "कपूरथला",
+        "एस.ए.एस. नगर (मोहाली)",
+        "फिरोजपुर"
+      ],
+      "explanation": "राज्य ने पंजाब के लड़कों को राष्ट्रीय रक्षा अकादमी में प्रवेश के लिए तैयार करने हेतु इसे 2011 में शुरू किया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਹਥਿਆਰਬੰਦ ਫ਼ੌਜ ਤਿਆਰੀ ਸੰਸਥਾ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਚਲਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਰਾਜ ਨੇ ਪੰਜਾਬ ਦੇ ਮੁੰਡਿਆਂ ਨੂੰ ਕੌਮੀ ਰੱਖਿਆ ਅਕਾਦਮੀ ਵਿੱਚ ਦਾਖ਼ਲੇ ਲਈ ਤਿਆਰ ਕਰਨ ਵਾਸਤੇ ਇਹ 2011 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 188,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1328"
+    ],
+    "aliases": [
+      "GAP-1328"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which city is the Thapar Institute of Engineering and Technology?",
+      "options": [
+        "Patiala",
+        "Bathinda",
+        "Phagwara",
+        "Ludhiana"
+      ],
+      "explanation": "It was founded in 1956 with the support of the industrialist Karam Chand Thapar."
+    },
+    "hi": {
+      "stem": "थापर इंजीनियरिंग एवं प्रौद्योगिकी संस्थान किस शहर में है?",
+      "options": [
+        "पटियाला",
+        "बठिंडा",
+        "फगवाड़ा",
+        "लुधियाना"
+      ],
+      "explanation": "इसकी स्थापना 1956 में उद्योगपति करम चंद थापर के सहयोग से हुई।"
+    },
+    "pa": {
+      "stem": "ਥਾਪਰ ਇੰਜੀਨੀਅਰਿੰਗ ਅਤੇ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਫਗਵਾੜਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਇਸ ਨੂੰ 1956 ਵਿੱਚ ਉਦਯੋਗਪਤੀ ਕਰਮ ਚੰਦ ਥਾਪਰ ਦੇ ਸਹਿਯੋਗ ਨਾਲ ਕਾਇਮ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 181,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-181-R01"
+    ],
+    "aliases": [
+      "QL-181-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Jallianwala Bagh is in which Punjab district?",
+      "options": [
+        "Tarn Taran",
+        "Ferozepur",
+        "Gurdaspur",
+        "Amritsar"
+      ],
+      "explanation": "Jallianwala Bagh is in Amritsar. The site is a major memorial of India's freedom struggle."
+    },
+    "hi": {
+      "stem": "जलियांवाला बाग किस पंजाब जिले में है?",
+      "options": [
+        "तरनतारन",
+        "फिरोजपुर",
+        "गुरदासपुर",
+        "अमृतसर"
+      ],
+      "explanation": "जलियांवाला बाग अमृतसर में है। यह भारत के स्वतंत्रता संघर्ष का प्रमुख स्मारक स्थल है।"
+    },
+    "pa": {
+      "stem": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੈ। ਇਹ ਭਾਰਤ ਦੇ ਆਜ਼ਾਦੀ ਸੰਘਰਸ਼ ਦਾ ਮੁੱਖ ਯਾਦਗਾਰੀ ਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 181,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-181-R02"
+    ],
+    "aliases": [
+      "QL-181-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Harike Wetland lies downstream of the confluence of which two rivers?",
+      "options": [
+        "Sutlej and Ghaggar",
+        "Beas and Sutlej",
+        "Ravi and Beas",
+        "Ravi and Sutlej"
+      ],
+      "explanation": "Harike Wetland lies around the meeting of the Beas and Sutlej. The sanctuary extends across Tarn Taran, Ferozepur and Kapurthala districts."
+    },
+    "hi": {
+      "stem": "हरिके आर्द्रभूमि किन दो नदियों के संगम के नीचे स्थित है?",
+      "options": [
+        "सतलुज और घग्गर",
+        "ब्यास और सतलुज",
+        "रावी और ब्यास",
+        "रावी और सतलुज"
+      ],
+      "explanation": "हरिके आर्द्रभूमि ब्यास और सतलुज नदियों के मिलन क्षेत्र में स्थित है। इसका अभयारण्य तरनतारन, फिरोजपुर और कपूरथला जिलों तक फैला है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਜਲਗਾਹ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦੇ ਸੰਗਮ ਨੇੜੇ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ ਅਤੇ ਘੱਗਰ",
+        "ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ",
+        "ਰਾਵੀ ਅਤੇ ਬਿਆਸ",
+        "ਰਾਵੀ ਅਤੇ ਸਤਲੁਜ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਦਰਿਆ ਸਤਲੁਜ ਵਿੱਚ ਆ ਰਲਦਾ ਹੈ। ਹਰੀਕੇ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਤਰਨ ਤਾਰਨ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਅਤੇ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਫੈਲਿਆ ਹੋਇਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 181,
+    "difficulty": "Medium",
+    "sources": [
+      "MTF-023",
+      "MAN"
+    ],
+    "aliases": [
+      "MTF-023",
+      "QL-176-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Match List I with List II and select the correct code.\n\nList I\nA. Jalandhar\nB. Hoshiarpur\nC. Mansa\nD. Fazilka\n\nList II\n1. Wood-inlay craft\n2. Abohar Wildlife Sanctuary\n3. Sports-goods industry\n4. Cotton belt around Bareta",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "Jalandhar manufactures sports goods. Hoshiarpur specialises in wood inlay. Mansa lies in the cotton belt, and Abohar Wildlife Sanctuary is in Fazilka district. Bareta is in Mansa district."
+    },
+    "hi": {
+      "stem": "सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. जालंधर\nB. होशियारपुर\nC. मानसा\nD. फाजिल्का\n\nसूची-2\n1. लकड़ी की जड़ाई\n2. अबोहर वन्यजीव अभयारण्य\n3. खेल-सामान उद्योग\n4. बरेटा के आसपास की कपास पट्टी",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "जालंधर खेल के सामान के लिए और होशियारपुर लकड़ी पर जड़ाई के काम के लिए प्रसिद्ध है। मानसा कपास की पट्टी में है। अबोहर वन्यजीव अभयारण्य फाजिल्का जिले में है। बरेटा मानसा ज़िले में है।"
+    },
+    "pa": {
+      "stem": "ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਜਲੰਧਰ\nB. ਹੁਸ਼ਿਆਰਪੁਰ\nC. ਮਾਨਸਾ\nD. ਫ਼ਾਜ਼ਿਲਕਾ\n\nਸੂਚੀ-2\n1. ਲੱਕੜ ਦੀ ਜੜਾਈ\n2. ਅਬੋਹਰ ਜੰਗਲੀ ਜੀਵ ਅਸਥਾਨ\n3. ਖੇਡਾਂ ਦਾ ਸਾਮਾਨ ਬਣਾਉਣ ਵਾਲਾ ਉਦਯੋਗ\n4. ਬਰੇਟਾ ਨੇੜਲੀ ਨਰਮਾ ਪੱਟੀ",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "ਜਲੰਧਰ ਖੇਡਾਂ ਦੇ ਸਾਮਾਨ ਅਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਲੱਕੜ ਉੱਤੇ ਜੜਾਈ ਦੇ ਕੰਮ ਲਈ ਮਸ਼ਹੂਰ ਹਨ। ਮਾਨਸਾ ਕਪਾਹ ਦੀ ਪੱਟੀ ਵਿੱਚ ਪੈਂਦਾ ਹੈ। ਅਬੋਹਰ ਦਾ ਜੰਗਲੀ ਜੀਵ ਅਸਥਾਨ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਬਰੇਟਾ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-024"
+    ],
+    "aliases": [
+      "MTF-024"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Match List I with List II and select the correct code.\n\nList I\nA. Ludhiana\nB. S.A.S. Nagar\nC. Kapurthala\nD. Patiala\n\nList II\n1. Pushpa Gujral Science City\n2. IISER Mohali\n3. Netaji Subhas National Institute of Sports\n4. Punjab Agricultural University",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "explanation": "Punjab Agricultural University is in Ludhiana, IISER Mohali in S.A.S. Nagar, Pushpa Gujral Science City in Kapurthala and the National Institute of Sports in Patiala."
+    },
+    "hi": {
+      "stem": "सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. लुधियाना\nB. एस.ए.एस. नगर\nC. कपूरथला\nD. पटियाला\n\nसूची-2\n1. पुष्पा गुजराल साइंस सिटी\n2. आईआईएसईआर मोहाली\n3. नेताजी सुभाष राष्ट्रीय खेल संस्थान\n4. पंजाब कृषि विश्वविद्यालय",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "explanation": "पंजाब कृषि विश्वविद्यालय लुधियाना, आईआईएसईआर मोहाली एस.ए.एस. नगर, पुष्पा गुजराल साइंस सिटी कपूरथला और राष्ट्रीय खेल संस्थान पटियाला में है।"
+    },
+    "pa": {
+      "stem": "ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਲੁਧਿਆਣਾ\nB. ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ\nC. ਕਪੂਰਥਲਾ\nD. ਪਟਿਆਲਾ\n\nਸੂਚੀ-2\n1. ਪੁਸ਼ਪਾ ਗੁਜਰਾਲ ਸਾਇੰਸ ਸਿਟੀ\n2. ਆਈਆਈਐੱਸਈਆਰ ਮੁਹਾਲੀ\n3. ਨੇਤਾਜੀ ਸੁਭਾਸ਼ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ\n4. ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-4, C-3, D-1",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-2, C-3, D-1"
+      ],
+      "explanation": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਲੁਧਿਆਣਾ ਵਿੱਚ ਹੈ। ਆਈਆਈਐੱਸਈਆਰ ਮੁਹਾਲੀ ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਪੁਸ਼ਪਾ ਗੁਜਰਾਲ ਸਾਇੰਸ ਸਿਟੀ ਕਪੂਰਥਲਾ ਵਿੱਚ ਅਤੇ ਨੇਤਾਜੀ ਸੁਭਾਸ਼ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਪਟਿਆਲਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 181,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-059"
+    ],
+    "aliases": [
+      "GAP-059"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where was Batukeshwar Dutt cremated in accordance with his last wish?",
+      "options": [
+        "Sarabha",
+        "Sunam",
+        "Khatkar Kalan",
+        "Hussainiwala"
+      ],
+      "explanation": "Dutt died in Delhi in 1965. He had asked to be cremated at Hussainiwala, the cremation site of Bhagat Singh, Rajguru and Sukhdev."
+    },
+    "hi": {
+      "stem": "बटुकेश्वर दत्त की अंतिम इच्छा के अनुसार उनका अंतिम संस्कार कहाँ किया गया था?",
+      "options": [
+        "सराभा",
+        "सुनाम",
+        "खटकड़ कलाँ",
+        "हुसैनीवाला"
+      ],
+      "explanation": "बटुकेश्वर दत्त का निधन 1965 में दिल्ली में हुआ था। उनकी इच्छा के अनुसार उनका अंतिम संस्कार हुसैनीवाला में किया गया।"
+    },
+    "pa": {
+      "stem": "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਦੀ ਅੰਤਿਮ ਇੱਛਾ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਕਿੱਥੇ ਕੀਤਾ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਸਰਾਭਾ",
+        "ਸੁਨਾਮ",
+        "ਖਟਕੜ ਕਲਾਂ",
+        "ਹੁਸੈਨੀਵਾਲਾ"
+      ],
+      "explanation": "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਦਾ ਦਿਹਾਂਤ 1965 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਹੋਇਆ ਸੀ। ਉਨ੍ਹਾਂ ਦੀ ਇੱਛਾ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਹੁਸੈਨੀਵਾਲਾ ਵਿਖੇ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1027"
+    ],
+    "aliases": [
+      "GAP-1027"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which districts contain Sadiq and Zira, respectively?",
+      "options": [
+        "Ferozepur – Faridkot",
+        "Faridkot – Ferozepur",
+        "Sri Muktsar Sahib – Ferozepur",
+        "Faridkot – Moga"
+      ],
+      "explanation": "Sadiq and Jaitu are in Faridkot district. Zira is in Ferozepur district."
+    },
+    "hi": {
+      "stem": "सादिक और जीरा क्रमशः किन जिलों में हैं?",
+      "options": [
+        "फिरोजपुर – फरीदकोट",
+        "फरीदकोट – फिरोजपुर",
+        "श्री मुक्तसर साहिब – फिरोजपुर",
+        "फरीदकोट – मोगा"
+      ],
+      "explanation": "सादिक और जैतो फरीदकोट जिले में हैं। जीरा फिरोजपुर जिले में है।"
+    },
+    "pa": {
+      "stem": "ਸਾਦਿਕ ਅਤੇ ਜ਼ੀਰਾ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ – ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਰੀਦਕੋਟ – ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ – ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਫ਼ਰੀਦਕੋਟ – ਮੋਗਾ"
+      ],
+      "explanation": "ਸਾਦਿਕ ਅਤੇ ਜੈਤੋ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਜ਼ੀਰਾ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 179,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1045"
+    ],
+    "aliases": [
+      "GAP-1045"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Malout and Jalalabad (West) lie in which districts, respectively?",
+      "options": [
+        "Sri Muktsar Sahib – Fazilka",
+        "Sri Muktsar Sahib – Faridkot",
+        "Fazilka – Sri Muktsar Sahib",
+        "Bathinda – Fazilka"
+      ],
+      "explanation": "Malout and Gidderbaha are in Sri Muktsar Sahib district. Jalalabad is in Fazilka district."
+    },
+    "hi": {
+      "stem": "मलोट और जलालाबाद (पश्चिम) क्रमशः किन जिलों में हैं?",
+      "options": [
+        "श्री मुक्तसर साहिब – फाजिल्का",
+        "श्री मुक्तसर साहिब – फरीदकोट",
+        "फाजिल्का – श्री मुक्तसर साहिब",
+        "बठिंडा – फाजिल्का"
+      ],
+      "explanation": "मलोट और गिद्दड़बाहा श्री मुक्तसर साहिब जिले में हैं। जलालाबाद फाजिल्का जिले में है।"
+    },
+    "pa": {
+      "stem": "ਮਲੋਟ ਅਤੇ ਜਲਾਲਾਬਾਦ (ਪੱਛਮੀ) ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਪੈਂਦੇ ਹਨ?",
+      "options": [
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ – ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ – ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ – ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ – ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਮਲੋਟ ਅਤੇ ਗਿੱਦੜਬਾਹਾ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਜਲਾਲਾਬਾਦ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R02"
+    ],
+    "aliases": [
+      "QL-182-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city is the Rajiv Gandhi National University of Law?",
+      "options": [
+        "Amritsar",
+        "Ludhiana",
+        "Patiala",
+        "Jalandhar"
+      ],
+      "explanation": "This national law university was set up by a Punjab law of 2006."
+    },
+    "hi": {
+      "stem": "राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय किस शहर में है?",
+      "options": [
+        "अमृतसर",
+        "लुधियाना",
+        "पटियाला",
+        "जालंधर"
+      ],
+      "explanation": "यह राष्ट्रीय विधि विश्वविद्यालय पंजाब के 2006 के कानून के तहत बना।"
+    },
+    "pa": {
+      "stem": "ਰਾਜੀਵ ਗਾਂਧੀ ਕੌਮੀ ਕਾਨੂੰਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਇਹ ਕੌਮੀ ਕਾਨੂੰਨ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬ ਦੇ 2006 ਦੇ ਕਾਨੂੰਨ ਅਧੀਨ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R03"
+    ],
+    "aliases": [
+      "QL-182-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which institution of Longowal in Sangrur district is a deemed university for engineering?",
+      "options": [
+        "NIPER",
+        "SLIET",
+        "IISER",
+        "Thapar Institute"
+      ],
+      "explanation": "The Sant Longowal Institute of Engineering and Technology was set up by the Central Government in memory of Sant Harchand Singh Longowal."
+    },
+    "hi": {
+      "stem": "संगरूर जिले के लोंगोवाल में इंजीनियरिंग का कौन-सा मानित विश्वविद्यालय है?",
+      "options": [
+        "नाइपर",
+        "स्लाइट",
+        "आइसर",
+        "थापर संस्थान"
+      ],
+      "explanation": "संत लोंगोवाल इंजीनियरिंग एवं प्रौद्योगिकी संस्थान को केंद्र सरकार ने संत हरचंद सिंह लोंगोवाल की याद में स्थापित किया।"
+    },
+    "pa": {
+      "stem": "ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲੌਂਗੋਵਾਲ ਵਿੱਚ ਇੰਜੀਨੀਅਰਿੰਗ ਦੀ ਕਿਹੜੀ ਡੀਮਡ ਯੂਨੀਵਰਸਿਟੀ ਹੈ?",
+      "options": [
+        "ਨਾਈਪਰ",
+        "ਸਲਾਈਟ",
+        "ਆਈਸਰ",
+        "ਥਾਪਰ ਸੰਸਥਾਨ"
+      ],
+      "explanation": "ਸੰਤ ਲੌਂਗੋਵਾਲ ਇੰਜੀਨੀਅਰਿੰਗ ਅਤੇ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਨੂੰ ਕੇਂਦਰ ਸਰਕਾਰ ਨੇ ਸੰਤ ਹਰਚੰਦ ਸਿੰਘ ਲੌਂਗੋਵਾਲ ਦੀ ਯਾਦ ਵਿੱਚ ਕਾਇਮ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R04"
+    ],
+    "aliases": [
+      "QL-182-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city of Punjab has a campus of the Indian School of Business?",
+      "options": [
+        "Amritsar",
+        "Jalandhar",
+        "Ludhiana",
+        "S.A.S. Nagar (Mohali)"
+      ],
+      "explanation": "The school's second campus, after Hyderabad, opened at Mohali in 2012."
+    },
+    "hi": {
+      "stem": "पंजाब के किस शहर में इंडियन स्कूल ऑफ बिजनेस का परिसर है?",
+      "options": [
+        "अमृतसर",
+        "जालंधर",
+        "लुधियाना",
+        "एस.ए.एस. नगर (मोहाली)"
+      ],
+      "explanation": "हैदराबाद के बाद इस संस्थान का दूसरा परिसर 2012 में मोहाली में खुला।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਇੰਡੀਅਨ ਸਕੂਲ ਆਫ਼ ਬਿਜ਼ਨਸ ਦਾ ਕੈਂਪਸ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)"
+      ],
+      "explanation": "ਹੈਦਰਾਬਾਦ ਤੋਂ ਬਾਅਦ ਇਸ ਸੰਸਥਾ ਦਾ ਦੂਜਾ ਕੈਂਪਸ 2012 ਵਿੱਚ ਮੋਹਾਲੀ ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R05"
+    ],
+    "aliases": [
+      "QL-182-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which city is the Jagat Guru Nanak Dev Punjab State Open University?",
+      "options": [
+        "Patiala",
+        "Bathinda",
+        "Jalandhar",
+        "Amritsar"
+      ],
+      "explanation": "Punjab set up this open and distance learning university in 2019, the 550th birth anniversary year of Guru Nanak Dev."
+    },
+    "hi": {
+      "stem": "जगत गुरु नानक देव पंजाब राज्य मुक्त विश्वविद्यालय किस शहर में है?",
+      "options": [
+        "पटियाला",
+        "बठिंडा",
+        "जालंधर",
+        "अमृतसर"
+      ],
+      "explanation": "पंजाब ने दूरस्थ शिक्षा का यह विश्वविद्यालय 2019 में, गुरु नानक देव के 550वें प्रकाश वर्ष में स्थापित किया।"
+    },
+    "pa": {
+      "stem": "ਜਗਤ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਪੰਜਾਬ ਰਾਜ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੇ ਦੂਰਵਰਤੀ ਸਿੱਖਿਆ ਦੀ ਇਹ ਯੂਨੀਵਰਸਿਟੀ 2019 ਵਿੱਚ, ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ 550ਵੇਂ ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹੇ ਵਿੱਚ ਕਾਇਮ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-182-R06"
+    ],
+    "aliases": [
+      "QL-182-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which city is the Punjab Public School, a well-known residential school opened in 1960?",
+      "options": [
+        "Kapurthala",
+        "Malerkotla",
+        "Faridkot",
+        "Nabha"
+      ],
+      "explanation": "Nabha, once a princely capital, is now in Patiala district."
+    },
+    "hi": {
+      "stem": "1960 में खुला प्रसिद्ध आवासीय विद्यालय पंजाब पब्लिक स्कूल किस शहर में है?",
+      "options": [
+        "कपूरथला",
+        "मलेरकोटला",
+        "फरीदकोट",
+        "नाभा"
+      ],
+      "explanation": "कभी रियासत की राजधानी रहा नाभा अब पटियाला जिले में है।"
+    },
+    "pa": {
+      "stem": "1960 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਮਸ਼ਹੂਰ ਰਿਹਾਇਸ਼ੀ ਸਕੂਲ ਪੰਜਾਬ ਪਬਲਿਕ ਸਕੂਲ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਨਾਭਾ"
+      ],
+      "explanation": "ਕਦੇ ਰਿਆਸਤ ਦੀ ਰਾਜਧਾਨੀ ਰਿਹਾ ਨਾਭਾ ਹੁਣ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 401,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "LPA"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "At which Punjab town did the land port serving the Kartarpur Corridor open in November 2019?",
+      "options": [
+        "Dera Baba Nanak",
+        "Hussainiwala",
+        "Sadqi",
+        "Attari"
+      ],
+      "explanation": "The Dera Baba Nanak terminal in Gurdaspur district opened on 9 November 2019 for pilgrims going to Kartarpur Sahib."
+    },
+    "hi": {
+      "stem": "नवंबर 2019 में करतारपुर गलियारे का भूमि बंदरगाह पंजाब के किस नगर में खुला?",
+      "options": [
+        "डेरा बाबा नानक",
+        "हुसैनीवाला",
+        "सादकी",
+        "अटारी"
+      ],
+      "explanation": "गुरदासपुर ज़िले में डेरा बाबा नानक टर्मिनल 9 नवंबर 2019 को करतारपुर साहिब जाने वाले श्रद्धालुओं के लिए खुला।"
+    },
+    "pa": {
+      "stem": "ਨਵੰਬਰ 2019 ਵਿੱਚ ਕਰਤਾਰਪੁਰ ਲਾਂਘੇ ਦਾ ਯਾਤਰੀ ਟਰਮੀਨਲ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ?",
+      "options": [
+        "ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ",
+        "ਹੁਸੈਨੀਵਾਲਾ",
+        "ਸਾਦਕੀ",
+        "ਅਟਾਰੀ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਟਰਮੀਨਲ 9 ਨਵੰਬਰ 2019 ਨੂੰ ਕਰਤਾਰਪੁਰ ਸਾਹਿਬ ਜਾਣ ਵਾਲੀ ਸੰਗਤ ਲਈ ਖੁੱਲ੍ਹਿਆ।"
+    }
+  },
+  {
+    "id": 402,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "GSP"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Near which town of Majha is Achaleshwar Dham situated?",
+      "options": [
+        "Phillaur",
+        "Batala",
+        "Dhar Kalan",
+        "Ajnala"
+      ],
+      "explanation": "Achaleshwar Dham stands near Batala in Gurdaspur district, opposite the historic gurdwara at Achal."
+    },
+    "hi": {
+      "stem": "माझा के किस नगर के पास अचलेश्वर धाम है?",
+      "options": [
+        "फिल्लौर",
+        "बटाला",
+        "धार कलाँ",
+        "अजनाला"
+      ],
+      "explanation": "अचलेश्वर धाम गुरदासपुर ज़िले में बटाला के पास अचल के ऐतिहासिक गुरुद्वारे के सामने है।"
+    },
+    "pa": {
+      "stem": "ਮਾਝੇ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਅਚਲੇਸ਼ਵਰ ਧਾਮ ਹੈ?",
+      "options": [
+        "ਫਿਲੌਰ",
+        "ਬਟਾਲਾ",
+        "ਧਾਰ ਕਲਾਂ",
+        "ਅਜਨਾਲਾ"
+      ],
+      "explanation": "ਅਚਲੇਸ਼ਵਰ ਧਾਮ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਬਟਾਲਾ ਨੇੜੇ ਅੱਚਲ ਦੇ ਇਤਿਹਾਸਕ ਗੁਰਦੁਆਰੇ ਸਾਹਮਣੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 403,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "TT"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which district of Majha is home to Gurdwara Bir Baba Budha Sahib?",
+      "options": [
+        "Pathankot",
+        "Gurdaspur",
+        "Tarn Taran",
+        "Amritsar"
+      ],
+      "explanation": "Bir Baba Budha Sahib and Goindwal Sahib are both in Tarn Taran district."
+    },
+    "hi": {
+      "stem": "गुरुद्वारा बीड़ बाबा बुड्ढा साहिब माझा के किस ज़िले में है?",
+      "options": [
+        "पठानकोट",
+        "गुरदासपुर",
+        "तरनतारन",
+        "अमृतसर"
+      ],
+      "explanation": "बीड़ बाबा बुड्ढा साहिब और गोइंदवाल साहिब दोनों तरनतारन ज़िले में हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦੁਆਰਾ ਬੀੜ ਬਾਬਾ ਬੁੱਢਾ ਸਾਹਿਬ ਮਾਝੇ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਬੀੜ ਬਾਬਾ ਬੁੱਢਾ ਸਾਹਿਬ ਅਤੇ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਦੋਵੇਂ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 404,
+    "ql": 175,
+    "difficulty": "Medium",
+    "sources": [
+      "IIM"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year was the Indian Institute of Management at Amritsar formally established?",
+      "options": [
+        "2008",
+        "2009",
+        "2019",
+        "2015"
+      ],
+      "explanation": "IIM Amritsar was formally set up on 27 July 2015 as a third-generation IIM."
+    },
+    "hi": {
+      "stem": "अमृतसर में भारतीय प्रबंध संस्थान की औपचारिक स्थापना किस वर्ष हुई?",
+      "options": [
+        "2008",
+        "2009",
+        "2019",
+        "2015"
+      ],
+      "explanation": "आईआईएम अमृतसर की स्थापना 27 जुलाई 2015 को तीसरी पीढ़ी के आईआईएम के रूप में हुई।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਭਾਰਤੀ ਪ੍ਰਬੰਧਨ ਸੰਸਥਾ ਦੀ ਰਸਮੀ ਸਥਾਪਨਾ ਕਿਸ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "2008",
+        "2009",
+        "2019",
+        "2015"
+      ],
+      "explanation": "ਆਈਆਈਐੱਮ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸਥਾਪਨਾ 27 ਜੁਲਾਈ 2015 ਨੂੰ ਤੀਜੀ ਪੀੜ੍ਹੀ ਦੇ ਆਈਆਈਐੱਮ ਵਜੋਂ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 405,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "NIT"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "When did the institution now known as Dr B. R. Ambedkar NIT Jalandhar begin as a Regional Engineering College?",
+      "options": [
+        "1988",
+        "1987",
+        "2002",
+        "1997"
+      ],
+      "explanation": "The college opened in 1987 and obtained NIT status in 2002."
+    },
+    "hi": {
+      "stem": "आज डॉ. बी. आर. आंबेडकर एनआईटी जालंधर कहलाने वाला संस्थान क्षेत्रीय इंजीनियरिंग कॉलेज के रूप में कब शुरू हुआ?",
+      "options": [
+        "1988",
+        "1987",
+        "2002",
+        "1997"
+      ],
+      "explanation": "कॉलेज 1987 में खुला और 2002 में इसे एनआईटी का दर्जा मिला।"
+    },
+    "pa": {
+      "stem": "ਅੱਜ ਡਾ. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਐੱਨਆਈਟੀ ਜਲੰਧਰ ਵਜੋਂ ਜਾਣੀ ਜਾਂਦੀ ਸੰਸਥਾ ਖੇਤਰੀ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਲਜ ਵਜੋਂ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+      "options": [
+        "1988",
+        "1987",
+        "2002",
+        "1997"
+      ],
+      "explanation": "ਕਾਲਜ 1987 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਤੇ 2002 ਵਿੱਚ ਇਸ ਨੂੰ ਐੱਨਆਈਟੀ ਦਾ ਦਰਜਾ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 406,
+    "ql": 176,
+    "difficulty": "Medium",
+    "sources": [
+      "HOS"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which village supplied the Hoshiarpur Archaeological Museum with sculptures of the Gurjara-Pratihara and Paramara periods?",
+      "options": [
+        "Phillaur",
+        "Sultanpur Lodhi",
+        "Dholbaha",
+        "Khatkar Kalan"
+      ],
+      "explanation": "Sculptures found around Dholbaha brought the village’s archaeological importance to light."
+    },
+    "hi": {
+      "stem": "होशियारपुर पुरातत्व संग्रहालय में रखी गुर्जर-प्रतिहार और परमार काल की मूर्तियाँ किस गाँव से मिलीं?",
+      "options": [
+        "फिल्लौर",
+        "सुल्तानपुर लोधी",
+        "ढोलबाहा",
+        "खटकड़ कलाँ"
+      ],
+      "explanation": "ढोलबाहा के आसपास मिली मूर्तियों से गाँव के पुरातात्विक महत्त्व का पता चला।"
+    },
+    "pa": {
+      "stem": "ਹੁਸ਼ਿਆਰਪੁਰ ਦੇ ਪੁਰਾਤੱਤਵ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਰੱਖੀਆਂ ਗੁਰਜਰ-ਪ੍ਰਤੀਹਾਰ ਅਤੇ ਪਰਮਾਰ ਕਾਲ ਦੀਆਂ ਮੂਰਤੀਆਂ ਕਿਹੜੇ ਪਿੰਡ ਤੋਂ ਮਿਲੀਆਂ?",
+      "options": [
+        "ਫਿਲੌਰ",
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ",
+        "ਢੋਲਬਾਹਾ",
+        "ਖਟਕੜ ਕਲਾਂ"
+      ],
+      "explanation": "ਢੋਲਬਾਹਾ ਨੇੜੇ ਮਿਲੀਆਂ ਮੂਰਤੀਆਂ ਤੋਂ ਪਿੰਡ ਦੀ ਪੁਰਾਤੱਤਵ ਮਹੱਤਤਾ ਦਾ ਪਤਾ ਲੱਗਿਆ।"
+    }
+  },
+  {
+    "id": 407,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "MAL"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which former princely capital contains both Mubarak Manzil and the remains of Rehmatgarh Fort?",
+      "options": [
+        "Patiala",
+        "Barnala",
+        "Sangrur",
+        "Malerkotla"
+      ],
+      "explanation": "Malerkotla’s nineteenth-century Mubarak Manzil reflects European architecture. Rehmatgarh housed the Nawab’s court."
+    },
+    "hi": {
+      "stem": "किस पूर्व रियासती राजधानी में मुबारक मंज़िल और रहमतगढ़ किले के अवशेष दोनों हैं?",
+      "options": [
+        "पटियाला",
+        "बरनाला",
+        "संगरूर",
+        "मलेरकोटला"
+      ],
+      "explanation": "मालेरकोटला की उन्नीसवीं सदी की मुबारक मंज़िल में यूरोपीय शैली दिखती है। रहमतगढ़ में नवाब का दरबार था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਸਾਬਕਾ ਰਿਆਸਤੀ ਰਾਜਧਾਨੀ ਵਿੱਚ ਮੁਬਾਰਕ ਮੰਜ਼ਿਲ ਅਤੇ ਰਹਿਮਤਗੜ੍ਹ ਕਿਲ੍ਹੇ ਦੇ ਅਵਸ਼ੇਸ਼ ਦੋਵੇਂ ਹਨ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਬਰਨਾਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਮਾਲੇਰਕੋਟਲਾ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲਾ ਦੀ ਉੱਨੀਵੀਂ ਸਦੀ ਦੀ ਮੁਬਾਰਕ ਮੰਜ਼ਿਲ ਵਿੱਚ ਯੂਰਪੀ ਸ਼ੈਲੀ ਝਲਕਦੀ ਹੈ। ਰਹਿਮਤਗੜ੍ਹ ਵਿੱਚ ਨਵਾਬ ਦਾ ਦਰਬਾਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 408,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "MAL"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "During whose reign was Mubarak Manzil built in Malerkotla?",
+      "options": [
+        "Nawab Ahmad Ali Khan",
+        "Nawab Sikandar Ali Khan",
+        "Nawab Iftikhar Ali Khan",
+        "Nawab Rahmat Ali Khan"
+      ],
+      "explanation": "Mubarak Manzil dates to Ahmad Ali Khan’s reign. Rahmat Ali Khan built Rehmatgarh Fort."
+    },
+    "hi": {
+      "stem": "मालेरकोटला में मुबारक मंज़िल किसके शासनकाल में बनी?",
+      "options": [
+        "नवाब अहमद अली ख़ान",
+        "नवाब सिकंदर अली ख़ान",
+        "नवाब इफ़्तिख़ार अली ख़ान",
+        "नवाब रहमत अली ख़ान"
+      ],
+      "explanation": "मुबारक मंज़िल अहमद अली ख़ान के समय की है। रहमत अली ख़ान ने रहमतगढ़ किला बनवाया।"
+    },
+    "pa": {
+      "stem": "ਮਾਲੇਰਕੋਟਲਾ ਵਿੱਚ ਮੁਬਾਰਕ ਮੰਜ਼ਿਲ ਕਿਸ ਦੇ ਰਾਜ ਵੇਲੇ ਬਣੀ?",
+      "options": [
+        "ਨਵਾਬ ਅਹਿਮਦ ਅਲੀ ਖ਼ਾਨ",
+        "ਨਵਾਬ ਸਿਕੰਦਰ ਅਲੀ ਖ਼ਾਨ",
+        "ਨਵਾਬ ਇਫ਼ਤਿਖ਼ਾਰ ਅਲੀ ਖ਼ਾਨ",
+        "ਨਵਾਬ ਰਹਿਮਤ ਅਲੀ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਮੁਬਾਰਕ ਮੰਜ਼ਿਲ ਅਹਿਮਦ ਅਲੀ ਖ਼ਾਨ ਦੇ ਸਮੇਂ ਦੀ ਹੈ। ਰਹਿਮਤ ਅਲੀ ਖ਼ਾਨ ਨੇ ਰਹਿਮਤਗੜ੍ਹ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ।"
+    }
+  },
+  {
+    "id": 409,
+    "ql": 177,
+    "difficulty": "Medium",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which village in Ludhiana district was home to Flying Officer Nirmal Jit Singh Sekhon?",
+      "options": [
+        "Khatkar Kalan",
+        "Isewal",
+        "Sehna",
+        "Mahla Kalan"
+      ],
+      "explanation": "Sekhon belonged to Isewal. He defended Srinagar airfield in December 1971."
+    },
+    "hi": {
+      "stem": "लुधियाना ज़िले का कौन सा गाँव फ़्लाइंग ऑफ़िसर निर्मलजीत सिंह सेखों का पैतृक गाँव था?",
+      "options": [
+        "खटकड़ कलाँ",
+        "ईसेवाल",
+        "शहना",
+        "महला कलाँ"
+      ],
+      "explanation": "सेखों ईसेवाल के थे। दिसंबर 1971 में उन्होंने श्रीनगर हवाई अड्डे की रक्षा की।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਪਿੰਡ ਫਲਾਇੰਗ ਅਫ਼ਸਰ ਨਿਰਮਲਜੀਤ ਸਿੰਘ ਸੇਖੋਂ ਦਾ ਜੱਦੀ ਪਿੰਡ ਸੀ?",
+      "options": [
+        "ਖਟਕੜ ਕਲਾਂ",
+        "ਈਸੇਵਾਲ",
+        "ਸ਼ਹਿਣਾ",
+        "ਮਹਲਾ ਕਲਾਂ"
+      ],
+      "explanation": "ਸੇਖੋਂ ਈਸੇਵਾਲ ਦੇ ਸਨ। ਦਸੰਬਰ 1971 ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਸ੍ਰੀਨਗਰ ਹਵਾਈ ਅੱਡੇ ਦੀ ਰਾਖੀ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 410,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "SAN"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which block on the Ludhiana–Chandigarh road is Sanghol Museum located?",
+      "options": [
+        "Amloh",
+        "Khamano",
+        "Dera Bassi",
+        "Bassi Pathana"
+      ],
+      "explanation": "Sanghol lies in Khamano block of Fatehgarh Sahib district. The museum preserves local excavation finds."
+    },
+    "hi": {
+      "stem": "लुधियाना–चंडीगढ़ मार्ग पर संघोल संग्रहालय किस ब्लॉक में है?",
+      "options": [
+        "अमलोह",
+        "खमाणों",
+        "डेराबस्सी",
+        "बस्सी पठाना"
+      ],
+      "explanation": "संघोल फ़तेहगढ़ साहिब ज़िले के खमाणों ब्लॉक में है। संग्रहालय में स्थानीय खुदाई से मिली वस्तुएँ हैं।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ–ਚੰਡੀਗੜ੍ਹ ਸੜਕ ਉੱਤੇ ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ ਕਿਹੜੇ ਬਲਾਕ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅਮਲੋਹ",
+        "ਖਮਾਣੋਂ",
+        "ਡੇਰਾਬੱਸੀ",
+        "ਬੱਸੀ ਪਠਾਣਾਂ"
+      ],
+      "explanation": "ਸੰਘੋਲ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਦੇ ਖਮਾਣੋਂ ਬਲਾਕ ਵਿੱਚ ਹੈ। ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਸਥਾਨਕ ਖੁਦਾਈ ਦੀਆਂ ਵਸਤਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 411,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "ROP"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year did the archaeological museum at Ropar open to the public?",
+      "options": [
+        "1990",
+        "1987",
+        "1998",
+        "2008"
+      ],
+      "explanation": "The museum opened in 1998. Its collection traces local settlement from Harappan to medieval times."
+    },
+    "hi": {
+      "stem": "रोपड़ का पुरातत्व संग्रहालय जनता के लिए किस वर्ष खुला?",
+      "options": [
+        "1990",
+        "1987",
+        "1998",
+        "2008"
+      ],
+      "explanation": "संग्रहालय 1998 में खुला। इसका संग्रह हड़प्पा काल से मध्यकाल तक की स्थानीय बसावट दिखाता है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਦਾ ਪੁਰਾਤੱਤਵ ਅਜਾਇਬ ਘਰ ਲੋਕਾਂ ਲਈ ਕਿਸ ਸਾਲ ਖੁੱਲ੍ਹਿਆ?",
+      "options": [
+        "1990",
+        "1987",
+        "1998",
+        "2008"
+      ],
+      "explanation": "ਅਜਾਇਬ ਘਰ 1998 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ। ਇਸ ਦਾ ਸੰਗ੍ਰਹਿ ਹੜੱਪਾ ਕਾਲ ਤੋਂ ਮੱਧਕਾਲ ਤੱਕ ਦੀ ਸਥਾਨਕ ਵਸੋਂ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 412,
+    "ql": 178,
+    "difficulty": "Medium",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Outside which gate of old Patiala did Maharaja Rajindera Singh lay out the Baradari Gardens?",
+      "options": [
+        "Sunami Gate",
+        "Sirhindi Gate",
+        "Lahori Gate",
+        "Sheranwala Gate"
+      ],
+      "explanation": "The gardens surround Baradari Palace just outside Sheranwala Gate on the northern side of the old city."
+    },
+    "hi": {
+      "stem": "महाराजा राजिंदर सिंह ने पुराने पटियाला के किस द्वार के बाहर बारादरी बाग लगवाया?",
+      "options": [
+        "सुनामी गेट",
+        "सरहिंदी गेट",
+        "लाहौरी गेट",
+        "शेरांवाला गेट"
+      ],
+      "explanation": "बाग पुराने शहर के उत्तर में शेरांवाला गेट के बाहर बारादरी महल को घेरे हुए है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਾਜਿੰਦਰ ਸਿੰਘ ਨੇ ਪੁਰਾਣੇ ਪਟਿਆਲਾ ਦੇ ਕਿਹੜੇ ਦਰਵਾਜ਼ੇ ਦੇ ਬਾਹਰ ਬਾਰਾਂਦਰੀ ਬਾਗ਼ ਲਗਵਾਇਆ?",
+      "options": [
+        "ਸੁਨਾਮੀ ਗੇਟ",
+        "ਸਰਹਿੰਦੀ ਗੇਟ",
+        "ਲਾਹੌਰੀ ਗੇਟ",
+        "ਸ਼ੇਰਾਂਵਾਲਾ ਗੇਟ"
+      ],
+      "explanation": "ਬਾਗ਼ ਪੁਰਾਣੇ ਸ਼ਹਿਰ ਦੇ ਉੱਤਰ ਵੱਲ ਸ਼ੇਰਾਂਵਾਲਾ ਗੇਟ ਦੇ ਬਾਹਰ ਬਾਰਾਂਦਰੀ ਮਹਿਲ ਦੁਆਲੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 413,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "MAN"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which of these places in Mansa district is a tehsil rather than a sub-tehsil?",
+      "options": [
+        "Joga",
+        "Jhunir",
+        "Budhlada",
+        "Bhikhi"
+      ],
+      "explanation": "Budhlada is a tehsil. The district lists Jhunir, Bhikhi and Joga as sub-tehsils."
+    },
+    "hi": {
+      "stem": "मानसा ज़िले में इनमें से कौन सा स्थान उपतहसील की बजाय तहसील है?",
+      "options": [
+        "जोगा",
+        "झुनीर",
+        "बुढलाडा",
+        "भीखी"
+      ],
+      "explanation": "बुढलाडा तहसील है। ज़िले की सूची में झुनीर, भीखी और जोगा उपतहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਥਾਂ ਸਬ-ਤਹਿਸੀਲ ਦੀ ਬਜਾਏ ਤਹਿਸੀਲ ਹੈ?",
+      "options": [
+        "ਜੋਗਾ",
+        "ਝੁਨੀਰ",
+        "ਬੁਢਲਾਡਾ",
+        "ਭੀਖੀ"
+      ],
+      "explanation": "ਬੁਢਲਾਡਾ ਤਹਿਸੀਲ ਹੈ। ਜ਼ਿਲ੍ਹੇ ਦੀ ਸੂਚੀ ਵਿੱਚ ਝੁਨੀਰ, ਭੀਖੀ ਤੇ ਜੋਗਾ ਸਬ-ਤਹਿਸੀਲਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 414,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "FAZ"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which memorial near Fazilka honours the soldiers who died in the 1971 war?",
+      "options": [
+        "Ferozeshah",
+        "Sadqi",
+        "Hussainiwala",
+        "Asafwala"
+      ],
+      "explanation": "Asafwala’s memorial and war museum are about seven kilometres from Fazilka town."
+    },
+    "hi": {
+      "stem": "फ़ाज़िल्का के पास कौन सा स्मारक 1971 के युद्ध के शहीद सैनिकों की याद में है?",
+      "options": [
+        "फ़िरोज़शाह",
+        "सादकी",
+        "हुसैनीवाला",
+        "आसफ़वाला"
+      ],
+      "explanation": "आसफ़वाला का स्मारक और युद्ध संग्रहालय फ़ाज़िल्का शहर से लगभग सात किलोमीटर दूर हैं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਾਜ਼ਿਲਕਾ ਨੇੜੇ ਕਿਹੜੀ ਯਾਦਗਾਰ 1971 ਦੀ ਜੰਗ ਦੇ ਸ਼ਹੀਦ ਸੈਨਿਕਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ",
+        "ਸਾਦਕੀ",
+        "ਹੁਸੈਨੀਵਾਲਾ",
+        "ਆਸਫ਼ਵਾਲਾ"
+      ],
+      "explanation": "ਆਸਫ਼ਵਾਲਾ ਦੀ ਯਾਦਗਾਰ ਤੇ ਜੰਗੀ ਅਜਾਇਬ ਘਰ ਫ਼ਾਜ਼ਿਲਕਾ ਸ਼ਹਿਰ ਤੋਂ ਲਗਭਗ ਸੱਤ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹਨ।"
+    }
+  },
+  {
+    "id": 415,
+    "ql": 179,
+    "difficulty": "Medium",
+    "sources": [
+      "FAR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which city’s Qila Mubarak houses a collection of vintage cars alongside the royal palace and treasury?",
+      "options": [
+        "Faridkot",
+        "Bathinda",
+        "Malerkotla",
+        "Patiala"
+      ],
+      "explanation": "Faridkot’s fort displays cars once owned by its rulers. Patiala and Bathinda also have forts named Qila Mubarak."
+    },
+    "hi": {
+      "stem": "किस शहर के किला मुबारक में शाही महल और ख़ज़ाने के साथ पुरानी कारों का संग्रह है?",
+      "options": [
+        "फरीदकोट",
+        "बठिंडा",
+        "मलेरकोटला",
+        "पटियाला"
+      ],
+      "explanation": "फ़रीदकोट के किले में वहाँ के राजाओं की कारें हैं। पटियाला और बठिंडा में भी किला मुबारक नाम के किले हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਵਿੱਚ ਸ਼ਾਹੀ ਮਹਿਲ ਤੇ ਖ਼ਜ਼ਾਨੇ ਦੇ ਨਾਲ ਪੁਰਾਣੀਆਂ ਕਾਰਾਂ ਦਾ ਸੰਗ੍ਰਹਿ ਹੈ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਬਠਿੰਡਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਫ਼ਰੀਦਕੋਟ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਉੱਥੋਂ ਦੇ ਰਾਜਿਆਂ ਦੀਆਂ ਕਾਰਾਂ ਹਨ। ਪਟਿਆਲਾ ਤੇ ਬਠਿੰਡਾ ਵਿੱਚ ਵੀ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਨਾਂ ਦੇ ਕਿਲ੍ਹੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 416,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "CUP"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "At which village on the Bathinda–Badal road is the Central University of Punjab campus?",
+      "options": [
+        "Virk Kalan",
+        "Ghudda",
+        "Talwandi Sabo",
+        "Maisar Khana"
+      ],
+      "explanation": "The university’s permanent campus is at Ghudda village in Bathinda district."
+    },
+    "hi": {
+      "stem": "बठिंडा–बादल मार्ग पर पंजाब केंद्रीय विश्वविद्यालय का परिसर किस गाँव में है?",
+      "options": [
+        "विर्क कलाँ",
+        "घुद्दा",
+        "तलवंडी साबो",
+        "मैसर खाना"
+      ],
+      "explanation": "विश्वविद्यालय का स्थायी परिसर बठिंडा ज़िले के घुद्दा गाँव में है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ–ਬਾਦਲ ਸੜਕ ਉੱਤੇ ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਕੈਂਪਸ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਵਿਰਕ ਕਲਾਂ",
+        "ਘੁੱਦਾ",
+        "ਤਲਵੰਡੀ ਸਾਬੋ",
+        "ਮਾਈਸਰਖਾਨਾ"
+      ],
+      "explanation": "ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪੱਕਾ ਕੈਂਪਸ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪਿੰਡ ਘੁੱਦਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 417,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "NIP"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under which Union ministry does the Department of Pharmaceuticals overseeing NIPER Mohali function?",
+      "options": [
+        "Health and Family Welfare",
+        "Education",
+        "Chemicals and Fertilizers",
+        "Science and Technology"
+      ],
+      "explanation": "NIPER Mohali is an autonomous institute under the Department of Pharmaceuticals in the Ministry of Chemicals and Fertilizers."
+    },
+    "hi": {
+      "stem": "नाइपर मोहाली की देखरेख करने वाला औषध विभाग किस केंद्रीय मंत्रालय के अधीन है?",
+      "options": [
+        "स्वास्थ्य और परिवार कल्याण",
+        "शिक्षा",
+        "रसायन और उर्वरक",
+        "विज्ञान और प्रौद्योगिकी"
+      ],
+      "explanation": "नाइपर मोहाली रसायन और उर्वरक मंत्रालय के औषध विभाग के अधीन स्वायत्त संस्थान है।"
+    },
+    "pa": {
+      "stem": "ਨਾਈਪਰ ਮੁਹਾਲੀ ਦੀ ਦੇਖਭਾਲ ਕਰਨ ਵਾਲਾ ਦਵਾਈ ਵਿਭਾਗ ਕਿਹੜੇ ਕੇਂਦਰੀ ਮੰਤਰਾਲੇ ਅਧੀਨ ਹੈ?",
+      "options": [
+        "ਸਿਹਤ ਤੇ ਪਰਿਵਾਰ ਭਲਾਈ",
+        "ਸਿੱਖਿਆ",
+        "ਰਸਾਇਣ ਤੇ ਖਾਦਾਂ",
+        "ਵਿਗਿਆਨ ਤੇ ਤਕਨਾਲੋਜੀ"
+      ],
+      "explanation": "ਨਾਈਪਰ ਮੁਹਾਲੀ ਰਸਾਇਣ ਤੇ ਖਾਦਾਂ ਮੰਤਰਾਲੇ ਦੇ ਦਵਾਈ ਵਿਭਾਗ ਅਧੀਨ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰ ਸੰਸਥਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 418,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "PIB"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where in Punjab was the Homi Bhabha Cancer Hospital and Research Centre dedicated to the nation in August 2022?",
+      "options": [
+        "Kharar",
+        "Ghudda",
+        "Sidhuwal",
+        "Mullanpur, New Chandigarh"
+      ],
+      "explanation": "Tata Memorial Centre developed the hospital at Mullanpur in New Chandigarh, SAS Nagar district."
+    },
+    "hi": {
+      "stem": "अगस्त 2022 में पंजाब में होमी भाभा कैंसर अस्पताल एवं अनुसंधान केंद्र का लोकार्पण कहाँ हुआ?",
+      "options": [
+        "खरड़",
+        "घुद्दा",
+        "सिद्धूवाल",
+        "मुल्लांपुर, न्यू चंडीगढ़"
+      ],
+      "explanation": "टाटा मेमोरियल सेंटर ने यह अस्पताल एसएएस नगर ज़िले के न्यू चंडीगढ़ में मुल्लांपुर में बनाया।"
+    },
+    "pa": {
+      "stem": "ਅਗਸਤ 2022 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਹੋਮੀ ਭਾਭਾ ਕੈਂਸਰ ਹਸਪਤਾਲ ਤੇ ਖੋਜ ਕੇਂਦਰ ਕਿੱਥੇ ਲੋਕਾਂ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤਾ ਗਿਆ?",
+      "options": [
+        "ਖਰੜ",
+        "ਘੁੱਦਾ",
+        "ਸਿੱਧੂਵਾਲ",
+        "ਮੁੱਲਾਂਪੁਰ, ਨਵਾਂ ਚੰਡੀਗੜ੍ਹ"
+      ],
+      "explanation": "ਟਾਟਾ ਮੈਮੋਰੀਅਲ ਸੈਂਟਰ ਨੇ ਇਹ ਹਸਪਤਾਲ ਐੱਸਏਐੱਸ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨਵੇਂ ਚੰਡੀਗੜ੍ਹ ਦੇ ਮੁੱਲਾਂਪੁਰ ਵਿੱਚ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 419,
+    "ql": 180,
+    "difficulty": "Medium",
+    "sources": [
+      "BF"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under a Punjab Act of which year was Baba Farid University of Health Sciences established?",
+      "options": [
+        "1998",
+        "1997",
+        "2006",
+        "2009"
+      ],
+      "explanation": "Punjab Act 18 of 1998 established the university at Faridkot."
+    },
+    "hi": {
+      "stem": "किस वर्ष के पंजाब अधिनियम के तहत बाबा फ़रीद स्वास्थ्य विज्ञान विश्वविद्यालय की स्थापना हुई?",
+      "options": [
+        "1998",
+        "1997",
+        "2006",
+        "2009"
+      ],
+      "explanation": "पंजाब के 1998 के अधिनियम संख्या 18 से फ़रीदकोट में विश्वविद्यालय की स्थापना हुई।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਾਲ ਦੇ ਪੰਜਾਬ ਐਕਟ ਅਧੀਨ ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਹੈਲਥ ਸਾਇੰਸਿਜ਼ ਦੀ ਸਥਾਪਨਾ ਹੋਈ?",
+      "options": [
+        "1998",
+        "1997",
+        "2006",
+        "2009"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ 1998 ਦੇ ਐਕਟ ਨੰਬਰ 18 ਰਾਹੀਂ ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ ਯੂਨੀਵਰਸਿਟੀ ਸਥਾਪਿਤ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 420,
+    "ql": 181,
+    "difficulty": "Medium",
+    "sources": [
+      "FER"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which memorial site honours Punjabi soldiers who fought at Mudki, Sabhraon and Chillianwala among other battles?",
+      "options": [
+        "Chappar Chiri",
+        "Asafwala",
+        "Ferozeshah",
+        "Hussainiwala"
+      ],
+      "explanation": "The Anglo-Sikh War Memorial at Ferozeshah commemorates soldiers who fought the British in both Anglo-Sikh wars."
+    },
+    "hi": {
+      "stem": "मुदकी, सभरांव और चिलियाँवाला समेत कई लड़ाइयों में लड़ने वाले पंजाबी सैनिकों का स्मारक कहाँ है?",
+      "options": [
+        "चप्पड़चिड़ी",
+        "आसफ़वाला",
+        "फ़िरोज़शाह",
+        "हुसैनीवाला"
+      ],
+      "explanation": "फ़िरोज़शाह का आंग्ल-सिख युद्ध स्मारक दोनों आंग्ल-सिख युद्धों में अंग्रेज़ों से लड़े सैनिकों की याद में है।"
+    },
+    "pa": {
+      "stem": "ਮੁੱਦਕੀ, ਸਭਰਾਉਂ ਤੇ ਚਿੱਲਿਆਂਵਾਲਾ ਸਮੇਤ ਕਈ ਲੜਾਈਆਂ ਵਿੱਚ ਲੜੇ ਪੰਜਾਬੀ ਸੈਨਿਕਾਂ ਦੀ ਯਾਦਗਾਰ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਚੱਪੜਚਿੜੀ",
+        "ਆਸਫ਼ਵਾਲਾ",
+        "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ",
+        "ਹੁਸੈਨੀਵਾਲਾ"
+      ],
+      "explanation": "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਦੀ ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗੀ ਯਾਦਗਾਰ ਦੋਵਾਂ ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗਾਂ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨਾਲ ਲੜੇ ਸੈਨਿਕਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 421,
+    "ql": 182,
+    "difficulty": "Medium",
+    "sources": [
+      "RG"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "To which village did Rajiv Gandhi National University of Law move from Mahindra Kothi in Patiala?",
+      "options": [
+        "Sidhuwal",
+        "Mullanpur, New Chandigarh",
+        "Nabha",
+        "Ghudda"
+      ],
+      "explanation": "The university began moving to Sidhuwal in 2011 and completed the transfer in 2013."
+    },
+    "hi": {
+      "stem": "राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय पटियाला की महिंद्रा कोठी से किस गाँव में स्थानांतरित हुआ?",
+      "options": [
+        "सिद्धूवाल",
+        "मुल्लांपुर, न्यू चंडीगढ़",
+        "नाभा",
+        "घुद्दा"
+      ],
+      "explanation": "विश्वविद्यालय 2011 में सिद्धूवाल जाना शुरू हुआ और 2013 में स्थानांतरण पूरा हुआ।"
+    },
+    "pa": {
+      "stem": "ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਲਾਅ ਪਟਿਆਲਾ ਦੀ ਮਹਿੰਦਰਾ ਕੋਠੀ ਤੋਂ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਤਬਦੀਲ ਹੋਈ?",
+      "options": [
+        "ਸਿੱਧੂਵਾਲ",
+        "ਮੁੱਲਾਂਪੁਰ, ਨਵਾਂ ਚੰਡੀਗੜ੍ਹ",
+        "ਨਾਭਾ",
+        "ਘੁੱਦਾ"
+      ],
+      "explanation": "ਯੂਨੀਵਰਸਿਟੀ 2011 ਵਿੱਚ ਸਿੱਧੂਵਾਲ ਤਬਦੀਲ ਹੋਣੀ ਸ਼ੁਰੂ ਹੋਈ ਤੇ 2013 ਵਿੱਚ ਇਹ ਕੰਮ ਪੂਰਾ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 422,
+    "ql": 182,
+    "difficulty": "Medium",
+    "sources": [
+      "PSOU"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did the Act establishing Jagat Guru Nanak Dev Punjab State Open University take effect?",
+      "options": [
+        "2009",
+        "2019",
+        "2015",
+        "2006"
+      ],
+      "explanation": "The Act took effect on 20 December 2019, the year of Guru Nanak Dev’s 550th birth anniversary."
+    },
+    "hi": {
+      "stem": "जगत गुरु नानक देव पंजाब राज्य मुक्त विश्वविद्यालय की स्थापना का अधिनियम किस वर्ष लागू हुआ?",
+      "options": [
+        "2009",
+        "2019",
+        "2015",
+        "2006"
+      ],
+      "explanation": "अधिनियम 20 दिसंबर 2019 को लागू हुआ। उस वर्ष गुरु नानक देव का 550वाँ प्रकाश पर्व मनाया गया।"
+    },
+    "pa": {
+      "stem": "ਜਗਤ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਪੰਜਾਬ ਸਟੇਟ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਦਾ ਐਕਟ ਕਿਸ ਸਾਲ ਲਾਗੂ ਹੋਇਆ?",
+      "options": [
+        "2009",
+        "2019",
+        "2015",
+        "2006"
+      ],
+      "explanation": "ਐਕਟ 20 ਦਸੰਬਰ 2019 ਨੂੰ ਲਾਗੂ ਹੋਇਆ। ਉਸ ਸਾਲ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ 550ਵਾਂ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਮਨਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 423,
+    "ql": 182,
+    "difficulty": "Medium",
+    "sources": [
+      "ISB"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Before opening its Mohali campus, in which city did the Indian School of Business operate its first campus?",
+      "options": [
+        "Bengaluru",
+        "Mumbai",
+        "Hyderabad",
+        "New Delhi"
+      ],
+      "explanation": "Hyderabad was the original campus. Mohali became the second campus in 2012."
+    },
+    "hi": {
+      "stem": "मोहाली परिसर खोलने से पहले इंडियन स्कूल ऑफ़ बिज़नेस का पहला परिसर किस शहर में था?",
+      "options": [
+        "बेंगलुरु",
+        "मुंबई",
+        "हैदराबाद",
+        "नई दिल्ली"
+      ],
+      "explanation": "पहला परिसर हैदराबाद में था। मोहाली 2012 में दूसरा परिसर बना।"
+    },
+    "pa": {
+      "stem": "ਮੁਹਾਲੀ ਕੈਂਪਸ ਖੋਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਇੰਡੀਅਨ ਸਕੂਲ ਆਫ਼ ਬਿਜ਼ਨਸ ਦਾ ਪਹਿਲਾ ਕੈਂਪਸ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਬੈਂਗਲੁਰੂ",
+        "ਮੁੰਬਈ",
+        "ਹੈਦਰਾਬਾਦ",
+        "ਨਵੀਂ ਦਿੱਲੀ"
+      ],
+      "explanation": "ਪਹਿਲਾ ਕੈਂਪਸ ਹੈਦਰਾਬਾਦ ਵਿੱਚ ਸੀ। ਮੁਹਾਲੀ 2012 ਵਿੱਚ ਦੂਜਾ ਕੈਂਪਸ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 424,
+    "ql": 182,
+    "difficulty": "Medium",
+    "sources": [
+      "IISER"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sector of Mohali’s Knowledge City was selected for the permanent IISER campus?",
+      "options": [
+        "81",
+        "70",
+        "67",
+        "62"
+      ],
+      "explanation": "IISER’s 2007–08 report places the new residential campus in Sector 81, separate from its transit campus."
+    },
+    "hi": {
+      "stem": "मोहाली की नॉलेज सिटी के किस सेक्टर में आईआईएसईआर का स्थायी परिसर बनाने की योजना बनी?",
+      "options": [
+        "81",
+        "70",
+        "67",
+        "62"
+      ],
+      "explanation": "संस्थान की 2007–08 की रिपोर्ट में अस्थायी परिसर से अलग नया आवासीय परिसर सेक्टर 81 में दिखाया गया है।"
+    },
+    "pa": {
+      "stem": "ਮੁਹਾਲੀ ਦੀ ਨਾਲੇਜ ਸਿਟੀ ਦੇ ਕਿਹੜੇ ਸੈਕਟਰ ਵਿੱਚ ਆਈਆਈਐੱਸਈਆਰ ਦਾ ਪੱਕਾ ਕੈਂਪਸ ਬਣਾਉਣ ਦੀ ਯੋਜਨਾ ਬਣੀ?",
+      "options": [
+        "81",
+        "70",
+        "67",
+        "62"
+      ],
+      "explanation": "ਸੰਸਥਾ ਦੀ 2007–08 ਦੀ ਰਿਪੋਰਟ ਵਿੱਚ ਆਰਜ਼ੀ ਕੈਂਪਸ ਤੋਂ ਵੱਖਰਾ ਨਵਾਂ ਰਿਹਾਇਸ਼ੀ ਕੈਂਪਸ ਸੈਕਟਰ 81 ਵਿੱਚ ਦਰਸਾਇਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 425,
+    "ql": 182,
+    "difficulty": "Medium",
+    "sources": [
+      "PTU"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "When was the university later named after I. K. Gujral established as Punjab Technical University?",
+      "options": [
+        "1998",
+        "1997",
+        "2008",
+        "2002"
+      ],
+      "explanation": "Punjab Technical University was established by state legislation on 16 January 1997."
+    },
+    "hi": {
+      "stem": "बाद में आई. के. गुजराल के नाम पर रखे गए पंजाब तकनीकी विश्वविद्यालय की स्थापना कब हुई?",
+      "options": [
+        "1998",
+        "1997",
+        "2008",
+        "2002"
+      ],
+      "explanation": "पंजाब तकनीकी विश्वविद्यालय की स्थापना राज्य के कानून से 16 जनवरी 1997 को हुई।"
+    },
+    "pa": {
+      "stem": "ਬਾਅਦ ਵਿੱਚ ਆਈ. ਕੇ. ਗੁਜਰਾਲ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖੀ ਗਈ ਪੰਜਾਬ ਟੈਕਨੀਕਲ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਕਦੋਂ ਹੋਈ?",
+      "options": [
+        "1998",
+        "1997",
+        "2008",
+        "2002"
+      ],
+      "explanation": "ਪੰਜਾਬ ਟੈਕਨੀਕਲ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਸੂਬੇ ਦੇ ਕਾਨੂੰਨ ਰਾਹੀਂ 16 ਜਨਵਰੀ 1997 ਨੂੰ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 175,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each town with its district in Majha.\nA. Ajnala\nB. Goindwal Sahib\nC. Kalanaur\nD. Dhar Kalan\n1. Pathankot\n2. Tarn Taran\n3. Amritsar\n4. Gurdaspur",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "Ajnala — Amritsar; Goindwal Sahib — Tarn Taran; Kalanaur — Gurdaspur; Dhar Kalan — Pathankot."
+    },
+    "hi": {
+      "stem": "हर नगर का माझा के उसके ज़िले से मिलान कीजिए।\nA. अजनाला\nB. गोइंदवाल साहिब\nC. कलानौर\nD. धार कलाँ\n1. पठानकोट\n2. तरनतारन\n3. अमृतसर\n4. गुरदासपुर",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "अजनाला — अमृतसर; गोइंदवाल साहिब — तरनतारन; कलानौर — गुरदासपुर; धार कलाँ — पठानकोट."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸ਼ਹਿਰ ਦਾ ਮਾਝੇ ਦੇ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਅਜਨਾਲਾ\nB. ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ\nC. ਕਲਾਨੌਰ\nD. ਧਾਰ ਕਲਾਂ\n1. ਪਠਾਨਕੋਟ\n2. ਤਰਨ ਤਾਰਨ\n3. ਅੰਮ੍ਰਿਤਸਰ\n4. ਗੁਰਦਾਸਪੁਰ",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "ਅਜਨਾਲਾ — ਅੰਮ੍ਰਿਤਸਰ; ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ — ਤਰਨ ਤਾਰਨ; ਕਲਾਨੌਰ — ਗੁਰਦਾਸਪੁਰ; ਧਾਰ ਕਲਾਂ — ਪਠਾਨਕੋਟ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 502,
+    "ql": 175,
+    "difficulty": "Hard",
+    "sources": [
+      "GSP",
+      "LPA",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Batala and Dera Baba Nanak are in the same district.\n2. Attari and Goindwal Sahib are in the same district.\n3. Dhar Kalan and Bamial are both in Pathankot district.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The first pair is in Gurdaspur. Attari is in Amritsar and Goindwal Sahib in Tarn Taran. The last pair is in Pathankot."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. बटाला और डेरा बाबा नानक एक ही ज़िले में हैं।\n2. अटारी और गोइंदवाल साहिब एक ही ज़िले में हैं।\n3. धार कलाँ और बमियाल दोनों पठानकोट ज़िले में हैं।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "पहली जोड़ी गुरदासपुर में है। अटारी अमृतसर और गोइंदवाल साहिब तरनतारन में है। अंतिम जोड़ी पठानकोट में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਬਟਾਲਾ ਤੇ ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਅਟਾਰੀ ਤੇ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n3. ਧਾਰ ਕਲਾਂ ਤੇ ਬਮਿਆਲ ਦੋਵੇਂ ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੀ ਜੋੜੀ ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਹੈ। ਅਟਾਰੀ ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਤਰਨ ਤਾਰਨ ਵਿੱਚ ਹੈ। ਆਖ਼ਰੀ ਜੋੜੀ ਪਠਾਨਕੋਟ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 503,
+    "ql": 176,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the four Doaba towns with their districts.\nA. Bholath\nB. Garhshankar\nC. Balachaur\nD. Nakodar\n1. Kapurthala\n2. Hoshiarpur\n3. Jalandhar\n4. Shaheed Bhagat Singh Nagar",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Bholath — Kapurthala; Garhshankar — Hoshiarpur; Balachaur — Shaheed Bhagat Singh Nagar; Nakodar — Jalandhar."
+    },
+    "hi": {
+      "stem": "दोआबा के इन चार नगरों का उनके ज़िलों से मिलान कीजिए।\nA. भुलत्थ\nB. गढ़शंकर\nC. बलाचौर\nD. नकोदर\n1. कपूरथला\n2. होशियारपुर\n3. जालंधर\n4. शहीद भगत सिंह नगर",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "भुलत्थ — कपूरथला; गढ़शंकर — होशियारपुर; बलाचौर — शहीद भगत सिंह नगर; नकोदर — जालंधर."
+    },
+    "pa": {
+      "stem": "ਦੋਆਬੇ ਦੇ ਇਨ੍ਹਾਂ ਚਾਰ ਸ਼ਹਿਰਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਭੁਲੱਥ\nB. ਗੜ੍ਹਸ਼ੰਕਰ\nC. ਬਲਾਚੌਰ\nD. ਨਕੋਦਰ\n1. ਕਪੂਰਥਲਾ\n2. ਹੁਸ਼ਿਆਰਪੁਰ\n3. ਜਲੰਧਰ\n4. ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਭੁਲੱਥ — ਕਪੂਰਥਲਾ; ਗੜ੍ਹਸ਼ੰਕਰ — ਹੁਸ਼ਿਆਰਪੁਰ; ਬਲਾਚੌਰ — ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ; ਨਕੋਦਰ — ਜਲੰਧਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 176,
+    "difficulty": "Hard",
+    "sources": [
+      "NIT",
+      "RCF",
+      "PTU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these milestones from earliest to latest, using the establishment year for each named institution.\n1. Establishment of Jalandhar’s Regional Engineering College\n2. First coach from Kapurthala\n3. Punjab Technical University\n4. Grant of NIT status to the Jalandhar college",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "Establishment of Jalandhar’s Regional Engineering College (1987) → First coach from Kapurthala (1988) → Punjab Technical University (1997) → Grant of NIT status to the Jalandhar college (2002)."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को कालक्रम में रखिए। जहाँ केवल संस्थान का नाम है, वहाँ उसकी स्थापना का वर्ष लें।\n1. जालंधर के क्षेत्रीय इंजीनियरिंग कॉलेज की स्थापना\n2. कपूरथला का पहला रेल डिब्बा\n3. पंजाब तकनीकी विश्वविद्यालय\n4. जालंधर के कॉलेज को एनआईटी का दर्जा",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "जालंधर के क्षेत्रीय इंजीनियरिंग कॉलेज की स्थापना (1987) → कपूरथला का पहला रेल डिब्बा (1988) → पंजाब तकनीकी विश्वविद्यालय (1997) → जालंधर के कॉलेज को एनआईटी का दर्जा (2002)."
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ। ਜਿੱਥੇ ਸਿਰਫ਼ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ, ਉੱਥੇ ਉਸ ਦੀ ਸਥਾਪਨਾ ਦਾ ਸਾਲ ਲਓ।\n1. ਜਲੰਧਰ ਦੇ ਖੇਤਰੀ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਲਜ ਦੀ ਸਥਾਪਨਾ\n2. ਕਪੂਰਥਲਾ ਦਾ ਪਹਿਲਾ ਰੇਲ ਡੱਬਾ\n3. ਪੰਜਾਬ ਟੈਕਨੀਕਲ ਯੂਨੀਵਰਸਿਟੀ\n4. ਜਲੰਧਰ ਦੇ ਕਾਲਜ ਨੂੰ ਐੱਨਆਈਟੀ ਦਾ ਦਰਜਾ",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "1 → 4 → 3 → 2"
+      ],
+      "explanation": "ਜਲੰਧਰ ਦੇ ਖੇਤਰੀ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਲਜ ਦੀ ਸਥਾਪਨਾ (1987) → ਕਪੂਰਥਲਾ ਦਾ ਪਹਿਲਾ ਰੇਲ ਡੱਬਾ (1988) → ਪੰਜਾਬ ਟੈਕਨੀਕਲ ਯੂਨੀਵਰਸਿਟੀ (1997) → ਜਲੰਧਰ ਦੇ ਕਾਲਜ ਨੂੰ ਐੱਨਆਈਟੀ ਦਾ ਦਰਜਾ (2002)."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 176,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Bholath and Nakodar are in the same district.\n2. Balachaur and Banga are in Shaheed Bhagat Singh Nagar.\n3. Dasuya and Garhshankar are in Hoshiarpur district.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Bholath is in Kapurthala and Nakodar in Jalandhar. The other two pairs each share a district."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भुलत्थ और नकोदर एक ही ज़िले में हैं।\n2. बलाचौर और बंगा शहीद भगत सिंह नगर में हैं।\n3. दसूहा और गढ़शंकर होशियारपुर ज़िले में हैं।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "भुलत्थ कपूरथला और नकोदर जालंधर में है। बाकी दोनों जोड़ियों में नगर एक ही ज़िले के हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭੁਲੱਥ ਤੇ ਨਕੋਦਰ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਬਲਾਚੌਰ ਤੇ ਬੰਗਾ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਵਿੱਚ ਹਨ।\n3. ਦਸੂਹਾ ਤੇ ਗੜ੍ਹਸ਼ੰਕਰ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਭੁਲੱਥ ਕਪੂਰਥਲਾ ਤੇ ਨਕੋਦਰ ਜਲੰਧਰ ਵਿੱਚ ਹੈ। ਬਾਕੀ ਦੋਵਾਂ ਜੋੜੀਆਂ ਦੇ ਸ਼ਹਿਰ ਆਪੋ ਆਪਣੇ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the decorated soldiers and the freedom fighter with their home villages or town.\nA. Nirmal Jit Singh Sekhon\nB. Joginder Singh\nC. Karam Singh\nD. Udham Singh\n1. Isewal\n2. Mahla Kalan\n3. Sunam\n4. Sehna",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Nirmal Jit Singh Sekhon — Isewal; Joginder Singh — Mahla Kalan; Karam Singh — Sehna; Udham Singh — Sunam."
+    },
+    "hi": {
+      "stem": "वीरता पदक पाने वाले सैनिकों और स्वतंत्रता सेनानी का उनके गाँव या नगर से मिलान कीजिए।\nA. निर्मलजीत सिंह सेखों\nB. जोगिंदर सिंह\nC. करम सिंह\nD. ऊधम सिंह\n1. ईसेवाल\n2. महला कलाँ\n3. सुनाम\n4. शहना",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "निर्मलजीत सिंह सेखों — ईसेवाल; जोगिंदर सिंह — महला कलाँ; करम सिंह — शहना; ऊधम सिंह — सुनाम."
+    },
+    "pa": {
+      "stem": "ਬਹਾਦਰੀ ਦੇ ਸਨਮਾਨ ਪ੍ਰਾਪਤ ਸੈਨਿਕਾਂ ਤੇ ਆਜ਼ਾਦੀ ਘੁਲਾਟੀਏ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਪਿੰਡ ਜਾਂ ਸ਼ਹਿਰ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਨਿਰਮਲਜੀਤ ਸਿੰਘ ਸੇਖੋਂ\nB. ਜੋਗਿੰਦਰ ਸਿੰਘ\nC. ਕਰਮ ਸਿੰਘ\nD. ਊਧਮ ਸਿੰਘ\n1. ਈਸੇਵਾਲ\n2. ਮਹਲਾ ਕਲਾਂ\n3. ਸੁਨਾਮ\n4. ਸ਼ਹਿਣਾ",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਨਿਰਮਲਜੀਤ ਸਿੰਘ ਸੇਖੋਂ — ਈਸੇਵਾਲ; ਜੋਗਿੰਦਰ ਸਿੰਘ — ਮਹਲਾ ਕਲਾਂ; ਕਰਮ ਸਿੰਘ — ਸ਼ਹਿਣਾ; ਊਧਮ ਸਿੰਘ — ਸੁਨਾਮ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Malwa town with its present district.\nA. Raikot\nB. Tapa\nC. Amargarh\nD. Dhuri\n1. Malerkotla\n2. Ludhiana\n3. Barnala\n4. Sangrur",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Raikot — Ludhiana; Tapa — Barnala; Amargarh — Malerkotla; Dhuri — Sangrur."
+    },
+    "hi": {
+      "stem": "मालवा के हर नगर का उसके वर्तमान ज़िले से मिलान कीजिए।\nA. रायकोट\nB. तपा\nC. अमरगढ़\nD. धूरी\n1. मलेरकोटला\n2. लुधियाना\n3. बरनाला\n4. संगरूर",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "रायकोट — लुधियाना; तपा — बरनाला; अमरगढ़ — मलेरकोटला; धूरी — संगरूर."
+    },
+    "pa": {
+      "stem": "ਮਾਲਵੇ ਦੇ ਹਰੇਕ ਸ਼ਹਿਰ ਦਾ ਉਸ ਦੇ ਮੌਜੂਦਾ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਰਾਏਕੋਟ\nB. ਤਪਾ\nC. ਅਮਰਗੜ੍ਹ\nD. ਧੂਰੀ\n1. ਮਾਲੇਰਕੋਟਲਾ\n2. ਲੁਧਿਆਣਾ\n3. ਬਰਨਾਲਾ\n4. ਸੰਗਰੂਰ",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਰਾਏਕੋਟ — ਲੁਧਿਆਣਾ; ਤਪਾ — ਬਰਨਾਲਾ; ਅਮਰਗੜ੍ਹ — ਮਾਲੇਰਕੋਟਲਾ; ਧੂਰੀ — ਸੰਗਰੂਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 508,
+    "ql": 177,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Raikot and Samrala are in Ludhiana district.\n2. Tapa and Mehal Kalan are in Barnala district.\n3. Dhuri and Ahmedgarh remained in the same district after June 2021.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "The first two pairs are correct. Dhuri is in Sangrur and Ahmedgarh in Malerkotla."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. रायकोट और समराला लुधियाना ज़िले में हैं।\n2. तपा और महल कलाँ बरनाला ज़िले में हैं।\n3. जून 2021 के बाद भी धूरी और अहमदगढ़ एक ही ज़िले में रहे।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "पहली दो जोड़ियाँ सही हैं। धूरी संगरूर में और अहमदगढ़ मालेरकोटला में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਰਾਏਕੋਟ ਤੇ ਸਮਰਾਲਾ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਤਪਾ ਤੇ ਮਹਿਲ ਕਲਾਂ ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n3. ਜੂਨ 2021 ਤੋਂ ਬਾਅਦ ਵੀ ਧੂਰੀ ਤੇ ਅਹਿਮਦਗੜ੍ਹ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਰਹੇ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੀਆਂ ਦੋਵੇਂ ਜੋੜੀਆਂ ਸਹੀ ਹਨ। ਧੂਰੀ ਸੰਗਰੂਰ ਵਿੱਚ ਤੇ ਅਹਿਮਦਗੜ੍ਹ ਮਾਲੇਰਕੋਟਲਾ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 509,
+    "ql": 178,
+    "difficulty": "Hard",
+    "sources": [
+      "ROP",
+      "SAN",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the museum site, memorial village, former princely capital and technology institute with their districts.\nA. Sanghol\nB. Chappar Chiri\nC. Nabha\nD. IIT Ropar\n1. Fatehgarh Sahib\n2. S.A.S. Nagar\n3. Patiala\n4. Rupnagar",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Sanghol — Fatehgarh Sahib; Chappar Chiri — S.A.S. Nagar; Nabha — Patiala; IIT Ropar — Rupnagar."
+    },
+    "hi": {
+      "stem": "संग्रहालय स्थल, स्मारक वाले गाँव, पूर्व रियासती राजधानी और प्रौद्योगिकी संस्थान का उनके ज़िलों से मिलान कीजिए।\nA. संघोल\nB. चप्पड़चिड़ी\nC. नाभा\nD. आईआईटी रोपड़\n1. फतेहगढ़ साहिब\n2. एस.ए.एस. नगर\n3. पटियाला\n4. रूपनगर",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "संघोल — फतेहगढ़ साहिब; चप्पड़चिड़ी — एस.ए.एस. नगर; नाभा — पटियाला; आईआईटी रोपड़ — रूपनगर."
+    },
+    "pa": {
+      "stem": "ਅਜਾਇਬ ਘਰ ਵਾਲੀ ਥਾਂ, ਯਾਦਗਾਰ ਵਾਲੇ ਪਿੰਡ, ਸਾਬਕਾ ਰਿਆਸਤੀ ਰਾਜਧਾਨੀ ਤੇ ਤਕਨੀਕੀ ਸੰਸਥਾ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਸੰਘੋਲ\nB. ਚੱਪੜਚਿੜੀ\nC. ਨਾਭਾ\nD. ਆਈਆਈਟੀ ਰੋਪੜ\n1. ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ\n2. ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ\n3. ਪਟਿਆਲਾ\n4. ਰੂਪਨਗਰ",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਸੰਘੋਲ — ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ; ਚੱਪੜਚਿੜੀ — ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ; ਨਾਭਾ — ਪਟਿਆਲਾ; ਆਈਆਈਟੀ ਰੋਪੜ — ਰੂਪਨਗਰ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 178,
+    "difficulty": "Hard",
+    "sources": [
+      "SAN",
+      "ROP",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Kharar and Amloh are in the same district.\n2. The present Sanghol Museum building was inaugurated before the Ropar museum opened.\n3. Nabha and the National Institute of Sports are in Patiala district.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Kharar is in SAS Nagar and Amloh in Fatehgarh Sahib. Sanghol’s building opened in 1990 and Ropar’s museum in 1998. Both places in statement 3 are in Patiala."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. खरड़ और अमलोह एक ही ज़िले में हैं।\n2. संघोल संग्रहालय के मौजूदा भवन का उद्घाटन रोपड़ संग्रहालय खुलने से पहले हुआ।\n3. नाभा और राष्ट्रीय खेल संस्थान पटियाला ज़िले में हैं।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3"
+      ],
+      "explanation": "खरड़ एसएएस नगर में और अमलोह फ़तेहगढ़ साहिब में है। संघोल का भवन 1990 में और रोपड़ संग्रहालय 1998 में खुला। तीसरे कथन के दोनों स्थान पटियाला में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਖਰੜ ਤੇ ਅਮਲੋਹ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ ਦੀ ਮੌਜੂਦਾ ਇਮਾਰਤ ਦਾ ਉਦਘਾਟਨ ਰੋਪੜ ਅਜਾਇਬ ਘਰ ਖੁੱਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਹੋਇਆ।\n3. ਨਾਭਾ ਤੇ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਖਰੜ ਐੱਸਏਐੱਸ ਨਗਰ ਤੇ ਅਮਲੋਹ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਹੈ। ਸੰਘੋਲ ਦੀ ਇਮਾਰਤ 1990 ਵਿੱਚ ਤੇ ਰੋਪੜ ਅਜਾਇਬ ਘਰ 1998 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ। ਤੀਜੇ ਕਥਨ ਦੀਆਂ ਦੋਵੇਂ ਥਾਵਾਂ ਪਟਿਆਲਾ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 511,
+    "ql": 179,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each town of south-western Punjab with its district.\nA. Malout\nB. Kotkapura\nC. Zira\nD. Abohar\n1. Faridkot\n2. Ferozepur\n3. Sri Muktsar Sahib\n4. Fazilka",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "Malout — Sri Muktsar Sahib; Kotkapura — Faridkot; Zira — Ferozepur; Abohar — Fazilka."
+    },
+    "hi": {
+      "stem": "दक्षिण-पश्चिमी पंजाब के नगरों का उनके ज़िलों से मिलान कीजिए।\nA. मलोट\nB. कोटकपूरा\nC. ज़ीरा\nD. अबोहर\n1. फरीदकोट\n2. फिरोजपुर\n3. श्री मुक्तसर साहिब\n4. फाजिल्का",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "मलोट — श्री मुक्तसर साहिब; कोटकपूरा — फरीदकोट; ज़ीरा — फिरोजपुर; अबोहर — फाजिल्का."
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੇ ਸ਼ਹਿਰਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਮਲੋਟ\nB. ਕੋਟਕਪੂਰਾ\nC. ਜ਼ੀਰਾ\nD. ਅਬੋਹਰ\n1. ਫ਼ਰੀਦਕੋਟ\n2. ਫ਼ਿਰੋਜ਼ਪੁਰ\n3. ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ\n4. ਫ਼ਾਜ਼ਿਲਕਾ",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "ਮਲੋਟ — ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ; ਕੋਟਕਪੂਰਾ — ਫ਼ਰੀਦਕੋਟ; ਜ਼ੀਰਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ; ਅਬੋਹਰ — ਫ਼ਾਜ਼ਿਲਕਾ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 512,
+    "ql": 179,
+    "difficulty": "Hard",
+    "sources": [
+      "MAN",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Jaitu and Malout are both in Faridkot district.\n2. Jhunir is a tehsil headquarters in Bathinda district.\n3. Abohar and Jalalabad (West) are in Fazilka district.",
+      "options": [
+        "1 and 2 only",
+        "3 only",
+        "2 only",
+        "1 only"
+      ],
+      "explanation": "Jaitu is in Faridkot, Malout in Sri Muktsar Sahib and Jhunir in Mansa. Only the last pair belongs to Fazilka."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. जैतो और मलोट दोनों फ़रीदकोट ज़िले में हैं।\n2. झुनीर बठिंडा ज़िले का तहसील मुख्यालय है।\n3. अबोहर और जलालाबाद (पश्चिम) फ़ाज़िल्का ज़िले में हैं।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 3",
+        "केवल 2",
+        "केवल 1"
+      ],
+      "explanation": "जैतो फ़रीदकोट में, मलोट श्री मुक्तसर साहिब में और झुनीर मानसा में है। अंतिम जोड़ी फ़ाज़िल्का में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਜੈਤੋ ਤੇ ਮਲੋਟ ਦੋਵੇਂ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਝੁਨੀਰ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਤਹਿਸੀਲ ਕੇਂਦਰ ਹੈ।\n3. ਅਬੋਹਰ ਤੇ ਜਲਾਲਾਬਾਦ (ਪੱਛਮੀ) ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 3",
+        "ਕੇਵਲ 2",
+        "ਕੇਵਲ 1"
+      ],
+      "explanation": "ਜੈਤੋ ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ, ਮਲੋਟ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਵਿੱਚ ਤੇ ਝੁਨੀਰ ਮਾਨਸਾ ਵਿੱਚ ਹੈ। ਆਖ਼ਰੀ ਜੋੜੀ ਫ਼ਾਜ਼ਿਲਕਾ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 513,
+    "ql": 180,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each training institution or school with its location in Punjab.\nA. Punjab Police Academy\nB. Sainik School\nC. Maharaja Ranjit Singh Armed Forces Preparatory Institute\nD. Punjab Public School\n1. Kapurthala\n2. Nabha\n3. S.A.S. Nagar (Mohali)\n4. Phillaur",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "Punjab Police Academy — Phillaur; Sainik School — Kapurthala; Maharaja Ranjit Singh Armed Forces Preparatory Institute — S.A.S. Nagar (Mohali); Punjab Public School — Nabha."
+    },
+    "hi": {
+      "stem": "हर प्रशिक्षण संस्थान या स्कूल का पंजाब में उसके स्थान से मिलान कीजिए।\nA. पंजाब पुलिस अकादमी\nB. सैनिक स्कूल\nC. महाराजा रणजीत सिंह सशस्त्र बल तैयारी संस्थान\nD. पंजाब पब्लिक स्कूल\n1. कपूरथला\n2. नाभा\n3. एस.ए.एस. नगर (मोहाली)\n4. फिल्लौर",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "पंजाब पुलिस अकादमी — फिल्लौर; सैनिक स्कूल — कपूरथला; महाराजा रणजीत सिंह सशस्त्र बल तैयारी संस्थान — एस.ए.एस. नगर (मोहाली); पंजाब पब्लिक स्कूल — नाभा."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸਿਖਲਾਈ ਸੰਸਥਾ ਜਾਂ ਸਕੂਲ ਦਾ ਪੰਜਾਬ ਵਿੱਚ ਉਸ ਦੀ ਥਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਪੰਜਾਬ ਪੁਲਿਸ ਅਕੈਡਮੀ\nB. ਸੈਨਿਕ ਸਕੂਲ\nC. ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਆਰਮਡ ਫੋਰਸਿਜ਼ ਪ੍ਰੈਪਰੇਟਰੀ ਇੰਸਟੀਚਿਊਟ\nD. ਪੰਜਾਬ ਪਬਲਿਕ ਸਕੂਲ\n1. ਕਪੂਰਥਲਾ\n2. ਨਾਭਾ\n3. ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)\n4. ਫਿਲੌਰ",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–4, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–1, C–3, D–2"
+      ],
+      "explanation": "ਪੰਜਾਬ ਪੁਲਿਸ ਅਕੈਡਮੀ — ਫਿਲੌਰ; ਸੈਨਿਕ ਸਕੂਲ — ਕਪੂਰਥਲਾ; ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਆਰਮਡ ਫੋਰਸਿਜ਼ ਪ੍ਰੈਪਰੇਟਰੀ ਇੰਸਟੀਚਿਊਟ — ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ); ਪੰਜਾਬ ਪਬਲਿਕ ਸਕੂਲ — ਨਾਭਾ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 514,
+    "ql": 180,
+    "difficulty": "Hard",
+    "sources": [
+      "BF",
+      "CUP",
+      "PIB",
+      "ISB"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these milestones from earliest to latest, using the establishment year for each named institution.\n1. Baba Farid University of Health Sciences\n2. Central University of Punjab\n3. Inauguration of ISB Mohali\n4. Dedication of the Mullanpur cancer hospital",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "1 → 2 → 3 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "Baba Farid University of Health Sciences (1998) → Central University of Punjab (2009) → Inauguration of ISB Mohali (2012) → Dedication of the Mullanpur cancer hospital (2022)."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को कालक्रम में रखिए। जहाँ केवल संस्थान का नाम है, वहाँ उसकी स्थापना का वर्ष लें।\n1. बाबा फ़रीद स्वास्थ्य विज्ञान विश्वविद्यालय\n2. पंजाब केंद्रीय विश्वविद्यालय\n3. आईएसबी मोहाली का उद्घाटन\n4. मुल्लांपुर कैंसर अस्पताल का लोकार्पण",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "1 → 2 → 3 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "बाबा फ़रीद स्वास्थ्य विज्ञान विश्वविद्यालय (1998) → पंजाब केंद्रीय विश्वविद्यालय (2009) → आईएसबी मोहाली का उद्घाटन (2012) → मुल्लांपुर कैंसर अस्पताल का लोकार्पण (2022)."
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ। ਜਿੱਥੇ ਸਿਰਫ਼ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ, ਉੱਥੇ ਉਸ ਦੀ ਸਥਾਪਨਾ ਦਾ ਸਾਲ ਲਓ।\n1. ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਹੈਲਥ ਸਾਇੰਸਿਜ਼\n2. ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ\n3. ਆਈਐੱਸਬੀ ਮੁਹਾਲੀ ਦਾ ਉਦਘਾਟਨ\n4. ਮੁੱਲਾਂਪੁਰ ਕੈਂਸਰ ਹਸਪਤਾਲ ਦਾ ਉਦਘਾਟਨ",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "1 → 2 → 3 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਹੈਲਥ ਸਾਇੰਸਿਜ਼ (1998) → ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ (2009) → ਆਈਐੱਸਬੀ ਮੁਹਾਲੀ ਦਾ ਉਦਘਾਟਨ (2012) → ਮੁੱਲਾਂਪੁਰ ਕੈਂਸਰ ਹਸਪਤਾਲ ਦਾ ਉਦਘਾਟਨ (2022)."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 515,
+    "ql": 180,
+    "difficulty": "Hard",
+    "sources": [
+      "CUP",
+      "NIP",
+      "PIB"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The Central University of Punjab was established under the Central Universities Act, 2009.\n2. Tata Memorial Centre developed the cancer hospital at Mullanpur.\n3. NIPER Mohali is a constituent college of Baba Farid University.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The 2009 Act covers the university at Ghudda. Tata Memorial Centre built the hospital. NIPER is autonomous under the Department of Pharmaceuticals."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पंजाब केंद्रीय विश्वविद्यालय की स्थापना केंद्रीय विश्वविद्यालय अधिनियम, 2009 के तहत हुई।\n2. टाटा मेमोरियल सेंटर ने मुल्लांपुर का कैंसर अस्पताल बनाया।\n3. नाइपर मोहाली बाबा फ़रीद विश्वविद्यालय का घटक कॉलेज है।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "घुद्दा का विश्वविद्यालय 2009 के अधिनियम के तहत बना। अस्पताल टाटा मेमोरियल सेंटर ने बनाया। नाइपर औषध विभाग के अधीन स्वायत्त है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀਆਂ ਐਕਟ, 2009 ਅਧੀਨ ਹੋਈ।\n2. ਟਾਟਾ ਮੈਮੋਰੀਅਲ ਸੈਂਟਰ ਨੇ ਮੁੱਲਾਂਪੁਰ ਦਾ ਕੈਂਸਰ ਹਸਪਤਾਲ ਬਣਾਇਆ।\n3. ਨਾਈਪਰ ਮੁਹਾਲੀ ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਅੰਗ ਕਾਲਜ ਹੈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਘੁੱਦਾ ਦੀ ਯੂਨੀਵਰਸਿਟੀ 2009 ਦੇ ਐਕਟ ਅਧੀਨ ਬਣੀ। ਹਸਪਤਾਲ ਟਾਟਾ ਮੈਮੋਰੀਅਲ ਸੈਂਟਰ ਨੇ ਬਣਾਇਆ। ਨਾਈਪਰ ਦਵਾਈ ਵਿਭਾਗ ਅਧੀਨ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 516,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "FAZ",
+      "FER",
+      "SAS",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Punjab memorial site with the conflict or people commemorated there.\nA. Asafwala\nB. Ferozeshah\nC. Hussainiwala\nD. Chappar Chiri\n1. Indo-Pak war of 1971\n2. Anglo-Sikh wars\n3. Bhagat Singh, Rajguru and Sukhdev\n4. Baba Banda Singh Bahadur",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "Asafwala — Indo-Pak war of 1971; Ferozeshah — Anglo-Sikh wars; Hussainiwala — Bhagat Singh, Rajguru and Sukhdev; Chappar Chiri — Baba Banda Singh Bahadur."
+    },
+    "hi": {
+      "stem": "पंजाब के हर स्मारक स्थल का संबंधित संघर्ष या व्यक्तियों से मिलान कीजिए।\nA. आसफ़वाला\nB. फ़िरोज़शाह\nC. हुसैनीवाला\nD. चप्पड़चिड़ी\n1. 1971 का भारत-पाक युद्ध\n2. आंग्ल-सिख युद्ध\n3. भगत सिंह, राजगुरु और सुखदेव\n4. बाबा बंदा सिंह बहादुर",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "आसफ़वाला — 1971 का भारत-पाक युद्ध; फ़िरोज़शाह — आंग्ल-सिख युद्ध; हुसैनीवाला — भगत सिंह, राजगुरु और सुखदेव; चप्पड़चिड़ी — बाबा बंदा सिंह बहादुर."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਹਰੇਕ ਯਾਦਗਾਰੀ ਥਾਂ ਦਾ ਸਬੰਧਤ ਸੰਘਰਸ਼ ਜਾਂ ਸ਼ਖ਼ਸੀਅਤਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਆਸਫ਼ਵਾਲਾ\nB. ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ\nC. ਹੁਸੈਨੀਵਾਲਾ\nD. ਚੱਪੜਚਿੜੀ\n1. 1971 ਦੀ ਭਾਰਤ-ਪਾਕਿ ਜੰਗ\n2. ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗਾਂ\n3. ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਤੇ ਸੁਖਦੇਵ\n4. ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "ਆਸਫ਼ਵਾਲਾ — 1971 ਦੀ ਭਾਰਤ-ਪਾਕਿ ਜੰਗ; ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ — ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗਾਂ; ਹੁਸੈਨੀਵਾਲਾ — ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਤੇ ਸੁਖਦੇਵ; ਚੱਪੜਚਿੜੀ — ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 517,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "SAN",
+      "ROP",
+      "RCF",
+      "LPA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. First coach from Kapurthala\n2. Opening of Dera Baba Nanak land port\n3. Opening of Ropar Archaeological Museum\n4. Inauguration of the present Sanghol Museum building",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "First coach from Kapurthala (1988) → Inauguration of the present Sanghol Museum building (1990) → Opening of Ropar Archaeological Museum (1998) → Opening of Dera Baba Nanak land port (2019)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. कपूरथला का पहला रेल डिब्बा\n2. डेरा बाबा नानक भूमि बंदरगाह का उद्घाटन\n3. रोपड़ पुरातत्व संग्रहालय का खुलना\n4. संघोल संग्रहालय के वर्तमान भवन का उद्घाटन",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "कपूरथला का पहला रेल डिब्बा (1988) → संघोल संग्रहालय के वर्तमान भवन का उद्घाटन (1990) → रोपड़ पुरातत्व संग्रहालय का खुलना (1998) → डेरा बाबा नानक भूमि बंदरगाह का उद्घाटन (2019)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਕਪੂਰਥਲਾ ਦਾ ਪਹਿਲਾ ਰੇਲ ਡੱਬਾ\n2. ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਜ਼ਮੀਨੀ ਲਾਂਘੇ ਦਾ ਉਦਘਾਟਨ\n3. ਰੋਪੜ ਪੁਰਾਤੱਤਵ ਅਜਾਇਬ ਘਰ ਦਾ ਖੁੱਲ੍ਹਣਾ\n4. ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ ਦੀ ਮੌਜੂਦਾ ਇਮਾਰਤ ਦਾ ਉਦਘਾਟਨ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "ਕਪੂਰਥਲਾ ਦਾ ਪਹਿਲਾ ਰੇਲ ਡੱਬਾ (1988) → ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ ਦੀ ਮੌਜੂਦਾ ਇਮਾਰਤ ਦਾ ਉਦਘਾਟਨ (1990) → ਰੋਪੜ ਪੁਰਾਤੱਤਵ ਅਜਾਇਬ ਘਰ ਦਾ ਖੁੱਲ੍ਹਣਾ (1998) → ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ ਜ਼ਮੀਨੀ ਲਾਂਘੇ ਦਾ ਉਦਘਾਟਨ (2019)."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 518,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Punjab airport or border locations with their districts.\nA. Adampur\nB. Virk Kalan\nC. Attari\nD. Sadqi\n1. Bathinda\n2. Jalandhar\n3. Amritsar\n4. Fazilka",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Adampur — Jalandhar; Virk Kalan — Bathinda; Attari — Amritsar; Sadqi — Fazilka."
+    },
+    "hi": {
+      "stem": "पंजाब के हवाई अड्डों या सीमा चौकियों के स्थानों का उनके ज़िलों से मिलान कीजिए।\nA. आदमपुर\nB. विर्क कलाँ\nC. अटारी\nD. सादकी\n1. बठिंडा\n2. जालंधर\n3. अमृतसर\n4. फाजिल्का",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "आदमपुर — जालंधर; विर्क कलाँ — बठिंडा; अटारी — अमृतसर; सादकी — फाजिल्का."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਹਵਾਈ ਅੱਡਿਆਂ ਜਾਂ ਸਰਹੱਦੀ ਚੌਕੀਆਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਆਦਮਪੁਰ\nB. ਵਿਰਕ ਕਲਾਂ\nC. ਅਟਾਰੀ\nD. ਸਾਦਕੀ\n1. ਬਠਿੰਡਾ\n2. ਜਲੰਧਰ\n3. ਅੰਮ੍ਰਿਤਸਰ\n4. ਫ਼ਾਜ਼ਿਲਕਾ",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਆਦਮਪੁਰ — ਜਲੰਧਰ; ਵਿਰਕ ਕਲਾਂ — ਬਠਿੰਡਾ; ਅਟਾਰੀ — ਅੰਮ੍ਰਿਤਸਰ; ਸਾਦਕੀ — ਫ਼ਾਜ਼ਿਲਕਾ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 519,
+    "ql": 181,
+    "difficulty": "Hard",
+    "sources": [
+      "FAZ",
+      "FER",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Hussainiwala and Ferozeshah are in the same district.\n2. Asafwala and Attari are both in Amritsar district.\n3. Sunam and Banasar Bagh are in Sangrur district.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "The first pair is in Ferozepur. Asafwala is in Fazilka and Attari in Amritsar. Both places in the last pair are in Sangrur."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. हुसैनीवाला और फ़िरोज़शाह एक ही ज़िले में हैं।\n2. आसफ़वाला और अटारी दोनों अमृतसर ज़िले में हैं।\n3. सुनाम और बनासर बाग संगरूर ज़िले में हैं।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "पहली जोड़ी फ़िरोज़पुर में है। आसफ़वाला फ़ाज़िल्का और अटारी अमृतसर में है। अंतिम जोड़ी के दोनों स्थान संगरूर में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਹੁਸੈਨੀਵਾਲਾ ਤੇ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n2. ਆਸਫ਼ਵਾਲਾ ਤੇ ਅਟਾਰੀ ਦੋਵੇਂ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।\n3. ਸੁਨਾਮ ਤੇ ਬਨਾਸਰ ਬਾਗ਼ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੀ ਜੋੜੀ ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਹੈ। ਆਸਫ਼ਵਾਲਾ ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਅਟਾਰੀ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੈ। ਆਖ਼ਰੀ ਜੋੜੀ ਦੀਆਂ ਦੋਵੇਂ ਥਾਵਾਂ ਸੰਗਰੂਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 520,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each institution with its main field or mode of study.\nA. SLIET\nB. Rajiv Gandhi National University of Law\nC. Baba Farid University of Health Sciences\nD. Punjab State Open University\n1. Health sciences\n2. Legal education\n3. Engineering and technology\n4. Open and distance learning",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–3, C–1, D–4",
+        "A–3, B–2, C–1, D–4",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "SLIET — Engineering and technology; Rajiv Gandhi National University of Law — Legal education; Baba Farid University of Health Sciences — Health sciences; Punjab State Open University — Open and distance learning."
+    },
+    "hi": {
+      "stem": "हर संस्थान का उसके मुख्य अध्ययन क्षेत्र या शिक्षा पद्धति से मिलान कीजिए।\nA. स्लाइट\nB. राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय\nC. बाबा फ़रीद स्वास्थ्य विज्ञान विश्वविद्यालय\nD. पंजाब राज्य मुक्त विश्वविद्यालय\n1. स्वास्थ्य विज्ञान\n2. विधि शिक्षा\n3. इंजीनियरिंग और प्रौद्योगिकी\n4. मुक्त एवं दूरस्थ शिक्षा",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–3, C–1, D–4",
+        "A–3, B–2, C–1, D–4",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "स्लाइट — इंजीनियरिंग और प्रौद्योगिकी; राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय — विधि शिक्षा; बाबा फ़रीद स्वास्थ्य विज्ञान विश्वविद्यालय — स्वास्थ्य विज्ञान; पंजाब राज्य मुक्त विश्वविद्यालय — मुक्त एवं दूरस्थ शिक्षा."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸੰਸਥਾ ਦਾ ਉਸ ਦੇ ਮੁੱਖ ਅਧਿਐਨ ਖੇਤਰ ਜਾਂ ਸਿੱਖਿਆ ਦੇ ਢੰਗ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਸਲਾਈਟ\nB. ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਲਾਅ\nC. ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਹੈਲਥ ਸਾਇੰਸਿਜ਼\nD. ਪੰਜਾਬ ਸਟੇਟ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ\n1. ਸਿਹਤ ਵਿਗਿਆਨ\n2. ਕਾਨੂੰਨ ਦੀ ਸਿੱਖਿਆ\n3. ਇੰਜੀਨੀਅਰਿੰਗ ਤੇ ਤਕਨਾਲੋਜੀ\n4. ਖੁੱਲ੍ਹੀ ਤੇ ਦੂਰਵਰਤੀ ਸਿੱਖਿਆ",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–3, C–1, D–4",
+        "A–3, B–2, C–1, D–4",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਸਲਾਈਟ — ਇੰਜੀਨੀਅਰਿੰਗ ਤੇ ਤਕਨਾਲੋਜੀ; ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਲਾਅ — ਕਾਨੂੰਨ ਦੀ ਸਿੱਖਿਆ; ਬਾਬਾ ਫ਼ਰੀਦ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਹੈਲਥ ਸਾਇੰਸਿਜ਼ — ਸਿਹਤ ਵਿਗਿਆਨ; ਪੰਜਾਬ ਸਟੇਟ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ — ਖੁੱਲ੍ਹੀ ਤੇ ਦੂਰਵਰਤੀ ਸਿੱਖਿਆ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 521,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE",
+      "RG",
+      "IIM"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these milestones from earliest to latest, using the establishment year for each named institution.\n1. IIT Ropar\n2. Guru Nanak Dev University, Amritsar\n3. Rajiv Gandhi National University of Law\n4. IIM Amritsar",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4"
+      ],
+      "explanation": "Guru Nanak Dev University, Amritsar (1969) → Rajiv Gandhi National University of Law (2006) → IIT Ropar (2008) → IIM Amritsar (2015)."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को कालक्रम में रखिए। जहाँ केवल संस्थान का नाम है, वहाँ उसकी स्थापना का वर्ष लें।\n1. आईआईटी रोपड़\n2. गुरु नानक देव विश्वविद्यालय, अमृतसर\n3. राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय\n4. आईआईएम अमृतसर",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4"
+      ],
+      "explanation": "गुरु नानक देव विश्वविद्यालय, अमृतसर (1969) → राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय (2006) → आईआईटी रोपड़ (2008) → आईआईएम अमृतसर (2015)."
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ। ਜਿੱਥੇ ਸਿਰਫ਼ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ, ਉੱਥੇ ਉਸ ਦੀ ਸਥਾਪਨਾ ਦਾ ਸਾਲ ਲਓ।\n1. ਆਈਆਈਟੀ ਰੋਪੜ\n2. ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ\n3. ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਲਾਅ\n4. ਆਈਆਈਐੱਮ ਅੰਮ੍ਰਿਤਸਰ",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "3 → 2 → 1 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4"
+      ],
+      "explanation": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ (1969) → ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ ਆਫ਼ ਲਾਅ (2006) → ਆਈਆਈਟੀ ਰੋਪੜ (2008) → ਆਈਆਈਐੱਮ ਅੰਮ੍ਰਿਤਸਰ (2015)."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 522,
+    "ql": 182,
+    "difficulty": "Hard",
+    "sources": [
+      "RG",
+      "PSOU",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Punjab Public School is in Nabha.\n2. The law university at Patiala predates the state open university there.\n3. SLIET is in Sangrur district.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The school is in Nabha. Patiala’s law and open universities date to 2006 and 2019 respectively. Longowal is in Sangrur."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पंजाब पब्लिक स्कूल नाभा में है।\n2. पटियाला का विधि विश्वविद्यालय वहाँ के राज्य मुक्त विश्वविद्यालय से पहले बना।\n3. स्लाइट संगरूर ज़िले में है।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3"
+      ],
+      "explanation": "स्कूल नाभा में है। पटियाला के विधि और मुक्त विश्वविद्यालय क्रमशः 2006 और 2019 में बने। लोंगोवाल संगरूर में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੰਜਾਬ ਪਬਲਿਕ ਸਕੂਲ ਨਾਭਾ ਵਿੱਚ ਹੈ।\n2. ਪਟਿਆਲਾ ਦੀ ਕਾਨੂੰਨ ਯੂਨੀਵਰਸਿਟੀ ਉੱਥੋਂ ਦੀ ਸਟੇਟ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ ਤੋਂ ਪਹਿਲਾਂ ਬਣੀ।\n3. ਸਲਾਈਟ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਕੂਲ ਨਾਭਾ ਵਿੱਚ ਹੈ। ਪਟਿਆਲਾ ਦੀ ਕਾਨੂੰਨ ਤੇ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ ਕ੍ਰਮਵਾਰ 2006 ਤੇ 2019 ਵਿੱਚ ਬਣੀਆਂ। ਲੌਂਗੋਵਾਲ ਸੰਗਰੂਰ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 3
+  }
+]

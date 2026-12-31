@@ -6,7 +6,7 @@ import {
   PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as frozen,
 } from "./knowledge-v1-pgk001-adapter-v1";
 import {
-  pgkExtensionCandidates, pgkExtensionPayload, pgkLanguageLiteratureQl, pgkCultureQl, pgkFestivalsQl,
+  pgkExtensionCandidates, pgkExtensionPayload, pgkLanguageLiteratureQl, pgkCultureQl, pgkFestivalsQl, pgkDistrictsQl,
 } from "./knowledge-v1-pgk001-extensions-v1";
 import { PGK_001_BANKED_QUESTION_IDS_V1 as banked } from "../../knowledge-v1/punjab-gk/pgk-001-banked-questions-v1";
 
@@ -22,13 +22,14 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
   { label: "CP023", first: 154, sizes: [42, 56, 27, 24, 28, 49, 53], savedCount: 20, retiredCount: 215, overlaps: 2 },
   { label: "CP024", first: 161, sizes: [15, 21, 17, 38, 15, 22, 14], savedCount: 14, retiredCount: 89, overlaps: 6 },
   { label: "CP025", first: 168, sizes: [13, 15, 12, 14, 17, 16, 16], savedCount: 4, retiredCount: 50, overlaps: 0 },
+  { label: "CP026", first: 175, sizes: [17, 16, 20, 16, 19, 16, 12, 13], savedCount: 3, retiredCount: 87, overlaps: 11 },
 ]) {
   const cp = "PGK-001-CP-" + label.slice(2);
   const request = { packageId: "PGK-001", canonicalProblemId: cp };
   const total = sizes.reduce((sum, count) => sum + count, 0);
   const active = (language: typeof languages[number]) => [
     ...pgkActiveCorpora[language].filter(q => q.cpId === cp),
-    ...pgkExtensionCandidates(language).filter(q => q.cpId === cp && (pgkLanguageLiteratureQl(q.questionId) || pgkCultureQl(q.questionId) || pgkFestivalsQl(q.questionId)))
+    ...pgkExtensionCandidates(language).filter(q => q.cpId === cp && (pgkLanguageLiteratureQl(q.questionId) || pgkCultureQl(q.questionId) || pgkFestivalsQl(q.questionId) || pgkDistrictsQl(q.questionId)))
       .map(q => pgkExtensionPayload(q.questionId, language)),
   ];
   const english = active("en");
@@ -69,7 +70,7 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
       }
     });
 
-    test(language + " all seven " + label + " QLs support full independent draws and exhaust cleanly", async () => {
+    test(language + " all " + sizes.length + " " + label + " QLs support full independent draws and exhaust cleanly", async () => {
       const rows = active(language);
       for (const [i, size] of sizes.entries()) {
         const patternId = "PGK-001-QL-" + String(first + i).padStart(3, "0");
@@ -99,7 +100,7 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
       assert.equal(oldIds.length, retiredCount);
       const revisionPattern = label === "CP023" ? /Q[123]\d\d$/ : /Q[12]\d\d$/;
       const retained = new Set(["PGK-001-QL-137-R05", "PGK-001-GAP-1090", "PGK-001-GAP-083",
-        "PGK-001-QL-161-R02", "PGK-001-QL-162-R05"]);
+        "PGK-001-QL-161-R02", "PGK-001-QL-162-R05", "PGK-001-QL-180-R04"]);
       const revisions = english.filter(q => revisionPattern.test(q.questionId) || retained.has(base(q.questionId)));
       const blocked = new Set<string>();
       for (const old of oldIds) {
