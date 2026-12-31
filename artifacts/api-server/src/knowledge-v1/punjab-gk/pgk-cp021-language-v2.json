@@ -1,0 +1,3466 @@
+[
+  {
+    "id": 101,
+    "ql": 140,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-140-R01"
+    ],
+    "aliases": [
+      "QL-140-R01"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is the official language of the State of Punjab?",
+      "options": [
+        "English",
+        "Punjabi",
+        "Hindi",
+        "Urdu"
+      ],
+      "explanation": "Punjabi is the official language of the State of Punjab. The State's official-language law gives Punjabi this status for official purposes."
+    },
+    "hi": {
+      "stem": "पंजाब राज्य की राजभाषा कौन-सी है?",
+      "options": [
+        "अंग्रेजी",
+        "पंजाबी",
+        "हिंदी",
+        "उर्दू"
+      ],
+      "explanation": "पंजाबी पंजाब राज्य की राजभाषा है। राज्य का राजभाषा कानून सरकारी कार्यों के लिए पंजाबी को यह दर्जा देता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਅੰਗਰੇਜ਼ੀ",
+        "ਪੰਜਾਬੀ",
+        "ਹਿੰਦੀ",
+        "ਉਰਦੂ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਪੰਜਾਬ ਰਾਜ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਹੈ। ਰਾਜ ਦਾ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਕਾਨੂੰਨ ਸਰਕਾਰੀ ਕੰਮਕਾਜ ਲਈ ਪੰਜਾਬੀ ਨੂੰ ਇਹ ਦਰਜਾ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 140,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-140-R02"
+    ],
+    "aliases": [
+      "QL-140-R02",
+      "QL-140-R04",
+      "GAP-1286"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under the Punjab Official Language Act, 1967, which script is specified for Punjabi?",
+      "options": [
+        "Gurmukhi",
+        "Devanagari",
+        "Roman",
+        "Perso-Arabic"
+      ],
+      "explanation": "Punjabi in the State of Punjab is officially written in Gurmukhi script. The Punjab Official Language Act defines Punjabi in this script."
+    },
+    "hi": {
+      "stem": "पंजाब राजभाषा अधिनियम, 1967 के अनुसार पंजाबी के लिए कौन-सी लिपि निर्धारित है?",
+      "options": [
+        "गुरमुखी",
+        "देवनागरी",
+        "रोमन",
+        "फारसी-अरबी"
+      ],
+      "explanation": "पंजाब राज्य में पंजाबी आधिकारिक रूप से गुरमुखी लिपि में लिखी जाती है। पंजाब राजभाषा अधिनियम पंजाबी को इसी लिपि में परिभाषित करता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ, 1967 ਅਨੁਸਾਰ ਪੰਜਾਬੀ ਲਈ ਕਿਹੜੀ ਲਿਪੀ ਮਿੱਥੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਗੁਰਮੁਖੀ",
+        "ਦੇਵਨਾਗਰੀ",
+        "ਰੋਮਨ",
+        "ਫ਼ਾਰਸੀ-ਅਰਬੀ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਰਾਜ ਵਿੱਚ ਪੰਜਾਬੀ ਸਰਕਾਰੀ ਤੌਰ ਉੱਤੇ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਜਾਂਦੀ ਹੈ। ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਪੰਜਾਬੀ ਨੂੰ ਇਸੇ ਲਿਪੀ ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 140,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-140-R03"
+    ],
+    "aliases": [
+      "QL-140-R03"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year was the Punjab Official Language Act enacted?",
+      "options": [
+        "1966",
+        "1956",
+        "1970",
+        "1967"
+      ],
+      "explanation": "The Punjab Official Language Act was enacted in 1967. It provides the legal basis for Punjabi as the State's official language."
+    },
+    "hi": {
+      "stem": "पंजाब राजभाषा अधिनियम किस वर्ष बनाया गया?",
+      "options": [
+        "1966",
+        "1956",
+        "1970",
+        "1967"
+      ],
+      "explanation": "पंजाब राजभाषा अधिनियम 1967 में बनाया गया। यह पंजाब में पंजाबी को राजभाषा का कानूनी आधार देता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "1966",
+        "1956",
+        "1970",
+        "1967"
+      ],
+      "explanation": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ, 1967 ਤਹਿਤ ਪੰਜਾਬੀ ਨੂੰ ਪੰਜਾਬ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਦਾ ਦਰਜਾ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 140,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-140-R05"
+    ],
+    "aliases": [
+      "QL-140-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city is the head office of Punjab's Languages Department?",
+      "options": [
+        "Amritsar",
+        "Ludhiana",
+        "Patiala",
+        "Jalandhar"
+      ],
+      "explanation": "Bhasha Vibhag Punjab, which publishes books and dictionaries in Punjabi, is based in Patiala."
+    },
+    "hi": {
+      "stem": "पंजाब के भाषा विभाग का मुख्यालय किस शहर में है?",
+      "options": [
+        "अमृतसर",
+        "लुधियाना",
+        "पटियाला",
+        "जालंधर"
+      ],
+      "explanation": "पंजाबी में पुस्तकें और शब्दकोश प्रकाशित करने वाला भाषा विभाग पंजाब पटियाला में स्थित है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਭਾਸ਼ਾ ਵਿਭਾਗ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਵਿੱਚ ਪੁਸਤਕਾਂ ਅਤੇ ਸ਼ਬਦਕੋਸ਼ ਛਾਪਣ ਵਾਲਾ ਭਾਸ਼ਾ ਵਿਭਾਗ ਪੰਜਾਬ ਪਟਿਆਲੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 140,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-140-R06"
+    ],
+    "aliases": [
+      "QL-140-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under which Chief Minister was the Punjab Official Language Act, 1967 passed?",
+      "options": [
+        "Lachhman Singh Gill",
+        "Gurnam Singh",
+        "Partap Singh Kairon",
+        "Giani Zail Singh"
+      ],
+      "explanation": "Lachhman Singh Gill's government made Punjabi in Gurmukhi script the official language in December 1967."
+    },
+    "hi": {
+      "stem": "पंजाब राजभाषा अधिनियम, 1967 किस मुख्यमंत्री के समय पारित हुआ?",
+      "options": [
+        "लछमन सिंह गिल",
+        "गुरनाम सिंह",
+        "प्रताप सिंह कैरों",
+        "ज्ञानी जैल सिंह"
+      ],
+      "explanation": "लछमन सिंह गिल की सरकार ने दिसंबर 1967 में गुरमुखी लिपि वाली पंजाबी को राजभाषा बनाया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ, 1967 ਕਿਸ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਸਮੇਂ ਪਾਸ ਹੋਇਆ?",
+      "options": [
+        "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ",
+        "ਗੁਰਨਾਮ ਸਿੰਘ",
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ ਦੀ ਸਰਕਾਰ ਨੇ ਦਸੰਬਰ 1967 ਵਿੱਚ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਾਲੀ ਪੰਜਾਬੀ ਨੂੰ ਰਾਜ ਭਾਸ਼ਾ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 140,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R05"
+    ],
+    "aliases": [
+      "QL-146-R05"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under Punjab's 2008 languages Act, Punjabi is compulsory in schools from Class I up to which class?",
+      "options": [
+        "Class XII",
+        "Class X",
+        "Class V",
+        "Class VIII"
+      ],
+      "explanation": "The Punjab Learning of Punjabi and Other Languages Act, 2008 covers all schools in the State from Class I to X."
+    },
+    "hi": {
+      "stem": "पंजाब के 2008 के भाषा अधिनियम के तहत स्कूलों में पंजाबी पहली से किस कक्षा तक अनिवार्य है?",
+      "options": [
+        "बारहवीं कक्षा",
+        "दसवीं कक्षा",
+        "पाँचवीं कक्षा",
+        "आठवीं कक्षा"
+      ],
+      "explanation": "पंजाबी और अन्य भाषाएँ सीखने संबंधी पंजाब अधिनियम, 2008 राज्य के सभी स्कूलों में पहली से दसवीं तक लागू है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2008 ਦੇ ਭਾਸ਼ਾ ਐਕਟ ਅਧੀਨ ਸਕੂਲਾਂ ਵਿੱਚ ਪੰਜਾਬੀ ਪਹਿਲੀ ਤੋਂ ਕਿਸ ਜਮਾਤ ਤੱਕ ਲਾਜ਼ਮੀ ਹੈ?",
+      "options": [
+        "ਬਾਰ੍ਹਵੀਂ ਜਮਾਤ",
+        "ਦਸਵੀਂ ਜਮਾਤ",
+        "ਪੰਜਵੀਂ ਜਮਾਤ",
+        "ਅੱਠਵੀਂ ਜਮਾਤ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਅਤੇ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਸਿੱਖਣ ਬਾਰੇ ਪੰਜਾਬ ਐਕਟ, 2008 ਰਾਜ ਦੇ ਸਾਰੇ ਸਕੂਲਾਂ ਵਿੱਚ ਪਹਿਲੀ ਤੋਂ ਦਸਵੀਂ ਤੱਕ ਲਾਗੂ ਹੈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 141,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-141-R02"
+    ],
+    "aliases": [
+      "QL-141-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What does the word 'Gurmukhi' literally mean?",
+      "options": [
+        "From the mouth of the Guru",
+        "From the land of the Guru",
+        "From the pen of the Guru",
+        "From the house of the Guru"
+      ],
+      "explanation": "The name joins 'Guru' and 'mukh' (mouth), as the script was used to write the Gurus' words."
+    },
+    "hi": {
+      "stem": "'गुरमुखी' शब्द का शाब्दिक अर्थ क्या है?",
+      "options": [
+        "गुरु के मुख से",
+        "गुरु की भूमि से",
+        "गुरु की कलम से",
+        "गुरु के घर से"
+      ],
+      "explanation": "यह नाम 'गुरु' और 'मुख' से बना है, क्योंकि यह लिपि गुरुओं की वाणी लिखने में प्रयुक्त हुई।"
+    },
+    "pa": {
+      "stem": "'ਗੁਰਮੁਖੀ' ਸ਼ਬਦ ਦਾ ਸ਼ਾਬਦਿਕ ਅਰਥ ਕੀ ਹੈ?",
+      "options": [
+        "ਗੁਰੂ ਦੇ ਮੁਖ ਤੋਂ",
+        "ਗੁਰੂ ਦੀ ਧਰਤੀ ਤੋਂ",
+        "ਗੁਰੂ ਦੀ ਕਲਮ ਤੋਂ",
+        "ਗੁਰੂ ਦੇ ਘਰ ਤੋਂ"
+      ],
+      "explanation": "ਇਹ ਨਾਂ 'ਗੁਰੂ' ਅਤੇ 'ਮੁਖ' ਤੋਂ ਬਣਿਆ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਲਿਪੀ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ ਲਿਖਣ ਲਈ ਵਰਤੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 141,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-141-R03"
+    ],
+    "aliases": [
+      "QL-141-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which place became an important centre of Gurmukhi teaching during Guru Angad Dev's period?",
+      "options": [
+        "Anandpur Sahib",
+        "Khadur Sahib",
+        "Patna Sahib",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "Khadur Sahib became an important centre during Guru Angad Dev's Guruship. Gurmukhi teaching and writing were promoted there during this period."
+    },
+    "hi": {
+      "stem": "गुरु अंगद देव के समय गुरमुखी शिक्षण का महत्वपूर्ण केंद्र कौन-सा स्थान बना?",
+      "options": [
+        "आनंदपुर साहिब",
+        "खडूर साहिब",
+        "पटना साहिब",
+        "फतेहगढ़ साहिब"
+      ],
+      "explanation": "गुरु अंगद देव के गुरुकाल में खडूर साहिब एक महत्वपूर्ण केंद्र बना। इस समय वहाँ गुरमुखी लेखन और शिक्षण को बढ़ावा मिला।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਦੇ ਸਮੇਂ ਗੁਰਮੁਖੀ ਸਿੱਖਿਆ ਦਾ ਅਹਿਮ ਕੇਂਦਰ ਕਿਹੜਾ ਸਥਾਨ ਬਣਿਆ?",
+      "options": [
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਖਡੂਰ ਸਾਹਿਬ",
+        "ਪਟਨਾ ਸਾਹਿਬ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਦੇ ਗੁਰਗੱਦੀ ਕਾਲ ਵਿੱਚ ਖਡੂਰ ਸਾਹਿਬ ਇੱਕ ਅਹਿਮ ਕੇਂਦਰ ਬਣਿਆ। ਇਸ ਸਮੇਂ ਇੱਥੇ ਗੁਰਮੁਖੀ ਲਿਖਤ ਅਤੇ ਸਿੱਖਿਆ ਨੂੰ ਉਤਸ਼ਾਹ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 141,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-141-R05"
+    ],
+    "aliases": [
+      "QL-141-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "From which ancient Indian script is Gurmukhi descended?",
+      "options": [
+        "Tamil script",
+        "Indus script",
+        "Brahmi",
+        "Kharosthi"
+      ],
+      "explanation": "Like most Indian scripts, Gurmukhi traces back to Brahmi, through the Sharada and Landa scripts of the north-west."
+    },
+    "hi": {
+      "stem": "गुरमुखी का विकास भारत की किस प्राचीन लिपि से माना जाता है?",
+      "options": [
+        "तमिल लिपि",
+        "सिंधु लिपि",
+        "ब्राह्मी",
+        "खरोष्ठी"
+      ],
+      "explanation": "अधिकांश भारतीय लिपियों की तरह गुरमुखी का मूल ब्राह्मी है, जिससे उत्तर-पश्चिम की शारदा और लंडा लिपियाँ निकलीं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਦਾ ਵਿਕਾਸ ਭਾਰਤ ਦੀ ਕਿਸ ਪੁਰਾਤਨ ਲਿਪੀ ਤੋਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਤਾਮਿਲ ਲਿਪੀ",
+        "ਸਿੰਧੂ ਲਿਪੀ",
+        "ਬ੍ਰਾਹਮੀ",
+        "ਖਰੋਸ਼ਠੀ"
+      ],
+      "explanation": "ਬਹੁਤੀਆਂ ਭਾਰਤੀ ਲਿਪੀਆਂ ਵਾਂਗ ਗੁਰਮੁਖੀ ਦਾ ਮੁੱਢ ਬ੍ਰਾਹਮੀ ਹੈ, ਜਿਸ ਤੋਂ ਉੱਤਰ-ਪੱਛਮ ਦੀਆਂ ਸ਼ਾਰਦਾ ਅਤੇ ਲੰਡਾ ਲਿਪੀਆਂ ਨਿਕਲੀਆਂ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-141-R06"
+    ],
+    "aliases": [
+      "QL-141-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who compiled the Mahan Kosh, the encyclopaedia of Sikh literature?",
+      "options": [
+        "Professor Puran Singh",
+        "Giani Gian Singh",
+        "Bhai Vir Singh",
+        "Bhai Kahn Singh Nabha"
+      ],
+      "explanation": "Bhai Kahn Singh of Nabha published this alphabetical encyclopaedia in Punjabi in 1930."
+    },
+    "hi": {
+      "stem": "सिख साहित्य का विश्वकोश 'महान कोश' किसने तैयार किया?",
+      "options": [
+        "प्रोफेसर पूरन सिंह",
+        "ज्ञानी ज्ञान सिंह",
+        "भाई वीर सिंह",
+        "भाई काहन सिंह नाभा"
+      ],
+      "explanation": "नाभा के भाई काहन सिंह ने वर्णक्रम वाला यह पंजाबी विश्वकोश 1930 में प्रकाशित किया।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਸਾਹਿਤ ਦਾ ਵਿਸ਼ਵਕੋਸ਼ 'ਮਹਾਨ ਕੋਸ਼' ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ?",
+      "options": [
+        "ਪ੍ਰੋਫ਼ੈਸਰ ਪੂਰਨ ਸਿੰਘ",
+        "ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ",
+        "ਭਾਈ ਵੀਰ ਸਿੰਘ",
+        "ਭਾਈ ਕਾਨ੍ਹ ਸਿੰਘ ਨਾਭਾ"
+      ],
+      "explanation": "ਨਾਭੇ ਦੇ ਭਾਈ ਕਾਨ੍ਹ ਸਿੰਘ ਨੇ ਅੱਖਰ-ਕ੍ਰਮ ਵਾਲਾ ਇਹ ਪੰਜਾਬੀ ਵਿਸ਼ਵਕੋਸ਼ 1930 ਵਿੱਚ ਛਪਵਾਇਆ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R04"
+    ],
+    "aliases": [
+      "QL-146-R04"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who wrote an early grammar of Punjabi, printed at Serampore in 1812?",
+      "options": [
+        "William Carey",
+        "William Jones",
+        "Max Muller",
+        "George Grierson"
+      ],
+      "explanation": "The missionary William Carey published A Grammar of the Punjabee Language from the Serampore Mission Press."
+    },
+    "hi": {
+      "stem": "1812 में सेरामपुर से छपा पंजाबी का आरंभिक व्याकरण किसने लिखा?",
+      "options": [
+        "विलियम कैरी",
+        "विलियम जोन्स",
+        "मैक्स मूलर",
+        "जॉर्ज ग्रियर्सन"
+      ],
+      "explanation": "मिशनरी विलियम कैरी ने सेरामपुर मिशन प्रेस से पंजाबी भाषा का अंग्रेजी में लिखा व्याकरण प्रकाशित किया।"
+    },
+    "pa": {
+      "stem": "1812 ਵਿੱਚ ਸੇਰਾਮਪੁਰ ਤੋਂ ਛਪਿਆ ਪੰਜਾਬੀ ਦਾ ਮੁੱਢਲਾ ਵਿਆਕਰਨ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+      "options": [
+        "ਵਿਲੀਅਮ ਕੈਰੀ",
+        "ਵਿਲੀਅਮ ਜੋਨਜ਼",
+        "ਮੈਕਸ ਮੂਲਰ",
+        "ਜਾਰਜ ਗ੍ਰੀਅਰਸਨ"
+      ],
+      "explanation": "ਮਿਸ਼ਨਰੀ ਵਿਲੀਅਮ ਕੈਰੀ ਨੇ ਸੇਰਾਮਪੁਰ ਮਿਸ਼ਨ ਪ੍ਰੈੱਸ ਤੋਂ ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਲਿਖਿਆ ਵਿਆਕਰਨ ਛਾਪਿਆ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R06"
+    ],
+    "aliases": [
+      "QL-146-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which university was founded in 1962 mainly to develop Punjabi language and culture?",
+      "options": [
+        "Panjab University, Chandigarh",
+        "Lovely Professional University, Phagwara",
+        "Punjabi University, Patiala",
+        "Guru Nanak Dev University, Amritsar"
+      ],
+      "explanation": "Its aims are the growth of Punjabi language, literature and culture. It was set up by a State law of 1961."
+    },
+    "hi": {
+      "stem": "पंजाबी भाषा और संस्कृति के विकास के मुख्य उद्देश्य से 1962 में कौन-सा विश्वविद्यालय स्थापित हुआ?",
+      "options": [
+        "पंजाब विश्वविद्यालय, चंडीगढ़",
+        "लवली प्रोफेशनल यूनिवर्सिटी, फगवाड़ा",
+        "पंजाबी विश्वविद्यालय, पटियाला",
+        "गुरु नानक देव विश्वविद्यालय, अमृतसर"
+      ],
+      "explanation": "इसका उद्देश्य पंजाबी भाषा, साहित्य और संस्कृति का विकास है। इसे 1961 के राज्य कानून के तहत बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਦੇ ਵਿਕਾਸ ਲਈ 1962 ਵਿੱਚ ਕਿਹੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਾਇਮ ਹੋਈ?",
+      "options": [
+        "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ, ਚੰਡੀਗੜ੍ਹ",
+        "ਲਵਲੀ ਪ੍ਰੋਫ਼ੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ, ਫਗਵਾੜਾ",
+        "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ, ਪਟਿਆਲਾ",
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਇਸ ਦਾ ਮਕਸਦ ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਸਾਹਿਤ ਅਤੇ ਸੱਭਿਆਚਾਰ ਦਾ ਵਿਕਾਸ ਹੈ। ਇਸ ਨੂੰ 1961 ਦੇ ਰਾਜ ਕਾਨੂੰਨ ਅਧੀਨ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1243"
+    ],
+    "aliases": [
+      "GAP-1243"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which traditional script was used to write both Dogri and Chambeali in the hill states adjoining Punjab?",
+      "options": [
+        "Kaithi",
+        "Takri",
+        "Mahajani",
+        "Modi"
+      ],
+      "explanation": "Regional forms of Takri were used for Dogri and Chambeali and for official work in several hill states."
+    },
+    "hi": {
+      "stem": "पंजाब से सटी पहाड़ी रियासतों में डोगरी और चंबयाली दोनों को लिखने के लिए कौन-सी पारंपरिक लिपि इस्तेमाल होती थी?",
+      "options": [
+        "कैथी",
+        "टाकरी",
+        "महाजनी",
+        "मोडी"
+      ],
+      "explanation": "टाकरी के क्षेत्रीय रूपों में डोगरी और चंबयाली लिखी जाती थीं। कई पहाड़ी रियासतों में राजकाज भी इसी लिपि में होता था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਨਾਲ ਲੱਗਦੀਆਂ ਪਹਾੜੀ ਰਿਆਸਤਾਂ ਵਿੱਚ ਡੋਗਰੀ ਅਤੇ ਚੰਬਿਆਲੀ ਦੋਵੇਂ ਭਾਸ਼ਾਵਾਂ ਲਿਖਣ ਲਈ ਕਿਹੜੀ ਰਵਾਇਤੀ ਲਿਪੀ ਵਰਤੀ ਜਾਂਦੀ ਸੀ?",
+      "options": [
+        "ਕੈਥੀ",
+        "ਟਾਕਰੀ",
+        "ਮਹਾਜਨੀ",
+        "ਮੋੜੀ"
+      ],
+      "explanation": "ਟਾਕਰੀ ਦੇ ਵੱਖ-ਵੱਖ ਰੂਪਾਂ ਵਿੱਚ ਡੋਗਰੀ ਅਤੇ ਚੰਬਿਆਲੀ ਲਿਖੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਕਈ ਪਹਾੜੀ ਰਿਆਸਤਾਂ ਦਾ ਸਰਕਾਰੀ ਕੰਮ ਵੀ ਇਸੇ ਲਿਪੀ ਵਿੱਚ ਹੁੰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1244"
+    ],
+    "aliases": [
+      "GAP-1244"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which historical script family had distinct Punjabi and Sindhi branches?",
+      "options": [
+        "Modi",
+        "Kaithi",
+        "Grantha",
+        "Landa"
+      ],
+      "explanation": "Landa was used across Punjab and Sindh. Its local forms are grouped into Punjabi and Sindhi branches."
+    },
+    "hi": {
+      "stem": "किस ऐतिहासिक लिपि परिवार की पंजाबी और सिंधी दो अलग शाखाएँ थीं?",
+      "options": [
+        "मोडी",
+        "कैथी",
+        "ग्रंथ",
+        "लंडा"
+      ],
+      "explanation": "लंडा का चलन पंजाब और सिंध में था। इसके स्थानीय रूपों को पंजाबी और सिंधी शाखाओं में बाँटा जाता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਪੁਰਾਣੇ ਲਿਪੀ ਪਰਿਵਾਰ ਦੀਆਂ ਪੰਜਾਬੀ ਅਤੇ ਸਿੰਧੀ ਦੋ ਵੱਖਰੀਆਂ ਸ਼ਾਖਾਵਾਂ ਸਨ?",
+      "options": [
+        "ਮੋੜੀ",
+        "ਕੈਥੀ",
+        "ਗ੍ਰੰਥ",
+        "ਲੰਡੇ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਅਤੇ ਸਿੰਧ ਵਿੱਚ ਲੰਡਿਆਂ ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਸੀ। ਇਨ੍ਹਾਂ ਦੇ ਸਥਾਨਕ ਰੂਪਾਂ ਨੂੰ ਪੰਜਾਬੀ ਅਤੇ ਸਿੰਧੀ ਸ਼ਾਖਾਵਾਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 141,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1318"
+    ],
+    "aliases": [
+      "GAP-1318"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which script was taught to trading families in Punjab and Rajasthan for keeping accounts in Punjabi, Hindi and Marwari?",
+      "options": [
+        "Takri",
+        "Sharada",
+        "Mahajani",
+        "Grantha"
+      ],
+      "explanation": "Mahajani was a commercial script. Most surviving records in it are account books."
+    },
+    "hi": {
+      "stem": "पंजाब और राजस्थान के व्यापारिक परिवारों में पंजाबी, हिंदी और मारवाड़ी में बहीखाते लिखने के लिए कौन-सी लिपि सिखाई जाती थी?",
+      "options": [
+        "टाकरी",
+        "शारदा",
+        "महाजनी",
+        "ग्रंथ"
+      ],
+      "explanation": "महाजनी का उपयोग व्यापार में होता था। इस लिपि में बचे अधिकांश दस्तावेज बहीखाते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਅਤੇ ਰਾਜਸਥਾਨ ਦੇ ਵਪਾਰੀ ਪਰਿਵਾਰਾਂ ਵਿੱਚ ਪੰਜਾਬੀ, ਹਿੰਦੀ ਅਤੇ ਮਾਰਵਾੜੀ ਵਿੱਚ ਵਹੀਆਂ ਲਿਖਣ ਲਈ ਕਿਹੜੀ ਲਿਪੀ ਸਿਖਾਈ ਜਾਂਦੀ ਸੀ?",
+      "options": [
+        "ਟਾਕਰੀ",
+        "ਸ਼ਾਰਦਾ",
+        "ਮਹਾਜਨੀ",
+        "ਗ੍ਰੰਥ"
+      ],
+      "explanation": "ਮਹਾਜਨੀ ਵਪਾਰ ਦੇ ਲੇਖੇ ਲਿਖਣ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਸੀ। ਇਸ ਲਿਪੀ ਵਿੱਚ ਬਚੇ ਬਹੁਤੇ ਦਸਤਾਵੇਜ਼ ਵਹੀ ਖਾਤੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 141,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1319"
+    ],
+    "aliases": [
+      "GAP-1319"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which script of the Landa family was used by traders in south-western Punjab to write Saraiki?",
+      "options": [
+        "Kaithi",
+        "Multani",
+        "Khudawadi",
+        "Khojki"
+      ],
+      "explanation": "Multani was used for business records. It was also used to print books in Saraiki."
+    },
+    "hi": {
+      "stem": "दक्षिण-पश्चिमी पंजाब के व्यापारी सराइकी लिखने के लिए लंडा परिवार की कौन-सी लिपि इस्तेमाल करते थे?",
+      "options": [
+        "कैथी",
+        "मुल्तानी",
+        "खुदावादी",
+        "खोजकी"
+      ],
+      "explanation": "मुल्तानी का उपयोग व्यापार के हिसाब के लिए होता था। इसमें सराइकी की किताबें भी छापी गईं।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੇ ਵਪਾਰੀ ਸਰਾਇਕੀ ਲਿਖਣ ਲਈ ਲੰਡਾ ਪਰਿਵਾਰ ਦੀ ਕਿਹੜੀ ਲਿਪੀ ਵਰਤਦੇ ਸਨ?",
+      "options": [
+        "ਕੈਥੀ",
+        "ਮੁਲਤਾਨੀ",
+        "ਖ਼ੁਦਾਵਾਦੀ",
+        "ਖੋਜਕੀ"
+      ],
+      "explanation": "ਮੁਲਤਾਨੀ ਵਿੱਚ ਵਪਾਰ ਦਾ ਹਿਸਾਬ ਲਿਖਿਆ ਜਾਂਦਾ ਸੀ। ਇਸ ਵਿੱਚ ਸਰਾਇਕੀ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵੀ ਛਾਪੀਆਂ ਗਈਆਂ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 141,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1320"
+    ],
+    "aliases": [
+      "GAP-1320"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Why can the pronunciation of a word in a traditional Multani ledger be difficult to determine without context?",
+      "options": [
+        "Vowels were often left unwritten",
+        "Long vowels were written twice",
+        "Initial consonants were omitted",
+        "A single sign represented all nasal sounds"
+      ],
+      "explanation": "Multani has independent vowel letters but no dependent vowel signs. A reader often has to supply the vowels."
+    },
+    "hi": {
+      "stem": "पुरानी मुल्तानी लिपि में लिखे बहीखाते के किसी शब्द का उच्चारण बिना संदर्भ के समझना कठिन क्यों हो सकता है?",
+      "options": [
+        "स्वर अक्सर नहीं लिखे जाते थे",
+        "दीर्घ स्वर दो बार लिखे जाते थे",
+        "शुरुआती व्यंजन छोड़ दिए जाते थे",
+        "सभी नासिक्य ध्वनियों का एक ही चिह्न था"
+      ],
+      "explanation": "मुल्तानी में स्वतंत्र स्वर अक्षर हैं पर स्वर मात्राएँ नहीं हैं। पाठक को कई बार संदर्भ से स्वर पहचानने पड़ते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੁਰਾਣੀ ਮੁਲਤਾਨੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਵਹੀ ਦਾ ਕੋਈ ਸ਼ਬਦ ਪ੍ਰਸੰਗ ਤੋਂ ਬਿਨਾਂ ਪੜ੍ਹਨਾ ਔਖਾ ਕਿਉਂ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਸਵਰ ਅਕਸਰ ਨਹੀਂ ਲਿਖੇ ਜਾਂਦੇ ਸਨ",
+        "ਲੰਮੇ ਸਵਰ ਦੋ ਵਾਰ ਲਿਖੇ ਜਾਂਦੇ ਸਨ",
+        "ਸ਼ੁਰੂ ਦੇ ਵਿਅੰਜਨ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਸਨ",
+        "ਸਾਰੀਆਂ ਨਾਸਕੀ ਧੁਨੀਆਂ ਲਈ ਇੱਕੋ ਚਿੰਨ੍ਹ ਸੀ"
+      ],
+      "explanation": "ਮੁਲਤਾਨੀ ਵਿੱਚ ਸਵਰਾਂ ਲਈ ਵੱਖਰੇ ਅੱਖਰ ਹਨ ਪਰ ਲਗਾਂ ਨਹੀਂ ਹਨ। ਕਈ ਵਾਰ ਸਵਰ ਦਾ ਪਤਾ ਪ੍ਰਸੰਗ ਤੋਂ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 142,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-142-R01"
+    ],
+    "aliases": [
+      "QL-142-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many basic letters are there in the traditional Gurmukhi Painti Akhari?",
+      "options": [
+        "30",
+        "40",
+        "52",
+        "35"
+      ],
+      "explanation": "The traditional Painti Akhari contains 35 basic letters. The word 'painti' itself refers to the number thirty-five."
+    },
+    "hi": {
+      "stem": "परंपरागत गुरमुखी पैंती अखरी में कितने मूल अक्षर होते हैं?",
+      "options": [
+        "30",
+        "40",
+        "52",
+        "35"
+      ],
+      "explanation": "परंपरागत पैंती अखरी में 35 मूल अक्षर होते हैं। 'पैंती' शब्द स्वयं पैंतीस संख्या की ओर संकेत करता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਲਿਪੀ ਦੀ ਮੂਲ ਵਰਣਮਾਲਾ ਵਿੱਚ ਕਿੰਨੇ ਅੱਖਰ ਹਨ?",
+      "options": [
+        "30",
+        "40",
+        "52",
+        "35"
+      ],
+      "explanation": "ਗੁਰਮੁਖੀ ਦੀ ਮੂਲ ਵਰਣਮਾਲਾ ਵਿੱਚ 35 ਅੱਖਰ ਹਨ। ਇਸੇ ਕਰਕੇ ਇਸ ਨੂੰ ਪੈਂਤੀ ਅੱਖਰੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਪੈਰੀਂ ਬਿੰਦੀ ਵਾਲੇ ਅੱਖਰ ਬਾਅਦ ਵਿੱਚ ਜੋੜੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 142,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-142-R02"
+    ],
+    "aliases": [
+      "QL-142-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which set contains the three traditional Gurmukhi vowel bearers?",
+      "options": [
+        "ਯ, ਰ, ਲ",
+        "ਸ, ਹ, ਕ",
+        "ੳ, ਅ, ੲ",
+        "ਸ਼, ਖ਼, ਜ਼"
+      ],
+      "explanation": "ੳ, ਅ and ੲ are the three traditional vowel bearers in Gurmukhi. They serve as bases for representing independent vowel forms."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में गुरमुखी के तीन परंपरागत स्वर-वाहक अक्षर हैं?",
+      "options": [
+        "ਯ, ਰ, ਲ",
+        "ਸ, ਹ, ਕ",
+        "ੳ, ਅ, ੲ",
+        "ਸ਼, ਖ਼, ਜ਼"
+      ],
+      "explanation": "ੳ, ਅ और ੲ गुरमुखी के तीन परंपरागत स्वर-वाहक अक्षर हैं। स्वतंत्र स्वर रूपों को लिखने में ये आधार का काम करते हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਦੇ ਤਿੰਨ ਸੁਰ-ਵਾਹਕ ਅੱਖਰ ਕਿਹੜੇ ਹਨ?",
+      "options": [
+        "ਯ, ਰ, ਲ",
+        "ਸ, ਹ, ਕ",
+        "ੳ, ਅ, ੲ",
+        "ਸ਼, ਖ਼, ਜ਼"
+      ],
+      "explanation": "ੳ, ਅ ਅਤੇ ੲ ਗੁਰਮੁਖੀ ਦੇ ਸੁਰ-ਵਾਹਕ ਅੱਖਰ ਹਨ। ਸੁਰ-ਧੁਨੀਆਂ ਲਿਖਣ ਲਈ ਇਨ੍ਹਾਂ ਨਾਲ ਲਗਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਜਿਵੇਂ ਅ ਨਾਲ ਕੰਨਾ ਲਾ ਕੇ ਆ ਬਣਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-142-R03"
+    ],
+    "aliases": [
+      "QL-142-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which letter is formed by adding a dot below a traditional Gurmukhi letter?",
+      "options": [
+        "ਸ਼",
+        "ਹ",
+        "ਸ",
+        "ਕ"
+      ],
+      "explanation": "ਸ਼ is an additional dotted consonant formed from ਸ with pairin bindi. The traditional Painti Akhari contains ਸ but not the later extended form ਸ਼."
+    },
+    "hi": {
+      "stem": "पारंपरिक गुरमुखी अक्षर के नीचे बिंदी लगाने से कौन-सा अक्षर बनता है?",
+      "options": [
+        "ਸ਼",
+        "ਹ",
+        "ਸ",
+        "ਕ"
+      ],
+      "explanation": "ਸ਼, ਸ में पैरीं बिंदी या नुक्ता लगाकर बना अतिरिक्त अक्षर है। परंपरागत पैंती अखरी में ਸ है, लेकिन बाद का विस्तारित रूप ਸ਼ नहीं।"
+    },
+    "pa": {
+      "stem": "ਰਵਾਇਤੀ ਗੁਰਮੁਖੀ ਅੱਖਰ ਦੇ ਪੈਰ ਵਿੱਚ ਬਿੰਦੀ ਲਾ ਕੇ ਕਿਹੜਾ ਅੱਖਰ ਬਣਦਾ ਹੈ?",
+      "options": [
+        "ਸ਼",
+        "ਹ",
+        "ਸ",
+        "ਕ"
+      ],
+      "explanation": "ਸ਼, ਸ ਨਾਲ ਪੈਰੀਂ ਬਿੰਦੀ ਜਾਂ ਨੁਕਤਾ ਲਗਾ ਕੇ ਬਣਿਆ ਵਾਧੂ ਅੱਖਰ ਹੈ। ਰਵਾਇਤੀ ਪੈਂਤੀ ਅੱਖਰੀ ਵਿੱਚ ਸ ਹੈ, ਪਰ ਵਧਾਇਆ ਹੋਇਆ ਰੂਪ ਸ਼ ਨਹੀਂ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-142-R04"
+    ],
+    "aliases": [
+      "QL-142-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which set contains only additional dotted Gurmukhi consonants?",
+      "options": [
+        "ਟ, ਠ, ਡ, ਢ",
+        "ਸ਼, ਖ਼, ਗ਼, ਜ਼",
+        "ਯ, ਰ, ਲ, ਵ",
+        "ਸ, ਹ, ਕ, ਖ"
+      ],
+      "explanation": "ਸ਼, ਖ਼, ਗ਼ and ਜ਼ are additional consonants created with the dot sign used to extend Gurmukhi. They represent sounds needed in words from wider language contact."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में केवल नुक्ते वाले अतिरिक्त गुरमुखी अक्षर हैं?",
+      "options": [
+        "ਟ, ਠ, ਡ, ਢ",
+        "ਸ਼, ਖ਼, ਗ਼, ਜ਼",
+        "ਯ, ਰ, ਲ, ਵ",
+        "ਸ, ਹ, ਕ, ਖ"
+      ],
+      "explanation": "ਸ਼, ਖ਼, ਗ਼ और ਜ਼ गुरमुखी के विस्तारित अक्षर हैं। ये ऐसे ध्वनियों को लिखने में मदद करते हैं जो मूल पैंती अखरी में सीधे उपलब्ध नहीं थीं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਨੁਕਤੇ ਵਾਲੇ ਵਾਧੂ ਗੁਰਮੁਖੀ ਅੱਖਰ ਹਨ?",
+      "options": [
+        "ਟ, ਠ, ਡ, ਢ",
+        "ਸ਼, ਖ਼, ਗ਼, ਜ਼",
+        "ਯ, ਰ, ਲ, ਵ",
+        "ਸ, ਹ, ਕ, ਖ"
+      ],
+      "explanation": "ਸ਼, ਖ਼, ਗ਼ ਅਤੇ ਜ਼ ਗੁਰਮੁਖੀ ਦੇ ਵਧਾਏ ਹੋਏ ਅੱਖਰ ਹਨ। ਇਹ ਉਹ ਧੁਨੀਆਂ ਲਿਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ ਜੋ ਮੂਲ ਪੈਂਤੀ ਅੱਖਰੀ ਵਿੱਚ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਮਿਲਦੀਆਂ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-142-R05"
+    ],
+    "aliases": [
+      "QL-142-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which letter belongs to the traditional Painti Akhari?",
+      "options": [
+        "ਖ਼",
+        "ਗ਼",
+        "ਫ਼",
+        "ੜ"
+      ],
+      "explanation": "ੜ belongs to the traditional set of 35 Gurmukhi letters. Forms such as ਖ਼, ਗ਼ and ਫ਼ belong to the later extended consonant set."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा अक्षर परंपरागत गुरमुखी पैंती अखरी का हिस्सा है?",
+      "options": [
+        "ਖ਼",
+        "ਗ਼",
+        "ਫ਼",
+        "ੜ"
+      ],
+      "explanation": "ੜ परंपरागत 35 गुरमुखी अक्षरों में शामिल है। ਖ਼, ਗ਼ और ਫ਼ जैसे रूप बाद के विस्तारित अक्षर समूह में आते हैं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅੱਖਰ ਰਵਾਇਤੀ ਗੁਰਮੁਖੀ ਪੈਂਤੀ ਅੱਖਰੀ ਦਾ ਹਿੱਸਾ ਹੈ?",
+      "options": [
+        "ਖ਼",
+        "ਗ਼",
+        "ਫ਼",
+        "ੜ"
+      ],
+      "explanation": "ੜ ਰਵਾਇਤੀ 35 ਗੁਰਮੁਖੀ ਅੱਖਰਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ। ਖ਼, ਗ਼ ਅਤੇ ਫ਼ ਵਰਗੇ ਰੂਪ ਬਾਅਦ ਦੇ ਵਧਾਏ ਹੋਏ ਅੱਖਰ ਸਮੂਹ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 142,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-142-R06"
+    ],
+    "aliases": [
+      "QL-142-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Into how many rows are the 35 letters of Gurmukhi traditionally arranged?",
+      "options": [
+        "Six",
+        "Nine",
+        "Seven",
+        "Five"
+      ],
+      "explanation": "The Painti Akhari has seven rows of five letters each."
+    },
+    "hi": {
+      "stem": "गुरमुखी के 35 अक्षर परंपरागत रूप से कितनी पंक्तियों में रखे जाते हैं?",
+      "options": [
+        "छह",
+        "नौ",
+        "सात",
+        "पाँच"
+      ],
+      "explanation": "पैंती अखरी में पाँच-पाँच अक्षरों की सात पंक्तियाँ होती हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਦੇ 35 ਅੱਖਰ ਰਵਾਇਤੀ ਢੰਗ ਨਾਲ ਕਿੰਨੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਰੱਖੇ ਜਾਂਦੇ ਹਨ?",
+      "options": [
+        "ਛੇ",
+        "ਨੌਂ",
+        "ਸੱਤ",
+        "ਪੰਜ"
+      ],
+      "explanation": "ਪੈਂਤੀ ਅੱਖਰੀ ਵਿੱਚ ਪੰਜ-ਪੰਜ ਅੱਖਰਾਂ ਦੀਆਂ ਸੱਤ ਪੰਕਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-141-R04"
+    ],
+    "aliases": [
+      "QL-141-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many vowel forms (laga matra) does Gurmukhi have, counting mukta?",
+      "options": [
+        "Seven",
+        "Five",
+        "Twelve",
+        "Ten"
+      ],
+      "explanation": "Nine vowel signs are written with the letters. The tenth, mukta, has no sign."
+    },
+    "hi": {
+      "stem": "मुक्ता को गिनते हुए गुरमुखी में कुल कितनी लगाँ-मात्राएँ हैं?",
+      "options": [
+        "सात",
+        "पाँच",
+        "बारह",
+        "दस"
+      ],
+      "explanation": "नौ स्वर चिह्न अक्षरों के साथ लिखे जाते हैं। दसवीं, मुक्ता, का कोई चिह्न नहीं होता।"
+    },
+    "pa": {
+      "stem": "ਮੁਕਤਾ ਨੂੰ ਗਿਣ ਕੇ ਗੁਰਮੁਖੀ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਲਗਾਂ-ਮਾਤਰਾਵਾਂ ਹਨ?",
+      "options": [
+        "ਸੱਤ",
+        "ਪੰਜ",
+        "ਬਾਰਾਂ",
+        "ਦਸ"
+      ],
+      "explanation": "ਨੌਂ ਲਗਾਂ ਦੇ ਚਿੰਨ੍ਹ ਅੱਖਰਾਂ ਨਾਲ ਲਿਖੇ ਜਾਂਦੇ ਹਨ। ਦਸਵੀਂ, ਮੁਕਤਾ, ਦਾ ਕੋਈ ਚਿੰਨ੍ਹ ਨਹੀਂ ਹੁੰਦਾ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 143,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-143-R01"
+    ],
+    "aliases": [
+      "QL-143-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Gurmukhi vowel sign is called kanna?",
+      "options": [
+        "◌ਾ",
+        "◌ੀ",
+        "◌ੁ",
+        "◌ਿ"
+      ],
+      "explanation": "The sign ◌ਾ is called kanna in Gurmukhi. It represents the long aa vowel sound when used with a consonant base."
+    },
+    "hi": {
+      "stem": "गुरमुखी में कन्ना किस मात्रा-चिह्न को कहा जाता है?",
+      "options": [
+        "◌ਾ",
+        "◌ੀ",
+        "◌ੁ",
+        "◌ਿ"
+      ],
+      "explanation": "◌ਾ चिह्न को गुरमुखी में कन्ना कहा जाता है। व्यंजन के साथ लगने पर यह दीर्घ 'आ' स्वर को दर्शाता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਕੰਨੇ ਦਾ ਚਿੰਨ੍ਹ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "◌ਾ",
+        "◌ੀ",
+        "◌ੁ",
+        "◌ਿ"
+      ],
+      "explanation": "ਕੰਨੇ ਦਾ ਚਿੰਨ੍ਹ ‘◌ਾ’ ਹੈ। ਕੰਨਾ ਲਾਉਣ ਨਾਲ ‘ਕ’ ਤੋਂ ‘ਕਾ’ ਬਣਦਾ ਹੈ ਅਤੇ ਉਚਾਰਨ ਵਿੱਚ ‘ਆ’ ਦੀ ਧੁਨੀ ਆਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 143,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-143-R02"
+    ],
+    "aliases": [
+      "QL-143-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Gurmukhi vowel sign is called sihari?",
+      "options": [
+        "◌ੀ",
+        "◌ਿ",
+        "◌ੋ",
+        "◌ੇ"
+      ],
+      "explanation": "The sign ◌ਿ is called sihari. It is visually written to the left of the consonant with which it is read."
+    },
+    "hi": {
+      "stem": "गुरमुखी में सिहारी किस मात्रा-चिह्न को कहा जाता है?",
+      "options": [
+        "◌ੀ",
+        "◌ਿ",
+        "◌ੋ",
+        "◌ੇ"
+      ],
+      "explanation": "◌ਿ चिह्न को सिहारी कहा जाता है। इसे लिखते समय व्यंजन के बाईं ओर लगाया जाता है, हालांकि उच्चारण व्यंजन के साथ ही होता है।"
+    },
+    "pa": {
+      "stem": "ਸਿਹਾਰੀ ਦਾ ਚਿੰਨ੍ਹ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "◌ੀ",
+        "◌ਿ",
+        "◌ੋ",
+        "◌ੇ"
+      ],
+      "explanation": "ਸਿਹਾਰੀ ਦਾ ਚਿੰਨ੍ਹ ‘◌ਿ’ ਹੈ। ‘ਕਿ’ ਵਿੱਚ ਸਿਹਾਰੀ ‘ਕ’ ਦੇ ਖੱਬੇ ਪਾਸੇ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 143,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-143-R03"
+    ],
+    "aliases": [
+      "QL-143-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Gurmukhi vowel sign is called bihari?",
+      "options": [
+        "◌ੁ",
+        "◌ੈ",
+        "◌ੀ",
+        "◌ਿ"
+      ],
+      "explanation": "The sign ◌ੀ is called bihari in Gurmukhi. It is different from sihari ◌ਿ, which appears on the left side of the consonant base."
+    },
+    "hi": {
+      "stem": "गुरमुखी में बिहारी किस मात्रा-चिह्न को कहा जाता है?",
+      "options": [
+        "◌ੁ",
+        "◌ੈ",
+        "◌ੀ",
+        "◌ਿ"
+      ],
+      "explanation": "◌ੀ चिह्न को गुरमुखी में बिहारी कहा जाता है। यह सिहारी ◌ਿ से अलग है, जो व्यंजन के बाईं ओर लिखा जाता है।"
+    },
+    "pa": {
+      "stem": "ਬਿਹਾਰੀ ਦਾ ਚਿੰਨ੍ਹ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "◌ੁ",
+        "◌ੈ",
+        "◌ੀ",
+        "◌ਿ"
+      ],
+      "explanation": "ਬਿਹਾਰੀ ਦਾ ਚਿੰਨ੍ਹ ‘◌ੀ’ ਹੈ। ‘ਕੀ’ ਵਿੱਚ ਬਿਹਾਰੀ ‘ਕ’ ਦੇ ਸੱਜੇ ਪਾਸੇ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-143-R04"
+    ],
+    "aliases": [
+      "QL-143-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Gurmukhi vowel sign and its name are correctly paired?",
+      "options": [
+        "◌ੇ — kanna",
+        "◌ੌ — bihari",
+        "◌ੂ — sihari",
+        "◌ੁ — aunkar"
+      ],
+      "explanation": "The sign ◌ੁ is called aunkar. Dulainkar is ◌ੂ, while kanna and bihari are ◌ਾ and ◌ੀ respectively."
+    },
+    "hi": {
+      "stem": "गुरमुखी की किस मात्रा का नाम सही दिया गया है?",
+      "options": [
+        "◌ੇ — कन्ना",
+        "◌ੌ — बिहारी",
+        "◌ੂ — सिहारी",
+        "◌ੁ — औंकड़"
+      ],
+      "explanation": "◌ੁ को औंकड़ कहा जाता है। ◌ੂ दुलैंकर है, जबकि ◌ਾ और ◌ੀ क्रमशः कन्ना और बिहारी हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਦੀ ਕਿਹੜੀ ਲਗ ਦਾ ਨਾਂ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "◌ੇ — ਕੰਨਾ",
+        "◌ੌ — ਬਿਹਾਰੀ",
+        "◌ੂ — ਸਿਹਾਰੀ",
+        "◌ੁ — ਔਂਕੜ"
+      ],
+      "explanation": "‘ਕੁ’ ਵਿੱਚ ਕੱਕੇ ਹੇਠ ਲੱਗੀ ਲਗ ਨੂੰ ਔਂਕੜ ਕਹਿੰਦੇ ਹਨ। ‘ਕੂ’ ਵਿੱਚ ਦੁਲੈਂਕੜ, ‘ਕੇ’ ਵਿੱਚ ਲਾਂ ਅਤੇ ‘ਕੌ’ ਵਿੱਚ ਕਨੌੜਾ ਲੱਗਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-143-R05"
+    ],
+    "aliases": [
+      "QL-143-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which pair correctly identifies a Gurmukhi sign used above a letter?",
+      "options": [
+        "◌ੋ — hora",
+        "◌ੌ — lavan",
+        "◌ੈ — aunkar",
+        "◌ੇ — kanaura"
+      ],
+      "explanation": "The sign ◌ੋ is called hora. The signs ◌ੇ, ◌ੈ and ◌ੌ are commonly called lavan, dulavan and kanaura respectively."
+    },
+    "hi": {
+      "stem": "अक्षर के ऊपर लगने वाली गुरमुखी मात्रा का सही नाम किस जोड़ी में है?",
+      "options": [
+        "◌ੋ — होड़ा",
+        "◌ੌ — लांव",
+        "◌ੈ — औंकड़",
+        "◌ੇ — कनौड़ा"
+      ],
+      "explanation": "◌ੋ को होड़ा कहा जाता है। ◌ੇ, ◌ੈ और ◌ੌ को क्रमशः लांव, दुलांव और कनौड़ा कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਅੱਖਰ ਦੇ ਉੱਪਰ ਲੱਗਣ ਵਾਲੀ ਗੁਰਮੁਖੀ ਲਗ ਦਾ ਸਹੀ ਨਾਂ ਕਿਹੜੀ ਜੋੜੀ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "◌ੋ — ਹੋੜਾ",
+        "◌ੌ — ਲਾਂ",
+        "◌ੈ — ਔਂਕੜ",
+        "◌ੇ — ਕਨੌੜਾ"
+      ],
+      "explanation": "ਹੋੜੇ ਦਾ ਚਿੰਨ੍ਹ ‘◌ੋ’ ਹੈ। ‘◌ੇ’ ਨੂੰ ਲਾਂ, ‘◌ੈ’ ਨੂੰ ਦੁਲਾਵਾਂ ਅਤੇ ‘◌ੌ’ ਨੂੰ ਕਨੌੜਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 143,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-143-R06"
+    ],
+    "aliases": [
+      "QL-143-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which set of Gurmukhi vowel signs is correctly matched?",
+      "options": [
+        "◌ਿ — bihari; ◌ੀ — sihari; ◌ੁ — dulainkar; ◌ੂ — aunkar",
+        "◌ਿ — sihari; ◌ੀ — bihari; ◌ੁ — aunkar; ◌ੂ — dulainkar",
+        "◌ਿ — sihari; ◌ੀ — bihari; ◌ੁ — dulainkar; ◌ੂ — aunkar",
+        "◌ਿ — bihari; ◌ੀ — sihari; ◌ੁ — aunkar; ◌ੂ — dulainkar"
+      ],
+      "explanation": "Look at the same letter in ਕਿ and ਕੀ. Sihari appears on the left and bihari on the right. Below the letter, ਕੁ has aunkar and ਕੂ has dulainkar."
+    },
+    "hi": {
+      "stem": "गुरमुखी मात्रा-चिह्नों का कौन-सा समूह सही मिलान दिखाता है?",
+      "options": [
+        "◌ਿ — बिहारी; ◌ੀ — सिहारी; ◌ੁ — दुलैंकर; ◌ੂ — औंकड़",
+        "◌ਿ — सिहारी; ◌ੀ — बिहारी; ◌ੁ — औंकड़; ◌ੂ — दुलैंकर",
+        "◌ਿ — सिहारी; ◌ੀ — बिहारी; ◌ੁ — दुलैंकर; ◌ੂ — औंकड़",
+        "◌ਿ — बिहारी; ◌ੀ — सिहारी; ◌ੁ — औंकड़; ◌ੂ — दुलैंकर"
+      ],
+      "explanation": "कि की गुरमुखी वर्तनी ਕਿ में सिहारी बाईं ओर है और ਕੀ में बिहारी दाईं ओर है। नीचे की मात्राएँ देखें तो ਕੁ में औंकड़ और ਕੂ में दुलैंकर है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਚਾਰੇ ਲਗ-ਚਿੰਨ੍ਹਾਂ ਦੇ ਨਾਂ ਸਹੀ ਦਿੱਤੇ ਗਏ ਹਨ?",
+      "options": [
+        "◌ਿ — ਬਿਹਾਰੀ; ◌ੀ — ਸਿਹਾਰੀ; ◌ੁ — ਦੁਲੈਂਕੜ; ◌ੂ — ਔਂਕੜ",
+        "◌ਿ — ਸਿਹਾਰੀ; ◌ੀ — ਬਿਹਾਰੀ; ◌ੁ — ਔਂਕੜ; ◌ੂ — ਦੁਲੈਂਕੜ",
+        "◌ਿ — ਸਿਹਾਰੀ; ◌ੀ — ਬਿਹਾਰੀ; ◌ੁ — ਦੁਲੈਂਕੜ; ◌ੂ — ਔਂਕੜ",
+        "◌ਿ — ਬਿਹਾਰੀ; ◌ੀ — ਸਿਹਾਰੀ; ◌ੁ — ਔਂਕੜ; ◌ੂ — ਦੁਲੈਂਕੜ"
+      ],
+      "explanation": "‘ਕਿ’ ਵਿੱਚ ਸਿਹਾਰੀ ਅਤੇ ‘ਕੀ’ ਵਿੱਚ ਬਿਹਾਰੀ ਹੈ। ‘ਕੁ’ ਵਿੱਚ ਔਂਕੜ ਅਤੇ ‘ਕੂ’ ਵਿੱਚ ਦੁਲੈਂਕੜ ਹੈ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 144,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-144-R01"
+    ],
+    "aliases": [
+      "QL-144-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Gurmukhi sign is addak?",
+      "options": [
+        "◌਼",
+        "◌ਂ",
+        "◌ੰ",
+        "◌ੱ"
+      ],
+      "explanation": "The sign ◌ੱ is called addak. It marks doubling or gemination of the following consonant sound."
+    },
+    "hi": {
+      "stem": "गुरमुखी में अद्धक कौन-सा चिह्न है?",
+      "options": [
+        "◌਼",
+        "◌ਂ",
+        "◌ੰ",
+        "◌ੱ"
+      ],
+      "explanation": "◌ੱ चिह्न को अद्धक कहा जाता है। यह अगले व्यंजन के दोहरे उच्चारण या अधिक अवधि को दर्शाता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਅੱਧਕ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਹੈ?",
+      "options": [
+        "◌਼",
+        "◌ਂ",
+        "◌ੰ",
+        "◌ੱ"
+      ],
+      "explanation": "‘◌ੱ’ ਅੱਧਕ ਦਾ ਚਿੰਨ੍ਹ ਹੈ। ‘ਪੱਤਾ’ ਵਿੱਚ ਅੱਧਕ ਕਰਕੇ ‘ਤ’ ਨੂੰ ਦੁੱਗਣਾ ਉਚਾਰਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 144,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-144-R02"
+    ],
+    "aliases": [
+      "QL-144-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the main function of addak in Gurmukhi?",
+      "options": [
+        "To mark consonant doubling",
+        "To replace all nasal signs",
+        "To mark a vowel bearer",
+        "To show a numeral"
+      ],
+      "explanation": "Addak indicates that the following consonant is pronounced with doubling or greater duration. It is therefore different in function from bindi and tippi."
+    },
+    "hi": {
+      "stem": "गुरमुखी में अद्धक का मुख्य कार्य क्या है?",
+      "options": [
+        "व्यंजन के दोहरे उच्चारण को दिखाना",
+        "सभी नासिक्य चिह्नों की जगह लेना",
+        "स्वर-वाहक अक्षर दिखाना",
+        "अंक दिखाना"
+      ],
+      "explanation": "अद्धक बताता है कि अगला व्यंजन दोहरा या अधिक जोर से उच्चारित होगा। इसका काम बिंदी और टिप्पी से अलग है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਅੱਧਕ ਦੀ ਵਰਤੋਂ ਕਿਉਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਅਗਲੇ ਵਿਅੰਜਨ ਦੀ ਧੁਨੀ ਦੁੱਗਣੀ ਕਰਨ ਲਈ",
+        "ਨਾਸਕੀ ਧੁਨੀ ਦਰਸਾਉਣ ਲਈ",
+        "ਸੁਰ-ਵਾਹਕ ਅੱਖਰ ਦਰਸਾਉਣ ਲਈ",
+        "ਅੰਕ ਦਰਸਾਉਣ ਲਈ"
+      ],
+      "explanation": "ਅੱਧਕ ਆਪਣੇ ਤੋਂ ਅਗਲੇ ਵਿਅੰਜਨ ਦਾ ਦੁੱਗਣਾ ਉਚਾਰਨ ਦਰਸਾਉਂਦਾ ਹੈ। ਮਿਸਾਲ ਵਜੋਂ ‘ਪੱਤਾ’ ਵਿੱਚ ‘ਤ’ ਦਾ ਉਚਾਰਨ ‘ਪਤਾ’ ਨਾਲੋਂ ਦੁੱਗਣਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 144,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-144-R03"
+    ],
+    "aliases": [
+      "QL-144-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Gurmukhi sign is bindi?",
+      "options": [
+        "◌ੰ",
+        "◌ਂ",
+        "◌ੱ",
+        "◌਼"
+      ],
+      "explanation": "The sign ◌ਂ is called bindi. It marks nasalisation, as in the word ਮਾਂ."
+    },
+    "hi": {
+      "stem": "गुरमुखी में बिंदी कौन-सा चिह्न है?",
+      "options": [
+        "◌ੰ",
+        "◌ਂ",
+        "◌ੱ",
+        "◌਼"
+      ],
+      "explanation": "◌ਂ चिह्न को बिंदी कहा जाता है। शब्द की वर्तनी के अनुसार यह नासिक्य ध्वनि दर्शाने में प्रयोग होता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਬਿੰਦੀ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਹੈ?",
+      "options": [
+        "◌ੰ",
+        "◌ਂ",
+        "◌ੱ",
+        "◌਼"
+      ],
+      "explanation": "‘◌ਂ’ ਬਿੰਦੀ ਦਾ ਚਿੰਨ੍ਹ ਹੈ। ‘ਮਾਂ’ ਵਿੱਚ ਬਿੰਦੀ ਨਾਲ ‘ਆ’ ਦੀ ਧੁਨੀ ਨੱਕ ਰਾਹੀਂ ਵੀ ਉਚਾਰੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 144,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-144-R04"
+    ],
+    "aliases": [
+      "QL-144-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Gurmukhi sign is tippi?",
+      "options": [
+        "◌ੱ",
+        "◌਼",
+        "◌ੰ",
+        "◌ਂ"
+      ],
+      "explanation": "The sign ◌ੰ is called tippi. Like bindi, it is used in representing nasalisation in Gurmukhi spelling."
+    },
+    "hi": {
+      "stem": "गुरमुखी में टिप्पी कौन-सा चिह्न है?",
+      "options": [
+        "◌ੱ",
+        "◌਼",
+        "◌ੰ",
+        "◌ਂ"
+      ],
+      "explanation": "◌ੰ चिह्न को टिप्पी कहा जाता है। बिंदी की तरह यह भी गुरमुखी वर्तनी में नासिक्य ध्वनि दर्शाने के लिए उपयोग होता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਟਿੱਪੀ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਹੈ?",
+      "options": [
+        "◌ੱ",
+        "◌਼",
+        "◌ੰ",
+        "◌ਂ"
+      ],
+      "explanation": "‘◌ੰ’ ਟਿੱਪੀ ਦਾ ਚਿੰਨ੍ਹ ਹੈ। ‘ਮੂੰਹ’ ਵਿੱਚ ਟਿੱਪੀ ਨਾਲ ‘ਊ’ ਦੀ ਧੁਨੀ ਨੱਕ ਰਾਹੀਂ ਵੀ ਉਚਾਰੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 144,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-144-R05"
+    ],
+    "aliases": [
+      "QL-144-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What is the function of pairin bindi or nukta (◌਼) in Gurmukhi?",
+      "options": [
+        "To show a numeral",
+        "To mark consonant doubling",
+        "To mark a long vowel",
+        "To create additional consonant sounds"
+      ],
+      "explanation": "Pairin bindi or nukta is placed with certain consonants to extend the Gurmukhi alphabet. It helps represent additional sounds in forms such as ਸ਼, ਖ਼ and ਜ਼."
+    },
+    "hi": {
+      "stem": "गुरमुखी में पैरीं बिंदी या नुक्ता (◌਼) का क्या कार्य है?",
+      "options": [
+        "अंक दिखाना",
+        "व्यंजन का दोहरा उच्चारण दिखाना",
+        "दीर्घ स्वर दिखाना",
+        "अतिरिक्त व्यंजन ध्वनियाँ बनाना"
+      ],
+      "explanation": "पैरीं बिंदी या नुक्ता कुछ व्यंजनों के साथ लगकर गुरमुखी वर्णमाला का विस्तार करता है। इससे ਸ਼, ਖ਼ और ਜ਼ जैसे अतिरिक्त ध्वनि-रूप लिखे जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਵਿੱਚ ਪੈਰੀਂ ਬਿੰਦੀ (◌਼) ਕਿਉਂ ਲਾਈ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਅੰਕ ਦਰਸਾਉਣ ਲਈ",
+        "ਵਿਅੰਜਨ ਦਾ ਦੁੱਗਣਾ ਉਚਾਰਨ ਦਰਸਾਉਣ ਲਈ",
+        "ਲੰਮੀ ਸੁਰ-ਧੁਨੀ ਦਰਸਾਉਣ ਲਈ",
+        "ਅੱਖਰ ਦੀ ਆਮ ਵਿਅੰਜਨ ਧੁਨੀ ਤੋਂ ਵੱਖਰੀ ਧੁਨੀ ਲਿਖਣ ਲਈ"
+      ],
+      "explanation": "ਪੈਰੀਂ ਬਿੰਦੀ ਅੱਖਰ ਦੇ ਹੇਠਾਂ ਲਾਈ ਜਾਂਦੀ ਹੈ। ਮਿਸਾਲ ਵਜੋਂ ‘ਸ’ ਦੇ ਪੈਰੀਂ ਬਿੰਦੀ ਲਾ ਕੇ ‘ਸ਼’ ਦੀ ਧੁਨੀ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 144,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-144-R06"
+    ],
+    "aliases": [
+      "QL-144-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which set correctly names all four Gurmukhi signs?",
+      "options": [
+        "◌ਂ — bindi; ◌ੰ — tippi; ◌ੱ — addak; ◌਼ — pairin bindi",
+        "◌ਂ — bindi; ◌ੰ — tippi; ◌ੱ — pairin bindi; ◌਼ — addak",
+        "◌ਂ — tippi; ◌ੰ — bindi; ◌ੱ — pairin bindi; ◌਼ — addak",
+        "◌ਂ — tippi; ◌ੰ — bindi; ◌ੱ — addak; ◌਼ — pairin bindi"
+      ],
+      "explanation": "Bindi (◌ਂ) and tippi (◌ੰ) mark nasal sounds. Addak (◌ੱ) doubles the following consonant, while pairin bindi (◌਼) is a dot below a letter, as in ਸ਼."
+    },
+    "hi": {
+      "stem": "किस समूह में चारों गुरमुखी चिह्नों के नाम सही हैं?",
+      "options": [
+        "◌ਂ — बिंदी; ◌ੰ — टिप्पी; ◌ੱ — अद्धक; ◌਼ — पैरीं बिंदी",
+        "◌ਂ — बिंदी; ◌ੰ — टिप्पी; ◌ੱ — पैरीं बिंदी; ◌਼ — अद्धक",
+        "◌ਂ — टिप्पी; ◌ੰ — बिंदी; ◌ੱ — पैरीं बिंदी; ◌਼ — अद्धक",
+        "◌ਂ — टिप्पी; ◌ੰ — बिंदी; ◌ੱ — अद्धक; ◌਼ — पैरीं बिंदी"
+      ],
+      "explanation": "बिंदी (◌ਂ) और टिप्पी (◌ੰ) नासिक्य ध्वनि दिखाती हैं। अद्धक (◌ੱ) अगले व्यंजन को दुगुना करता है और पैरीं बिंदी (◌਼) अक्षर के नीचे लगती है, जैसे ਸ਼ में।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਚਾਰੇ ਗੁਰਮੁਖੀ ਚਿੰਨ੍ਹਾਂ ਦੇ ਨਾਂ ਸਹੀ ਦਿੱਤੇ ਗਏ ਹਨ?",
+      "options": [
+        "◌ਂ — ਬਿੰਦੀ; ◌ੰ — ਟਿੱਪੀ; ◌ੱ — ਅੱਧਕ; ◌਼ — ਪੈਰੀਂ ਬਿੰਦੀ",
+        "◌ਂ — ਬਿੰਦੀ; ◌ੰ — ਟਿੱਪੀ; ◌ੱ — ਪੈਰੀਂ ਬਿੰਦੀ; ◌਼ — ਅੱਧਕ",
+        "◌ਂ — ਟਿੱਪੀ; ◌ੰ — ਬਿੰਦੀ; ◌ੱ — ਪੈਰੀਂ ਬਿੰਦੀ; ◌਼ — ਅੱਧਕ",
+        "◌ਂ — ਟਿੱਪੀ; ◌ੰ — ਬਿੰਦੀ; ◌ੱ — ਅੱਧਕ; ◌਼ — ਪੈਰੀਂ ਬਿੰਦੀ"
+      ],
+      "explanation": "ਬਿੰਦੀ ਅਤੇ ਟਿੱਪੀ ਨਾਸਕੀ ਧੁਨੀ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਅੱਧਕ ਤੋਂ ਬਾਅਦ ਵਾਲਾ ਵਿਅੰਜਨ ਦੁੱਗਣਾ ਉਚਾਰਿਆ ਜਾਂਦਾ ਹੈ। ਪੈਰੀਂ ਬਿੰਦੀ ਅੱਖਰ ਦੇ ਹੇਠਾਂ ਲੱਗਦੀ ਹੈ, ਜਿਵੇਂ ‘ਸ਼’ ਵਿੱਚ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-145-R01"
+    ],
+    "aliases": [
+      "QL-145-R01"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Punjabi is which type of language with respect to pitch?",
+      "options": [
+        "Non-tonal",
+        "Tonal",
+        "Sign-only",
+        "Whistled only"
+      ],
+      "explanation": "Punjabi is a tonal language, so pitch can help distinguish meaning. This is an important feature of Punjabi pronunciation."
+    },
+    "hi": {
+      "stem": "स्वर की ऊँचाई के आधार पर पंजाबी किस प्रकार की भाषा है?",
+      "options": [
+        "गैर-टोनल",
+        "टोनल",
+        "केवल संकेतों वाली",
+        "केवल सीटी द्वारा बोली जाने वाली"
+      ],
+      "explanation": "पंजाबी एक टोनल भाषा है, इसलिए स्वर की ऊँचाई अर्थ में अंतर पैदा कर सकती है। यह पंजाबी उच्चारण की महत्वपूर्ण विशेषता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਨੂੰ ਸੁਰਾਤਮਕ ਭਾਸ਼ਾ ਕਿਉਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਸੁਰ ਨਾਲ ਸਿਰਫ਼ ਵਾਕ ਦੇ ਅੰਤ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ",
+        "ਸੁਰ ਬਦਲਣ ਨਾਲ ਸ਼ਬਦ ਦਾ ਅਰਥ ਬਦਲ ਸਕਦਾ ਹੈ",
+        "ਲਿਖਤ ਵਿੱਚ ਲਗ ਬਦਲਣ ਨੂੰ ਹੀ ਸੁਰ ਬਦਲਣਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ",
+        "ਸੁਰ ਦਾ ਕੰਮ ਸਿਰਫ਼ ਸਵਰ ਨੂੰ ਲੰਮਾ ਜਾਂ ਛੋਟਾ ਉਚਾਰਨਾ ਹੈ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਸੇ ਸ਼ਬਦ ਦੇ ਵਿਅੰਜਨ ਅਤੇ ਸਵਰ ਉਹੀ ਰਹਿਣ ਉੱਤੇ ਵੀ ਸੁਰ ਬਦਲਣ ਨਾਲ ਅਰਥ ਬਦਲ ਸਕਦਾ ਹੈ। ਇਸੇ ਕਰਕੇ ਪੰਜਾਬੀ ਨੂੰ ਸੁਰਾਤਮਕ ਭਾਸ਼ਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-145-R02"
+    ],
+    "aliases": [
+      "QL-145-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which direction is Gurmukhi normally written?",
+      "options": [
+        "Right to left",
+        "Top to bottom",
+        "Bottom to top",
+        "Left to right"
+      ],
+      "explanation": "Gurmukhi is written from left to right. This is the normal direction used for Punjabi text in the script."
+    },
+    "hi": {
+      "stem": "गुरमुखी सामान्यतः किस दिशा में लिखी जाती है?",
+      "options": [
+        "दाएँ से बाएँ",
+        "ऊपर से नीचे",
+        "नीचे से ऊपर",
+        "बाएँ से दाएँ"
+      ],
+      "explanation": "गुरमुखी बाएँ से दाएँ लिखी जाती है। पंजाबी पाठ के लिए यही सामान्य लेखन दिशा है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਕਿਸ ਦਿਸ਼ਾ ਵੱਲ ਲਿਖੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਸੱਜੇ ਤੋਂ ਖੱਬੇ",
+        "ਉੱਪਰ ਤੋਂ ਹੇਠਾਂ",
+        "ਹੇਠਾਂ ਤੋਂ ਉੱਪਰ",
+        "ਖੱਬੇ ਤੋਂ ਸੱਜੇ"
+      ],
+      "explanation": "ਗੁਰਮੁਖੀ ਖੱਬੇ ਤੋਂ ਸੱਜੇ ਲਿਖੀ ਜਾਂਦੀ ਹੈ। ਪੰਜਾਬੀ ਲਿਖਤ ਲਈ ਇਹੀ ਆਮ ਲਿਖਣ ਦੀ ਦਿਸ਼ਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-145-R03"
+    ],
+    "aliases": [
+      "QL-145-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How are tones normally represented in modern Gurmukhi?",
+      "options": [
+        "Through consonant spellings and sound patterns",
+        "Through bindi and tippi alone",
+        "Through the length of vowel signs alone",
+        "Through separate marks above every vowel"
+      ],
+      "explanation": "Modern Gurmukhi does not normally use a separate set of dedicated tone marks. Tonal information is carried through consonantal and pronunciation patterns in Punjabi."
+    },
+    "hi": {
+      "stem": "आधुनिक गुरमुखी में टोन सामान्यतः कैसे व्यक्त होती है?",
+      "options": [
+        "व्यंजनों की वर्तनी और ध्वनि के ढंग से",
+        "केवल बिंदी और टिप्पी से",
+        "केवल स्वर की मात्रा की लंबाई से",
+        "हर स्वर के ऊपर अलग चिह्न लगाने से"
+      ],
+      "explanation": "आधुनिक गुरमुखी में अलग समर्पित टोन-चिह्नों का सामान्यतः उपयोग नहीं होता। टोन संबंधी जानकारी पंजाबी के व्यंजन और उच्चारण ढाँचों से व्यक्त होती है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਲਿਖਤ ਤੋਂ ਸ਼ਬਦ ਦੇ ਉਚਾਰਨ ਦੀ ਸੁਰ ਦਾ ਪਤਾ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਤੋਂ",
+        "ਸਿਰਫ਼ ਬਿੰਦੀ ਅਤੇ ਟਿੱਪੀ ਰਾਹੀਂ",
+        "ਸਿਰਫ਼ ਸਵਰ ਦੀ ਮਾਤਰਾ ਦੀ ਲੰਬਾਈ ਰਾਹੀਂ",
+        "ਹਰੇਕ ਸਵਰ ਉੱਪਰ ਵੱਖਰਾ ਚਿੰਨ੍ਹ ਲਾ ਕੇ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸੁਰ ਬਦਲਣ ਨਾਲ ਅਰਥ ਵੀ ਬਦਲ ਸਕਦਾ ਹੈ। ਗੁਰਮੁਖੀ ਵਿੱਚ ਸੁਰ ਦਾ ਅੰਦਾਜ਼ਾ ਸ਼ਬਦ ਦੇ ਅੱਖਰਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਤੋਂ ਲੱਗਦਾ ਹੈ। ਹਰ ਸੁਰ ਲਈ ਵੱਖਰਾ ਚਿੰਨ੍ਹ ਨਹੀਂ ਲਾਇਆ ਜਾਂਦਾ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-145-R04"
+    ],
+    "aliases": [
+      "QL-145-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which set shows Gurmukhi numerals?",
+      "options": [
+        "0 1 2 3",
+        "٠ ١ ٢ ٣",
+        "੦ ੧ ੨ ੩",
+        "० १ २ ३"
+      ],
+      "explanation": "੦, ੧, ੨ and ੩ are Gurmukhi digits. The script has its own decimal digits from ੦ to ੯."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में गुरमुखी अंक दिए गए हैं?",
+      "options": [
+        "0 1 2 3",
+        "٠ ١ ٢ ٣",
+        "੦ ੧ ੨ ੩",
+        "० १ २ ३"
+      ],
+      "explanation": "੦, ੧, ੨ और ੩ गुरमुखी अंक हैं। गुरमुखी में ੦ से ੯ तक अपने दशमलव अंक होते हैं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਮੂਹ ਗੁਰਮੁਖੀ ਅੰਕ ਦਿਖਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "0 1 2 3",
+        "٠ ١ ٢ ٣",
+        "੦ ੧ ੨ ੩",
+        "० १ २ ३"
+      ],
+      "explanation": "੦, ੧, ੨ ਅਤੇ ੩ ਗੁਰਮੁਖੀ ਅੰਕ ਹਨ। ਗੁਰਮੁਖੀ ਵਿੱਚ ੦ ਤੋਂ ੯ ਤੱਕ ਆਪਣੇ ਦਸ਼ਮਲਵੀ ਅੰਕ ਹਨ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-145-R05"
+    ],
+    "aliases": [
+      "QL-145-R05"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "To which language family does Punjabi belong?",
+      "options": [
+        "Dravidian",
+        "Indo-European",
+        "Austroasiatic",
+        "Sino-Tibetan"
+      ],
+      "explanation": "Punjabi is in the Indo-Aryan branch of the Indo-European family, like Hindi, Bengali and Gujarati."
+    },
+    "hi": {
+      "stem": "पंजाबी किस भाषा परिवार की भाषा है?",
+      "options": [
+        "द्रविड़",
+        "भारोपीय",
+        "आग्नेय",
+        "चीनी-तिब्बती"
+      ],
+      "explanation": "हिंदी, बांग्ला और गुजराती की तरह पंजाबी भारोपीय परिवार की भारतीय-आर्य शाखा में आती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਕਿਸ ਭਾਸ਼ਾ ਪਰਿਵਾਰ ਦੀ ਭਾਸ਼ਾ ਹੈ?",
+      "options": [
+        "ਦ੍ਰਾਵਿੜ",
+        "ਭਾਰੋਪੀ",
+        "ਆਸਟ੍ਰੋ-ਏਸ਼ੀਆਈ",
+        "ਚੀਨੀ-ਤਿੱਬਤੀ"
+      ],
+      "explanation": "ਹਿੰਦੀ, ਬੰਗਾਲੀ ਅਤੇ ਗੁਜਰਾਤੀ ਵਾਂਗ ਪੰਜਾਬੀ ਭਾਰੋਪੀ ਪਰਿਵਾਰ ਦੀ ਭਾਰਤੀ-ਆਰੀਆ ਸ਼ਾਖਾ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 145,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-145-R06"
+    ],
+    "aliases": [
+      "QL-145-R06",
+      "GAP-1115"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which dialect of Punjabi is spoken around Ropar, Mohali and Fatehgarh Sahib?",
+      "options": [
+        "Doabi",
+        "Pothohari",
+        "Majhi",
+        "Puadhi"
+      ],
+      "explanation": "Puadhi is the dialect of the Puadh area in eastern Punjab, near the Ghaggar and Chandigarh."
+    },
+    "hi": {
+      "stem": "रोपड़, मोहाली और फतेहगढ़ साहिब के आसपास पंजाबी की कौन-सी उपभाषा बोली जाती है?",
+      "options": [
+        "दोआबी",
+        "पोठोहारी",
+        "माझी",
+        "पुआधी"
+      ],
+      "explanation": "पुआधी पूर्वी पंजाब में घग्गर और चंडीगढ़ के निकट के पुआध क्षेत्र की उपभाषा है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ, ਮੋਹਾਲੀ ਅਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਪੰਜਾਬੀ ਦੀ ਕਿਹੜੀ ਉਪਭਾਸ਼ਾ ਬੋਲੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਦੁਆਬੀ",
+        "ਪੋਠੋਹਾਰੀ",
+        "ਮਾਝੀ",
+        "ਪੁਆਧੀ"
+      ],
+      "explanation": "ਪੁਆਧੀ ਪੂਰਬੀ ਪੰਜਾਬ ਵਿੱਚ ਘੱਗਰ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਨੇੜਲੇ ਪੁਆਧ ਇਲਾਕੇ ਦੀ ਉਪਭਾਸ਼ਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-017"
+    ],
+    "aliases": [
+      "GAP-017"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which set contains only dialects of Punjabi spoken in Indian Punjab?",
+      "options": [
+        "Majhi, Malwai, Doabi, Puadhi",
+        "Pothohari, Multani, Hindko, Lahndi",
+        "Majhi, Pothohari, Doabi, Multani",
+        "Dogri, Kangri, Bagri, Haryanvi"
+      ],
+      "explanation": "Majhi, Malwai, Doabi and Puadhi are the Punjabi dialects of Indian Punjab. Pothohari, Multani and Hindko are mainly spoken in Pakistan."
+    },
+    "hi": {
+      "stem": "किस समूह में केवल भारतीय पंजाब में बोली जाने वाली पंजाबी की बोलियाँ हैं?",
+      "options": [
+        "माझी, मलवई, दोआबी, पुआधी",
+        "पोठोहारी, मुल्तानी, हिंदको, लहंदी",
+        "माझी, पोठोहारी, दोआबी, मुल्तानी",
+        "डोगरी, कांगड़ी, बागड़ी, हरियाणवी"
+      ],
+      "explanation": "माझी, मलवई, दोआबी और पुआधी भारतीय पंजाब की पंजाबी बोलियाँ हैं। पोठोहारी, मुल्तानी और हिंदको मुख्यतः पाकिस्तान में बोली जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਦੀਆਂ ਚਾਰੇ ਪੰਜਾਬੀ ਬੋਲੀਆਂ ਭਾਰਤੀ ਪੰਜਾਬ ਵਿੱਚ ਬੋਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਮਾਝੀ, ਮਲਵਈ, ਦੁਆਬੀ, ਪੁਆਧੀ",
+        "ਪੋਠੋਹਾਰੀ, ਮੁਲਤਾਨੀ, ਹਿੰਦਕੋ, ਲਹਿੰਦੀ",
+        "ਮਾਝੀ, ਪੋਠੋਹਾਰੀ, ਦੁਆਬੀ, ਮੁਲਤਾਨੀ",
+        "ਡੋਗਰੀ, ਕਾਂਗੜੀ, ਬਾਗੜੀ, ਹਰਿਆਣਵੀ"
+      ],
+      "explanation": "ਮਾਝੀ, ਮਲਵਈ, ਦੁਆਬੀ ਅਤੇ ਪੁਆਧੀ ਭਾਰਤੀ ਪੰਜਾਬ ਦੀਆਂ ਮੁੱਖ ਬੋਲੀਆਂ ਹਨ। ਪੋਠੋਹਾਰੀ, ਮੁਲਤਾਨੀ ਅਤੇ ਹਿੰਦਕੋ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਬੋਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1113"
+    ],
+    "aliases": [
+      "GAP-1113"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Punjabi dialect is traditionally spoken in the Jalandhar–Kapurthala belt?",
+      "options": [
+        "Malwai",
+        "Majhi",
+        "Doabi",
+        "Puadhi"
+      ],
+      "explanation": "Jalandhar and Kapurthala lie in the Doaba between the Beas and the Sutlej. The dialect takes its name from this region."
+    },
+    "hi": {
+      "stem": "जालंधर और कपूरथला के इलाके में परंपरागत रूप से पंजाबी की कौन सी बोली बोली जाती है?",
+      "options": [
+        "मलवई",
+        "माझी",
+        "दोआबी",
+        "पुआधी"
+      ],
+      "explanation": "जालंधर और कपूरथला ब्यास और सतलुज के बीच के दोआबा क्षेत्र में हैं। इसी से दोआबी का नाम पड़ा।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਅਤੇ ਕਪੂਰਥਲਾ ਦੇ ਇਲਾਕੇ ਦੀ ਰਵਾਇਤੀ ਉਪਬੋਲੀ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਮਲਵਈ",
+        "ਮਾਝੀ",
+        "ਦੁਆਬੀ",
+        "ਪੁਆਧੀ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਅਤੇ ਕਪੂਰਥਲਾ ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਪੈਂਦੇ ਦੁਆਬੇ ਵਿੱਚ ਹਨ। ਇਸੇ ਇਲਾਕੇ ਤੋਂ ਦੁਆਬੀ ਦਾ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1114"
+    ],
+    "aliases": [
+      "GAP-1114"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which pair of places falls within the traditional Malwai-speaking region?",
+      "options": [
+        "Batala and Gurdaspur",
+        "Bathinda and Faridkot",
+        "Amritsar and Tarn Taran",
+        "Jalandhar and Kapurthala"
+      ],
+      "explanation": "Bathinda and Faridkot are in Malwa. Jalandhar and Kapurthala belong to Doaba."
+    },
+    "hi": {
+      "stem": "कौन से दोनों स्थान परंपरागत रूप से मलवई बोलने वाले क्षेत्र में हैं?",
+      "options": [
+        "बटाला और गुरदासपुर",
+        "बठिंडा और फरीदकोट",
+        "अमृतसर और तरनतारन",
+        "जालंधर और कपूरथला"
+      ],
+      "explanation": "बठिंडा और फरीदकोट मालवा में हैं। जालंधर और कपूरथला दोआबा में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਸ਼ਹਿਰ ਮਲਵਈ ਬੋਲੀ ਦੇ ਰਵਾਇਤੀ ਖੇਤਰ ਵਿੱਚ ਪੈਂਦੇ ਹਨ?",
+      "options": [
+        "ਬਟਾਲਾ ਅਤੇ ਗੁਰਦਾਸਪੁਰ",
+        "ਬਠਿੰਡਾ ਅਤੇ ਫ਼ਰੀਦਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਤਰਨ ਤਾਰਨ",
+        "ਜਲੰਧਰ ਅਤੇ ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਬਠਿੰਡਾ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਮਾਲਵੇ ਵਿੱਚ ਪੈਂਦੇ ਹਨ। ਜਲੰਧਰ ਅਤੇ ਕਪੂਰਥਲਾ ਦੁਆਬੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 145,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1241"
+    ],
+    "aliases": [
+      "GAP-1241"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which script is commonly used to publish Punjabi newspapers in Pakistan?",
+      "options": [
+        "Gurmukhi",
+        "Devanagari",
+        "Takri",
+        "Shahmukhi"
+      ],
+      "explanation": "Shahmukhi uses the Perso-Arabic script to write Punjabi. Gurmukhi is widely used in Indian Punjab."
+    },
+    "hi": {
+      "stem": "पाकिस्तान में पंजाबी अखबार आम तौर पर किस लिपि में छपते हैं?",
+      "options": [
+        "गुरमुखी",
+        "देवनागरी",
+        "टाकरी",
+        "शाहमुखी"
+      ],
+      "explanation": "शाहमुखी में पंजाबी लिखने के लिए फारसी-अरबी लिपि का प्रयोग होता है। भारतीय पंजाब में गुरमुखी प्रचलित है।"
+    },
+    "pa": {
+      "stem": "ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਪੰਜਾਬੀ ਅਖ਼ਬਾਰ ਆਮ ਕਰਕੇ ਕਿਹੜੀ ਲਿਪੀ ਵਿੱਚ ਛਪਦੇ ਹਨ?",
+      "options": [
+        "ਗੁਰਮੁਖੀ",
+        "ਦੇਵਨਾਗਰੀ",
+        "ਟਾਕਰੀ",
+        "ਸ਼ਾਹਮੁਖੀ"
+      ],
+      "explanation": "ਸ਼ਾਹਮੁਖੀ ਵਿੱਚ ਪੰਜਾਬੀ ਲਿਖਣ ਲਈ ਫ਼ਾਰਸੀ-ਅਰਬੀ ਅੱਖਰ ਵਰਤੇ ਜਾਂਦੇ ਹਨ। ਭਾਰਤੀ ਪੰਜਾਬ ਵਿੱਚ ਗੁਰਮੁਖੀ ਪ੍ਰਚਲਿਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1242"
+    ],
+    "aliases": [
+      "GAP-1242"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What changes when a Punjabi passage is transliterated from Gurmukhi into Shahmukhi?",
+      "options": [
+        "Script and writing direction",
+        "Meaning and tense",
+        "Language and word order",
+        "Dialect and pronunciation"
+      ],
+      "explanation": "The language remains Punjabi. Gurmukhi runs from left to right and Shahmukhi from right to left."
+    },
+    "hi": {
+      "stem": "पंजाबी के किसी अंश को गुरमुखी से शाहमुखी में लिप्यंतरित करने पर क्या बदलता है?",
+      "options": [
+        "लिपि और लिखने की दिशा",
+        "अर्थ और काल",
+        "भाषा और शब्दों का क्रम",
+        "बोली और उच्चारण"
+      ],
+      "explanation": "भाषा पंजाबी ही रहती है। गुरमुखी बाएँ से दाएँ और शाहमुखी दाएँ से बाएँ लिखी जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਦੀ ਕਿਸੇ ਲਿਖਤ ਨੂੰ ਗੁਰਮੁਖੀ ਤੋਂ ਸ਼ਾਹਮੁਖੀ ਵਿੱਚ ਲਿਪੀਅੰਤਰ ਕਰਨ ਨਾਲ ਕੀ ਬਦਲਦਾ ਹੈ?",
+      "options": [
+        "ਲਿਪੀ ਅਤੇ ਲਿਖਣ ਦੀ ਦਿਸ਼ਾ",
+        "ਅਰਥ ਅਤੇ ਕਾਲ",
+        "ਭਾਸ਼ਾ ਅਤੇ ਸ਼ਬਦਾਂ ਦਾ ਕ੍ਰਮ",
+        "ਉਪਬੋਲੀ ਅਤੇ ਉਚਾਰਨ"
+      ],
+      "explanation": "ਭਾਸ਼ਾ ਪੰਜਾਬੀ ਹੀ ਰਹਿੰਦੀ ਹੈ। ਗੁਰਮੁਖੀ ਖੱਬੇ ਤੋਂ ਸੱਜੇ ਅਤੇ ਸ਼ਾਹਮੁਖੀ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R01"
+    ],
+    "aliases": [
+      "QL-146-R01"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which State has Punjabi as its second official language?",
+      "options": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Haryana",
+        "Rajasthan"
+      ],
+      "explanation": "Haryana gave Punjabi this status in 2010. Hindi is its first official language."
+    },
+    "hi": {
+      "stem": "किस राज्य की दूसरी राजभाषा पंजाबी है?",
+      "options": [
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "हरियाणा",
+        "राजस्थान"
+      ],
+      "explanation": "हरियाणा ने 2010 में पंजाबी को यह दर्जा दिया। उसकी पहली राजभाषा हिंदी है।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਰਾਜ ਦੀ ਦੂਜੀ ਰਾਜ ਭਾਸ਼ਾ ਪੰਜਾਬੀ ਹੈ?",
+      "options": [
+        "ਉੱਤਰਾਖੰਡ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਹਰਿਆਣਾ",
+        "ਰਾਜਸਥਾਨ"
+      ],
+      "explanation": "ਹਰਿਆਣੇ ਨੇ 2010 ਵਿੱਚ ਪੰਜਾਬੀ ਨੂੰ ਇਹ ਦਰਜਾ ਦਿੱਤਾ। ਉਸ ਦੀ ਪਹਿਲੀ ਰਾਜ ਭਾਸ਼ਾ ਹਿੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R02"
+    ],
+    "aliases": [
+      "QL-146-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "About how many people in India gave Punjabi as their mother tongue in Census 2011?",
+      "options": [
+        "8.3 crore",
+        "3.3 crore",
+        "1.3 crore",
+        "5.3 crore"
+      ],
+      "explanation": "Census 2011 counted about 3.31 crore Punjabi speakers, close to 2.7 per cent of India's people."
+    },
+    "hi": {
+      "stem": "जनगणना 2011 में भारत के लगभग कितने लोगों ने पंजाबी को अपनी मातृभाषा बताया?",
+      "options": [
+        "8.3 करोड़",
+        "3.3 करोड़",
+        "1.3 करोड़",
+        "5.3 करोड़"
+      ],
+      "explanation": "जनगणना 2011 में लगभग 3.31 करोड़ पंजाबी भाषी गिने गए, जो भारत की जनसंख्या का लगभग 2.7 प्रतिशत हैं।"
+    },
+    "pa": {
+      "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਭਾਰਤ ਦੇ ਲਗਭਗ ਕਿੰਨੇ ਲੋਕਾਂ ਨੇ ਪੰਜਾਬੀ ਨੂੰ ਆਪਣੀ ਮਾਂ-ਬੋਲੀ ਦੱਸਿਆ?",
+      "options": [
+        "8.3 ਕਰੋੜ",
+        "3.3 ਕਰੋੜ",
+        "1.3 ਕਰੋੜ",
+        "5.3 ਕਰੋੜ"
+      ],
+      "explanation": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਲਗਭਗ 3.31 ਕਰੋੜ ਪੰਜਾਬੀ ਬੋਲਣ ਵਾਲੇ ਗਿਣੇ ਗਏ, ਜੋ ਭਾਰਤ ਦੀ ਅਬਾਦੀ ਦਾ ਲਗਭਗ 2.7 ਫ਼ੀਸਦੀ ਹਨ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-146-R03"
+    ],
+    "aliases": [
+      "QL-146-R03"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Schedule of the Constitution lists Punjabi among the languages of India?",
+      "options": [
+        "Tenth Schedule",
+        "Seventh Schedule",
+        "Ninth Schedule",
+        "Eighth Schedule"
+      ],
+      "explanation": "Punjabi was one of the 14 languages in the Eighth Schedule when the Constitution began. The list now has 22."
+    },
+    "hi": {
+      "stem": "संविधान की किस अनुसूची में पंजाबी भारत की भाषाओं में शामिल है?",
+      "options": [
+        "दसवीं अनुसूची",
+        "सातवीं अनुसूची",
+        "नौवीं अनुसूची",
+        "आठवीं अनुसूची"
+      ],
+      "explanation": "संविधान लागू होने पर आठवीं अनुसूची की 14 भाषाओं में पंजाबी शामिल थी। अब सूची में 22 भाषाएँ हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੀ ਕਿਸ ਅਨੁਸੂਚੀ ਵਿੱਚ ਪੰਜਾਬੀ ਭਾਰਤ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ?",
+      "options": [
+        "ਦਸਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਨੌਵੀਂ ਅਨੁਸੂਚੀ",
+        "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਸਮੇਂ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਦੀਆਂ 14 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਪੰਜਾਬੀ ਸ਼ਾਮਲ ਸੀ। ਹੁਣ ਸੂਚੀ ਵਿੱਚ 22 ਭਾਸ਼ਾਵਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which letter immediately follows ਝ in the traditional Painti?",
+      "options": [
+        "ਣ",
+        "ਞ",
+        "ਨ",
+        "ਙ"
+      ],
+      "explanation": "The row is ਚ ਛ ਜ ਝ ਞ. Its last letter is ਞ."
+    },
+    "hi": {
+      "stem": "पारंपरिक पैंती में ਝ के ठीक बाद कौन-सा अक्षर आता है?",
+      "options": [
+        "ਣ",
+        "ਞ",
+        "ਨ",
+        "ਙ"
+      ],
+      "explanation": "इस पंक्ति का क्रम ਚ ਛ ਜ ਝ ਞ है। अंतिम अक्षर ਞ है।"
+    },
+    "pa": {
+      "stem": "ਰਵਾਇਤੀ ਪੈਂਤੀ ਵਿੱਚ ਝ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਕਿਹੜਾ ਅੱਖਰ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਣ",
+        "ਞ",
+        "ਨ",
+        "ਙ"
+      ],
+      "explanation": "ਇਸ ਟੋਲੀ ਦਾ ਕ੍ਰਮ ਚ ਛ ਜ ਝ ਞ ਹੈ। ਅਖੀਰਲਾ ਅੱਖਰ ਞ ਹੈ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which letter lies between ਢ and ਤ in the Painti?",
+      "options": [
+        "ਣ",
+        "ਨ",
+        "ਞ",
+        "ੜ"
+      ],
+      "explanation": "The ਟ row ends with ਣ and the next row begins with ਤ."
+    },
+    "hi": {
+      "stem": "पैंती में ਢ और ਤ के बीच कौन-सा अक्षर है?",
+      "options": [
+        "ਣ",
+        "ਨ",
+        "ਞ",
+        "ੜ"
+      ],
+      "explanation": "ਟ की पंक्ति ਣ पर समाप्त होती है और अगली पंक्ति ਤ से शुरू होती है।"
+    },
+    "pa": {
+      "stem": "ਪੈਂਤੀ ਵਿੱਚ ਢ ਅਤੇ ਤ ਵਿਚਕਾਰ ਕਿਹੜਾ ਅੱਖਰ ਹੈ?",
+      "options": [
+        "ਣ",
+        "ਨ",
+        "ਞ",
+        "ੜ"
+      ],
+      "explanation": "ਟ ਵਾਲੀ ਟੋਲੀ ਣ ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ ਤੇ ਅਗਲੀ ਟੋਲੀ ਤ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 142,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Gurmukhi letter is made by adding a nukta to ਫ?",
+      "options": [
+        "ਪ",
+        "ਬ",
+        "ਫ਼",
+        "ਭ"
+      ],
+      "explanation": "The dot changes ਫ to ਫ਼, used for the f sound in ਫ਼ਰਕ."
+    },
+    "hi": {
+      "stem": "ਫ के नीचे बिंदी लगाने पर कौन-सा गुरमुखी अक्षर बनता है?",
+      "options": [
+        "ਪ",
+        "ਬ",
+        "ਫ਼",
+        "ਭ"
+      ],
+      "explanation": "बिंदी से ਫ का रूप ਫ਼ होता है, जैसे ਫ਼ਰਕ में।"
+    },
+    "pa": {
+      "stem": "ਫ ਦੇ ਪੈਰ ਵਿੱਚ ਬਿੰਦੀ ਲਾਉਣ ਨਾਲ ਕਿਹੜਾ ਗੁਰਮੁਖੀ ਅੱਖਰ ਬਣਦਾ ਹੈ?",
+      "options": [
+        "ਪ",
+        "ਬ",
+        "ਫ਼",
+        "ਭ"
+      ],
+      "explanation": "ਪੈਰੀਂ ਬਿੰਦੀ ਨਾਲ ਫ ਤੋਂ ਫ਼ ਬਣਦਾ ਹੈ, ਜਿਵੇਂ ਫ਼ਰਕ ਵਿੱਚ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which word uses both sihari and bihari?",
+      "options": [
+        "ਖੇਤੀ",
+        "ਪਾਣੀ",
+        "ਮਿੱਟੀ",
+        "ਕਿਤਾਬ"
+      ],
+      "explanation": "In ਮਿੱਟੀ, ਮ takes sihari and ਟ takes bihari."
+    },
+    "hi": {
+      "stem": "किस शब्द में सिहारी और बिहारी दोनों हैं?",
+      "options": [
+        "ਖੇਤੀ",
+        "ਪਾਣੀ",
+        "ਮਿੱਟੀ",
+        "ਕਿਤਾਬ"
+      ],
+      "explanation": "ਮਿੱਟੀ में ਮ के साथ सिहारी और ਟ के साथ बिहारी है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਸਿਹਾਰੀ ਤੇ ਬਿਹਾਰੀ ਦੋਵੇਂ ਹਨ?",
+      "options": [
+        "ਖੇਤੀ",
+        "ਪਾਣੀ",
+        "ਮਿੱਟੀ",
+        "ਕਿਤਾਬ"
+      ],
+      "explanation": "ਮਿੱਟੀ ਵਿੱਚ ਮ ਨੂੰ ਸਿਹਾਰੀ ਤੇ ਟ ਨੂੰ ਬਿਹਾਰੀ ਲੱਗੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which word has a dulainkar under its first consonant?",
+      "options": [
+        "ਖੇਤ",
+        "ਦੂਰ",
+        "ਮੋਰ",
+        "ਫੁੱਲ"
+      ],
+      "explanation": "The long vowel in ਦੂਰ is written with ◌ੂ. The short vowel in ਫੁੱਲ uses ◌ੁ."
+    },
+    "hi": {
+      "stem": "किस शब्द के पहले व्यंजन के नीचे दुलैंकर है?",
+      "options": [
+        "ਖੇਤ",
+        "ਦੂਰ",
+        "ਮੋਰ",
+        "ਫੁੱਲ"
+      ],
+      "explanation": "ਦੂਰ में लंबी ध्वनि के लिए ◌ੂ और ਫੁੱਲ में छोटी ध्वनि के लिए ◌ੁ है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਵਿਅੰਜਨ ਨੂੰ ਦੁਲੈਂਕੜ ਲੱਗਾ ਹੈ?",
+      "options": [
+        "ਖੇਤ",
+        "ਦੂਰ",
+        "ਮੋਰ",
+        "ਫੁੱਲ"
+      ],
+      "explanation": "ਦੂਰ ਵਿੱਚ ਲੰਮੀ ਧੁਨੀ ਲਈ ਦੁਲੈਂਕੜ ਹੈ। ਫੁੱਲ ਵਿੱਚ ਛੋਟੀ ਧੁਨੀ ਲਈ ਔਂਕੜ ਹੈ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which word uses kanaura rather than hora?",
+      "options": [
+        "ਮੋਰ",
+        "ਰੋਟੀ",
+        "ਸੋਨਾ",
+        "ਕੌਮ"
+      ],
+      "explanation": "ਕੌਮ uses ◌ੌ. The other words use ◌ੋ."
+    },
+    "hi": {
+      "stem": "किस शब्द में होड़ा के स्थान पर कनौड़ा है?",
+      "options": [
+        "ਮੋਰ",
+        "ਰੋਟੀ",
+        "ਸੋਨਾ",
+        "ਕੌਮ"
+      ],
+      "explanation": "ਕੌਮ में ◌ੌ है। बाकी शब्दों में ◌ੋ है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਹੋੜੇ ਦੀ ਥਾਂ ਕਨੌੜਾ ਲੱਗਾ ਹੈ?",
+      "options": [
+        "ਮੋਰ",
+        "ਰੋਟੀ",
+        "ਸੋਨਾ",
+        "ਕੌਮ"
+      ],
+      "explanation": "ਕੌਮ ਵਿੱਚ ਕਨੌੜਾ ਹੈ। ਬਾਕੀ ਸ਼ਬਦਾਂ ਵਿੱਚ ਹੋੜਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 143,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which form of ਕ carries no visible vowel sign?",
+      "options": [
+        "ਕੁ",
+        "ਕਿ",
+        "ਕ",
+        "ਕਾ"
+      ],
+      "explanation": "Mukta has no written sign. The other forms show kanna, sihari and aunkar."
+    },
+    "hi": {
+      "stem": "ਕ के किस रूप में कोई मात्रा दिखाई नहीं देती?",
+      "options": [
+        "ਕੁ",
+        "ਕਿ",
+        "ਕ",
+        "ਕਾ"
+      ],
+      "explanation": "मुक्ता का अलग चिह्न नहीं होता। बाकी रूपों में कन्ना, सिहारी और औंकड़ हैं।"
+    },
+    "pa": {
+      "stem": "ਕ ਦੇ ਕਿਹੜੇ ਰੂਪ ਵਿੱਚ ਲਗ ਦਾ ਕੋਈ ਚਿੰਨ੍ਹ ਨਹੀਂ ਦਿਸਦਾ?",
+      "options": [
+        "ਕੁ",
+        "ਕਿ",
+        "ਕ",
+        "ਕਾ"
+      ],
+      "explanation": "ਮੁਕਤਾ ਦਾ ਵੱਖਰਾ ਚਿੰਨ੍ਹ ਨਹੀਂ ਹੁੰਦਾ। ਬਾਕੀ ਰੂਪਾਂ ਵਿੱਚ ਕੰਨਾ, ਸਿਹਾਰੀ ਤੇ ਔਂਕੜ ਹਨ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 144,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which word contains both tippi and addak?",
+      "options": [
+        "ਅੰਬ",
+        "ਅੱਖ",
+        "ਸੰਪੱਤੀ",
+        "ਮਾਂ"
+      ],
+      "explanation": "In ਸੰਪੱਤੀ, ਸ carries tippi and the addak before ਤ doubles its sound."
+    },
+    "hi": {
+      "stem": "किस शब्द में टिप्पी और अद्धक दोनों हैं?",
+      "options": [
+        "ਅੰਬ",
+        "ਅੱਖ",
+        "ਸੰਪੱਤੀ",
+        "ਮਾਂ"
+      ],
+      "explanation": "ਸੰਪੱਤੀ में ਸ पर टिप्पी है और ਤ से पहले अद्धक उसकी ध्वनि को दुगुना करता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਟਿੱਪੀ ਤੇ ਅੱਧਕ ਦੋਵੇਂ ਹਨ?",
+      "options": [
+        "ਅੰਬ",
+        "ਅੱਖ",
+        "ਸੰਪੱਤੀ",
+        "ਮਾਂ"
+      ],
+      "explanation": "ਸੰਪੱਤੀ ਵਿੱਚ ਸ ਉੱਤੇ ਟਿੱਪੀ ਹੈ ਤੇ ਤ ਤੋਂ ਪਹਿਲਾਂ ਅੱਧਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 144,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which word contains a subjoined ਰ?",
+      "options": [
+        "ਪਰਮ",
+        "ਪ੍ਰੇਮ",
+        "ਰੇਤ",
+        "ਕਿਰਨ"
+      ],
+      "explanation": "In ਪ੍ਰੇਮ the ਰ sits below ਪ. In ਪਰਮ the ਰ is a full letter."
+    },
+    "hi": {
+      "stem": "किस शब्द में पैर में ਰ है?",
+      "options": [
+        "ਪਰਮ",
+        "ਪ੍ਰੇਮ",
+        "ਰੇਤ",
+        "ਕਿਰਨ"
+      ],
+      "explanation": "ਪ੍ਰੇਮ में ਰ, ਪ के नीचे है। ਪਰਮ में ਰ पूरा अक्षर है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਪੈਰੀਂ ਰ ਹੈ?",
+      "options": [
+        "ਪਰਮ",
+        "ਪ੍ਰੇਮ",
+        "ਰੇਤ",
+        "ਕਿਰਨ"
+      ],
+      "explanation": "ਪ੍ਰੇਮ ਵਿੱਚ ਰ ਪ ਦੇ ਪੈਰ ਵਿੱਚ ਹੈ। ਪਰਮ ਵਿੱਚ ਰ ਪੂਰਾ ਅੱਖਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 144,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Gurmukhi word contains a subjoined ਹ?",
+      "options": [
+        "ਪੜ੍ਹਨਾ",
+        "ਹਵਾ",
+        "ਘਰ",
+        "ਹਾਰ"
+      ],
+      "explanation": "In ਪੜ੍ਹਨਾ, ਹ is written below ੜ. In ਹਵਾ and ਹਾਰ it is a full letter."
+    },
+    "hi": {
+      "stem": "किस गुरमुखी शब्द में पैर में ਹ है?",
+      "options": [
+        "ਪੜ੍ਹਨਾ",
+        "ਹਵਾ",
+        "ਘਰ",
+        "ਹਾਰ"
+      ],
+      "explanation": "ਪੜ੍ਹਨਾ में ਹ, ੜ के नीचे है। ਹਵਾ और ਹਾਰ में यह पूरा अक्षर है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਗੁਰਮੁਖੀ ਸ਼ਬਦ ਵਿੱਚ ਪੈਰੀਂ ਹ ਹੈ?",
+      "options": [
+        "ਪੜ੍ਹਨਾ",
+        "ਹਵਾ",
+        "ਘਰ",
+        "ਹਾਰ"
+      ],
+      "explanation": "ਪੜ੍ਹਨਾ ਵਿੱਚ ਹ ੜ ਦੇ ਪੈਰ ਵਿੱਚ ਹੈ। ਹਵਾ ਤੇ ਹਾਰ ਵਿੱਚ ਇਹ ਪੂਰਾ ਅੱਖਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 144,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which word marks nasalisation with bindi rather than tippi?",
+      "options": [
+        "ਪਿੰਡ",
+        "ਕੰਮ",
+        "ਅੰਬ",
+        "ਮਾਂ"
+      ],
+      "explanation": "ਮਾਂ has a dot over kanna. ਅੰਬ, ਪਿੰਡ and ਕੰਮ use tippi."
+    },
+    "hi": {
+      "stem": "किस शब्द में नासिक्य ध्वनि के लिए टिप्पी के बजाय बिंदी है?",
+      "options": [
+        "ਪਿੰਡ",
+        "ਕੰਮ",
+        "ਅੰਬ",
+        "ਮਾਂ"
+      ],
+      "explanation": "ਮਾਂ में कन्ना पर बिंदी है। ਅੰਬ, ਪਿੰਡ और ਕੰਮ में टिप्पी है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਨਾਸਕੀ ਧੁਨੀ ਲਈ ਟਿੱਪੀ ਦੀ ਥਾਂ ਬਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਪਿੰਡ",
+        "ਕੰਮ",
+        "ਅੰਬ",
+        "ਮਾਂ"
+      ],
+      "explanation": "ਮਾਂ ਵਿੱਚ ਕੰਨੇ ਉੱਤੇ ਬਿੰਦੀ ਹੈ। ਅੰਬ, ਪਿੰਡ ਤੇ ਕੰਮ ਵਿੱਚ ਟਿੱਪੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 312,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How is the year 1966 written in Gurmukhi digits?",
+      "options": [
+        "੧੯੬੬",
+        "੧੬੯੯",
+        "੧੯੬੯",
+        "੧੯੫੬"
+      ],
+      "explanation": "The digits 1, 9 and 6 are ੧, ੯ and ੬. The last digit repeats."
+    },
+    "hi": {
+      "stem": "1966 को गुरमुखी अंकों में कैसे लिखेंगे?",
+      "options": [
+        "੧੯੬੬",
+        "੧੬੯੯",
+        "੧੯੬੯",
+        "੧੯੫੬"
+      ],
+      "explanation": "1, 9 और 6 के रूप ੧, ੯ और ੬ हैं। अंतिम अंक दो बार आता है।"
+    },
+    "pa": {
+      "stem": "1966 ਨੂੰ ਗੁਰਮੁਖੀ ਅੰਕਾਂ ਵਿੱਚ ਕਿਵੇਂ ਲਿਖਾਂਗੇ?",
+      "options": [
+        "੧੯੬੬",
+        "੧੬੯੯",
+        "੧੯੬੯",
+        "੧੯੫੬"
+      ],
+      "explanation": "1, 9 ਤੇ 6 ਲਈ ੧, ੯ ਤੇ ੬ ਲਿਖਦੇ ਹਾਂ। ਅਖੀਰਲਾ ਅੰਕ ਦੋ ਵਾਰ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 313,
+    "ql": 140,
+    "difficulty": "Medium",
+    "sources": [
+      "LAW"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which day of December 1967 was the Punjab Official Language Act enacted?",
+      "options": [
+        "31",
+        "21",
+        "29",
+        "15"
+      ],
+      "explanation": "India Code records 29 December 1967 as the enactment date of Punjab Act 5 of 1967."
+    },
+    "hi": {
+      "stem": "दिसंबर 1967 की किस तारीख को पंजाब राजभाषा अधिनियम बना?",
+      "options": [
+        "31",
+        "21",
+        "29",
+        "15"
+      ],
+      "explanation": "इंडिया कोड में पंजाब के 1967 के अधिनियम संख्या 5 की तारीख 29 दिसंबर 1967 है।"
+    },
+    "pa": {
+      "stem": "ਦਸੰਬਰ 1967 ਦੀ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਬਣਿਆ?",
+      "options": [
+        "31",
+        "21",
+        "29",
+        "15"
+      ],
+      "explanation": "ਇੰਡੀਆ ਕੋਡ ਵਿੱਚ ਪੰਜਾਬ ਦੇ 1967 ਦੇ ਐਕਟ ਨੰਬਰ 5 ਦੀ ਤਾਰੀਖ਼ 29 ਦਸੰਬਰ 1967 ਹੈ।"
+    }
+  },
+  {
+    "id": 314,
+    "ql": 140,
+    "difficulty": "Medium",
+    "sources": [
+      "LAW"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the Act number of the Punjab Official Language Act of 1967?",
+      "options": [
+        "7",
+        "25",
+        "11",
+        "5"
+      ],
+      "explanation": "The official register lists it as Punjab Act 5 of 1967. Act 25 of 2008 concerns learning languages in schools."
+    },
+    "hi": {
+      "stem": "1967 के पंजाब राजभाषा अधिनियम की अधिनियम संख्या क्या थी?",
+      "options": [
+        "7",
+        "25",
+        "11",
+        "5"
+      ],
+      "explanation": "यह पंजाब का 1967 का अधिनियम संख्या 5 है। 2008 का अधिनियम 25 स्कूलों में भाषा शिक्षण से संबंधित है।"
+    },
+    "pa": {
+      "stem": "1967 ਦੇ ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਦਾ ਨੰਬਰ ਕੀ ਸੀ?",
+      "options": [
+        "7",
+        "25",
+        "11",
+        "5"
+      ],
+      "explanation": "ਇਹ ਪੰਜਾਬ ਦਾ 1967 ਦਾ ਐਕਟ ਨੰਬਰ 5 ਹੈ। 2008 ਦਾ ਐਕਟ ਨੰਬਰ 25 ਸਕੂਲਾਂ ਵਿੱਚ ਭਾਸ਼ਾਵਾਂ ਸਿੱਖਣ ਬਾਰੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 315,
+    "ql": 141,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many of these scripts are written from right to left — Gurmukhi, Shahmukhi, Multani and Takri?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "explanation": "Shahmukhi runs right to left. Gurmukhi, Multani and Takri run left to right."
+    },
+    "hi": {
+      "stem": "गुरमुखी, शाहमुखी, मुल्तानी और टाकरी में से कितनी लिपियाँ दाएँ से बाएँ लिखी जाती हैं?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "explanation": "शाहमुखी दाएँ से बाएँ लिखी जाती है। गुरमुखी, मुल्तानी और टाकरी बाएँ से दाएँ लिखी जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ, ਸ਼ਾਹਮੁਖੀ, ਮੁਲਤਾਨੀ ਤੇ ਟਾਕਰੀ ਵਿੱਚੋਂ ਕਿੰਨੀਆਂ ਲਿਪੀਆਂ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਲਿਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "explanation": "ਸ਼ਾਹਮੁਖੀ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਲਿਖੀ ਜਾਂਦੀ ਹੈ। ਗੁਰਮੁਖੀ, ਮੁਲਤਾਨੀ ਅਤੇ ਟਾਕਰੀ ਖੱਬੇ ਤੋਂ ਸੱਜੇ ਲਿਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 316,
+    "ql": 145,
+    "difficulty": "Medium",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which branch of Indo-Iranian includes Punjabi?",
+      "options": [
+        "Dravidian",
+        "Tibeto-Burman",
+        "Indo-Aryan",
+        "Austroasiatic"
+      ],
+      "explanation": "Punjabi is an Indo-Aryan language. Indo-Aryan is part of Indo-Iranian within Indo-European."
+    },
+    "hi": {
+      "stem": "पंजाबी किस भाषा शाखा में आती है?",
+      "options": [
+        "द्रविड़",
+        "तिब्बती-बर्मी",
+        "भारतीय आर्य",
+        "ऑस्ट्रोएशियाई"
+      ],
+      "explanation": "पंजाबी भारतीय आर्य भाषा है। यह शाखा भारोपीय परिवार के भारत-ईरानी समूह में आती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਕਿਸ ਭਾਸ਼ਾਈ ਸ਼ਾਖਾ ਵਿੱਚ ਆਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਦ੍ਰਾਵਿੜ",
+        "ਤਿੱਬਤੀ-ਬਰਮੀ",
+        "ਭਾਰਤੀ ਆਰੀਆ",
+        "ਆਸਟ੍ਰੋਏਸ਼ਿਆਈ"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਭਾਰਤੀ ਆਰੀਆ ਭਾਸ਼ਾ ਹੈ। ਇਹ ਸ਼ਾਖਾ ਭਾਰਤੀ-ਯੂਰਪੀ ਪਰਿਵਾਰ ਦੇ ਭਾਰਤੀ-ਈਰਾਨੀ ਸਮੂਹ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 317,
+    "ql": 146,
+    "difficulty": "Medium",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "From which academic session did Punjab’s 2008 Act require compulsory Punjabi teaching?",
+      "options": [
+        "2009–10",
+        "2008–09",
+        "2010–11",
+        "2011–12"
+      ],
+      "explanation": "The Act was passed in 2008 and specified the 2009–10 session for compulsory teaching."
+    },
+    "hi": {
+      "stem": "पंजाब के 2008 के अधिनियम के अनुसार पंजाबी पढ़ाना किस शैक्षणिक सत्र से अनिवार्य हुआ?",
+      "options": [
+        "2009–10",
+        "2008–09",
+        "2010–11",
+        "2011–12"
+      ],
+      "explanation": "अधिनियम 2008 में बना और अनिवार्य शिक्षण के लिए 2009–10 का सत्र तय हुआ।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2008 ਦੇ ਐਕਟ ਅਨੁਸਾਰ ਪੰਜਾਬੀ ਪੜ੍ਹਾਉਣੀ ਕਿਸ ਵਿੱਦਿਅਕ ਸੈਸ਼ਨ ਤੋਂ ਲਾਜ਼ਮੀ ਹੋਈ?",
+      "options": [
+        "2009–10",
+        "2008–09",
+        "2010–11",
+        "2011–12"
+      ],
+      "explanation": "ਐਕਟ 2008 ਵਿੱਚ ਬਣਿਆ ਤੇ ਲਾਜ਼ਮੀ ਪੜ੍ਹਾਈ ਲਈ 2009–10 ਦਾ ਸੈਸ਼ਨ ਮਿੱਥਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 318,
+    "ql": 146,
+    "difficulty": "Medium",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the minimum rank of the officer who may be appointed competent authority under Punjab’s 2008 school language Act?",
+      "options": [
+        "District Education Officer",
+        "Head teacher",
+        "Principal",
+        "Block Education Officer"
+      ],
+      "explanation": "The officer must belong to the School Education Department and hold at least the rank of District Education Officer."
+    },
+    "hi": {
+      "stem": "पंजाब के 2008 के स्कूली भाषा अधिनियम में सक्षम प्राधिकारी बनाए जाने वाले अधिकारी का न्यूनतम पद क्या है?",
+      "options": [
+        "ज़िला शिक्षा अधिकारी",
+        "मुख्य शिक्षक",
+        "प्रधानाचार्य",
+        "खंड शिक्षा अधिकारी"
+      ],
+      "explanation": "अधिकारी स्कूल शिक्षा विभाग का और कम से कम ज़िला शिक्षा अधिकारी के पद का होना चाहिए।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2008 ਦੇ ਸਕੂਲੀ ਭਾਸ਼ਾ ਐਕਟ ਅਧੀਨ ਸਮਰੱਥ ਅਧਿਕਾਰੀ ਨਿਯੁਕਤ ਕਰਨ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿਹੜਾ ਅਹੁਦਾ ਲਾਜ਼ਮੀ ਹੈ?",
+      "options": [
+        "ਜ਼ਿਲ੍ਹਾ ਸਿੱਖਿਆ ਅਫ਼ਸਰ",
+        "ਮੁੱਖ ਅਧਿਆਪਕ",
+        "ਪ੍ਰਿੰਸੀਪਲ",
+        "ਬਲਾਕ ਸਿੱਖਿਆ ਅਫ਼ਸਰ"
+      ],
+      "explanation": "ਅਧਿਕਾਰੀ ਸਕੂਲ ਸਿੱਖਿਆ ਵਿਭਾਗ ਦਾ ਹੋਵੇ ਤੇ ਉਸ ਦਾ ਅਹੁਦਾ ਘੱਟੋ-ਘੱਟ ਜ਼ਿਲ੍ਹਾ ਸਿੱਖਿਆ ਅਫ਼ਸਰ ਦਾ ਹੋਵੇ।"
+    }
+  },
+  {
+    "id": 319,
+    "ql": 146,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many languages, including Punjabi, were listed in the Eighth Schedule when the Constitution came into force?",
+      "options": [
+        "18",
+        "22",
+        "12",
+        "14"
+      ],
+      "explanation": "Punjabi was one of the original 14. Sindhi became the fifteenth in 1967."
+    },
+    "hi": {
+      "stem": "संविधान लागू होने के समय आठवीं अनुसूची में पंजाबी सहित कितनी भाषाएँ थीं?",
+      "options": [
+        "18",
+        "22",
+        "12",
+        "14"
+      ],
+      "explanation": "पंजाबी मूल 14 भाषाओं में थी। 1967 में सिंधी पंद्रहवीं भाषा बनी।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਵੇਲੇ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਪੰਜਾਬੀ ਸਮੇਤ ਕਿੰਨੀਆਂ ਭਾਸ਼ਾਵਾਂ ਸਨ?",
+      "options": [
+        "18",
+        "22",
+        "12",
+        "14"
+      ],
+      "explanation": "ਪੰਜਾਬੀ ਮੁੱਢਲੀਆਂ 14 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਸੀ। 1967 ਵਿੱਚ ਸਿੰਧੀ ਪੰਦਰ੍ਹਵੀਂ ਭਾਸ਼ਾ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 320,
+    "ql": 146,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Article governs the use of Punjabi and other languages in proceedings of the Indian Parliament?",
+      "options": [
+        "345",
+        "120",
+        "210",
+        "350"
+      ],
+      "explanation": "Article 120 allows the presiding officer to permit a member unable to express themselves adequately in Hindi or English to speak in their mother tongue."
+    },
+    "hi": {
+      "stem": "भारतीय संसद की कार्यवाही में पंजाबी और अन्य भाषाओं के प्रयोग का प्रावधान किस अनुच्छेद में है?",
+      "options": [
+        "345",
+        "120",
+        "210",
+        "350"
+      ],
+      "explanation": "अनुच्छेद 120 के तहत हिन्दी या अंग्रेज़ी में ठीक से बात न रख पाने वाले सदस्य को पीठासीन अधिकारी मातृभाषा में बोलने की अनुमति दे सकते हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਸੰਸਦ ਦੀ ਕਾਰਵਾਈ ਵਿੱਚ ਪੰਜਾਬੀ ਤੇ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਦੀ ਵਰਤੋਂ ਬਾਰੇ ਕਿਹੜਾ ਅਨੁਛੇਦ ਹੈ?",
+      "options": [
+        "345",
+        "120",
+        "210",
+        "350"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 120 ਤਹਿਤ ਹਿੰਦੀ ਜਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਗੱਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਨਾ ਰੱਖ ਸਕਣ ਵਾਲੇ ਮੈਂਬਰ ਨੂੰ ਸਦਨ ਦਾ ਪ੍ਰਧਾਨ ਮਾਂ ਬੋਲੀ ਵਿੱਚ ਬੋਲਣ ਦੀ ਆਗਿਆ ਦੇ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 321,
+    "ql": 146,
+    "difficulty": "Medium",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Article deals specifically with the languages used in the Punjab Legislative Assembly?",
+      "options": [
+        "343",
+        "348",
+        "210",
+        "120"
+      ],
+      "explanation": "Article 210 covers State Legislatures. Article 120 covers Parliament."
+    },
+    "hi": {
+      "stem": "पंजाब विधानसभा की कार्यवाही में भाषाओं के प्रयोग से विशेष रूप से कौन-सा अनुच्छेद संबंधित है?",
+      "options": [
+        "343",
+        "348",
+        "210",
+        "120"
+      ],
+      "explanation": "अनुच्छेद 210 राज्य विधानमंडलों के लिए और अनुच्छेद 120 संसद के लिए है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੀ ਕਾਰਵਾਈ ਵਿੱਚ ਭਾਸ਼ਾਵਾਂ ਦੀ ਵਰਤੋਂ ਨਾਲ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਅਨੁਛੇਦ ਸਬੰਧਤ ਹੈ?",
+      "options": [
+        "343",
+        "348",
+        "210",
+        "120"
+      ],
+      "explanation": "ਅਨੁਛੇਦ 210 ਰਾਜ ਵਿਧਾਨ ਮੰਡਲਾਂ ਲਈ ਤੇ ਅਨੁਛੇਦ 120 ਸੰਸਦ ਲਈ ਹੈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 140,
+    "difficulty": "Hard",
+    "sources": [
+      "LAW",
+      "UNI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Punjabi University established\n2. School language law\n3. Punjab Official Language Act\n4. Carey’s Punjabi grammar printed",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "Carey’s Punjabi grammar printed (1812) → Punjabi University established (1962) → Punjab Official Language Act (1967) → School language law (2008)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. पंजाबी विश्वविद्यालय की स्थापना\n2. विद्यालय भाषा कानून\n3. पंजाब राजभाषा अधिनियम\n4. केरी के पंजाबी व्याकरण का प्रकाशन",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "केरी के पंजाबी व्याकरण का प्रकाशन (1812) → पंजाबी विश्वविद्यालय की स्थापना (1962) → पंजाब राजभाषा अधिनियम (1967) → विद्यालय भाषा कानून (2008)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ\n2. ਸਕੂਲੀ ਭਾਸ਼ਾ ਕਾਨੂੰਨ\n3. ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ\n4. ਕੇਰੀ ਦੇ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੀ ਛਪਾਈ",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "ਕੇਰੀ ਦੇ ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਦੀ ਛਪਾਈ (1812) → ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ (1962) → ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ (1967) → ਸਕੂਲੀ ਭਾਸ਼ਾ ਕਾਨੂੰਨ (2008)."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 502,
+    "ql": 140,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the constitutional language provisions relevant to Punjab with their Articles.\nA. State official language\nB. Language for grievance petitions\nC. Primary instruction in the mother tongue for linguistic minorities\nD. Special Officer for linguistic minorities\n1. 345\n2. 350B\n3. 350\n4. 350A",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "State official language — 345; Language for grievance petitions — 350; Primary instruction in the mother tongue for linguistic minorities — 350A; Special Officer for linguistic minorities — 350B."
+    },
+    "hi": {
+      "stem": "पंजाब से संबंधित संवैधानिक भाषा प्रावधानों को उनके अनुच्छेदों से मिलाइए।\nA. राज्य की राजभाषा\nB. शिकायत पत्र की भाषा\nC. भाषाई अल्पसंख्यकों के लिए मातृभाषा में प्राथमिक शिक्षा\nD. भाषाई अल्पसंख्यकों के लिए विशेष अधिकारी\n1. 345\n2. 350B\n3. 350\n4. 350A",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "राज्य की राजभाषा — 345; शिकायत पत्र की भाषा — 350; भाषाई अल्पसंख्यकों के लिए मातृभाषा में प्राथमिक शिक्षा — 350A; भाषाई अल्पसंख्यकों के लिए विशेष अधिकारी — 350B."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਨਾਲ ਸਬੰਧਤ ਭਾਸ਼ਾ ਦੀਆਂ ਸੰਵਿਧਾਨਕ ਵਿਵਸਥਾਵਾਂ ਦਾ ਮੇਲ ਉਨ੍ਹਾਂ ਦੇ ਅਨੁਛੇਦਾਂ ਨਾਲ ਕਰੋ।\nA. ਰਾਜ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ\nB. ਸ਼ਿਕਾਇਤ ਪੱਤਰ ਦੀ ਭਾਸ਼ਾ\nC. ਭਾਸ਼ਾਈ ਘੱਟਗਿਣਤੀਆਂ ਲਈ ਮਾਂ ਬੋਲੀ ਵਿੱਚ ਮੁੱਢਲੀ ਸਿੱਖਿਆ\nD. ਭਾਸ਼ਾਈ ਘੱਟਗਿਣਤੀਆਂ ਲਈ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰੀ\n1. 345\n2. 350B\n3. 350\n4. 350A",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਰਾਜ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ — 345; ਸ਼ਿਕਾਇਤ ਪੱਤਰ ਦੀ ਭਾਸ਼ਾ — 350; ਭਾਸ਼ਾਈ ਘੱਟਗਿਣਤੀਆਂ ਲਈ ਮਾਂ ਬੋਲੀ ਵਿੱਚ ਮੁੱਢਲੀ ਸਿੱਖਿਆ — 350A; ਭਾਸ਼ਾਈ ਘੱਟਗਿਣਤੀਆਂ ਲਈ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰੀ — 350B."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 141,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each script with its historical or regional use.\nA. Takri\nB. Mahajani\nC. Multani\nD. Shahmukhi\n1. Dogri and Chambeali\n2. Punjab and Rajasthan merchant accounts\n3. Pakistani Punjabi press\n4. South-western Punjab ledgers",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Takri — Dogri and Chambeali; Mahajani — Punjab and Rajasthan merchant accounts; Multani — South-western Punjab ledgers; Shahmukhi — Pakistani Punjabi press."
+    },
+    "hi": {
+      "stem": "हर लिपि को उसके ऐतिहासिक या क्षेत्रीय प्रयोग से मिलाइए।\nA. टाकरी\nB. महाजनी\nC. मुल्तानी\nD. शाहमुखी\n1. डोगरी और चंबयाली\n2. पंजाब और राजस्थान के व्यापारियों के खाते\n3. पाकिस्तान का पंजाबी प्रेस\n4. दक्षिण-पश्चिमी पंजाब की बहियाँ",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "टाकरी — डोगरी और चंबयाली; महाजनी — पंजाब और राजस्थान के व्यापारियों के खाते; मुल्तानी — दक्षिण-पश्चिमी पंजाब की बहियाँ; शाहमुखी — पाकिस्तान का पंजाबी प्रेस."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਲਿਪੀ ਦਾ ਮੇਲ ਉਸ ਦੀ ਇਤਿਹਾਸਕ ਜਾਂ ਖੇਤਰੀ ਵਰਤੋਂ ਨਾਲ ਕਰੋ।\nA. ਟਾਕਰੀ\nB. ਮਹਾਜਨੀ\nC. ਮੁਲਤਾਨੀ\nD. ਸ਼ਾਹਮੁਖੀ\n1. ਡੋਗਰੀ ਤੇ ਚੰਬਿਆਲੀ\n2. ਪੰਜਾਬ ਤੇ ਰਾਜਸਥਾਨ ਦੇ ਵਪਾਰੀਆਂ ਦੇ ਖਾਤੇ\n3. ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬੀ ਅਖ਼ਬਾਰ\n4. ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੀਆਂ ਵਹੀਆਂ",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਟਾਕਰੀ — ਡੋਗਰੀ ਤੇ ਚੰਬਿਆਲੀ; ਮਹਾਜਨੀ — ਪੰਜਾਬ ਤੇ ਰਾਜਸਥਾਨ ਦੇ ਵਪਾਰੀਆਂ ਦੇ ਖਾਤੇ; ਮੁਲਤਾਨੀ — ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੀਆਂ ਵਹੀਆਂ; ਸ਼ਾਹਮੁਖੀ — ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬੀ ਅਖ਼ਬਾਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 142,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the first letter of each Gurmukhi row with its last letter.\nA. ਕ\nB. ਚ\nC. ਟ\nD. ਤ\n1. ਨ\n2. ਣ\n3. ਙ\n4. ਞ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਕ — ਙ; ਚ — ਞ; ਟ — ਣ; ਤ — ਨ."
+    },
+    "hi": {
+      "stem": "गुरमुखी की हर पंक्ति के पहले अक्षर को उसके अंतिम अक्षर से मिलाइए।\nA. ਕ\nB. ਚ\nC. ਟ\nD. ਤ\n1. ਨ\n2. ਣ\n3. ਙ\n4. ਞ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਕ — ਙ; ਚ — ਞ; ਟ — ਣ; ਤ — ਨ."
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਦੀ ਹਰ ਟੋਲੀ ਦੇ ਪਹਿਲੇ ਅੱਖਰ ਦਾ ਮੇਲ ਉਸ ਦੇ ਅਖੀਰਲੇ ਅੱਖਰ ਨਾਲ ਕਰੋ।\nA. ਕ\nB. ਚ\nC. ਟ\nD. ਤ\n1. ਨ\n2. ਣ\n3. ਙ\n4. ਞ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਕ — ਙ; ਚ — ਞ; ਟ — ਣ; ਤ — ਨ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 142,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each letter with its dotted form.\nA. ਸ\nB. ਖ\nC. ਗ\nD. ਜ\n1. ਗ਼\n2. ਖ਼\n3. ਜ਼\n4. ਸ਼",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਸ — ਸ਼; ਖ — ਖ਼; ਗ — ਗ਼; ਜ — ਜ਼."
+    },
+    "hi": {
+      "stem": "हर अक्षर को उसके नुक्ते वाले रूप से मिलाइए।\nA. ਸ\nB. ਖ\nC. ਗ\nD. ਜ\n1. ਗ਼\n2. ਖ਼\n3. ਜ਼\n4. ਸ਼",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਸ — ਸ਼; ਖ — ਖ਼; ਗ — ਗ਼; ਜ — ਜ਼."
+    },
+    "pa": {
+      "stem": "ਹਰ ਅੱਖਰ ਦਾ ਮੇਲ ਉਸ ਦੇ ਪੈਰੀਂ ਬਿੰਦੀ ਵਾਲੇ ਰੂਪ ਨਾਲ ਕਰੋ।\nA. ਸ\nB. ਖ\nC. ਗ\nD. ਜ\n1. ਗ਼\n2. ਖ਼\n3. ਜ਼\n4. ਸ਼",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਸ — ਸ਼; ਖ — ਖ਼; ਗ — ਗ਼; ਜ — ਜ਼."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 143,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the names of the Gurmukhi vowel signs with the syllables that use them.\nA. Lavan\nB. Dulavan\nC. Hora\nD. Kanaura\n1. ਕੇ\n2. ਕੈ\n3. ਕੌ\n4. ਕੋ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Lavan — ਕੇ; Dulavan — ਕੈ; Hora — ਕੋ; Kanaura — ਕੌ."
+    },
+    "hi": {
+      "stem": "गुरमुखी मात्राओं के नामों का मिलान उनके प्रयोग से कीजिए।\nA. लावाँ\nB. दुलावाँ\nC. होड़ा\nD. कनौड़ा\n1. ਕੇ\n2. ਕੈ\n3. ਕੌ\n4. ਕੋ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "लावाँ — ਕੇ; दुलावाँ — ਕੈ; होड़ा — ਕੋ; कनौड़ा — ਕੌ."
+    },
+    "pa": {
+      "stem": "ਗੁਰਮੁਖੀ ਲਗਾਂ ਦੇ ਨਾਵਾਂ ਦਾ ਮੇਲ ਉਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ ਨਾਲ ਕਰੋ।\nA. ਲਾਂ\nB. ਦੁਲਾਵਾਂ\nC. ਹੋੜਾ\nD. ਕਨੌੜਾ\n1. ਕੇ\n2. ਕੈ\n3. ਕੌ\n4. ਕੋ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਲਾਂ — ਕੇ; ਦੁਲਾਵਾਂ — ਕੈ; ਹੋੜਾ — ਕੋ; ਕਨੌੜਾ — ਕੌ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 143,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each independent vowel with the same vowel sound on ਕ.\nA. ਇ\nB. ਈ\nC. ਉ\nD. ਊ\n1. ਕੁ\n2. ਕਿ\n3. ਕੀ\n4. ਕੂ",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਇ — ਕਿ; ਈ — ਕੀ; ਉ — ਕੁ; ਊ — ਕੂ."
+    },
+    "hi": {
+      "stem": "हर स्वतंत्र स्वर को ਕ के साथ उसी स्वर की ध्वनि से मिलाइए।\nA. ਇ\nB. ਈ\nC. ਉ\nD. ਊ\n1. ਕੁ\n2. ਕਿ\n3. ਕੀ\n4. ਕੂ",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਇ — ਕਿ; ਈ — ਕੀ; ਉ — ਕੁ; ਊ — ਕੂ."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸੁਤੰਤਰ ਸਵਰ ਦਾ ਮੇਲ ਕ ਨਾਲ ਲੱਗੀ ਉਸੇ ਸਵਰ ਦੀ ਧੁਨੀ ਨਾਲ ਕਰੋ।\nA. ਇ\nB. ਈ\nC. ਉ\nD. ਊ\n1. ਕੁ\n2. ਕਿ\n3. ਕੀ\n4. ਕੂ",
+      "options": [
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਇ — ਕਿ; ਈ — ਕੀ; ਉ — ਕੁ; ਊ — ਕੂ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 508,
+    "ql": 144,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Gurmukhi sign with a word containing it.\nA. Tippi\nB. Addak\nC. Bindi\nD. Nukta\n1. ਮਾਂ\n2. ਰੰਗ\n3. ਪੱਕਾ\n4. ਫ਼ਲ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Tippi — ਰੰਗ; Addak — ਪੱਕਾ; Bindi — ਮਾਂ; Nukta — ਫ਼ਲ."
+    },
+    "hi": {
+      "stem": "गुरमुखी के प्रत्येक चिह्न को उसके प्रयोग वाले शब्द से मिलाइए।\nA. टिप्पी\nB. अद्धक\nC. बिंदी\nD. नुक्ता\n1. ਮਾਂ\n2. ਰੰਗ\n3. ਪੱਕਾ\n4. ਫ਼ਲ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "टिप्पी — ਰੰਗ; अद्धक — ਪੱਕਾ; बिंदी — ਮਾਂ; नुक्ता — ਫ਼ਲ."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਗੁਰਮੁਖੀ ਚਿੰਨ੍ਹ ਦਾ ਮੇਲ ਉਸ ਸ਼ਬਦ ਨਾਲ ਕਰੋ ਜਿਸ ਵਿੱਚ ਇਹ ਵਰਤਿਆ ਗਿਆ ਹੈ।\nA. ਟਿੱਪੀ\nB. ਅੱਧਕ\nC. ਬਿੰਦੀ\nD. ਨੁਕਤਾ\n1. ਮਾਂ\n2. ਰੰਗ\n3. ਪੱਕਾ\n4. ਫ਼ਲ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਟਿੱਪੀ — ਰੰਗ; ਅੱਧਕ — ਪੱਕਾ; ਬਿੰਦੀ — ਮਾਂ; ਨੁਕਤਾ — ਫ਼ਲ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 144,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The addak in ਪੱਕਾ affects the consonant ਕ.\n2. The nasal sign in ਰੰਗ is bindi.\n3. The letter ਫ਼ in ਫ਼ਲ has a dot below it.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Addak doubles the following consonant in ਪੱਕਾ. ਰੰਗ uses tippi, and ਫ਼ has a nukta."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. ਪੱਕਾ में अद्धक का प्रभाव ਕ पर पड़ता है।\n2. ਰੰਗ में नासिक्य चिह्न बिंदी है।\n3. ਫ਼ਲ में ਫ਼ के नीचे बिंदी है।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "ਪੱਕਾ में अद्धक से ਕ की ध्वनि दुगुनी होती है। ਰੰਗ में टिप्पी है और ਫ਼ में नुक्ता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੱਕਾ ਵਿੱਚ ਅੱਧਕ ਦਾ ਅਸਰ ਕ ਉੱਤੇ ਪੈਂਦਾ ਹੈ।\n2. ਰੰਗ ਵਿੱਚ ਨਾਸਕੀ ਚਿੰਨ੍ਹ ਬਿੰਦੀ ਹੈ।\n3. ਫ਼ਲ ਵਿੱਚ ਫ਼ ਦੇ ਪੈਰ ਵਿੱਚ ਬਿੰਦੀ ਹੈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਪੱਕਾ ਵਿੱਚ ਅੱਧਕ ਕ ਦੀ ਧੁਨੀ ਦੁੱਗਣੀ ਕਰਦਾ ਹੈ। ਰੰਗ ਵਿੱਚ ਟਿੱਪੀ ਹੈ ਤੇ ਫ਼ ਦੇ ਪੈਰ ਵਿੱਚ ਬਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 145,
+    "difficulty": "Hard",
+    "sources": [
+      "GUR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each city with the Punjabi dialect traditionally spoken in its surrounding region.\nA. Amritsar\nB. Jalandhar\nC. Bathinda\nD. Rupnagar\n1. Puadhi\n2. Doabi\n3. Malwai\n4. Majhi",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "Amritsar — Majhi; Jalandhar — Doabi; Bathinda — Malwai; Rupnagar — Puadhi."
+    },
+    "hi": {
+      "stem": "हर शहर को उसके आसपास परंपरागत रूप से बोली जाने वाली पंजाबी की बोली से मिलाइए।\nA. अमृतसर\nB. जालंधर\nC. बठिंडा\nD. रूपनगर\n1. पुआधी\n2. दोआबी\n3. मलवई\n4. माझी",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "अमृतसर — माझी; जालंधर — दोआबी; बठिंडा — मलवई; रूपनगर — पुआधी."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸ਼ਹਿਰ ਦਾ ਮੇਲ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਬੋਲੀ ਜਾਂਦੀ ਪੰਜਾਬੀ ਦੀ ਉਪਭਾਸ਼ਾ ਨਾਲ ਕਰੋ।\nA. ਅੰਮ੍ਰਿਤਸਰ\nB. ਜਲੰਧਰ\nC. ਬਠਿੰਡਾ\nD. ਰੂਪਨਗਰ\n1. ਪੁਆਧੀ\n2. ਦੁਆਬੀ\n3. ਮਲਵਈ\n4. ਮਾਝੀ",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ — ਮਾਝੀ; ਜਲੰਧਰ — ਦੁਆਬੀ; ਬਠਿੰਡਾ — ਮਲਵਈ; ਰੂਪਨਗਰ — ਪੁਆਧੀ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 511,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each language with its entry into the Eighth Schedule.\nA. Punjabi\nB. Sindhi\nC. Konkani\nD. Maithili\n1. 21st Amendment\n2. 71st Amendment\n3. Original Constitution\n4. 92nd Amendment",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Punjabi — Original Constitution; Sindhi — 21st Amendment; Konkani — 71st Amendment; Maithili — 92nd Amendment."
+    },
+    "hi": {
+      "stem": "हर भाषा को आठवीं अनुसूची में उसके शामिल होने से मिलाइए।\nA. पंजाबी\nB. सिंधी\nC. कोंकणी\nD. मैथिली\n1. 21वाँ संशोधन\n2. 71वाँ संशोधन\n3. मूल संविधान\n4. 92वाँ संशोधन",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "पंजाबी — मूल संविधान; सिंधी — 21वाँ संशोधन; कोंकणी — 71वाँ संशोधन; मैथिली — 92वाँ संशोधन."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਭਾਸ਼ਾ ਦਾ ਮੇਲ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਉਸ ਦੇ ਸ਼ਾਮਲ ਹੋਣ ਨਾਲ ਕਰੋ।\nA. ਪੰਜਾਬੀ\nB. ਸਿੰਧੀ\nC. ਕੋਂਕਣੀ\nD. ਮੈਥਿਲੀ\n1. 21ਵੀਂ ਸੋਧ\n2. 71ਵੀਂ ਸੋਧ\n3. ਮੂਲ ਸੰਵਿਧਾਨ\n4. 92ਵੀਂ ਸੋਧ",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਪੰਜਾਬੀ — ਮੂਲ ਸੰਵਿਧਾਨ; ਸਿੰਧੀ — 21ਵੀਂ ਸੋਧ; ਕੋਂਕਣੀ — 71ਵੀਂ ਸੋਧ; ਮੈਥਿਲੀ — 92ਵੀਂ ਸੋਧ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 512,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "EDU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Punjab’s 2008 school language Act requires Punjabi from Classes I to X.\n2. It requires Hindi from Classes III to VIII.\n3. It prohibits teaching English.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The two languages have different compulsory spans. The Act explicitly permits teaching English."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पंजाब का 2008 का स्कूली भाषा अधिनियम कक्षा एक से दस तक पंजाबी अनिवार्य करता है।\n2. यह तीसरी से आठवीं तक हिन्दी अनिवार्य करता है।\n3. यह अंग्रेज़ी पढ़ाने पर रोक लगाता है।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "दोनों भाषाओं की अनिवार्य कक्षाएँ अलग हैं। अधिनियम अंग्रेज़ी पढ़ाने की अनुमति देता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੰਜਾਬ ਦਾ 2008 ਦਾ ਸਕੂਲੀ ਭਾਸ਼ਾ ਐਕਟ ਪਹਿਲੀ ਤੋਂ ਦਸਵੀਂ ਤੱਕ ਪੰਜਾਬੀ ਲਾਜ਼ਮੀ ਕਰਦਾ ਹੈ।\n2. ਇਹ ਤੀਜੀ ਤੋਂ ਅੱਠਵੀਂ ਤੱਕ ਹਿੰਦੀ ਲਾਜ਼ਮੀ ਕਰਦਾ ਹੈ।\n3. ਇਹ ਅੰਗਰੇਜ਼ੀ ਪੜ੍ਹਾਉਣ ਉੱਤੇ ਰੋਕ ਲਾਉਂਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਦੋਵਾਂ ਭਾਸ਼ਾਵਾਂ ਦੀਆਂ ਲਾਜ਼ਮੀ ਜਮਾਤਾਂ ਵੱਖ ਹਨ। ਐਕਟ ਅੰਗਰੇਜ਼ੀ ਪੜ੍ਹਾਉਣ ਦੀ ਵੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 513,
+    "ql": 146,
+    "difficulty": "Hard",
+    "sources": [
+      "COI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Punjabi was included in the original Eighth Schedule.\n2. The 21st Amendment added Punjabi and Sindhi together.\n3. Article 345 permits a State Legislature to adopt one or more languages in use in that State for official purposes.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "The 21st Amendment added Sindhi alone. Inclusion in the Schedule and adoption as a State language are separate steps."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पंजाबी मूल आठवीं अनुसूची में थी।\n2. 21वें संशोधन ने पंजाबी और सिंधी को एक साथ जोड़ा।\n3. अनुच्छेद 345 राज्य विधानमंडल को राज्य में प्रचलित एक या अधिक भाषाओं को राजकीय कार्यों के लिए अपनाने की अनुमति देता है।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "21वें संशोधन से केवल सिंधी जुड़ी। अनुसूची में शामिल होना और राज्य की राजभाषा बनना अलग प्रक्रियाएँ हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੰਜਾਬੀ ਮੁੱਢਲੀ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਸੀ।\n2. 21ਵੀਂ ਸੋਧ ਨੇ ਪੰਜਾਬੀ ਤੇ ਸਿੰਧੀ ਨੂੰ ਇਕੱਠਿਆਂ ਸ਼ਾਮਲ ਕੀਤਾ।\n3. ਅਨੁਛੇਦ 345 ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਨੂੰ ਰਾਜ ਵਿੱਚ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਇੱਕ ਜਾਂ ਵੱਧ ਭਾਸ਼ਾਵਾਂ ਸਰਕਾਰੀ ਕੰਮਾਂ ਲਈ ਅਪਣਾਉਣ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "21ਵੀਂ ਸੋਧ ਨਾਲ ਸਿਰਫ਼ ਸਿੰਧੀ ਸ਼ਾਮਲ ਹੋਈ। ਅਨੁਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣਾ ਤੇ ਰਾਜ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਬਣਨਾ ਵੱਖਰੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  }
+]
