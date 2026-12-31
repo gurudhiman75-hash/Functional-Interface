@@ -1,0 +1,5397 @@
+[
+  {
+    "id": 101,
+    "ql": 119,
+    "difficulty": "Easy",
+    "sources": [
+      "001"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "The Punjab province was divided between India and Pakistan in which year?",
+      "options": [
+        "1947",
+        "1948",
+        "1966",
+        "1956"
+      ],
+      "explanation": "Punjab was divided at the time of the Partition of India in 1947. The former province was split into eastern and western parts."
+    },
+    "hi": {
+      "stem": "पंजाब प्रांत का भारत और पाकिस्तान के बीच विभाजन किस वर्ष हुआ?",
+      "options": [
+        "1947",
+        "1948",
+        "1966",
+        "1956"
+      ],
+      "explanation": "1947 में भारत के विभाजन के समय पंजाब प्रांत भी बाँटा गया। पुराने पंजाब का पूर्वी भाग भारत और पश्चिमी भाग पाकिस्तान में गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸੂਬੇ ਦੀ ਭਾਰਤ ਅਤੇ ਪਾਕਿਸਤਾਨ ਵਿਚਕਾਰ ਵੰਡ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1947",
+        "1948",
+        "1966",
+        "1956"
+      ],
+      "explanation": "1947 ਵਿੱਚ ਭਾਰਤ ਦੀ ਵੰਡ ਸਮੇਂ ਪੰਜਾਬ ਸੂਬਾ ਵੀ ਵੰਡਿਆ ਗਿਆ। ਪੁਰਾਣੇ ਪੰਜਾਬ ਦਾ ਪੂਰਬੀ ਹਿੱਸਾ ਭਾਰਤ ਅਤੇ ਪੱਛਮੀ ਹਿੱਸਾ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 119,
+    "difficulty": "Easy",
+    "sources": [
+      "002"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "After the 1947 Partition, West Punjab became part of which country?",
+      "options": [
+        "India",
+        "Nepal",
+        "Afghanistan",
+        "Pakistan"
+      ],
+      "explanation": "West Punjab became part of Pakistan after Partition in 1947. East Punjab became part of India."
+    },
+    "hi": {
+      "stem": "1947 के विभाजन के बाद पश्चिमी पंजाब किस देश का हिस्सा बना?",
+      "options": [
+        "भारत",
+        "नेपाल",
+        "अफगानिस्तान",
+        "पाकिस्तान"
+      ],
+      "explanation": "1947 के विभाजन के बाद पश्चिमी पंजाब पाकिस्तान का हिस्सा बना। पूर्वी पंजाब भारत का हिस्सा बना।"
+    },
+    "pa": {
+      "stem": "1947 ਦੀ ਵੰਡ ਤੋਂ ਬਾਅਦ ਪੱਛਮੀ ਪੰਜਾਬ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਹਿੱਸਾ ਬਣਿਆ?",
+      "options": [
+        "ਭਾਰਤ",
+        "ਨੇਪਾਲ",
+        "ਅਫ਼ਗਾਨਿਸਤਾਨ",
+        "ਪਾਕਿਸਤਾਨ"
+      ],
+      "explanation": "1947 ਦੀ ਵੰਡ ਤੋਂ ਬਾਅਦ ਪੱਛਮੀ ਪੰਜਾਬ ਪਾਕਿਸਤਾਨ ਦਾ ਹਿੱਸਾ ਬਣਿਆ। ਪੂਰਬੀ ਪੰਜਾਬ ਭਾਰਤ ਦਾ ਹਿੱਸਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 119,
+    "difficulty": "Easy",
+    "sources": [
+      "003"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which major city of undivided Punjab became part of Pakistan in 1947?",
+      "options": [
+        "Ludhiana",
+        "Amritsar",
+        "Lahore",
+        "Patiala"
+      ],
+      "explanation": "Lahore became part of Pakistan after the division of Punjab in 1947. This left Indian Punjab without its former provincial capital."
+    },
+    "hi": {
+      "stem": "अविभाजित पंजाब का कौन-सा प्रमुख शहर 1947 में पाकिस्तान में चला गया?",
+      "options": [
+        "लुधियाना",
+        "अमृतसर",
+        "लाहौर",
+        "पटियाला"
+      ],
+      "explanation": "1947 में पंजाब के विभाजन के बाद लाहौर पाकिस्तान का हिस्सा बना। इससे भारतीय पंजाब अपनी पुरानी प्रांतीय राजधानी से वंचित हो गया।"
+    },
+    "pa": {
+      "stem": "ਅਣਵੰਡੇ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਵੱਡਾ ਸ਼ਹਿਰ 1947 ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲਾ ਗਿਆ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲਾਹੌਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "1947 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਵੰਡ ਤੋਂ ਬਾਅਦ ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਦਾ ਹਿੱਸਾ ਬਣਿਆ। ਇਸ ਨਾਲ ਭਾਰਤੀ ਪੰਜਾਬ ਆਪਣੀ ਪੁਰਾਣੀ ਸੂਬਾਈ ਰਾਜਧਾਨੀ ਤੋਂ ਵਾਂਝਾ ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "005"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was a major immediate consequence of Partition in Punjab in 1947?",
+      "options": [
+        "Declaration of Chandigarh as a Union Territory",
+        "Large-scale population displacement",
+        "Merger of PEPSU with Punjab",
+        "Formation of Haryana"
+      ],
+      "explanation": "Partition caused very large population movements across Punjab in 1947. Communities moved across the new India-Pakistan boundary amid severe violence and disruption."
+    },
+    "hi": {
+      "stem": "1947 के विभाजन का पंजाब पर एक प्रमुख तात्कालिक प्रभाव क्या था?",
+      "options": [
+        "चंडीगढ़ को केंद्र शासित प्रदेश बनाना",
+        "बड़े पैमाने पर जनसंख्या विस्थापन",
+        "पेप्सू का पंजाब में विलय",
+        "हरियाणा का गठन"
+      ],
+      "explanation": "1947 में विभाजन के कारण पंजाब में बहुत बड़े पैमाने पर लोगों का स्थानांतरण हुआ। नई भारत-पाकिस्तान सीमा के दोनों ओर समुदायों को हिंसा और भारी अव्यवस्था का सामना करना पड़ा।"
+    },
+    "pa": {
+      "stem": "1947 ਦੀ ਵੰਡ ਦਾ ਪੰਜਾਬ ਦੇ ਲੋਕਾਂ ਉੱਤੇ ਫ਼ੌਰੀ ਅਸਰ ਕੀ ਪਿਆ?",
+      "options": [
+        "ਚੰਡੀਗੜ੍ਹ ਨੂੰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਾਉਣਾ",
+        "ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਲੋਕਾਂ ਦੀ ਹਿਜਰਤ",
+        "ਪੈਪਸੂ ਦਾ ਪੰਜਾਬ ਵਿੱਚ ਰਲੇਵਾਂ",
+        "ਹਰਿਆਣਾ ਦਾ ਗਠਨ"
+      ],
+      "explanation": "1947 ਦੀ ਵੰਡ ਵੇਲੇ ਸਰਹੱਦ ਦੇ ਦੋਵੇਂ ਪਾਸਿਆਂ ਤੋਂ ਲੱਖਾਂ ਲੋਕਾਂ ਨੂੰ ਆਪਣਾ ਘਰ ਛੱਡ ਕੇ ਦੂਜੇ ਪਾਸੇ ਜਾਣਾ ਪਿਆ। ਇਸ ਹਿਜਰਤ ਦੌਰਾਨ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਹਿੰਸਾ ਵੀ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 119,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-638"
+    ],
+    "aliases": [
+      "GAP-638"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who chaired both the Punjab and Bengal Boundary Commissions in 1947?",
+      "options": [
+        "Cyril Radcliffe",
+        "Clement Attlee",
+        "Lord Mountbatten",
+        "Stafford Cripps"
+      ],
+      "explanation": "Radcliffe chaired two separate commissions. Their awards defined the new boundaries in Punjab and Bengal."
+    },
+    "hi": {
+      "stem": "1947 में पंजाब और बंगाल के दोनों सीमा आयोगों के अध्यक्ष कौन थे?",
+      "options": [
+        "सिरिल रेडक्लिफ",
+        "क्लेमेंट एटली",
+        "लॉर्ड माउंटबेटन",
+        "स्टैफर्ड क्रिप्स"
+      ],
+      "explanation": "रेडक्लिफ ने दो अलग-अलग आयोगों की अध्यक्षता की। उनके फैसलों से पंजाब और बंगाल की नई सीमाएँ तय हुईं।"
+    },
+    "pa": {
+      "stem": "1947 ਵਿੱਚ ਪੰਜਾਬ ਅਤੇ ਬੰਗਾਲ ਦੇ ਦੋਵਾਂ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨਾਂ ਦਾ ਪ੍ਰਧਾਨ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼",
+        "ਕਲੈਮੈਂਟ ਐਟਲੀ",
+        "ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ",
+        "ਸਟੈਫ਼ਰਡ ਕ੍ਰਿਪਸ"
+      ],
+      "explanation": "ਰੈਡਕਲਿਫ਼ ਨੇ ਦੋ ਵੱਖਰੇ ਕਮਿਸ਼ਨਾਂ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਦੇ ਫ਼ੈਸਲਿਆਂ ਨਾਲ ਪੰਜਾਬ ਅਤੇ ਬੰਗਾਲ ਦੀਆਂ ਨਵੀਆਂ ਹੱਦਾਂ ਤੈਅ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-639"
+    ],
+    "aliases": [
+      "GAP-639"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "When was the Radcliffe Award defining the boundary between East and West Punjab made public?",
+      "options": [
+        "14 August 1947",
+        "3 June 1947",
+        "17 August 1947",
+        "15 August 1947"
+      ],
+      "explanation": "The boundary was announced on 17 August, two days after India became independent."
+    },
+    "hi": {
+      "stem": "पूर्वी और पश्चिमी पंजाब की सीमा तय करने वाला रेडक्लिफ फैसला कब सार्वजनिक किया गया?",
+      "options": [
+        "14 अगस्त 1947",
+        "3 जून 1947",
+        "17 अगस्त 1947",
+        "15 अगस्त 1947"
+      ],
+      "explanation": "सीमा की घोषणा भारत की स्वतंत्रता के दो दिन बाद 17 अगस्त को हुई।"
+    },
+    "pa": {
+      "stem": "ਪੂਰਬੀ ਅਤੇ ਪੱਛਮੀ ਪੰਜਾਬ ਦੀ ਹੱਦ ਤੈਅ ਕਰਨ ਵਾਲਾ ਰੈਡਕਲਿਫ਼ ਦਾ ਫ਼ੈਸਲਾ ਕਦੋਂ ਜਨਤਕ ਕੀਤਾ ਗਿਆ?",
+      "options": [
+        "14 ਅਗਸਤ 1947",
+        "3 ਜੂਨ 1947",
+        "17 ਅਗਸਤ 1947",
+        "15 ਅਗਸਤ 1947"
+      ],
+      "explanation": "ਹੱਦ ਦਾ ਐਲਾਨ ਭਾਰਤ ਦੀ ਆਜ਼ਾਦੀ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ 17 ਅਗਸਤ ਨੂੰ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-640"
+    ],
+    "aliases": [
+      "GAP-640"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which town in East Punjab housed a vast tented refugee camp after Partition?",
+      "options": [
+        "Palwal",
+        "Rewari",
+        "Narnaul",
+        "Kurukshetra"
+      ],
+      "explanation": "The army initially ran the Kurukshetra camp for families arriving from West Punjab."
+    },
+    "hi": {
+      "stem": "बँटवारे के बाद पूर्वी पंजाब के किस नगर में शरणार्थियों के लिए तंबुओं का विशाल शिविर लगा था?",
+      "options": [
+        "पलवल",
+        "रेवाड़ी",
+        "नारनौल",
+        "कुरुक्षेत्र"
+      ],
+      "explanation": "पश्चिमी पंजाब से आए परिवारों के लिए बने कुरुक्षेत्र शिविर को शुरू में सेना चलाती थी।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸ਼ਰਨਾਰਥੀਆਂ ਲਈ ਤੰਬੂਆਂ ਦਾ ਬਹੁਤ ਵੱਡਾ ਕੈਂਪ ਲੱਗਾ ਸੀ?",
+      "options": [
+        "ਪਲਵਲ",
+        "ਰੇਵਾੜੀ",
+        "ਨਾਰਨੌਲ",
+        "ਕੁਰੂਕਸ਼ੇਤਰ"
+      ],
+      "explanation": "ਪੱਛਮੀ ਪੰਜਾਬ ਤੋਂ ਆਏ ਪਰਿਵਾਰਾਂ ਲਈ ਬਣੇ ਕੁਰੂਕਸ਼ੇਤਰ ਕੈਂਪ ਦਾ ਮੁੱਢਲਾ ਪ੍ਰਬੰਧ ਫ਼ੌਜ ਕੋਲ ਸੀ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 119,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-641"
+    ],
+    "aliases": [
+      "GAP-641"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whom did the Mahila Ashram set up at Karnal in 1948 primarily serve?",
+      "options": [
+        "Demobilised soldiers",
+        "Women and children without family support",
+        "Displaced college teachers",
+        "Landless farmers"
+      ],
+      "explanation": "The ashram provided shelter and helped women and children rebuild their lives after Partition."
+    },
+    "hi": {
+      "stem": "1948 में करनाल में बना महिला आश्रम मुख्य रूप से किसके लिए था?",
+      "options": [
+        "सेना से लौटे जवानों के लिए",
+        "बेसहारा महिलाओं और बच्चों के लिए",
+        "विस्थापित कॉलेज शिक्षकों के लिए",
+        "भूमिहीन किसानों के लिए"
+      ],
+      "explanation": "आश्रम ने बँटवारे के बाद महिलाओं और बच्चों को आश्रय दिया और उन्हें फिर से बसने में मदद की।"
+    },
+    "pa": {
+      "stem": "1948 ਵਿੱਚ ਕਰਨਾਲ ਵਿਖੇ ਬਣਿਆ ਮਹਿਲਾ ਆਸ਼ਰਮ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਨ੍ਹਾਂ ਲਈ ਸੀ?",
+      "options": [
+        "ਫ਼ੌਜ ਤੋਂ ਪਰਤੇ ਜਵਾਨਾਂ ਲਈ",
+        "ਬੇਸਹਾਰਾ ਔਰਤਾਂ ਅਤੇ ਬੱਚਿਆਂ ਲਈ",
+        "ਉੱਜੜ ਕੇ ਆਏ ਕਾਲਜ ਅਧਿਆਪਕਾਂ ਲਈ",
+        "ਬੇਜ਼ਮੀਨੇ ਕਿਸਾਨਾਂ ਲਈ"
+      ],
+      "explanation": "ਆਸ਼ਰਮ ਨੇ ਵੰਡ ਮਗਰੋਂ ਔਰਤਾਂ ਅਤੇ ਬੱਚਿਆਂ ਨੂੰ ਆਸਰਾ ਦਿੱਤਾ ਅਤੇ ਮੁੜ ਵੱਸਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 119,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-644"
+    ],
+    "aliases": [
+      "GAP-644"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which historic building houses the Partition Museum in Amritsar?",
+      "options": [
+        "Town Hall",
+        "Gobindgarh Fort",
+        "Ram Bagh Palace",
+        "Khalsa College"
+      ],
+      "explanation": "The museum in the old Town Hall preserves memories of families separated by Partition."
+    },
+    "hi": {
+      "stem": "अमृतसर का विभाजन संग्रहालय किस ऐतिहासिक इमारत में है?",
+      "options": [
+        "टाउन हॉल",
+        "गोबिंदगढ़ किला",
+        "राम बाग महल",
+        "खालसा कॉलेज"
+      ],
+      "explanation": "पुराने टाउन हॉल में बना यह संग्रहालय बँटवारे में बिछड़े परिवारों की यादें सँजोता है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਵੰਡ ਦਾ ਅਜਾਇਬ ਘਰ ਕਿਹੜੀ ਇਤਿਹਾਸਕ ਇਮਾਰਤ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਟਾਊਨ ਹਾਲ",
+        "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ",
+        "ਰਾਮ ਬਾਗ਼ ਮਹਿਲ",
+        "ਖ਼ਾਲਸਾ ਕਾਲਜ"
+      ],
+      "explanation": "ਪੁਰਾਣੇ ਟਾਊਨ ਹਾਲ ਦੇ ਇਸ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਵੰਡ ਵੇਲੇ ਵਿਛੜੇ ਪਰਿਵਾਰਾਂ ਦੀਆਂ ਯਾਦਾਂ ਸਾਂਭੀਆਂ ਗਈਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 177,
+    "ql": 119,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-670"
+    ],
+    "aliases": [
+      "GAP-670"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Since 1959, which daily ceremony has been held at the Attari-Wagah border?",
+      "options": [
+        "Trooping the Colour",
+        "Palki Sahib",
+        "Beating Retreat",
+        "Ganga Aarti"
+      ],
+      "explanation": "The BSF and the Pakistan Rangers take part in it."
+    },
+    "hi": {
+      "stem": "1959 से अटारी-वाघा सीमा पर रोज कौन-सा समारोह होता है?",
+      "options": [
+        "ट्रूपिंग द कलर",
+        "पालकी साहिब",
+        "बीटिंग रिट्रीट",
+        "गंगा आरती"
+      ],
+      "explanation": "इसमें सीमा सुरक्षा बल और पाकिस्तान रेंजर्स भाग लेते हैं।"
+    },
+    "pa": {
+      "stem": "1959 ਤੋਂ ਅਟਾਰੀ-ਵਾਹਗਾ ਸਰਹੱਦ ਉੱਤੇ ਰੋਜ਼ ਕਿਹੜੀ ਰਸਮ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਟਰੂਪਿੰਗ ਦ ਕਲਰ",
+        "ਪਾਲਕੀ ਸਾਹਿਬ",
+        "ਬੀਟਿੰਗ ਰੀਟਰੀਟ",
+        "ਗੰਗਾ ਆਰਤੀ"
+      ],
+      "explanation": "ਇਸ ਵਿੱਚ ਸੀਮਾ ਸੁਰੱਖਿਆ ਬਲ ਅਤੇ ਪਾਕਿਸਤਾਨ ਰੇਂਜਰਜ਼ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 199,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1269"
+    ],
+    "aliases": [
+      "GAP-1269"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Why were land claims converted into standard acres during resettlement in East Punjab after Partition?",
+      "options": [
+        "To count farm households",
+        "To fix village boundaries",
+        "To measure distance from canals",
+        "To compare land of unequal productivity"
+      ],
+      "explanation": "Two plots of equal area could yield different harvests. Standard acres allowed officials to compare their productive value."
+    },
+    "hi": {
+      "stem": "विभाजन के बाद पूर्वी पंजाब में पुनर्वास के समय जमीन के दावों को मानक एकड़ में क्यों बदला गया?",
+      "options": [
+        "किसान परिवार गिनने के लिए",
+        "गाँवों की सीमाएँ तय करने के लिए",
+        "नहर से दूरी मापने के लिए",
+        "अलग-अलग उपज क्षमता वाली जमीन की तुलना के लिए"
+      ],
+      "explanation": "बराबर रकबे के दो खेतों की उपज अलग हो सकती थी। मानक एकड़ से उनकी उपज क्षमता की तुलना की जाती थी।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਵਿੱਚ ਮੁੜ ਵਸੇਬੇ ਵੇਲੇ ਜ਼ਮੀਨ ਦੇ ਦਾਅਵਿਆਂ ਦਾ ਹਿਸਾਬ ਮਿਆਰੀ ਏਕੜਾਂ ਵਿੱਚ ਕਿਉਂ ਲਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਕਿਸਾਨ ਪਰਿਵਾਰ ਗਿਣਨ ਲਈ",
+        "ਪਿੰਡਾਂ ਦੀਆਂ ਹੱਦਾਂ ਮਿੱਥਣ ਲਈ",
+        "ਨਹਿਰ ਤੋਂ ਦੂਰੀ ਮਾਪਣ ਲਈ",
+        "ਵੱਖੋ-ਵੱਖਰੀ ਉਪਜਾਊ ਸ਼ਕਤੀ ਵਾਲੀਆਂ ਜ਼ਮੀਨਾਂ ਦੀ ਤੁਲਨਾ ਲਈ"
+      ],
+      "explanation": "ਬਰਾਬਰ ਰਕਬੇ ਵਾਲੇ ਦੋ ਖੇਤਾਂ ਦੀ ਪੈਦਾਵਾਰ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਸੀ। ਮਿਆਰੀ ਏਕੜ ਨਾਲ ਉਨ੍ਹਾਂ ਦੀ ਪੈਦਾਵਾਰ ਦੀ ਸਮਰੱਥਾ ਦੀ ਤੁਲਨਾ ਕੀਤੀ ਜਾਂਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 200,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1270"
+    ],
+    "aliases": [
+      "GAP-1270"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under East Punjab’s graded cuts scheme after Partition, how did the percentage deducted change as the size of a landholding increased?",
+      "options": [
+        "It fell",
+        "It rose",
+        "It stayed constant",
+        "It fell to zero above a limit"
+      ],
+      "explanation": "Less land was available than the displaced owners had left behind. Owners of larger holdings gave up a greater share of their claims."
+    },
+    "hi": {
+      "stem": "विभाजन के बाद पूर्वी पंजाब में जमीन के बँटवारे की क्रमिक कटौती योजना में जोत बढ़ने पर कटौती का प्रतिशत कैसे बदलता था?",
+      "options": [
+        "घटता था",
+        "बढ़ता था",
+        "समान रहता था",
+        "एक सीमा के बाद शून्य हो जाता था"
+      ],
+      "explanation": "विस्थापितों ने जितनी जमीन छोड़ी थी उससे कम जमीन उपलब्ध थी। बड़ी जोत वालों के दावों में अधिक प्रतिशत की कटौती हुई।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀ ਅਲਾਟਮੈਂਟ ਵੇਲੇ ਮਾਲਕ ਦਾ ਰਕਬਾ ਵਧਣ ਨਾਲ ਕਟੌਤੀ ਦੀ ਦਰ ਕਿਵੇਂ ਬਦਲਦੀ ਸੀ?",
+      "options": [
+        "ਘਟਦੀ ਸੀ",
+        "ਵਧਦੀ ਸੀ",
+        "ਇੱਕੋ ਰਹਿੰਦੀ ਸੀ",
+        "ਇੱਕ ਹੱਦ ਮਗਰੋਂ ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਸੀ"
+      ],
+      "explanation": "ਉਜੜ ਕੇ ਆਏ ਲੋਕ ਜਿੰਨੀ ਜ਼ਮੀਨ ਛੱਡ ਕੇ ਆਏ ਸਨ ਉਸ ਤੋਂ ਘੱਟ ਜ਼ਮੀਨ ਵੰਡਣ ਲਈ ਸੀ। ਵੱਡੇ ਰਕਬੇ ਵਾਲਿਆਂ ਦੇ ਦਾਅਵਿਆਂ ਵਿੱਚੋਂ ਵੱਧ ਫ਼ੀਸਦੀ ਕਟੌਤੀ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1271"
+    ],
+    "aliases": [
+      "GAP-1271"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "After Partition, how was responsibility for refugee rehabilitation in Punjab divided between the Union and state governments?",
+      "options": [
+        "Union for towns and state for villages",
+        "Union for both",
+        "State for both",
+        "Union for villages and state for towns"
+      ],
+      "explanation": "The Union government retained urban rehabilitation and entrusted rural resettlement to the Punjab government."
+    },
+    "hi": {
+      "stem": "विभाजन के बाद पंजाब में शरणार्थियों के पुनर्वास की जिम्मेदारी केंद्र और राज्य में कैसे बाँटी गई?",
+      "options": [
+        "शहर केंद्र को और गाँव राज्य को",
+        "दोनों केंद्र को",
+        "दोनों राज्य को",
+        "गाँव केंद्र को और शहर राज्य को"
+      ],
+      "explanation": "केंद्र ने शहरों में पुनर्वास की जिम्मेदारी अपने पास रखी और गाँवों में पुनर्वास का काम पंजाब सरकार को सौंपा।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੰਜਾਬ ਵਿੱਚ ਸ਼ਰਨਾਰਥੀਆਂ ਦੇ ਮੁੜ ਵਸੇਬੇ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕੇਂਦਰ ਅਤੇ ਸੂਬੇ ਵਿਚਾਲੇ ਕਿਵੇਂ ਵੰਡੀ ਗਈ?",
+      "options": [
+        "ਸ਼ਹਿਰ ਕੇਂਦਰ ਨੂੰ ਅਤੇ ਪਿੰਡ ਸੂਬੇ ਨੂੰ",
+        "ਦੋਵੇਂ ਕੇਂਦਰ ਨੂੰ",
+        "ਦੋਵੇਂ ਸੂਬੇ ਨੂੰ",
+        "ਪਿੰਡ ਕੇਂਦਰ ਨੂੰ ਅਤੇ ਸ਼ਹਿਰ ਸੂਬੇ ਨੂੰ"
+      ],
+      "explanation": "ਕੇਂਦਰ ਨੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਮੁੜ ਵਸੇਬੇ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਆਪਣੇ ਕੋਲ ਰੱਖੀ ਅਤੇ ਪਿੰਡਾਂ ਵਿੱਚ ਲੋਕਾਂ ਨੂੰ ਵਸਾਉਣ ਦਾ ਕੰਮ ਪੰਜਾਬ ਸਰਕਾਰ ਨੂੰ ਸੌਂਪਿਆ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1283"
+    ],
+    "aliases": [
+      "GAP-1283"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "After Partition, which office took charge of evacuee property in East Punjab?",
+      "options": [
+        "Settlement Commissioner for boundary disputes",
+        "Registrar of Cooperative Societies",
+        "Custodian of Evacuee Property",
+        "Director of Public Instruction"
+      ],
+      "explanation": "The Custodian managed property left behind by evacuees. Agricultural land from this pool was allotted to displaced families."
+    },
+    "hi": {
+      "stem": "विभाजन के बाद पूर्वी पंजाब में निष्क्रांत संपत्ति की देखरेख किसे सौंपी गई?",
+      "options": [
+        "सीमा विवाद निपटान आयुक्त को",
+        "सहकारी समितियों के रजिस्ट्रार को",
+        "निष्क्रांत संपत्ति के संरक्षक को",
+        "लोक शिक्षा निदेशक को"
+      ],
+      "explanation": "पाकिस्तान चले गए लोगों की छोड़ी हुई संपत्ति की देखरेख संरक्षक करता था। इसमें से खेती की जमीन विस्थापित परिवारों को दी गई।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਚਲੇ ਗਏ ਲੋਕਾਂ ਦੀ ਛੱਡੀ ਜਾਇਦਾਦ ਦੀ ਸੰਭਾਲ ਕਿਸ ਨੂੰ ਸੌਂਪੀ ਗਈ?",
+      "options": [
+        "ਹੱਦਬੰਦੀ ਦੇ ਝਗੜੇ ਨਿਪਟਾਉਣ ਵਾਲੇ ਕਮਿਸ਼ਨਰ ਨੂੰ",
+        "ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਦੇ ਰਜਿਸਟਰਾਰ ਨੂੰ",
+        "ਛੱਡੀ ਜਾਇਦਾਦ ਦੇ ਨਿਗਰਾਨ ਨੂੰ",
+        "ਸਿੱਖਿਆ ਵਿਭਾਗ ਦੇ ਡਾਇਰੈਕਟਰ ਨੂੰ"
+      ],
+      "explanation": "ਇਸ ਨਿਗਰਾਨ ਨੂੰ ਕਸਟੋਡੀਅਨ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਉਸ ਦੀ ਸੰਭਾਲ ਹੇਠਲੀ ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ ਉੱਜੜ ਕੇ ਆਏ ਪਰਿਵਾਰਾਂ ਨੂੰ ਦਿੱਤੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "004"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which President inaugurated Chandigarh in October 1953?",
+      "options": [
+        "V. V. Giri",
+        "Zakir Husain",
+        "S. Radhakrishnan",
+        "Rajendra Prasad"
+      ],
+      "explanation": "President Rajendra Prasad inaugurated Chandigarh in October 1953. The foundation stone had been laid the previous year."
+    },
+    "hi": {
+      "stem": "अक्टूबर 1953 में चंडीगढ़ का उद्घाटन किस राष्ट्रपति ने किया?",
+      "options": [
+        "वी. वी. गिरि",
+        "जाकिर हुसैन",
+        "एस. राधाकृष्णन",
+        "राजेंद्र प्रसाद"
+      ],
+      "explanation": "राष्ट्रपति राजेंद्र प्रसाद ने अक्तूबर 1953 में चंडीगढ़ का उद्घाटन किया। नींव का पत्थर एक साल पहले रखा गया था।"
+    },
+    "pa": {
+      "stem": "ਅਕਤੂਬਰ 1953 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦਾ ਉਦਘਾਟਨ ਕਿਹੜੇ ਰਾਸ਼ਟਰਪਤੀ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਵੀ. ਵੀ. ਗਿਰੀ",
+        "ਜ਼ਾਕਿਰ ਹੁਸੈਨ",
+        "ਐੱਸ. ਰਾਧਾਕ੍ਰਿਸ਼ਨਨ",
+        "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ"
+      ],
+      "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਨੇ ਅਕਤੂਬਰ 1953 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦਾ ਉਦਘਾਟਨ ਕੀਤਾ। ਨੀਂਹ ਪੱਥਰ ਇੱਕ ਸਾਲ ਪਹਿਲਾਂ ਰੱਖਿਆ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "007"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Why did Indian Punjab need a new capital after 1947?",
+      "options": [
+        "Lahore became part of Pakistan",
+        "Patiala became part of Pakistan",
+        "Amritsar became a Union Territory",
+        "Delhi was merged with Punjab"
+      ],
+      "explanation": "Lahore, the former provincial capital, became part of Pakistan in 1947. Indian Punjab therefore needed a new administrative capital."
+    },
+    "hi": {
+      "stem": "1947 के बाद भारतीय पंजाब को नई राजधानी की आवश्यकता क्यों पड़ी?",
+      "options": [
+        "लाहौर पाकिस्तान में चला गया",
+        "पटियाला पाकिस्तान में चला गया",
+        "अमृतसर केंद्र शासित प्रदेश बन गया",
+        "दिल्ली का पंजाब में विलय हो गया"
+      ],
+      "explanation": "पुरानी प्रांतीय राजधानी लाहौर 1947 में पाकिस्तान का हिस्सा बन गई। इसलिए भारतीय पंजाब को नई प्रशासनिक राजधानी की आवश्यकता पड़ी।"
+    },
+    "pa": {
+      "stem": "1947 ਤੋਂ ਬਾਅਦ ਭਾਰਤੀ ਪੰਜਾਬ ਨੂੰ ਨਵੀਂ ਰਾਜਧਾਨੀ ਦੀ ਲੋੜ ਕਿਉਂ ਪਈ?",
+      "options": [
+        "ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲਾ ਗਿਆ",
+        "ਪਟਿਆਲਾ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲਾ ਗਿਆ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣ ਗਿਆ",
+        "ਦਿੱਲੀ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲ ਗਈ"
+      ],
+      "explanation": "ਪੁਰਾਣੀ ਸੂਬਾਈ ਰਾਜਧਾਨੀ ਲਾਹੌਰ 1947 ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਦਾ ਹਿੱਸਾ ਬਣ ਗਈ। ਇਸ ਲਈ ਭਾਰਤੀ ਪੰਜਾਬ ਨੂੰ ਨਵੀਂ ਪ੍ਰਸ਼ਾਸਕੀ ਰਾਜਧਾਨੀ ਦੀ ਲੋੜ ਪਈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "008"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year was the site of Chandigarh approved for Punjab’s new capital?",
+      "options": [
+        "1952",
+        "1966",
+        "1948",
+        "1947"
+      ],
+      "explanation": "The Punjab Government, in consultation with the Government of India, approved the Chandigarh site in March 1948. The site lay near the Shivalik foothills."
+    },
+    "hi": {
+      "stem": "पंजाब की नई राजधानी के लिए चंडीगढ़ के स्थान को किस वर्ष मंजूरी मिली?",
+      "options": [
+        "1952",
+        "1966",
+        "1948",
+        "1947"
+      ],
+      "explanation": "पंजाब सरकार ने भारत सरकार से परामर्श के बाद मार्च 1948 में चंडीगढ़ के स्थान को मंजूरी दी। यह स्थान शिवालिक की तलहटी के निकट था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਨਵੀਂ ਰਾਜਧਾਨੀ ਲਈ ਚੰਡੀਗੜ੍ਹ ਦੀ ਥਾਂ ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਮਨਜ਼ੂਰੀ ਮਿਲੀ?",
+      "options": [
+        "1952",
+        "1966",
+        "1948",
+        "1947"
+      ],
+      "explanation": "ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ ਭਾਰਤ ਸਰਕਾਰ ਨਾਲ ਸਲਾਹ ਕਰਕੇ ਮਾਰਚ 1948 ਵਿੱਚ ਨਵੀਂ ਰਾਜਧਾਨੀ ਲਈ ਚੰਡੀਗੜ੍ਹ ਦੀ ਥਾਂ ਚੁਣੀ। ਇਹ ਥਾਂ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਹੇਠਾਂ ਪੈਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "009"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Chandigarh was planned near which physical feature?",
+      "options": [
+        "Shivalik foothills",
+        "Western Ghats",
+        "Vindhya plateau",
+        "Aravalli hills"
+      ],
+      "explanation": "The Chandigarh site was chosen near the foothills of the Shivaliks. It was selected as the new capital area for post-Partition Punjab."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ की योजना किस भौतिक क्षेत्र के निकट बनाई गई?",
+      "options": [
+        "शिवालिक की तलहटी",
+        "पश्चिमी घाट",
+        "विंध्य पठार",
+        "अरावली पहाड़ियाँ"
+      ],
+      "explanation": "चंडीगढ़ के लिए स्थान शिवालिक की तलहटी के निकट चुना गया। इसे विभाजन के बाद पंजाब की नई राजधानी के रूप में विकसित किया गया।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦੀ ਯੋਜਨਾ ਕਿਹੜੇ ਭੂਗੋਲਿਕ ਖੇਤਰ ਦੇ ਨੇੜੇ ਬਣਾਈ ਗਈ?",
+      "options": [
+        "ਸ਼ਿਵਾਲਿਕ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰ",
+        "ਪੱਛਮੀ ਘਾਟ",
+        "ਵਿੰਧਿਆ ਪਠਾਰ",
+        "ਅਰਾਵਲੀ ਪਹਾੜੀਆਂ"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਸ਼ਿਵਾਲਿਕ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਨੇੜੇ ਚੁਣੀ ਗਈ। ਇਸ ਨੂੰ ਵੰਡ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੀ ਨਵੀਂ ਰਾਜਧਾਨੀ ਵਜੋਂ ਵਿਕਸਤ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "010"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year was the foundation stone of Chandigarh laid?",
+      "options": [
+        "1956",
+        "1966",
+        "1948",
+        "1952"
+      ],
+      "explanation": "The foundation stone of Chandigarh was laid in 1952. The city developed as the new capital of Punjab after Lahore went to Pakistan."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ की आधारशिला किस वर्ष रखी गई?",
+      "options": [
+        "1956",
+        "1966",
+        "1948",
+        "1952"
+      ],
+      "explanation": "चंडीगढ़ की आधारशिला 1952 में रखी गई। लाहौर के पाकिस्तान में जाने के बाद यह पंजाब की नई राजधानी के रूप में विकसित हुआ।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ ਕਿਹੜੇ ਸਾਲ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "1956",
+        "1966",
+        "1948",
+        "1952"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ 1952 ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ। ਲਾਹੌਰ ਦੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਜਾਣ ਤੋਂ ਬਾਅਦ ਇਹ ਪੰਜਾਬ ਦੀ ਨਵੀਂ ਰਾਜਧਾਨੀ ਵਜੋਂ ਵਿਕਸਤ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "011"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who created the Rock Garden of Chandigarh from waste material?",
+      "options": [
+        "Pierre Jeanneret",
+        "M. S. Randhawa",
+        "Nek Chand",
+        "Le Corbusier"
+      ],
+      "explanation": "He was a road inspector and worked on it in secret for years."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ का रॉक गार्डन बेकार सामग्री से किसने बनाया?",
+      "options": [
+        "पियरे जेनेरे",
+        "एम. एस. रंधावा",
+        "नेक चंद",
+        "ले कोर्बुजिए"
+      ],
+      "explanation": "वे सड़क निरीक्षक थे और वर्षों तक चुपचाप इस पर काम करते रहे।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਰੌਕ ਗਾਰਡਨ ਬੇਕਾਰ ਚੀਜ਼ਾਂ ਤੋਂ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+      "options": [
+        "ਪੀਅਰ ਜੈਨਰੇ",
+        "ਐੱਮ. ਐੱਸ. ਰੰਧਾਵਾ",
+        "ਨੇਕ ਚੰਦ",
+        "ਲੇ ਕਾਰਬੂਜ਼ੀਏ"
+      ],
+      "explanation": "ਉਹ ਸੜਕ ਇੰਸਪੈਕਟਰ ਸਨ ਅਤੇ ਸਾਲਾਂ ਤੱਕ ਚੁੱਪ-ਚਾਪ ਇਸ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "012"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which years were the site of Chandigarh approved, the foundation stone laid and Union Territory status granted, respectively?",
+      "options": [
+        "1948, 1953, 1966",
+        "1948, 1952, 1966",
+        "1948, 1952, 1956",
+        "1947, 1952, 1966"
+      ],
+      "explanation": "The Chandigarh site was approved in 1948 and its foundation stone was laid in 1952. It became a Union Territory when Punjab was reorganised on 1 November 1966."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ के लिए स्थान की मंजूरी, शहर का शिलान्यास और केंद्रशासित प्रदेश का दर्जा मिलने की घटनाएँ क्रमशः किन वर्षों में हुईं?",
+      "options": [
+        "1948, 1953, 1966",
+        "1948, 1952, 1966",
+        "1948, 1952, 1956",
+        "1947, 1952, 1966"
+      ],
+      "explanation": "चंडीगढ़ के स्थान को 1948 में मंजूरी मिली और 1952 में इसकी आधारशिला रखी गई। 1 नवंबर 1966 को पंजाब के पुनर्गठन के समय यह केंद्र शासित प्रदेश बना।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਦੀ ਮਨਜ਼ੂਰੀ, ਸ਼ਹਿਰ ਦਾ ਨੀਂਹ ਪੱਥਰ ਰੱਖਣ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਦਾ ਦਰਜਾ ਮਿਲਣ ਦੀਆਂ ਘਟਨਾਵਾਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਾਲਾਂ ਵਿੱਚ ਵਾਪਰੀਆਂ?",
+      "options": [
+        "1948, 1953, 1966",
+        "1948, 1952, 1966",
+        "1948, 1952, 1956",
+        "1947, 1952, 1966"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਦੀ ਥਾਂ ਨੂੰ 1948 ਵਿੱਚ ਮਨਜ਼ੂਰੀ ਮਿਲੀ ਅਤੇ 1952 ਵਿੱਚ ਨੀਂਹ ਪੱਥਰ ਰੱਖਿਆ ਗਿਆ। 1 ਨਵੰਬਰ 1966 ਨੂੰ ਪੰਜਾਬ ਦੇ ਪੁਨਰਗਠਨ ਸਮੇਂ ਇਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "015"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which monument is the official emblem of Chandigarh?",
+      "options": [
+        "Open Hand",
+        "Tower of Shadows",
+        "Martyrs' Memorial",
+        "Gandhi Bhawan"
+      ],
+      "explanation": "Le Corbusier designed it as a sign of peace."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ का आधिकारिक प्रतीक चिह्न कौन-सा स्मारक है?",
+      "options": [
+        "खुला हाथ",
+        "छाया मीनार",
+        "शहीद स्मारक",
+        "गांधी भवन"
+      ],
+      "explanation": "ले कोर्बुजिए ने इसे शांति के चिह्न के रूप में बनाया।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਸਰਕਾਰੀ ਚਿੰਨ੍ਹ ਕਿਹੜੀ ਯਾਦਗਾਰ ਹੈ?",
+      "options": [
+        "ਖੁੱਲ੍ਹਾ ਹੱਥ",
+        "ਪਰਛਾਵਿਆਂ ਦਾ ਬੁਰਜ",
+        "ਸ਼ਹੀਦੀ ਯਾਦਗਾਰ",
+        "ਗਾਂਧੀ ਭਵਨ"
+      ],
+      "explanation": "ਲੇ ਕਾਰਬੂਜ਼ੀਏ ਨੇ ਇਸ ਨੂੰ ਅਮਨ ਦੀ ਨਿਸ਼ਾਨੀ ਵਜੋਂ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "023"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which man-made lake was built in Chandigarh in 1958?",
+      "options": [
+        "Tilyar",
+        "Kanjli",
+        "Gobind Sagar",
+        "Sukhna"
+      ],
+      "explanation": "It was made by damming a seasonal stream from the Shivaliks."
+    },
+    "hi": {
+      "stem": "1958 में चंडीगढ़ में कौन-सी कृत्रिम झील बनी?",
+      "options": [
+        "तिलयार",
+        "कांजली",
+        "गोबिंद सागर",
+        "सुखना"
+      ],
+      "explanation": "यह शिवालिक से आने वाले बरसाती नाले को रोककर बनाई गई।"
+    },
+    "pa": {
+      "stem": "1958 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਕਿਹੜੀ ਬਣਾਉਟੀ ਝੀਲ ਬਣੀ?",
+      "options": [
+        "ਤਿਲਯਾਰ",
+        "ਕਾਂਜਲੀ",
+        "ਗੋਬਿੰਦ ਸਾਗਰ",
+        "ਸੁਖਨਾ"
+      ],
+      "explanation": "ਇਹ ਸ਼ਿਵਾਲਿਕ ਤੋਂ ਆਉਂਦੇ ਬਰਸਾਤੀ ਚੋਅ ਨੂੰ ਬੰਨ੍ਹ ਮਾਰ ਕੇ ਬਣਾਈ ਗਈ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "031"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Chandigarh's rose garden is named after which President of India?",
+      "options": [
+        "Fakhruddin Ali Ahmed",
+        "Rajendra Prasad",
+        "Zakir Husain",
+        "Zail Singh"
+      ],
+      "explanation": "It is one of the largest rose gardens in Asia."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ का गुलाब उद्यान भारत के किस राष्ट्रपति के नाम पर है?",
+      "options": [
+        "फखरुद्दीन अली अहमद",
+        "राजेंद्र प्रसाद",
+        "जाकिर हुसैन",
+        "जैल सिंह"
+      ],
+      "explanation": "यह एशिया के सबसे बड़े गुलाब उद्यानों में से है।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਗੁਲਾਬ ਬਾਗ਼ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਫ਼ਖ਼ਰੁੱਦੀਨ ਅਲੀ ਅਹਿਮਦ",
+        "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ",
+        "ਜ਼ਾਕਿਰ ਹੁਸੈਨ",
+        "ਜ਼ੈਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਇਹ ਏਸ਼ੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਗੁਲਾਬ ਬਾਗ਼ਾਂ ਵਿੱਚੋਂ ਹੈ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "034"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did UNESCO list Chandigarh's Capitol Complex as World Heritage?",
+      "options": [
+        "2006",
+        "2016",
+        "2021",
+        "1996"
+      ],
+      "explanation": "The Capitol Complex was inscribed in 2016 as part of a group of works by Le Corbusier."
+    },
+    "hi": {
+      "stem": "यूनेस्को ने चंडीगढ़ के कैपिटल कॉम्प्लेक्स को किस वर्ष विश्व धरोहर माना?",
+      "options": [
+        "2006",
+        "2016",
+        "2021",
+        "1996"
+      ],
+      "explanation": "कैपिटल कॉम्प्लेक्स 2016 में ले कोर्बुज़िए की कृतियों के समूह के हिस्से के रूप में सूची में शामिल हुआ।"
+    },
+    "pa": {
+      "stem": "ਯੂਨੈਸਕੋ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਮੰਨਿਆ?",
+      "options": [
+        "2006",
+        "2016",
+        "2021",
+        "1996"
+      ],
+      "explanation": "ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ 2016 ਵਿੱਚ ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਦੀਆਂ ਇਮਾਰਤਾਂ ਦੇ ਸਮੂਹ ਨਾਲ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-642"
+    ],
+    "aliases": [
+      "GAP-642"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where did the East Punjab High Court first sit after Partition?",
+      "options": [
+        "Shimla",
+        "Jalandhar",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "With Lahore in Pakistan, the new court began work in Shimla in August 1947."
+    },
+    "hi": {
+      "stem": "बँटवारे के बाद पूर्वी पंजाब हाई कोर्ट ने सबसे पहले कहाँ काम शुरू किया?",
+      "options": [
+        "शिमला",
+        "जालंधर",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "लाहौर पाकिस्तान में चला गया। नए हाई कोर्ट ने अगस्त 1947 में शिमला में काम शुरू किया।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਮਗਰੋਂ ਪੂਰਬੀ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਨੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "options": [
+        "ਸ਼ਿਮਲਾ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲਾ ਗਿਆ। ਨਵੀਂ ਹਾਈ ਕੋਰਟ ਨੇ ਅਗਸਤ 1947 ਵਿੱਚ ਸ਼ਿਮਲੇ ਤੋਂ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-643"
+    ],
+    "aliases": [
+      "GAP-643"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Besides East Punjab, which territory came under the new High Court at Shimla in 1947?",
+      "options": [
+        "Jaipur",
+        "Gwalior",
+        "Ajmer",
+        "Delhi"
+      ],
+      "explanation": "The court took over the Lahore High Court’s jurisdiction over East Punjab and Delhi."
+    },
+    "hi": {
+      "stem": "1947 में पूर्वी पंजाब के अलावा कौन सा क्षेत्र शिमला के नए हाई कोर्ट के अधिकार में आया?",
+      "options": [
+        "जयपुर",
+        "ग्वालियर",
+        "अजमेर",
+        "दिल्ली"
+      ],
+      "explanation": "पहले पूर्वी पंजाब और दिल्ली के मामले लाहौर हाई कोर्ट के अधिकार में थे। अब ये शिमला आ गए।"
+    },
+    "pa": {
+      "stem": "1947 ਵਿੱਚ ਪੂਰਬੀ ਪੰਜਾਬ ਤੋਂ ਇਲਾਵਾ ਕਿਹੜਾ ਇਲਾਕਾ ਸ਼ਿਮਲੇ ਦੀ ਨਵੀਂ ਹਾਈ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਹੇਠ ਆਇਆ?",
+      "options": [
+        "ਜੈਪੁਰ",
+        "ਗਵਾਲੀਅਰ",
+        "ਅਜਮੇਰ",
+        "ਦਿੱਲੀ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਪੂਰਬੀ ਪੰਜਾਬ ਅਤੇ ਦਿੱਲੀ ਦੇ ਕੇਸ ਲਾਹੌਰ ਹਾਈ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਹੇਠ ਸਨ। ਹੁਣ ਇਹ ਸ਼ਿਮਲੇ ਆ ਗਏ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-651"
+    ],
+    "aliases": [
+      "GAP-651"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who prepared the original fan-shaped plan for Chandigarh?",
+      "options": [
+        "Maxwell Fry and Jane Drew",
+        "Le Corbusier and Pierre Jeanneret",
+        "Albert Mayer and Matthew Nowicki",
+        "Edwin Lutyens and Herbert Baker"
+      ],
+      "explanation": "Mayer and Nowicki planned neighbourhoods along curved roads before the project changed hands."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ की पंखे के आकार की पहली योजना किसने बनाई?",
+      "options": [
+        "मैक्सवेल फ्राई और जेन ड्रू",
+        "ले कोर्बुजिए और पियरे जेनेरे",
+        "अल्बर्ट मेयर और मैथ्यू नोविकी",
+        "एडविन लुटियंस और हर्बर्ट बेकर"
+      ],
+      "explanation": "मेयर और नोविकी की योजना में घुमावदार सड़कों के किनारे आवासीय इकाइयाँ थीं।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਪੱਖੀ ਦੇ ਆਕਾਰ ਵਾਲਾ ਪਹਿਲਾ ਨਕਸ਼ਾ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+      "options": [
+        "ਮੈਕਸਵੈੱਲ ਫਰਾਈ ਅਤੇ ਜੇਨ ਡਰੂ",
+        "ਲੈ ਕੋਰਬੂਜ਼ੀਏ ਅਤੇ ਪੀਅਰ ਜੈਨਰੇ",
+        "ਅਲਬਰਟ ਮੇਅਰ ਅਤੇ ਮੈਥਿਊ ਨੋਵਿਕੀ",
+        "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼ ਅਤੇ ਹਰਬਰਟ ਬੇਕਰ"
+      ],
+      "explanation": "ਮੇਅਰ ਅਤੇ ਨੋਵਿਕੀ ਦੇ ਨਕਸ਼ੇ ਵਿੱਚ ਘੁੰਮਦੀਆਂ ਸੜਕਾਂ ਕੰਢੇ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 120,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-652"
+    ],
+    "aliases": [
+      "GAP-652"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who led the team that took over Chandigarh’s planning in 1951?",
+      "options": [
+        "Albert Mayer",
+        "Le Corbusier",
+        "Pierre Jeanneret",
+        "Maxwell Fry"
+      ],
+      "explanation": "Le Corbusier developed the master plan and designed the Capitol Complex."
+    },
+    "hi": {
+      "stem": "1951 में चंडीगढ़ की योजना सँभालने वाली टीम का नेतृत्व किसने किया?",
+      "options": [
+        "अल्बर्ट मेयर",
+        "ले कोर्बुजिए",
+        "पियरे जेनेरे",
+        "मैक्सवेल फ्राई"
+      ],
+      "explanation": "ले कोर्बुजिए ने शहर का मास्टर प्लान तैयार किया और कैपिटल कॉम्प्लेक्स का डिजाइन बनाया।"
+    },
+    "pa": {
+      "stem": "1951 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦੀ ਯੋਜਨਾ ਦਾ ਕੰਮ ਸੰਭਾਲਣ ਵਾਲੀ ਟੀਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਅਲਬਰਟ ਮੇਅਰ",
+        "ਲੈ ਕੋਰਬੂਜ਼ੀਏ",
+        "ਪੀਅਰ ਜੈਨਰੇ",
+        "ਮੈਕਸਵੈੱਲ ਫਰਾਈ"
+      ],
+      "explanation": "ਲੈ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਸ਼ਹਿਰ ਦਾ ਮਾਸਟਰ ਪਲਾਨ ਤਿਆਰ ਕੀਤਾ ਅਤੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦਾ ਨਕਸ਼ਾ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-653"
+    ],
+    "aliases": [
+      "GAP-653"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which architect succeeded Pierre Jeanneret as the first Indian chief architect of the Chandigarh project?",
+      "options": [
+        "M. N. Sharma",
+        "Laurie Baker",
+        "Charles Correa",
+        "B. V. Doshi"
+      ],
+      "explanation": "Sharma took charge when Jeanneret returned to Switzerland in 1965."
+    },
+    "hi": {
+      "stem": "पियरे जेनेरे के बाद चंडीगढ़ परियोजना के पहले भारतीय मुख्य वास्तुकार कौन बने?",
+      "options": [
+        "एम. एन. शर्मा",
+        "लॉरी बेकर",
+        "चार्ल्स कोरिया",
+        "बी. वी. दोशी"
+      ],
+      "explanation": "1965 में जेनेरे के स्विट्जरलैंड लौटने पर शर्मा ने कार्यभार सँभाला।"
+    },
+    "pa": {
+      "stem": "ਪੀਅਰ ਜੈਨਰੇ ਤੋਂ ਬਾਅਦ ਚੰਡੀਗੜ੍ਹ ਪ੍ਰਾਜੈਕਟ ਦੇ ਪਹਿਲੇ ਭਾਰਤੀ ਮੁੱਖ ਆਰਕੀਟੈਕਟ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਐੱਮ. ਐੱਨ. ਸ਼ਰਮਾ",
+        "ਲੌਰੀ ਬੇਕਰ",
+        "ਚਾਰਲਸ ਕੋਰੀਆ",
+        "ਬੀ. ਵੀ. ਦੋਸ਼ੀ"
+      ],
+      "explanation": "1965 ਵਿੱਚ ਜੈਨਰੇ ਦੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਪਰਤਣ ਮਗਰੋਂ ਸ਼ਰਮਾ ਨੇ ਕੰਮ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-655"
+    ],
+    "aliases": [
+      "GAP-655"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which feature of the Chandigarh site helped rainwater drain naturally?",
+      "options": [
+        "The shape of the sectors",
+        "The depth of the soil",
+        "The width of the roads",
+        "The slope of the land"
+      ],
+      "explanation": "The natural gradient was one reason for selecting the site in 1948."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ के लिए चुनी गई जगह की किस विशेषता से बारिश का पानी आसानी से निकल सकता था?",
+      "options": [
+        "सेक्टरों का आकार",
+        "मिट्टी की गहराई",
+        "सड़कों की चौड़ाई",
+        "जमीन की ढलान"
+      ],
+      "explanation": "1948 में जगह चुनते समय पानी की निकासी के लिए जमीन की प्राकृतिक ढलान भी देखी गई थी।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਲਈ ਚੁਣੀ ਥਾਂ ਦੀ ਕਿਹੜੀ ਖ਼ਾਸੀਅਤ ਮੀਂਹ ਦੇ ਪਾਣੀ ਦੇ ਕੁਦਰਤੀ ਨਿਕਾਸ ਲਈ ਢੁਕਵੀਂ ਸੀ?",
+      "options": [
+        "ਸੈਕਟਰਾਂ ਦੀ ਸ਼ਕਲ",
+        "ਮਿੱਟੀ ਦੀ ਡੂੰਘਾਈ",
+        "ਸੜਕਾਂ ਦੀ ਚੌੜਾਈ",
+        "ਜ਼ਮੀਨ ਦੀ ਢਲਾਣ"
+      ],
+      "explanation": "1948 ਵਿੱਚ ਥਾਂ ਚੁਣਨ ਵੇਲੇ ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਲਈ ਜ਼ਮੀਨ ਦੀ ਕੁਦਰਤੀ ਢਲਾਣ ਵੀ ਦੇਖੀ ਗਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 121,
+    "difficulty": "Easy",
+    "sources": [
+      "013"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What is the full form of PEPSU?",
+      "options": [
+        "Patiala and Eastern Punjab State Unit",
+        "Punjab and Eastern Provinces State Union",
+        "Punjab East Princely States Union",
+        "Patiala and East Punjab States Union"
+      ],
+      "explanation": "PEPSU stood for Patiala and East Punjab States Union. It brought together several princely states of the Punjab region after independence."
+    },
+    "hi": {
+      "stem": "पेप्सू का पूरा नाम क्या था?",
+      "options": [
+        "पटियाला और पूर्वी पंजाब राज्य इकाई",
+        "पंजाब और पूर्वी प्रांत राज्य संघ",
+        "पंजाब पूर्वी रियासती राज्य संघ",
+        "पटियाला और पूर्वी पंजाब राज्य संघ"
+      ],
+      "explanation": "पेप्सू का पूरा नाम पटियाला और पूर्वी पंजाब राज्य संघ था। स्वतंत्रता के बाद इसने पंजाब क्षेत्र की कई रियासतों को एक संघ में जोड़ा।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ ਅਤੇ ਪੂਰਬੀ ਪੰਜਾਬ ਰਾਜ ਇਕਾਈ",
+        "ਪੰਜਾਬ ਅਤੇ ਪੂਰਬੀ ਸੂਬਿਆਂ ਦਾ ਰਾਜ ਸੰਘ",
+        "ਪੰਜਾਬ ਪੂਰਬੀ ਰਿਆਸਤੀ ਰਾਜ ਸੰਘ",
+        "ਪਟਿਆਲਾ ਅਤੇ ਪੂਰਬੀ ਪੰਜਾਬ ਰਿਆਸਤਾਂ ਦਾ ਸੰਘ"
+      ],
+      "explanation": "ਪੈਪਸੂ ਦਾ ਪੂਰਾ ਨਾਂ ਪਟਿਆਲਾ ਅਤੇ ਪੂਰਬੀ ਪੰਜਾਬ ਰਿਆਸਤਾਂ ਦਾ ਸੰਘ ਸੀ। ਆਜ਼ਾਦੀ ਤੋਂ ਬਾਅਦ ਇਸ ਨੇ ਪੰਜਾਬ ਖੇਤਰ ਦੀਆਂ ਕਈ ਰਿਆਸਤਾਂ ਨੂੰ ਇੱਕ ਸੰਘ ਵਿੱਚ ਜੋੜਿਆ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 121,
+    "difficulty": "Easy",
+    "sources": [
+      "014"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year was PEPSU inaugurated?",
+      "options": [
+        "1947",
+        "1956",
+        "1948",
+        "1950"
+      ],
+      "explanation": "The Patiala and East Punjab States Union was inaugurated on 15 July 1948. It was formed through the union of eight princely states."
+    },
+    "hi": {
+      "stem": "पेप्सू का उद्घाटन किस वर्ष हुआ?",
+      "options": [
+        "1947",
+        "1956",
+        "1948",
+        "1950"
+      ],
+      "explanation": "पटियाला और पूर्वी पंजाब राज्य संघ का उद्घाटन 15 जुलाई 1948 को हुआ। यह आठ रियासतों को मिलाकर बनाया गया था।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1947",
+        "1956",
+        "1948",
+        "1950"
+      ],
+      "explanation": "ਪਟਿਆਲਾ ਅਤੇ ਪੂਰਬੀ ਪੰਜਾਬ ਰਿਆਸਤਾਂ ਦੇ ਸੰਘ ਦਾ ਉਦਘਾਟਨ 15 ਜੁਲਾਈ 1948 ਨੂੰ ਹੋਇਆ। ਇਹ ਅੱਠ ਰਿਆਸਤਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਬਣਾਇਆ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "016"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which of the following was NOT one of the princely states that formed PEPSU?",
+      "options": [
+        "Amritsar",
+        "Faridkot",
+        "Nabha",
+        "Kapurthala"
+      ],
+      "explanation": "Amritsar was not a princely state included in PEPSU. PEPSU was created from eight princely states, including Patiala, Nabha, Kapurthala and Faridkot."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा स्थान पेप्सू बनाने वाली रियासतों में शामिल नहीं था?",
+      "options": [
+        "अमृतसर",
+        "फरीदकोट",
+        "नाभा",
+        "कपूरथला"
+      ],
+      "explanation": "अमृतसर पेप्सू में शामिल रियासत नहीं था। पेप्सू आठ रियासतों से बना था, जिनमें पटियाला, नाभा, कपूरथला और फरीदकोट शामिल थे।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਥਾਨ ਪੈਪਸੂ ਬਣਾਉਣ ਵਾਲੀਆਂ ਰਿਆਸਤਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਨਾਭਾ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਪੈਪਸੂ ਵਿੱਚ ਸ਼ਾਮਲ ਰਿਆਸਤ ਨਹੀਂ ਸੀ। ਪੈਪਸੂ ਅੱਠ ਰਿਆਸਤਾਂ ਤੋਂ ਬਣਿਆ ਸੀ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਪਟਿਆਲਾ, ਨਾਭਾ, ਕਪੂਰਥਲਾ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਸ਼ਾਮਲ ਸਨ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "018"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which set contains only states that formed PEPSU?",
+      "options": [
+        "Lahore, Patiala, Faridkot, Shimla",
+        "Hoshiarpur, Nabha, Ambala, Kalsia",
+        "Amritsar, Ludhiana, Jalandhar, Patiala",
+        "Patiala, Nabha, Jind, Kapurthala"
+      ],
+      "explanation": "Patiala, Nabha, Jind and Kapurthala were all constituent states of PEPSU. The union also included Faridkot, Malerkotla, Nalagarh and Kalsia."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह की सभी रियासतें पेप्सू में शामिल थीं?",
+      "options": [
+        "लाहौर, पटियाला, फरीदकोट, शिमला",
+        "होशियारपुर, नाभा, अंबाला, कलसिया",
+        "अमृतसर, लुधियाना, जालंधर, पटियाला",
+        "पटियाला, नाभा, जींद, कपूरथला"
+      ],
+      "explanation": "पटियाला, नाभा, जींद और कपूरथला सभी पेप्सू की घटक रियासतें थीं। संघ में फरीदकोट, मलेरकोटला, नालागढ़ और कलसिया भी शामिल थे।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਮੂਹ ਦੀਆਂ ਸਾਰੀਆਂ ਰਿਆਸਤਾਂ ਪੈਪਸੂ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ?",
+      "options": [
+        "ਲਾਹੌਰ, ਪਟਿਆਲਾ, ਫ਼ਰੀਦਕੋਟ, ਸ਼ਿਮਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ, ਨਾਭਾ, ਅੰਬਾਲਾ, ਕਲਸੀਆ",
+        "ਅੰਮ੍ਰਿਤਸਰ, ਲੁਧਿਆਣਾ, ਜਲੰਧਰ, ਪਟਿਆਲਾ",
+        "ਪਟਿਆਲਾ, ਨਾਭਾ, ਜੀਂਦ, ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਪਟਿਆਲਾ, ਨਾਭਾ, ਜੀਂਦ ਅਤੇ ਕਪੂਰਥਲਾ ਸਾਰੀਆਂ ਪੈਪਸੂ ਬਣਾਉਣ ਵਾਲੀਆਂ ਰਿਆਸਤਾਂ ਸਨ। ਸੰਘ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ, ਮਾਲੇਰਕੋਟਲਾ, ਨਲਾਗੜ੍ਹ ਅਤੇ ਕਲਸੀਆ ਵੀ ਸ਼ਾਮਲ ਸਨ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "041"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which city was the capital of PEPSU?",
+      "options": [
+        "Patiala",
+        "Sangrur",
+        "Kapurthala",
+        "Nabha"
+      ],
+      "explanation": "Patiala was the capital of PEPSU. Its ruler became the first Rajpramukh of the union."
+    },
+    "hi": {
+      "stem": "पेप्सू की राजधानी कौन-सा नगर था?",
+      "options": [
+        "पटियाला",
+        "संगरूर",
+        "कपूरथला",
+        "नाभा"
+      ],
+      "explanation": "पटियाला पैप्सू की राजधानी थी। वहाँ के शासक संघ के पहले राजप्रमुख बने।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਨਾਭਾ"
+      ],
+      "explanation": "ਪਟਿਆਲਾ ਪੈਪਸੂ ਦੀ ਰਾਜਧਾਨੀ ਸੀ। ਉੱਥੋਂ ਦੇ ਮਹਾਰਾਜੇ ਸੰਘ ਦੇ ਪਹਿਲੇ ਰਾਜਪ੍ਰਮੁੱਖ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 121,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-645"
+    ],
+    "aliases": [
+      "GAP-645"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who inaugurated PEPSU in July 1948?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Rajendra Prasad",
+        "Vallabhbhai Patel",
+        "C. Rajagopalachari"
+      ],
+      "explanation": "Patel addressed the inaugural gathering in Patiala on 15 July."
+    },
+    "hi": {
+      "stem": "जुलाई 1948 में पेप्सू का उद्घाटन किसने किया?",
+      "options": [
+        "जवाहरलाल नेहरू",
+        "राजेंद्र प्रसाद",
+        "वल्लभभाई पटेल",
+        "सी. राजगोपालाचारी"
+      ],
+      "explanation": "पटेल ने 15 जुलाई को पटियाला में उद्घाटन समारोह को संबोधित किया।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1948 ਵਿੱਚ ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ",
+        "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+        "ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ"
+      ],
+      "explanation": "ਪਟੇਲ ਨੇ 15 ਜੁਲਾਈ ਨੂੰ ਪਟਿਆਲੇ ਵਿੱਚ ਉਦਘਾਟਨ ਸਮਾਗਮ ਦੌਰਾਨ ਭਾਸ਼ਣ ਦਿੱਤਾ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-646"
+    ],
+    "aliases": [
+      "GAP-646"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who signed the Instrument of Accession on behalf of PEPSU as its Rajpramukh?",
+      "options": [
+        "Jagatjit Singh",
+        "Yadavindra Singh",
+        "Pratap Singh",
+        "Harinder Singh"
+      ],
+      "explanation": "Yadavindra Singh signed for the union of states in his capacity as Rajpramukh."
+    },
+    "hi": {
+      "stem": "पेप्सू के राजप्रमुख के रूप में भारत में शामिल होने के दस्तावेज पर किसने हस्ताक्षर किए?",
+      "options": [
+        "जगतजीत सिंह",
+        "यादविंद्र सिंह",
+        "प्रताप सिंह",
+        "हरिंदर सिंह"
+      ],
+      "explanation": "पटियाला के महाराजा यादविंद्र सिंह ने पूरे रियासती संघ की ओर से हस्ताक्षर किए।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੇ ਰਾਜਪ੍ਰਮੁੱਖ ਵਜੋਂ ਭਾਰਤ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਦੇ ਦਸਤਾਵੇਜ਼ ਉੱਤੇ ਕਿਸ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ?",
+      "options": [
+        "ਜਗਤਜੀਤ ਸਿੰਘ",
+        "ਯਾਦਵਿੰਦਰ ਸਿੰਘ",
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ",
+        "ਹਰਿੰਦਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜਾ ਯਾਦਵਿੰਦਰ ਸਿੰਘ ਨੇ ਸਾਰੀਆਂ ਰਿਆਸਤਾਂ ਦੇ ਸੰਘ ਵੱਲੋਂ ਦਸਤਖ਼ਤ ਕੀਤੇ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-647"
+    ],
+    "aliases": [
+      "GAP-647"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which month of 1948 did the rulers sign the covenant to form PEPSU?",
+      "options": [
+        "July",
+        "May",
+        "March",
+        "September"
+      ],
+      "explanation": "The rulers agreed to unite in May. The formal inauguration followed in July."
+    },
+    "hi": {
+      "stem": "1948 के किस महीने में रियासतों के शासकों ने पेप्सू बनाने का समझौता किया?",
+      "options": [
+        "जुलाई",
+        "मई",
+        "मार्च",
+        "सितंबर"
+      ],
+      "explanation": "रियासतों के एकीकरण का समझौता मई में हुआ। औपचारिक उद्घाटन जुलाई में हुआ।"
+    },
+    "pa": {
+      "stem": "1948 ਦੇ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਰਿਆਸਤਾਂ ਦੇ ਹਾਕਮਾਂ ਨੇ ਪੈਪਸੂ ਬਣਾਉਣ ਦਾ ਸਮਝੌਤਾ ਕੀਤਾ?",
+      "options": [
+        "ਜੁਲਾਈ",
+        "ਮਈ",
+        "ਮਾਰਚ",
+        "ਸਤੰਬਰ"
+      ],
+      "explanation": "ਰਿਆਸਤਾਂ ਨੂੰ ਇਕੱਠਾ ਕਰਨ ਦਾ ਸਮਝੌਤਾ ਮਈ ਵਿੱਚ ਹੋਇਆ। ਰਸਮੀ ਉਦਘਾਟਨ ਜੁਲਾਈ ਵਿੱਚ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-648"
+    ],
+    "aliases": [
+      "GAP-648"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Under the PEPSU covenant, how long was the first Rajpramukh to hold office?",
+      "options": [
+        "For five years",
+        "For three years",
+        "For six years",
+        "For life"
+      ],
+      "explanation": "The covenant gave the ruler of Patiala a lifetime term as the first Rajpramukh."
+    },
+    "hi": {
+      "stem": "पेप्सू के समझौते के अनुसार पहले राजप्रमुख का कार्यकाल कितना था?",
+      "options": [
+        "पाँच वर्ष",
+        "तीन वर्ष",
+        "छह वर्ष",
+        "जीवन भर"
+      ],
+      "explanation": "समझौते में पटियाला के शासक को जीवन भर पहला राजप्रमुख बनाए रखने का प्रावधान था।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੇ ਸਮਝੌਤੇ ਅਨੁਸਾਰ ਪਹਿਲੇ ਰਾਜਪ੍ਰਮੁੱਖ ਦਾ ਕਾਰਜਕਾਲ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "ਪੰਜ ਸਾਲ",
+        "ਤਿੰਨ ਸਾਲ",
+        "ਛੇ ਸਾਲ",
+        "ਉਮਰ ਭਰ"
+      ],
+      "explanation": "ਸਮਝੌਤੇ ਵਿੱਚ ਪਟਿਆਲੇ ਦੇ ਹਾਕਮ ਨੂੰ ਉਮਰ ਭਰ ਲਈ ਪਹਿਲਾ ਰਾਜਪ੍ਰਮੁੱਖ ਬਣਾਉਣ ਦੀ ਮੱਦ ਸੀ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-649"
+    ],
+    "aliases": [
+      "GAP-649"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which two states took turns occupying one seat on the PEPSU Council of Rulers?",
+      "options": [
+        "Nalagarh and Kalsia",
+        "Patiala and Kapurthala",
+        "Faridkot and Malerkotla",
+        "Nabha and Jind"
+      ],
+      "explanation": "Nalagarh and Kalsia shared a single seat by rotation."
+    },
+    "hi": {
+      "stem": "पेप्सू की शासक परिषद में किन दो रियासतों को बारी-बारी से एक ही सीट मिलती थी?",
+      "options": [
+        "नालागढ़ और कलसिया",
+        "पटियाला और कपूरथला",
+        "फरीदकोट और मलेरकोटला",
+        "नाभा और जींद"
+      ],
+      "explanation": "नालागढ़ और कलसिया के लिए एक साझा सीट थी। दोनों की बारी बदलती रहती थी।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੀ ਹਾਕਮਾਂ ਦੀ ਕੌਂਸਲ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਰਿਆਸਤਾਂ ਨੂੰ ਵਾਰੀ ਸਿਰ ਇੱਕੋ ਸੀਟ ਮਿਲਦੀ ਸੀ?",
+      "options": [
+        "ਨਾਲਾਗੜ੍ਹ ਅਤੇ ਕਲਸੀਆ",
+        "ਪਟਿਆਲਾ ਅਤੇ ਕਪੂਰਥਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ ਅਤੇ ਮਾਲੇਰਕੋਟਲਾ",
+        "ਨਾਭਾ ਅਤੇ ਜੀਂਦ"
+      ],
+      "explanation": "ਨਾਲਾਗੜ੍ਹ ਅਤੇ ਕਲਸੀਆ ਲਈ ਇੱਕ ਸਾਂਝੀ ਸੀਟ ਸੀ। ਦੋਵੇਂ ਰਿਆਸਤਾਂ ਵਾਰੀ ਸਿਰ ਆਪਣਾ ਨੁਮਾਇੰਦਾ ਭੇਜਦੀਆਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-650"
+    ],
+    "aliases": [
+      "GAP-650"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who formed a non-Congress government in PEPSU in 1952?",
+      "options": [
+        "Bhim Sen Sachar",
+        "Partap Singh Kairon",
+        "Gian Singh Rarewala",
+        "Gopi Chand Bhargava"
+      ],
+      "explanation": "It was one of the first non-Congress governments in India."
+    },
+    "hi": {
+      "stem": "1952 में पेप्सू में गैर-कांग्रेसी सरकार किसने बनाई?",
+      "options": [
+        "भीमसेन सच्चर",
+        "प्रताप सिंह कैरों",
+        "ज्ञान सिंह राड़ेवाला",
+        "गोपीचंद भार्गव"
+      ],
+      "explanation": "यह भारत की पहली गैर-कांग्रेसी सरकारों में से थी।"
+    },
+    "pa": {
+      "stem": "1952 ਵਿੱਚ ਪੈਪਸੂ ਵਿੱਚ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰ ਕਿਸ ਨੇ ਬਣਾਈ?",
+      "options": [
+        "ਭੀਮ ਸੈਨ ਸੱਚਰ",
+        "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+        "ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ",
+        "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ"
+      ],
+      "explanation": "ਇਹ ਭਾਰਤ ਦੀਆਂ ਪਹਿਲੀਆਂ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰਾਂ ਵਿੱਚੋਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 122,
+    "difficulty": "Easy",
+    "sources": [
+      "020"
+    ],
+    "aliases": [
+      "020"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which law provided for the 1956 reorganisation under which PEPSU merged with Punjab?",
+      "options": [
+        "Punjab Reorganisation Act, 1966",
+        "States Reorganisation Act, 1956",
+        "Indian Independence Act, 1947",
+        "Government of India Act, 1935"
+      ],
+      "explanation": "The States Reorganisation Act, 1956 reorganised state boundaries across India. Under it, PEPSU was merged with Punjab."
+    },
+    "hi": {
+      "stem": "1956 के किस कानून के अंतर्गत पेप्सू का पंजाब में विलय हुआ?",
+      "options": [
+        "पंजाब पुनर्गठन अधिनियम, 1966",
+        "राज्य पुनर्गठन अधिनियम, 1956",
+        "भारतीय स्वतंत्रता अधिनियम, 1947",
+        "भारत शासन अधिनियम, 1935"
+      ],
+      "explanation": "राज्य पुनर्गठन अधिनियम, 1956 ने पूरे भारत में राज्यों की सीमाओं का पुनर्गठन किया। इसी के अंतर्गत पेप्सू का पंजाब में विलय हुआ।"
+    },
+    "pa": {
+      "stem": "1956 ਦੇ ਕਿਹੜੇ ਕਾਨੂੰਨ ਹੇਠ ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ?",
+      "options": [
+        "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956",
+        "ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935"
+      ],
+      "explanation": "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956 ਨੇ ਭਾਰਤ ਭਰ ਵਿੱਚ ਰਾਜਾਂ ਦੀਆਂ ਹੱਦਾਂ ਦਾ ਪੁਨਰਗਠਨ ਕੀਤਾ। ਇਸੇ ਦੇ ਅਧੀਨ ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "022"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What happened to the PEPSU High Court after the 1956 merger?",
+      "options": [
+        "It was merged into the Punjab High Court",
+        "It became the Haryana High Court",
+        "It became the Supreme Court of Punjab",
+        "It moved to Lahore"
+      ],
+      "explanation": "After PEPSU merged with Punjab in 1956, the PEPSU High Court was also merged into the Punjab High Court. Its judges became judges of the Punjab High Court."
+    },
+    "hi": {
+      "stem": "1956 के विलय के बाद पेप्सू उच्च न्यायालय का क्या हुआ?",
+      "options": [
+        "उसका पंजाब उच्च न्यायालय में विलय हो गया",
+        "वह हरियाणा उच्च न्यायालय बन गया",
+        "वह पंजाब का सर्वोच्च न्यायालय बन गया",
+        "उसे लाहौर स्थानांतरित कर दिया गया"
+      ],
+      "explanation": "1956 में पेप्सू के पंजाब में विलय के बाद पेप्सू उच्च न्यायालय भी पंजाब उच्च न्यायालय में मिला दिया गया। उसके न्यायाधीश पंजाब उच्च न्यायालय के न्यायाधीश बने।"
+    },
+    "pa": {
+      "stem": "1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਲੇਵੇਂ ਪਿੱਛੋਂ ਪੈਪਸੂ ਹਾਈ ਕੋਰਟ ਦਾ ਕੀ ਬਣਿਆ?",
+      "options": [
+        "ਇਹ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਵਿੱਚ ਮਿਲ ਗਈ",
+        "ਇਹ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਬਣ ਗਈ",
+        "ਇਹ ਪੰਜਾਬ ਦੀ ਸੁਪਰੀਮ ਕੋਰਟ ਬਣ ਗਈ",
+        "ਇਹ ਲਾਹੌਰ ਚਲੀ ਗਈ"
+      ],
+      "explanation": "1956 ਵਿੱਚ ਪੈਪਸੂ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਪੈਪਸੂ ਹਾਈ ਕੋਰਟ ਵੀ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਵਿੱਚ ਮਿਲ ਗਈ। ਇਸ ਦੇ ਜੱਜ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਦੇ ਜੱਜ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 122,
+    "difficulty": "Hard",
+    "sources": [
+      "024"
+    ],
+    "aliases": [
+      "024",
+      "037"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which sequence correctly orders the formation of PEPSU, its merger and the later division of Punjab?",
+      "options": [
+        "PEPSU formed → Punjab reorganised into Punjab and Haryana → PEPSU merged with Punjab",
+        "PEPSU merged with Punjab → PEPSU formed → Punjab reorganised into Punjab and Haryana",
+        "PEPSU formed → PEPSU merged with Punjab → Punjab reorganised into Punjab and Haryana",
+        "Punjab reorganised into Punjab and Haryana → PEPSU formed → PEPSU merged with Punjab"
+      ],
+      "explanation": "PEPSU was formed in 1948 and merged with Punjab in 1956. The enlarged Punjab was reorganised again in 1966, creating Haryana and the present-day Punjab framework."
+    },
+    "hi": {
+      "stem": "पैप्सू की स्थापना, उसके विलय और पंजाब के बाद के विभाजन का सही क्रम क्या है?",
+      "options": [
+        "पेप्सू बना → पंजाब का पंजाब और हरियाणा में पुनर्गठन → पेप्सू का पंजाब में विलय",
+        "पेप्सू का पंजाब में विलय → पेप्सू बना → पंजाब का पंजाब और हरियाणा में पुनर्गठन",
+        "पेप्सू बना → पेप्सू का पंजाब में विलय → पंजाब का पंजाब और हरियाणा में पुनर्गठन",
+        "पंजाब का पंजाब और हरियाणा में पुनर्गठन → पेप्सू बना → पेप्सू का पंजाब में विलय"
+      ],
+      "explanation": "पेप्सू 1948 में बना और 1956 में पंजाब में विलय हुआ। इसके बाद 1966 में बड़े पंजाब का फिर पुनर्गठन हुआ, जिससे हरियाणा बना और वर्तमान पंजाब की संरचना विकसित हुई।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਬਣਨ, ਉਸ ਦੇ ਰਲੇਵੇਂ ਤੇ ਪੰਜਾਬ ਦੀ ਬਾਅਦ ਦੀ ਵੰਡ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪੈਪਸੂ ਬਣਿਆ → ਪੰਜਾਬ ਦਾ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਵਿੱਚ ਪੁਨਰਗਠਨ → ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ",
+        "ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ → ਪੈਪਸੂ ਬਣਿਆ → ਪੰਜਾਬ ਦਾ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਵਿੱਚ ਪੁਨਰਗਠਨ",
+        "ਪੈਪਸੂ ਬਣਿਆ → ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ → ਪੰਜਾਬ ਦਾ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਵਿੱਚ ਪੁਨਰਗਠਨ",
+        "ਪੰਜਾਬ ਦਾ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਵਿੱਚ ਪੁਨਰਗਠਨ → ਪੈਪਸੂ ਬਣਿਆ → ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ"
+      ],
+      "explanation": "ਪੈਪਸੂ 1948 ਵਿੱਚ ਬਣਿਆ ਅਤੇ 1956 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ। ਇਸ ਤੋਂ ਬਾਅਦ 1966 ਵਿੱਚ ਵੱਡੇ ਪੰਜਾਬ ਦਾ ਫਿਰ ਪੁਨਰਗਠਨ ਹੋਇਆ, ਜਿਸ ਨਾਲ ਹਰਿਆਣਾ ਬਣਿਆ ਅਤੇ ਮੌਜੂਦਾ ਪੰਜਾਬ ਦੀ ਬਣਤਰ ਵਿਕਸਤ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 122,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-656"
+    ],
+    "aliases": [
+      "GAP-656"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the central demand of the Punjabi Suba movement?",
+      "options": [
+        "Restoration of PEPSU",
+        "A separate hill state",
+        "A single administration for all Union Territories",
+        "A Punjabi-speaking state"
+      ],
+      "explanation": "The movement sought to bring Punjabi-speaking areas together in one state."
+    },
+    "hi": {
+      "stem": "पंजाबी सूबा आंदोलन की मुख्य माँग क्या थी?",
+      "options": [
+        "पेप्सू की बहाली",
+        "अलग पहाड़ी राज्य",
+        "सभी केंद्रशासित प्रदेशों का साझा प्रशासन",
+        "पंजाबी भाषी राज्य"
+      ],
+      "explanation": "आंदोलन का उद्देश्य पंजाबी बोलने वाले क्षेत्रों को एक राज्य में लाना था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬੀ ਸੂਬਾ ਲਹਿਰ ਦੀ ਮੁੱਖ ਮੰਗ ਕੀ ਸੀ?",
+      "options": [
+        "ਪੈਪਸੂ ਦੀ ਬਹਾਲੀ",
+        "ਵੱਖਰਾ ਪਹਾੜੀ ਸੂਬਾ",
+        "ਸਾਰੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦਾ ਸਾਂਝਾ ਪ੍ਰਬੰਧ",
+        "ਪੰਜਾਬੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਦਾ ਸੂਬਾ"
+      ],
+      "explanation": "ਲਹਿਰ ਦਾ ਮਕਸਦ ਪੰਜਾਬੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਨੂੰ ਇੱਕ ਸੂਬੇ ਵਿੱਚ ਇਕੱਠਾ ਕਰਨਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-657"
+    ],
+    "aliases": [
+      "GAP-657"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which party submitted a memorandum to the States Reorganisation Commission demanding a Punjabi Suba?",
+      "options": [
+        "Shiromani Akali Dal",
+        "Praja Socialist Party",
+        "Unionist Party",
+        "Bharatiya Jana Sangh"
+      ],
+      "explanation": "The Akali Dal asked the commission to draw the proposed state’s boundaries."
+    },
+    "hi": {
+      "stem": "राज्य पुनर्गठन आयोग को पंजाबी सूबे की माँग का ज्ञापन किस दल ने दिया?",
+      "options": [
+        "शिरोमणि अकाली दल",
+        "प्रजा सोशलिस्ट पार्टी",
+        "यूनियनिस्ट पार्टी",
+        "भारतीय जनसंघ"
+      ],
+      "explanation": "अकाली दल ने आयोग से प्रस्तावित पंजाबी सूबे की सीमा तय करने की माँग की।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ ਨੂੰ ਪੰਜਾਬੀ ਸੂਬੇ ਦੀ ਮੰਗ ਲਈ ਮੰਗ ਪੱਤਰ ਕਿਸ ਪਾਰਟੀ ਨੇ ਦਿੱਤਾ?",
+      "options": [
+        "ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ",
+        "ਪ੍ਰਜਾ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ",
+        "ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ",
+        "ਭਾਰਤੀ ਜਨਸੰਘ"
+      ],
+      "explanation": "ਅਕਾਲੀ ਦਲ ਨੇ ਕਮਿਸ਼ਨ ਨੂੰ ਤਜਵੀਜ਼ ਕੀਤੇ ਪੰਜਾਬੀ ਸੂਬੇ ਦੀ ਹੱਦਬੰਦੀ ਕਰਨ ਲਈ ਕਿਹਾ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-658"
+    ],
+    "aliases": [
+      "GAP-658"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which two language regions did the Regional Formula of 1956 propose for Punjab?",
+      "options": [
+        "Hindi and Urdu",
+        "Punjabi and Urdu",
+        "Punjabi and Hindi",
+        "Punjabi and Dogri"
+      ],
+      "explanation": "The formula envisaged two linguistic regions within a single state."
+    },
+    "hi": {
+      "stem": "1956 के क्षेत्रीय फॉर्मूले में पंजाब के लिए किन दो भाषाई क्षेत्रों का प्रस्ताव था?",
+      "options": [
+        "हिंदी और उर्दू",
+        "पंजाबी और उर्दू",
+        "पंजाबी और हिंदी",
+        "पंजाबी और डोगरी"
+      ],
+      "explanation": "एक ही राज्य में पंजाबी और हिंदी बोलने वाले क्षेत्रों को अलग-अलग पहचान देने का प्रस्ताव था।"
+    },
+    "pa": {
+      "stem": "1956 ਦੇ ਖੇਤਰੀ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਪੰਜਾਬ ਲਈ ਕਿਹੜੇ ਦੋ ਭਾਸ਼ਾਈ ਖੇਤਰਾਂ ਦੀ ਤਜਵੀਜ਼ ਸੀ?",
+      "options": [
+        "ਹਿੰਦੀ ਅਤੇ ਉਰਦੂ",
+        "ਪੰਜਾਬੀ ਅਤੇ ਉਰਦੂ",
+        "ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ",
+        "ਪੰਜਾਬੀ ਅਤੇ ਡੋਗਰੀ"
+      ],
+      "explanation": "ਇੱਕੋ ਸੂਬੇ ਵਿੱਚ ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ ਬੋਲਦੇ ਇਲਾਕਿਆਂ ਨੂੰ ਵੱਖਰੀ ਪਛਾਣ ਦੇਣ ਦੀ ਤਜਵੀਜ਼ ਸੀ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 123,
+    "difficulty": "Easy",
+    "sources": [
+      "025"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which law reorganised Punjab in 1966?",
+      "options": [
+        "Government of India Act, 1935",
+        "States Reorganisation Act, 1956",
+        "Indian Independence Act, 1947",
+        "Punjab Reorganisation Act, 1966"
+      ],
+      "explanation": "Parliament enacted the Punjab Reorganisation Act in 1966. The Act provided for the reorganisation of the existing State of Punjab."
+    },
+    "hi": {
+      "stem": "1966 में पंजाब का पुनर्गठन किस कानून के अंतर्गत हुआ?",
+      "options": [
+        "भारत शासन अधिनियम, 1935",
+        "राज्य पुनर्गठन अधिनियम, 1956",
+        "भारतीय स्वतंत्रता अधिनियम, 1947",
+        "पंजाब पुनर्गठन अधिनियम, 1966"
+      ],
+      "explanation": "संसद ने 1966 में पंजाब पुनर्गठन अधिनियम पारित किया। इसमें तत्कालीन पंजाब राज्य के क्षेत्रीय पुनर्गठन की व्यवस्था की गई।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਪੁਨਰਗਠਨ ਕਿਹੜੇ ਕਾਨੂੰਨ ਹੇਠ ਹੋਇਆ?",
+      "options": [
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956",
+        "ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947",
+        "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966"
+      ],
+      "explanation": "ਸੰਸਦ ਨੇ 1966 ਵਿੱਚ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਪਾਸ ਕੀਤਾ। ਇਸ ਐਕਟ ਨੇ ਉਸ ਵੇਲੇ ਦੇ ਪੰਜਾਬ ਰਾਜ ਦੇ ਖੇਤਰੀ ਪੁਨਰਗਠਨ ਦੀ ਵਿਵਸਥਾ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 123,
+    "difficulty": "Easy",
+    "sources": [
+      "026"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On what date was the Punjab Reorganisation Act enacted?",
+      "options": [
+        "31 August 1956",
+        "18 September 1966",
+        "1 November 1966",
+        "15 July 1948"
+      ],
+      "explanation": "The Punjab Reorganisation Act, 1966 was enacted on 18 September 1966. Its appointed day for territorial reorganisation was 1 November 1966."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम किस तारीख को पारित हुआ?",
+      "options": [
+        "31 अगस्त 1956",
+        "18 सितंबर 1966",
+        "1 नवंबर 1966",
+        "15 जुलाई 1948"
+      ],
+      "explanation": "पंजाब पुनर्गठन अधिनियम, 1966 को 18 सितंबर 1966 को पारित किया गया। क्षेत्रीय पुनर्गठन के लिए 1 नवंबर 1966 को नियत दिन रखा गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਪਾਸ ਹੋਇਆ?",
+      "options": [
+        "31 ਅਗਸਤ 1956",
+        "18 ਸਤੰਬਰ 1966",
+        "1 ਨਵੰਬਰ 1966",
+        "15 ਜੁਲਾਈ 1948"
+      ],
+      "explanation": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਨੂੰ 18 ਸਤੰਬਰ 1966 ਨੂੰ ਪਾਸ ਕੀਤਾ ਗਿਆ। ਖੇਤਰੀ ਪੁਨਰਗਠਨ ਲਈ 1 ਨਵੰਬਰ 1966 ਨਿਯਤ ਦਿਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 123,
+    "difficulty": "Easy",
+    "sources": [
+      "027"
+    ],
+    "aliases": [
+      "027",
+      "032"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was the appointed day under the Punjab Reorganisation Act, 1966?",
+      "options": [
+        "1 November 1966",
+        "18 September 1966",
+        "26 January 1950",
+        "1 November 1956"
+      ],
+      "explanation": "The Act defined 1 November 1966 as the appointed day. The territorial changes took effect from that date."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के अंतर्गत नियत दिन कौन-सा था?",
+      "options": [
+        "1 नवंबर 1966",
+        "18 सितंबर 1966",
+        "26 जनवरी 1950",
+        "1 नवंबर 1956"
+      ],
+      "explanation": "अधिनियम में 1 नवंबर 1966 को नियत दिन निर्धारित किया गया। इसी तारीख से क्षेत्रीय परिवर्तन प्रभावी हुए।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਹੇਠ ਨਿਯਤ ਦਿਨ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "1 ਨਵੰਬਰ 1966",
+        "18 ਸਤੰਬਰ 1966",
+        "26 ਜਨਵਰੀ 1950",
+        "1 ਨਵੰਬਰ 1956"
+      ],
+      "explanation": "ਐਕਟ ਵਿੱਚ 1 ਨਵੰਬਰ 1966 ਨੂੰ ਨਿਯਤ ਦਿਨ ਰੱਖਿਆ ਗਿਆ। ਇਸੇ ਤਾਰੀਖ਼ ਤੋਂ ਖੇਤਰੀ ਤਬਦੀਲੀਆਂ ਲਾਗੂ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 123,
+    "difficulty": "Easy",
+    "sources": [
+      "028"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which new state was formed from part of the existing Punjab on 1 November 1966?",
+      "options": [
+        "Himachal Pradesh",
+        "Delhi",
+        "Haryana",
+        "Rajasthan"
+      ],
+      "explanation": "Haryana was formed from specified territories of the existing Punjab on 1 November 1966. The change was made under the Punjab Reorganisation Act, 1966."
+    },
+    "hi": {
+      "stem": "1 नवंबर 1966 को तत्कालीन पंजाब के एक हिस्से से कौन-सा नया राज्य बना?",
+      "options": [
+        "हिमाचल प्रदेश",
+        "दिल्ली",
+        "हरियाणा",
+        "राजस्थान"
+      ],
+      "explanation": "1 नवंबर 1966 को तत्कालीन पंजाब के निर्धारित क्षेत्रों से हरियाणा राज्य बना। यह परिवर्तन पंजाब पुनर्गठन अधिनियम, 1966 के अंतर्गत हुआ।"
+    },
+    "pa": {
+      "stem": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਉਸ ਵੇਲੇ ਦੇ ਪੰਜਾਬ ਦੇ ਇੱਕ ਹਿੱਸੇ ਤੋਂ ਕਿਹੜਾ ਨਵਾਂ ਰਾਜ ਬਣਿਆ?",
+      "options": [
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਦਿੱਲੀ",
+        "ਹਰਿਆਣਾ",
+        "ਰਾਜਸਥਾਨ"
+      ],
+      "explanation": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਉਸ ਵੇਲੇ ਦੇ ਪੰਜਾਬ ਦੇ ਨਿਰਧਾਰਤ ਇਲਾਕਿਆਂ ਤੋਂ ਹਰਿਆਣਾ ਰਾਜ ਬਣਿਆ। ਇਹ ਤਬਦੀਲੀ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਹੇਠ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "029"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What happened to Chandigarh under the Punjab Reorganisation Act, 1966?",
+      "options": [
+        "It was merged into PEPSU",
+        "It became part of Pakistan",
+        "It became part of Rajasthan",
+        "It became a Union Territory"
+      ],
+      "explanation": "Chandigarh became a Union Territory on 1 November 1966. It continued to serve as the capital of both Punjab and Haryana."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के अंतर्गत चंडीगढ़ का क्या दर्जा हुआ?",
+      "options": [
+        "उसका पेप्सू में विलय हुआ",
+        "वह पाकिस्तान का हिस्सा बना",
+        "वह राजस्थान का हिस्सा बना",
+        "वह केंद्र शासित प्रदेश बना"
+      ],
+      "explanation": "1 नवंबर 1966 को चंडीगढ़ केंद्र शासित प्रदेश बना। साथ ही यह पंजाब और हरियाणा दोनों की राजधानी बना रहा।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਹੇਠ ਚੰਡੀਗੜ੍ਹ ਦਾ ਕੀ ਦਰਜਾ ਬਣਿਆ?",
+      "options": [
+        "ਇਹ ਪੈਪਸੂ ਵਿੱਚ ਮਿਲਿਆ",
+        "ਇਹ ਪਾਕਿਸਤਾਨ ਦਾ ਹਿੱਸਾ ਬਣਿਆ",
+        "ਇਹ ਰਾਜਸਥਾਨ ਦਾ ਹਿੱਸਾ ਬਣਿਆ",
+        "ਇਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ"
+      ],
+      "explanation": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਚੰਡੀਗੜ੍ਹ ਨੂੰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਦਾ ਦਰਜਾ ਮਿਲਿਆ। ਇਹ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਦੀ ਸਾਂਝੀ ਰਾਜਧਾਨੀ ਵੀ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "030"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which territory received some of Punjab’s hill areas in the 1966 reorganisation?",
+      "options": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Rajasthan",
+        "Delhi"
+      ],
+      "explanation": "The 1966 Act transferred specified hill territories from Punjab to Himachal Pradesh. At the time, Himachal Pradesh was a Union Territory."
+    },
+    "hi": {
+      "stem": "1966 के पुनर्गठन में पंजाब के कुछ पहाड़ी क्षेत्र किसे हस्तांतरित किए गए?",
+      "options": [
+        "जम्मू और कश्मीर",
+        "हिमाचल प्रदेश",
+        "राजस्थान",
+        "दिल्ली"
+      ],
+      "explanation": "1966 के अधिनियम ने पंजाब के कुछ निर्धारित पहाड़ी क्षेत्रों को हिमाचल प्रदेश में स्थानांतरित किया। उस समय हिमाचल प्रदेश केंद्र शासित प्रदेश था।"
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਪੁਨਰਗਠਨ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕੁਝ ਪਹਾੜੀ ਇਲਾਕੇ ਕਿੱਥੇ ਤਬਦੀਲ ਕੀਤੇ ਗਏ?",
+      "options": [
+        "ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਰਾਜਸਥਾਨ",
+        "ਦਿੱਲੀ"
+      ],
+      "explanation": "1966 ਦੇ ਐਕਟ ਨੇ ਪੰਜਾਬ ਦੇ ਕੁਝ ਨਿਰਧਾਰਤ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ। ਉਸ ਵੇਲੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਸੀ।"
+    }
+  },
+  {
+    "id": 169,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-662"
+    ],
+    "aliases": [
+      "GAP-662"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who chaired the Punjab Boundary Commission in 1966?",
+      "options": [
+        "J. C. Shah",
+        "Fazl Ali",
+        "Hukam Singh",
+        "Cyril Radcliffe"
+      ],
+      "explanation": "Shah headed the boundary commission. Hukam Singh had chaired the parliamentary committee."
+    },
+    "hi": {
+      "stem": "1966 में पंजाब सीमा आयोग के अध्यक्ष कौन थे?",
+      "options": [
+        "जे. सी. शाह",
+        "फजल अली",
+        "हुकम सिंह",
+        "सिरिल रेडक्लिफ"
+      ],
+      "explanation": "सीमा आयोग की अध्यक्षता शाह ने की। हुकम सिंह संसदीय समिति के अध्यक्ष थे।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਦੇ ਮੁਖੀ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਜੇ. ਸੀ. ਸ਼ਾਹ",
+        "ਫ਼ਜ਼ਲ ਅਲੀ",
+        "ਹੁਕਮ ਸਿੰਘ",
+        "ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼"
+      ],
+      "explanation": "ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਦੇ ਮੁਖੀ ਸ਼ਾਹ ਸਨ। ਹੁਕਮ ਸਿੰਘ ਨੇ ਸੰਸਦੀ ਕਮੇਟੀ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 175,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-668"
+    ],
+    "aliases": [
+      "GAP-668"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Schedule of the Constitution was amended in 1966 to list Haryana and Chandigarh as separate territories?",
+      "options": [
+        "Seventh",
+        "Fourth",
+        "Eighth",
+        "First"
+      ],
+      "explanation": "The First Schedule lists the states and Union Territories and describes their areas."
+    },
+    "hi": {
+      "stem": "1966 में हरियाणा और चंडीगढ़ को अलग-अलग दर्ज करने के लिए संविधान की किस अनुसूची में बदलाव किया गया?",
+      "options": [
+        "सातवीं",
+        "चौथी",
+        "आठवीं",
+        "पहली"
+      ],
+      "explanation": "पहली अनुसूची में राज्यों और केंद्रशासित प्रदेशों के नाम और उनके क्षेत्र दिए गए हैं।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਹਰਿਆਣਾ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਵੱਖੋ-ਵੱਖ ਦਰਜ ਕਰਨ ਲਈ ਸੰਵਿਧਾਨ ਦੀ ਕਿਹੜੀ ਅਨੁਸੂਚੀ ਬਦਲੀ ਗਈ?",
+      "options": [
+        "ਸੱਤਵੀਂ",
+        "ਚੌਥੀ",
+        "ਅੱਠਵੀਂ",
+        "ਪਹਿਲੀ"
+      ],
+      "explanation": "ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਰਾਜਾਂ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ ਨਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਇਲਾਕੇ ਦਰਜ ਹਨ।"
+    }
+  },
+  {
+    "id": 176,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-669"
+    ],
+    "aliases": [
+      "GAP-669"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In 1966 a Punjab MLA’s constituency was allotted to Haryana. What happened to the MLA’s seat?",
+      "options": [
+        "It became a seat in the Punjab Legislative Council",
+        "The MLA became a Haryana Assembly member",
+        "It fell vacant until a by-election",
+        "It remained in the Punjab Assembly"
+      ],
+      "explanation": "Section 15 treated the sitting MLA as elected to the Haryana Assembly from that constituency."
+    },
+    "hi": {
+      "stem": "1966 में पंजाब के एक विधायक का हलका हरियाणा में चला गया। उसकी सदस्यता पर क्या असर पड़ा?",
+      "options": [
+        "वह पंजाब विधान परिषद में गया",
+        "वह हरियाणा विधानसभा का सदस्य बना",
+        "उपचुनाव तक सीट खाली रही",
+        "वह पंजाब विधानसभा में रहा"
+      ],
+      "explanation": "धारा 15 के अनुसार उसे उसी हलके से हरियाणा विधानसभा का निर्वाचित सदस्य माना गया।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਇੱਕ ਵਿਧਾਇਕ ਦਾ ਹਲਕਾ ਹਰਿਆਣੇ ਵਿੱਚ ਚਲਾ ਗਿਆ। ਉਸ ਦੀ ਮੈਂਬਰੀ ਦਾ ਕੀ ਬਣਿਆ?",
+      "options": [
+        "ਉਹ ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਵਿੱਚ ਚਲਾ ਗਿਆ",
+        "ਉਹ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਦਾ ਮੈਂਬਰ ਬਣ ਗਿਆ",
+        "ਜ਼ਿਮਨੀ ਚੋਣ ਤੱਕ ਸੀਟ ਖਾਲੀ ਰਹੀ",
+        "ਉਹ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਰਿਹਾ"
+      ],
+      "explanation": "ਧਾਰਾ 15 ਅਨੁਸਾਰ ਉਸ ਨੂੰ ਉਸੇ ਹਲਕੇ ਤੋਂ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਦਾ ਚੁਣਿਆ ਹੋਇਆ ਮੈਂਬਰ ਮੰਨਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 179,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-672"
+    ],
+    "aliases": [
+      "GAP-672"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whose procedural rules did the Haryana Assembly initially use after reorganisation?",
+      "options": [
+        "Punjab Legislative Council’s",
+        "Rajya Sabha’s",
+        "Punjab Assembly’s",
+        "Lok Sabha’s"
+      ],
+      "explanation": "Section 19 allowed the Speaker to adapt the existing Punjab Assembly rules until Haryana framed its own."
+    },
+    "hi": {
+      "stem": "पुनर्गठन के बाद हरियाणा विधानसभा ने शुरू में किस सदन के कार्यवाही नियम अपनाए?",
+      "options": [
+        "पंजाब विधान परिषद",
+        "राज्यसभा",
+        "पंजाब विधानसभा",
+        "लोकसभा"
+      ],
+      "explanation": "धारा 19 के अनुसार अपने नियम बनने तक अध्यक्ष पंजाब विधानसभा के नियमों में जरूरी बदलाव कर सकते थे।"
+    },
+    "pa": {
+      "stem": "ਪੁਨਰਗਠਨ ਮਗਰੋਂ ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਨੇ ਸ਼ੁਰੂ ਵਿੱਚ ਕਿਹੜੇ ਸਦਨ ਦੀ ਕਾਰਵਾਈ ਦੇ ਨਿਯਮ ਅਪਣਾਏ?",
+      "options": [
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਪਰਿਸ਼ਦ",
+        "ਰਾਜ ਸਭਾ",
+        "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ",
+        "ਲੋਕ ਸਭਾ"
+      ],
+      "explanation": "ਧਾਰਾ 19 ਅਨੁਸਾਰ ਆਪਣੇ ਨਿਯਮ ਬਣਨ ਤੱਕ ਸਪੀਕਰ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਨਿਯਮਾਂ ਵਿੱਚ ਲੋੜੀਂਦੀ ਤਬਦੀਲੀ ਕਰ ਸਕਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "033"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of the following was NOT an outcome of the Punjab Reorganisation Act, 1966?",
+      "options": [
+        "Creation of the Union Territory of Chandigarh",
+        "Formation of PEPSU",
+        "Transfer of some hill territories to Himachal Pradesh",
+        "Formation of Haryana"
+      ],
+      "explanation": "PEPSU had been formed much earlier, in 1948. The 1966 Act created Haryana, made Chandigarh a Union Territory and transferred specified hill territories to Himachal Pradesh."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा पंजाब पुनर्गठन अधिनियम, 1966 का परिणाम नहीं था?",
+      "options": [
+        "चंडीगढ़ को केंद्र शासित प्रदेश बनाना",
+        "पेप्सू का गठन",
+        "कुछ पहाड़ी क्षेत्रों को हिमाचल प्रदेश में स्थानांतरित करना",
+        "हरियाणा का गठन"
+      ],
+      "explanation": "पेप्सू का गठन इससे काफी पहले 1948 में हुआ था। 1966 के अधिनियम ने हरियाणा बनाया, चंडीगढ़ को केंद्र शासित प्रदेश बनाया और कुछ पहाड़ी क्षेत्र हिमाचल प्रदेश को दिए।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦਾ ਨਤੀਜਾ ਨਹੀਂ ਸੀ?",
+      "options": [
+        "ਚੰਡੀਗੜ੍ਹ ਨੂੰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਾਉਣਾ",
+        "ਪੈਪਸੂ ਦਾ ਗਠਨ",
+        "ਕੁਝ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦੇਣਾ",
+        "ਹਰਿਆਣਾ ਦਾ ਗਠਨ"
+      ],
+      "explanation": "ਪੈਪਸੂ ਦਾ ਗਠਨ ਇਸ ਤੋਂ ਕਾਫ਼ੀ ਪਹਿਲਾਂ 1948 ਵਿੱਚ ਹੋਇਆ ਸੀ। 1966 ਦੇ ਐਕਟ ਨੇ ਹਰਿਆਣਾ ਬਣਾਇਆ, ਚੰਡੀਗੜ੍ਹ ਨੂੰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਾਇਆ ਅਤੇ ਕੁਝ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "036"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which set correctly lists three territorial outcomes of the 1966 reorganisation?",
+      "options": [
+        "Haryana formed; PEPSU created; Delhi merged with Punjab",
+        "PEPSU formed; Lahore transferred to India; Chandigarh merged with Himachal Pradesh",
+        "Haryana formed; Chandigarh made a Union Territory; some hill areas transferred to Himachal Pradesh",
+        "West Punjab formed; Chandigarh transferred to Pakistan; Patiala made a Union Territory"
+      ],
+      "explanation": "The 1966 reorganisation created Haryana, constituted Chandigarh as a Union Territory and transferred specified hill territories to Himachal Pradesh. These changes took effect on 1 November 1966."
+    },
+    "hi": {
+      "stem": "1966 के पुनर्गठन के तीन क्षेत्रीय परिणामों का सही समूह कौन-सा है?",
+      "options": [
+        "हरियाणा बना; पेप्सू बना; दिल्ली पंजाब में मिली",
+        "पेप्सू बना; लाहौर भारत को मिला; चंडीगढ़ हिमाचल प्रदेश में मिला",
+        "हरियाणा बना; चंडीगढ़ केंद्र शासित प्रदेश बना; कुछ पहाड़ी क्षेत्र हिमाचल प्रदेश को दिए गए",
+        "पश्चिमी पंजाब बना; चंडीगढ़ पाकिस्तान को मिला; पटियाला केंद्र शासित प्रदेश बना"
+      ],
+      "explanation": "1966 के पुनर्गठन से हरियाणा बना, चंडीगढ़ केंद्र शासित प्रदेश बना और पंजाब के कुछ निर्धारित पहाड़ी क्षेत्र हिमाचल प्रदेश को दिए गए। ये परिवर्तन 1 नवंबर 1966 से प्रभावी हुए।"
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਪੁਨਰਗਠਨ ਦੇ ਤਿੰਨ ਖੇਤਰੀ ਨਤੀਜਿਆਂ ਦਾ ਸਹੀ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਹਰਿਆਣਾ ਬਣਿਆ; ਪੈਪਸੂ ਬਣਿਆ; ਦਿੱਲੀ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲੀ",
+        "ਪੈਪਸੂ ਬਣਿਆ; ਲਾਹੌਰ ਭਾਰਤ ਨੂੰ ਮਿਲਿਆ; ਚੰਡੀਗੜ੍ਹ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਮਿਲਿਆ",
+        "ਹਰਿਆਣਾ ਬਣਿਆ; ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ; ਕੁਝ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ ਗਏ",
+        "ਪੱਛਮੀ ਪੰਜਾਬ ਬਣਿਆ; ਚੰਡੀਗੜ੍ਹ ਪਾਕਿਸਤਾਨ ਨੂੰ ਮਿਲਿਆ; ਪਟਿਆਲਾ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ"
+      ],
+      "explanation": "1966 ਦੇ ਪੁਨਰਗਠਨ ਨਾਲ ਹਰਿਆਣਾ ਬਣਿਆ, ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ ਅਤੇ ਪੰਜਾਬ ਦੇ ਕੁਝ ਨਿਰਧਾਰਤ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ ਗਏ। ਇਹ ਤਬਦੀਲੀਆਂ 1 ਨਵੰਬਰ 1966 ਤੋਂ ਲਾਗੂ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-014"
+    ],
+    "aliases": [
+      "MTF-014"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Match the 1966 changes with their descriptions.\n\nList I\nA. Haryana\nB. Chandigarh\nC. Specified hill territories\nD. Punjab Reorganisation Act\n\nList II\n1. Transferred to Himachal Pradesh\n2. New state formed from Punjab\n3. Enacted on 18 September 1966\n4. Became a Union Territory and shared capital",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "The Act was enacted on 18 September 1966. Haryana became a state and Chandigarh became a Union Territory serving as the capital of both Punjab and Haryana. The specified hill areas went to Himachal Pradesh."
+    },
+    "hi": {
+      "stem": "1966 के बदलावों का उनके विवरण से मिलान कीजिए।\n\nसूची-1\nA. हरियाणा\nB. चंडीगढ़\nC. निर्दिष्ट पहाड़ी क्षेत्र\nD. पंजाब पुनर्गठन अधिनियम\n\nसूची-2\n1. हिमाचल प्रदेश को स्थानांतरित\n2. पंजाब से बना नया राज्य\n3. 18 सितंबर 1966 को अधिनियमित\n4. केंद्र शासित प्रदेश और साझा राजधानी बना",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "अधिनियम 18 सितंबर 1966 को बना। हरियाणा राज्य बना और चंडीगढ़ केंद्रशासित प्रदेश बनकर पंजाब और हरियाणा दोनों की राजधानी बना। निर्धारित पहाड़ी क्षेत्र हिमाचल प्रदेश में मिले।"
+    },
+    "pa": {
+      "stem": "1966 ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਵੇਰਵੇ ਨਾਲ ਮੇਲ ਕਰੋ।\n\nਸੂਚੀ-1\nA. ਹਰਿਆਣਾ\nB. ਚੰਡੀਗੜ੍ਹ\nC. ਨਿਰਧਾਰਤ ਪਹਾੜੀ ਇਲਾਕੇ\nD. ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ\n\nਸੂਚੀ-2\n1. ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਤਬਦੀਲ\n2. ਪੰਜਾਬ ਤੋਂ ਬਣਿਆ ਨਵਾਂ ਰਾਜ\n3. 18 ਸਤੰਬਰ 1966 ਨੂੰ ਕਾਨੂੰਨ ਬਣਿਆ\n4. ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਸਾਂਝੀ ਰਾਜਧਾਨੀ ਬਣਿਆ",
+      "options": [
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "ਕਾਨੂੰਨ 18 ਸਤੰਬਰ 1966 ਨੂੰ ਬਣਿਆ। ਹਰਿਆਣਾ ਸੂਬਾ ਬਣਿਆ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣ ਕੇ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਦੋਵਾਂ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ। ਨਿਰਧਾਰਤ ਪਹਾੜੀ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਮਿਲੇ।"
+    }
+  },
+  {
+    "id": 170,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-663"
+    ],
+    "aliases": [
+      "GAP-663"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which two tehsils of Sangrur formed Haryana’s Jind district in 1966?",
+      "options": [
+        "Sunam and Malerkotla",
+        "Narwana and Dhuri",
+        "Jind and Sunam",
+        "Jind and Narwana"
+      ],
+      "explanation": "Section 3 grouped Jind and Narwana into a new district across the state boundary."
+    },
+    "hi": {
+      "stem": "1966 में संगरूर की किन दो तहसीलों से हरियाणा का जींद जिला बना?",
+      "options": [
+        "सुनाम और मलेरकोटला",
+        "नरवाना और धूरी",
+        "जींद और सुनाम",
+        "जींद और नरवाना"
+      ],
+      "explanation": "धारा 3 के तहत जींद और नरवाना को मिलाकर हरियाणा में नया जिला बनाया गया।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਸੰਗਰੂਰ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਤਹਿਸੀਲਾਂ ਤੋਂ ਹਰਿਆਣੇ ਦਾ ਜੀਂਦ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ?",
+      "options": [
+        "ਸੁਨਾਮ ਅਤੇ ਮਾਲੇਰਕੋਟਲਾ",
+        "ਨਰਵਾਣਾ ਅਤੇ ਧੂਰੀ",
+        "ਜੀਂਦ ਅਤੇ ਸੁਨਾਮ",
+        "ਜੀਂਦ ਅਤੇ ਨਰਵਾਣਾ"
+      ],
+      "explanation": "ਧਾਰਾ 3 ਅਧੀਨ ਜੀਂਦ ਅਤੇ ਨਰਵਾਣਾ ਨੂੰ ਮਿਲਾ ਕੇ ਹਰਿਆਣੇ ਵਿੱਚ ਨਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 171,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-664"
+    ],
+    "aliases": [
+      "GAP-664"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which tehsil supplied the territory for the Union Territory of Chandigarh in 1966?",
+      "options": [
+        "Naraingarh",
+        "Rajpura",
+        "Jagadhri",
+        "Kharar"
+      ],
+      "explanation": "The specified villages lay in the Manimajra and Manauli circles of Kharar tehsil."
+    },
+    "hi": {
+      "stem": "1966 में किस तहसील के क्षेत्र से केंद्रशासित प्रदेश चंडीगढ़ बना?",
+      "options": [
+        "नारायणगढ़",
+        "राजपुरा",
+        "जगाधरी",
+        "खरड़"
+      ],
+      "explanation": "चुने गए गाँव खरड़ तहसील के मनीमाजरा और मनौली के कानूनगो हलकों में थे।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਕਿਸ ਤਹਿਸੀਲ ਦੇ ਇਲਾਕੇ ਤੋਂ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਬਣਿਆ?",
+      "options": [
+        "ਨਰਾਇਣਗੜ੍ਹ",
+        "ਰਾਜਪੁਰਾ",
+        "ਜਗਾਧਰੀ",
+        "ਖਰੜ"
+      ],
+      "explanation": "ਚੁਣੇ ਗਏ ਪਿੰਡ ਖਰੜ ਤਹਿਸੀਲ ਦੇ ਮਨੀਮਾਜਰਾ ਅਤੇ ਮਨੌਲੀ ਦੇ ਕਾਨੂੰਗੋ ਹਲਕਿਆਂ ਵਿੱਚ ਸਨ।"
+    }
+  },
+  {
+    "id": 172,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-665"
+    ],
+    "aliases": [
+      "GAP-665"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which district was formed in Punjab in 1966 from the retained parts of Ambala district and Una tehsil?",
+      "options": [
+        "Rupnagar",
+        "Fatehgarh Sahib",
+        "Sangrur",
+        "Patiala"
+      ],
+      "explanation": "Section 6 named the new district Rupar, now known as Rupnagar."
+    },
+    "hi": {
+      "stem": "1966 में अंबाला जिले और ऊना तहसील के पंजाब में बचे हिस्सों से कौन सा जिला बना?",
+      "options": [
+        "रूपनगर",
+        "फतेहगढ़ साहिब",
+        "संगरूर",
+        "पटियाला"
+      ],
+      "explanation": "धारा 6 में नए जिले का नाम रोपड़ था। अब इसका नाम रूपनगर है।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਅਤੇ ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਹਿ ਗਏ ਹਿੱਸਿਆਂ ਤੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ?",
+      "options": [
+        "ਰੂਪਨਗਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਧਾਰਾ 6 ਵਿੱਚ ਨਵੇਂ ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਰੋਪੜ ਸੀ। ਹੁਣ ਇਸ ਦਾ ਨਾਂ ਰੂਪਨਗਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 173,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-666"
+    ],
+    "aliases": [
+      "GAP-666"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which tehsil was created from the part of Una that remained in Punjab in 1966?",
+      "options": [
+        "Dasuya",
+        "Anandpur Sahib",
+        "Balachaur",
+        "Garhshankar"
+      ],
+      "explanation": "The retained villages of Una formed Anandpur Sahib tehsil in the new Rupar district."
+    },
+    "hi": {
+      "stem": "1966 में ऊना के पंजाब में बचे हिस्से से कौन सी तहसील बनी?",
+      "options": [
+        "दसूहा",
+        "आनंदपुर साहिब",
+        "बलाचौर",
+        "गढ़शंकर"
+      ],
+      "explanation": "ऊना के इन गाँवों को मिलाकर नए रोपड़ जिले में आनंदपुर साहिब तहसील बनाई गई।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਊਨਾ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਰਹਿ ਗਏ ਹਿੱਸੇ ਤੋਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਬਣੀ?",
+      "options": [
+        "ਦਸੂਹਾ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਬਲਾਚੌਰ",
+        "ਗੜ੍ਹਸ਼ੰਕਰ"
+      ],
+      "explanation": "ਊਨਾ ਦੇ ਇਨ੍ਹਾਂ ਪਿੰਡਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਨਵੇਂ ਰੋਪੜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਤਹਿਸੀਲ ਬਣਾਈ ਗਈ।"
+    }
+  },
+  {
+    "id": 174,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-667"
+    ],
+    "aliases": [
+      "GAP-667"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which district received Dalhousie and Bakloh when they were transferred to Himachal Pradesh in 1966?",
+      "options": [
+        "Mandi",
+        "Bilaspur",
+        "Chamba",
+        "Kangra"
+      ],
+      "explanation": "Both places were included in Bhattiyat tehsil of Chamba district."
+    },
+    "hi": {
+      "stem": "1966 में हिमाचल प्रदेश को सौंपे गए डलहौजी और बकलोह किस जिले में शामिल हुए?",
+      "options": [
+        "मंडी",
+        "बिलासपुर",
+        "चंबा",
+        "कांगड़ा"
+      ],
+      "explanation": "दोनों स्थान चंबा जिले की भटियात तहसील में शामिल हुए।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਦਿੱਤੇ ਗਏ ਡਲਹੌਜ਼ੀ ਅਤੇ ਬਕਲੋਹ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ?",
+      "options": [
+        "ਮੰਡੀ",
+        "ਬਿਲਾਸਪੁਰ",
+        "ਚੰਬਾ",
+        "ਕਾਂਗੜਾ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਥਾਵਾਂ ਚੰਬਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਭਟਿਆਤ ਤਹਿਸੀਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "006"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which 1965 battle near Khemkaran did India destroy many Pakistani Patton tanks?",
+      "options": [
+        "Asal Uttar",
+        "Haji Pir",
+        "Longewala",
+        "Dograi"
+      ],
+      "explanation": "Abdul Hamid won the Param Vir Chakra there."
+    },
+    "hi": {
+      "stem": "1965 में खेमकरण के पास किस लड़ाई में भारत ने कई पाकिस्तानी पैटन टैंक नष्ट किए?",
+      "options": [
+        "असल उत्तर",
+        "हाजी पीर",
+        "लोंगेवाला",
+        "डोगराई"
+      ],
+      "explanation": "अब्दुल हमीद को वहाँ की वीरता के लिए परमवीर चक्र मिला।"
+    },
+    "pa": {
+      "stem": "1965 ਵਿੱਚ ਖੇਮਕਰਨ ਨੇੜੇ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਭਾਰਤ ਨੇ ਪਾਕਿਸਤਾਨ ਦੇ ਕਈ ਪੈਟਨ ਟੈਂਕ ਤਬਾਹ ਕੀਤੇ?",
+      "options": [
+        "ਅਸਲ ਉਤਾੜ",
+        "ਹਾਜੀ ਪੀਰ",
+        "ਲੌਂਗੇਵਾਲਾ",
+        "ਡੋਗਰਾਈ"
+      ],
+      "explanation": "ਅਬਦੁਲ ਹਮੀਦ ਨੂੰ ਉੱਥੋਂ ਦੀ ਬਹਾਦਰੀ ਲਈ ਪਰਮਵੀਰ ਚੱਕਰ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "035"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was India's Prime Minister when Punjab was reorganised in 1966?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Lal Bahadur Shastri",
+        "Indira Gandhi",
+        "Morarji Desai"
+      ],
+      "explanation": "Indira Gandhi became Prime Minister in January 1966. The reorganisation took effect that November."
+    },
+    "hi": {
+      "stem": "1966 में पंजाब के पुनर्गठन के समय भारत के प्रधानमंत्री कौन थे?",
+      "options": [
+        "जवाहरलाल नेहरू",
+        "लाल बहादुर शास्त्री",
+        "इंदिरा गांधी",
+        "मोरारजी देसाई"
+      ],
+      "explanation": "इंदिरा गांधी जनवरी 1966 में प्रधानमंत्री बनीं। उसी साल नवंबर में पुनर्गठन लागू हुआ।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪੁਨਰਗਠਨ ਵੇਲੇ ਭਾਰਤ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ",
+        "ਇੰਦਰਾ ਗਾਂਧੀ",
+        "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+      ],
+      "explanation": "ਇੰਦਰਾ ਗਾਂਧੀ ਜਨਵਰੀ 1966 ਵਿੱਚ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਬਣੇ। ਉਸੇ ਸਾਲ ਨਵੰਬਰ ਵਿੱਚ ਪੁਨਰਗਠਨ ਲਾਗੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "038"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year did the Akali Dal adopt the Anandpur Sahib Resolution?",
+      "options": [
+        "1990",
+        "1956",
+        "1966",
+        "1973"
+      ],
+      "explanation": "It asked for more powers for the States."
+    },
+    "hi": {
+      "stem": "अकाली दल ने आनंदपुर साहिब प्रस्ताव किस वर्ष पारित किया?",
+      "options": [
+        "1990",
+        "1956",
+        "1966",
+        "1973"
+      ],
+      "explanation": "इसमें राज्यों के लिए अधिक अधिकार माँगे गए।"
+    },
+    "pa": {
+      "stem": "ਅਕਾਲੀ ਦਲ ਨੇ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਮਤਾ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਕੀਤਾ?",
+      "options": [
+        "1990",
+        "1956",
+        "1966",
+        "1973"
+      ],
+      "explanation": "ਇਸ ਵਿੱਚ ਰਾਜਾਂ ਲਈ ਵੱਧ ਅਧਿਕਾਰ ਮੰਗੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "039"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which legislation-year pair is correctly matched?",
+      "options": [
+        "States Reorganisation Act — 1947; Punjab Reorganisation Act — 1948",
+        "States Reorganisation Act — 1948; Punjab Reorganisation Act — 1950",
+        "States Reorganisation Act — 1956; Punjab Reorganisation Act — 1966",
+        "States Reorganisation Act — 1966; Punjab Reorganisation Act — 1956"
+      ],
+      "explanation": "The States Reorganisation Act belongs to 1956 and was the law under which PEPSU merged with Punjab. The Punjab Reorganisation Act belongs to 1966 and reorganised Punjab again."
+    },
+    "hi": {
+      "stem": "निम्न में से कानून–वर्ष की कौन-सी जोड़ी सही है?",
+      "options": [
+        "राज्य पुनर्गठन अधिनियम — 1947; पंजाब पुनर्गठन अधिनियम — 1948",
+        "राज्य पुनर्गठन अधिनियम — 1948; पंजाब पुनर्गठन अधिनियम — 1950",
+        "राज्य पुनर्गठन अधिनियम — 1956; पंजाब पुनर्गठन अधिनियम — 1966",
+        "राज्य पुनर्गठन अधिनियम — 1966; पंजाब पुनर्गठन अधिनियम — 1956"
+      ],
+      "explanation": "राज्य पुनर्गठन अधिनियम 1956 का है और इसी के अंतर्गत पेप्सू पंजाब में मिला। पंजाब पुनर्गठन अधिनियम 1966 का है और इसके अंतर्गत पंजाब का फिर पुनर्गठन हुआ।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਾਨੂੰਨ–ਸਾਲ ਦੀ ਕਿਹੜੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ — 1947; ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ — 1948",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ — 1948; ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ — 1950",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ — 1956; ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ — 1966",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ — 1966; ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ — 1956"
+      ],
+      "explanation": "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ 1956 ਦਾ ਹੈ ਅਤੇ ਇਸੇ ਹੇਠ ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲਿਆ। ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ 1966 ਦਾ ਹੈ ਅਤੇ ਇਸ ਹੇਠ ਪੰਜਾਬ ਦਾ ਫਿਰ ਪੁਨਰਗਠਨ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "040"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Consider the following statements:\nI. PEPSU was inaugurated in 1947.\nII. PEPSU merged with Punjab in 1956.\nIII. Haryana was formed in 1966.\nWhich of the statements given above are correct?",
+      "options": [
+        "II and III only",
+        "I and III only",
+        "I, II and III",
+        "I and II only"
+      ],
+      "explanation": "Punjab was partitioned in 1947. PEPSU was inaugurated a year later in 1948 and merged with Punjab in 1956. Haryana became a separate state in 1966."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. पेप्सू का उद्घाटन 1947 में हुआ।\nⅡ. पेप्सू का पंजाब में विलय 1956 में हुआ।\nⅢ. हरियाणा का गठन 1966 में हुआ।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅱ और Ⅲ",
+        "केवल Ⅰ और Ⅲ",
+        "Ⅰ, Ⅱ और Ⅲ",
+        "केवल Ⅰ और Ⅱ"
+      ],
+      "explanation": "पंजाब का विभाजन 1947 में हुआ। एक साल बाद 1948 में पेप्सू का उद्घाटन हुआ और 1956 में इसका पंजाब में विलय हुआ। हरियाणा 1966 में अलग राज्य बना।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ 1947 ਵਿੱਚ ਹੋਇਆ।\nⅡ. ਪੈਪਸੂ ਪੰਜਾਬ ਵਿੱਚ 1956 ਵਿੱਚ ਮਿਲਿਆ।\nⅢ. ਹਰਿਆਣਾ ਦਾ ਗਠਨ 1966 ਵਿੱਚ ਹੋਇਆ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅲ",
+        "Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਵੰਡ 1947 ਵਿੱਚ ਹੋਈ। ਇੱਕ ਸਾਲ ਬਾਅਦ 1948 ਵਿੱਚ ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਹੋਇਆ ਅਤੇ 1956 ਵਿੱਚ ਇਹ ਪੰਜਾਬ ਵਿੱਚ ਮਿਲ ਗਿਆ। ਹਰਿਆਣਾ 1966 ਵਿੱਚ ਵੱਖਰਾ ਸੂਬਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "042"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence correctly traces Punjab's post-1947 capital and administrative changes?",
+      "options": [
+        "Partition of Punjab → Chandigarh site approved → Chandigarh becomes a Union Territory → Chandigarh becomes Punjab's capital",
+        "Chandigarh site approved → Partition of Punjab → Chandigarh becomes Punjab's capital → Chandigarh becomes a Union Territory",
+        "Partition of Punjab → Chandigarh becomes Punjab's capital → Chandigarh site approved → Chandigarh becomes a Union Territory",
+        "Partition of Punjab → Chandigarh site approved → Chandigarh becomes Punjab's capital → Chandigarh becomes a Union Territory"
+      ],
+      "explanation": "After Lahore became part of Pakistan in 1947, Indian Punjab required a new capital and approved the Chandigarh site in 1948. Chandigarh later served as Punjab's capital and became a Union Territory in the 1966 reorganisation."
+    },
+    "hi": {
+      "stem": "1947 के बाद पंजाब की राजधानी और प्रशासनिक बदलावों का सही क्रम कौन-सा है?",
+      "options": [
+        "पंजाब का विभाजन → चंडीगढ़ के लिए स्थान की मंजूरी → चंडीगढ़ केंद्रशासित प्रदेश बना → चंडीगढ़ पंजाब की राजधानी बना",
+        "चंडीगढ़ के लिए स्थान की मंजूरी → पंजाब का विभाजन → चंडीगढ़ पंजाब की राजधानी बना → चंडीगढ़ केंद्रशासित प्रदेश बना",
+        "पंजाब का विभाजन → चंडीगढ़ पंजाब की राजधानी बना → चंडीगढ़ के लिए स्थान की मंजूरी → चंडीगढ़ केंद्रशासित प्रदेश बना",
+        "पंजाब का विभाजन → चंडीगढ़ के लिए स्थान की मंजूरी → चंडीगढ़ पंजाब की राजधानी बना → चंडीगढ़ केंद्रशासित प्रदेश बना"
+      ],
+      "explanation": "1947 में लाहौर पाकिस्तान में जाने के बाद भारतीय पंजाब को नई राजधानी की आवश्यकता पड़ी और 1948 में चंडीगढ़ के स्थान को मंजूरी मिली। चंडीगढ़ बाद में पंजाब की राजधानी बना और 1966 के पुनर्गठन में केंद्र शासित प्रदेश बना।"
+    },
+    "pa": {
+      "stem": "1947 ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਅਤੇ ਪ੍ਰਸ਼ਾਸਕੀ ਤਬਦੀਲੀਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਦੀ ਵੰਡ → ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਦੀ ਮਨਜ਼ੂਰੀ → ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ → ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ",
+        "ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਦੀ ਮਨਜ਼ੂਰੀ → ਪੰਜਾਬ ਦੀ ਵੰਡ → ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ → ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ",
+        "ਪੰਜਾਬ ਦੀ ਵੰਡ → ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ → ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਦੀ ਮਨਜ਼ੂਰੀ → ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ",
+        "ਪੰਜਾਬ ਦੀ ਵੰਡ → ਚੰਡੀਗੜ੍ਹ ਲਈ ਥਾਂ ਦੀ ਮਨਜ਼ੂਰੀ → ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ → ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ"
+      ],
+      "explanation": "1947 ਵਿੱਚ ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਜਾਣ ਤੋਂ ਬਾਅਦ ਭਾਰਤੀ ਪੰਜਾਬ ਨੂੰ ਨਵੀਂ ਰਾਜਧਾਨੀ ਦੀ ਲੋੜ ਪਈ ਅਤੇ 1948 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦੀ ਥਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਮਿਲੀ। ਚੰਡੀਗੜ੍ਹ ਬਾਅਦ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਬਣਿਆ ਅਤੇ 1966 ਦੇ ਪੁਨਰਗਠਨ ਵਿੱਚ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "MTF-013"
+    ],
+    "aliases": [
+      "MTF-013"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Match the changes in Punjab with their years.\n\nList I\nA. Partition of Punjab\nB. PEPSU inaugurated\nC. PEPSU merged with Punjab\nD. Punjab reorganisation appointed day\n\nList II\n1. 1 November 1956\n2. 15 July 1948\n3. 1 November 1966\n4. 1947",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "Partition in 1947 preceded the inauguration of PEPSU on 15 July 1948. Two changes took effect on the same calendar date ten years apart. PEPSU merged with Punjab on 1 November 1956 and Punjab was reorganised on 1 November 1966."
+    },
+    "hi": {
+      "stem": "पंजाब के बदलावों का उनके वर्षों से मिलान कीजिए।\n\nसूची-1\nA. पंजाब का विभाजन\nB. पेप्सू का उद्घाटन\nC. पेप्सू का पंजाब में विलय\nD. पंजाब पुनर्गठन का नियत दिन\n\nसूची-2\n1. 1 नवंबर 1956\n2. 15 जुलाई 1948\n3. 1 नवंबर 1966\n4. 1947",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "विभाजन 1947 में हुआ और पेप्सू का उद्घाटन 15 जुलाई 1948 को हुआ। अगली दोनों घटनाओं में दिन और महीना समान हैं लेकिन वर्षों में दस साल का अंतर है। पेप्सू 1 नवंबर 1956 को पंजाब में मिला और 1 नवंबर 1966 को पंजाब का पुनर्गठन हुआ।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਸਾਲਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\n\nਸੂਚੀ-1\nA. ਪੰਜਾਬ ਦੀ ਵੰਡ\nB. ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ\nC. ਪੈਪਸੂ ਦਾ ਪੰਜਾਬ ਵਿੱਚ ਰਲੇਵਾਂ\nD. ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਲਾਗੂ ਹੋਣ ਦੀ ਤਾਰੀਖ਼\n\nਸੂਚੀ-2\n1. 1 ਨਵੰਬਰ 1956\n2. 15 ਜੁਲਾਈ 1948\n3. 1 ਨਵੰਬਰ 1966\n4. 1947",
+      "options": [
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਵੰਡ 1947 ਵਿੱਚ ਹੋਈ। ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ 15 ਜੁਲਾਈ 1948 ਨੂੰ ਹੋਇਆ ਅਤੇ ਇਹ 1 ਨਵੰਬਰ 1956 ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਰਲਿਆ। ਪੰਜਾਬ ਦਾ ਪੁਨਰਗਠਨ 1 ਨਵੰਬਰ 1966 ਨੂੰ ਲਾਗੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-659"
+    ],
+    "aliases": [
+      "GAP-659"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who began a fast for Punjabi Suba on 18 December 1960?",
+      "options": [
+        "Sant Fateh Singh",
+        "Hukam Singh",
+        "Giani Kartar Singh",
+        "Master Tara Singh"
+      ],
+      "explanation": "Sant Fateh Singh ended this fast on 9 January 1961."
+    },
+    "hi": {
+      "stem": "18 दिसंबर 1960 को पंजाबी सूबे के लिए किसने अनशन शुरू किया?",
+      "options": [
+        "संत फतेह सिंह",
+        "हुकम सिंह",
+        "ज्ञानी करतार सिंह",
+        "मास्टर तारा सिंह"
+      ],
+      "explanation": "संत फतेह सिंह का यह अनशन 9 जनवरी 1961 को समाप्त हुआ।"
+    },
+    "pa": {
+      "stem": "18 ਦਸੰਬਰ 1960 ਨੂੰ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਕਿਸ ਨੇ ਮਰਨ ਵਰਤ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "options": [
+        "ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ",
+        "ਹੁਕਮ ਸਿੰਘ",
+        "ਗਿਆਨੀ ਕਰਤਾਰ ਸਿੰਘ",
+        "ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਇਹ ਮਰਨ ਵਰਤ 9 ਜਨਵਰੀ 1961 ਨੂੰ ਖੋਲ੍ਹਿਆ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-660"
+    ],
+    "aliases": [
+      "GAP-660"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In July 1962, Sant Fateh Singh formed a separate Akali group after parting ways with whom?",
+      "options": [
+        "Hukam Singh",
+        "Baldev Singh",
+        "Master Tara Singh",
+        "Darshan Singh Pheruman"
+      ],
+      "explanation": "The split produced rival groups led by Master Tara Singh and Sant Fateh Singh."
+    },
+    "hi": {
+      "stem": "जुलाई 1962 में संत फतेह सिंह ने किससे अलग होकर अपना अकाली गुट बनाया?",
+      "options": [
+        "हुकम सिंह",
+        "बलदेव सिंह",
+        "मास्टर तारा सिंह",
+        "दर्शन सिंह फेरूमान"
+      ],
+      "explanation": "इस फूट से मास्टर तारा सिंह और संत फतेह सिंह के नेतृत्व में दो गुट बन गए।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1962 ਵਿੱਚ ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਕਿਸ ਤੋਂ ਵੱਖ ਹੋ ਕੇ ਆਪਣਾ ਅਕਾਲੀ ਧੜਾ ਬਣਾਇਆ?",
+      "options": [
+        "ਹੁਕਮ ਸਿੰਘ",
+        "ਬਲਦੇਵ ਸਿੰਘ",
+        "ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ",
+        "ਦਰਸ਼ਨ ਸਿੰਘ ਫੇਰੂਮਾਨ"
+      ],
+      "explanation": "ਇਸ ਫੁੱਟ ਨਾਲ ਮਾਸਟਰ ਤਾਰਾ ਸਿੰਘ ਅਤੇ ਸੰਤ ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਹੇਠ ਦੋ ਧੜੇ ਬਣ ਗਏ।"
+    }
+  },
+  {
+    "id": 178,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-671"
+    ],
+    "aliases": [
+      "GAP-671"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year were the three farm laws repealed after protests led by Punjab's farmers?",
+      "options": [
+        "2023",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "explanation": "The protests at Delhi's borders had begun in 2020."
+    },
+    "hi": {
+      "stem": "पंजाब के किसानों की अगुवाई वाले आंदोलन के बाद तीन कृषि कानून किस वर्ष रद्द हुए?",
+      "options": [
+        "2023",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "explanation": "दिल्ली की सीमाओं पर आंदोलन 2020 में शुरू हुआ था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਵਾਲੇ ਅੰਦੋਲਨ ਤੋਂ ਬਾਅਦ ਤਿੰਨ ਖੇਤੀ ਕਾਨੂੰਨ ਕਿਹੜੇ ਸਾਲ ਰੱਦ ਹੋਏ?",
+      "options": [
+        "2023",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "explanation": "ਦਿੱਲੀ ਦੀਆਂ ਹੱਦਾਂ ਉੱਤੇ ਅੰਦੋਲਨ 2020 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 180,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-673"
+    ],
+    "aliases": [
+      "GAP-673"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year was the Punjab Official Language Act enacted after reorganisation?",
+      "options": [
+        "1966",
+        "1967",
+        "1972",
+        "1969"
+      ],
+      "explanation": "Punjab enacted its official language law on 29 December 1967, the year after reorganisation."
+    },
+    "hi": {
+      "stem": "पुनर्गठन के बाद पंजाब राजभाषा अधिनियम किस वर्ष बना?",
+      "options": [
+        "1966",
+        "1967",
+        "1972",
+        "1969"
+      ],
+      "explanation": "पुनर्गठन के अगले साल 29 दिसंबर 1967 को पंजाब का राजभाषा कानून बना।"
+    },
+    "pa": {
+      "stem": "ਪੁਨਰਗਠਨ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?",
+      "options": [
+        "1966",
+        "1967",
+        "1972",
+        "1969"
+      ],
+      "explanation": "ਪੁਨਰਗਠਨ ਤੋਂ ਅਗਲੇ ਸਾਲ 29 ਦਸੰਬਰ 1967 ਨੂੰ ਪੰਜਾਬ ਦਾ ਰਾਜ ਭਾਸ਼ਾ ਕਾਨੂੰਨ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 181,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-674"
+    ],
+    "aliases": [
+      "GAP-674"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which state partnered undivided Indian Punjab in developing the Bhakra and Beas projects?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Uttar Pradesh"
+      ],
+      "explanation": "Punjab and Rajasthan jointly developed the projects for irrigation and power generation."
+    },
+    "hi": {
+      "stem": "भाखड़ा और ब्यास परियोजनाओं में पुनर्गठन से पहले के भारतीय पंजाब का साझेदार कौन सा राज्य था?",
+      "options": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "गुजरात",
+        "उत्तर प्रदेश"
+      ],
+      "explanation": "पंजाब और राजस्थान ने सिंचाई और बिजली उत्पादन के लिए मिलकर इन परियोजनाओं पर काम किया।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਅਤੇ ਬਿਆਸ ਪ੍ਰਾਜੈਕਟਾਂ ਵਿੱਚ ਪੁਨਰਗਠਨ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਭਾਰਤੀ ਪੰਜਾਬ ਦਾ ਭਾਈਵਾਲ ਕਿਹੜਾ ਰਾਜ ਸੀ?",
+      "options": [
+        "ਰਾਜਸਥਾਨ",
+        "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+        "ਗੁਜਰਾਤ",
+        "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "ਪੰਜਾਬ ਅਤੇ ਰਾਜਸਥਾਨ ਨੇ ਸਿੰਜਾਈ ਅਤੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਲਈ ਇਨ੍ਹਾਂ ਪ੍ਰਾਜੈਕਟਾਂ ਉੱਤੇ ਰਲ ਕੇ ਕੰਮ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 182,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-675"
+    ],
+    "aliases": [
+      "GAP-675"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "When did the Bhakra Management Board take over operation of the Bhakra–Nangal project?",
+      "options": [
+        "1963",
+        "1976",
+        "1967",
+        "1966"
+      ],
+      "explanation": "The board took charge on 1 October 1967. The Beas works came later."
+    },
+    "hi": {
+      "stem": "भाखड़ा प्रबंध बोर्ड ने भाखड़ा–नंगल परियोजना का संचालन किस वर्ष सँभाला?",
+      "options": [
+        "1963",
+        "1976",
+        "1967",
+        "1966"
+      ],
+      "explanation": "बोर्ड ने 1 अक्तूबर 1967 को काम सँभाला। ब्यास परियोजना बाद में मिली।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੇ ਭਾਖੜਾ–ਨੰਗਲ ਪ੍ਰਾਜੈਕਟ ਚਲਾਉਣ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੇ ਸਾਲ ਸੰਭਾਲੀ?",
+      "options": [
+        "1963",
+        "1976",
+        "1967",
+        "1966"
+      ],
+      "explanation": "ਬੋਰਡ ਨੇ 1 ਅਕਤੂਬਰ 1967 ਨੂੰ ਕੰਮ ਸੰਭਾਲਿਆ। ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਬਾਅਦ ਵਿੱਚ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 183,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-676"
+    ],
+    "aliases": [
+      "GAP-676"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What prompted the renaming of the Bhakra Management Board in 1976?",
+      "options": [
+        "Creation of Haryana",
+        "Signing of the Indus Waters Treaty",
+        "Completion of Bhakra Dam",
+        "Transfer of the Beas project works"
+      ],
+      "explanation": "The board took over the Beas works and became the Bhakra Beas Management Board on 15 May."
+    },
+    "hi": {
+      "stem": "1976 में भाखड़ा प्रबंध बोर्ड का नाम क्यों बदला गया?",
+      "options": [
+        "हरियाणा बनने पर",
+        "सिंधु जल संधि होने पर",
+        "भाखड़ा बाँध पूरा होने पर",
+        "ब्यास परियोजना का काम बोर्ड को मिलने पर"
+      ],
+      "explanation": "ब्यास परियोजना मिलने से 15 मई को बोर्ड का नाम भाखड़ा ब्यास प्रबंध बोर्ड हो गया।"
+    },
+    "pa": {
+      "stem": "1976 ਵਿੱਚ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਦਾ ਨਾਂ ਕਿਉਂ ਬਦਲਿਆ ਗਿਆ?",
+      "options": [
+        "ਹਰਿਆਣਾ ਬਣਨ ਕਰਕੇ",
+        "ਸਿੰਧ ਜਲ ਸੰਧੀ ਹੋਣ ਕਰਕੇ",
+        "ਭਾਖੜਾ ਡੈਮ ਪੂਰਾ ਹੋਣ ਕਰਕੇ",
+        "ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਦਾ ਕੰਮ ਬੋਰਡ ਨੂੰ ਮਿਲਣ ਕਰਕੇ"
+      ],
+      "explanation": "ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਮਿਲਣ ਨਾਲ 15 ਮਈ ਨੂੰ ਬੋਰਡ ਦਾ ਨਾਂ ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 185,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-678"
+    ],
+    "aliases": [
+      "GAP-678"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The water tribunal set up after the Punjab Accord dealt with which two rivers?",
+      "options": [
+        "Ravi and Chenab",
+        "Ravi and Beas",
+        "Sutlej and Yamuna",
+        "Beas and Sutlej"
+      ],
+      "explanation": "The tribunal was to verify existing use and decide the claims of Punjab and Haryana to the remaining water."
+    },
+    "hi": {
+      "stem": "पंजाब समझौते के बाद बने जल न्यायाधिकरण का संबंध किन दो नदियों से था?",
+      "options": [
+        "रावी और चिनाब",
+        "रावी और ब्यास",
+        "सतलुज और यमुना",
+        "ब्यास और सतलुज"
+      ],
+      "explanation": "न्यायाधिकरण को पानी का मौजूदा इस्तेमाल जाँचना था और बचे पानी पर पंजाब और हरियाणा के दावे तय करने थे।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸਮਝੌਤੇ ਮਗਰੋਂ ਬਣਿਆ ਜਲ ਟ੍ਰਿਬਿਊਨਲ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦੇ ਪਾਣੀ ਬਾਰੇ ਸੀ?",
+      "options": [
+        "ਰਾਵੀ ਅਤੇ ਝਨਾਂ",
+        "ਰਾਵੀ ਅਤੇ ਬਿਆਸ",
+        "ਸਤਲੁਜ ਅਤੇ ਜਮੁਨਾ",
+        "ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ"
+      ],
+      "explanation": "ਟ੍ਰਿਬਿਊਨਲ ਨੇ ਪਾਣੀ ਦੀ ਮੌਜੂਦਾ ਵਰਤੋਂ ਦੀ ਪੜਤਾਲ ਕਰ ਕੇ ਬਾਕੀ ਪਾਣੀ ਬਾਰੇ ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣੇ ਦੇ ਦਾਅਵਿਆਂ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 186,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-679"
+    ],
+    "aliases": [
+      "GAP-679"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which canal did the 1985 Punjab Accord say should be completed by August 1986?",
+      "options": [
+        "Bist Doab Canal",
+        "Upper Bari Doab Canal",
+        "Sutlej–Yamuna Link",
+        "Sirhind Canal"
+      ],
+      "explanation": "The accord set 15 August 1986 as the target for the link canal. The date records the proposed deadline only."
+    },
+    "hi": {
+      "stem": "1985 के पंजाब समझौते में कौन सी नहर अगस्त 1986 तक पूरी करने का लक्ष्य रखा गया था?",
+      "options": [
+        "बिस्त दोआब नहर",
+        "अपर बारी दोआब नहर",
+        "सतलुज–यमुना लिंक",
+        "सरहिंद नहर"
+      ],
+      "explanation": "समझौते में लिंक नहर के लिए 15 अगस्त 1986 की समय सीमा रखी गई थी। यह काम पूरा होने की तारीख नहीं थी।"
+    },
+    "pa": {
+      "stem": "1985 ਦੇ ਪੰਜਾਬ ਸਮਝੌਤੇ ਵਿੱਚ ਕਿਹੜੀ ਨਹਿਰ ਅਗਸਤ 1986 ਤੱਕ ਪੂਰੀ ਕਰਨ ਦਾ ਟੀਚਾ ਰੱਖਿਆ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਸਤਲੁਜ–ਜਮੁਨਾ ਲਿੰਕ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ"
+      ],
+      "explanation": "ਸਮਝੌਤੇ ਵਿੱਚ ਲਿੰਕ ਨਹਿਰ ਲਈ 15 ਅਗਸਤ 1986 ਦੀ ਮਿਆਦ ਰੱਖੀ ਗਈ ਸੀ। ਇਹ ਕੰਮ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਨਹੀਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 187,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-698"
+    ],
+    "aliases": [
+      "GAP-698"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the name of the Indian Army operation at the Golden Temple complex in June 1984?",
+      "options": [
+        "Operation Black Thunder",
+        "Operation Meghdoot",
+        "Operation Vijay",
+        "Operation Blue Star"
+      ],
+      "explanation": "Operation Blue Star took place in Amritsar in June 1984. The Black Thunder operations came later."
+    },
+    "hi": {
+      "stem": "जून 1984 में अमृतसर के स्वर्ण मंदिर परिसर में भारतीय सेना की कार्रवाई का नाम क्या था?",
+      "options": [
+        "ऑपरेशन ब्लैक थंडर",
+        "ऑपरेशन मेघदूत",
+        "ऑपरेशन विजय",
+        "ऑपरेशन ब्लू स्टार"
+      ],
+      "explanation": "जून 1984 में अमृतसर में ऑपरेशन ब्लू स्टार हुआ। ब्लैक थंडर की कार्रवाइयाँ बाद में हुईं।"
+    },
+    "pa": {
+      "stem": "ਜੂਨ 1984 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਸ੍ਰੀ ਦਰਬਾਰ ਸਾਹਿਬ ਕੰਪਲੈਕਸ ਵਿੱਚ ਭਾਰਤੀ ਫ਼ੌਜ ਦੀ ਕਾਰਵਾਈ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+      "options": [
+        "ਆਪਰੇਸ਼ਨ ਬਲੈਕ ਥੰਡਰ",
+        "ਆਪਰੇਸ਼ਨ ਮੇਘਦੂਤ",
+        "ਆਪਰੇਸ਼ਨ ਵਿਜੈ",
+        "ਆਪਰੇਸ਼ਨ ਬਲੂ ਸਟਾਰ"
+      ],
+      "explanation": "ਜੂਨ 1984 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਆਪਰੇਸ਼ਨ ਬਲੂ ਸਟਾਰ ਹੋਇਆ। ਬਲੈਕ ਥੰਡਰ ਦੀਆਂ ਕਾਰਵਾਈਆਂ ਬਾਅਦ ਵਿੱਚ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 188,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-699"
+    ],
+    "aliases": [
+      "GAP-699"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which event immediately preceded the anti-Sikh violence of late October and early November 1984?",
+      "options": [
+        "The assassination of Indira Gandhi",
+        "The assassination of Harchand Singh Longowal",
+        "The dismissal of the Barnala government",
+        "The signing of the Punjab Accord"
+      ],
+      "explanation": "Indira Gandhi was assassinated on 31 October 1984. Attacks on Sikhs followed in Delhi and elsewhere."
+    },
+    "hi": {
+      "stem": "अक्तूबर के अंत और नवंबर 1984 के शुरू में हुई सिख विरोधी हिंसा से ठीक पहले कौन सी घटना हुई?",
+      "options": [
+        "इंदिरा गांधी की हत्या",
+        "हरचंद सिंह लोंगोवाल की हत्या",
+        "बरनाला सरकार की बर्खास्तगी",
+        "पंजाब समझौते पर हस्ताक्षर"
+      ],
+      "explanation": "31 अक्तूबर 1984 को इंदिरा गांधी की हत्या हुई। इसके बाद दिल्ली और अन्य जगहों पर सिखों पर हमले हुए।"
+    },
+    "pa": {
+      "stem": "ਅਕਤੂਬਰ ਦੇ ਅਖੀਰ ਅਤੇ ਨਵੰਬਰ 1984 ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹੋਈ ਸਿੱਖ ਵਿਰੋਧੀ ਹਿੰਸਾ ਤੋਂ ਐਨ ਪਹਿਲਾਂ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?",
+      "options": [
+        "ਇੰਦਰਾ ਗਾਂਧੀ ਦਾ ਕਤਲ",
+        "ਹਰਚੰਦ ਸਿੰਘ ਲੌਂਗੋਵਾਲ ਦਾ ਕਤਲ",
+        "ਬਰਨਾਲਾ ਸਰਕਾਰ ਦੀ ਬਰਖ਼ਾਸਤਗੀ",
+        "ਪੰਜਾਬ ਸਮਝੌਤੇ ਉੱਤੇ ਦਸਤਖ਼ਤ"
+      ],
+      "explanation": "31 ਅਕਤੂਬਰ 1984 ਨੂੰ ਇੰਦਰਾ ਗਾਂਧੀ ਦਾ ਕਤਲ ਹੋਇਆ। ਇਸ ਮਗਰੋਂ ਦਿੱਲੀ ਅਤੇ ਹੋਰ ਥਾਵਾਂ ਉੱਤੇ ਸਿੱਖਾਂ ਉੱਤੇ ਹਮਲੇ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 190,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-701"
+    ],
+    "aliases": [
+      "GAP-701"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Operation Black Thunder II take place in Amritsar?",
+      "options": [
+        "1984",
+        "1988",
+        "1986",
+        "1992"
+      ],
+      "explanation": "The second operation took place in May 1988, two years after the first."
+    },
+    "hi": {
+      "stem": "अमृतसर में ऑपरेशन ब्लैक थंडर का दूसरा चरण किस वर्ष हुआ?",
+      "options": [
+        "1984",
+        "1988",
+        "1986",
+        "1992"
+      ],
+      "explanation": "पहली कार्रवाई के दो साल बाद मई 1988 में दूसरी कार्रवाई हुई।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਆਪਰੇਸ਼ਨ ਬਲੈਕ ਥੰਡਰ ਦੀ ਦੂਜੀ ਕਾਰਵਾਈ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1984",
+        "1988",
+        "1986",
+        "1992"
+      ],
+      "explanation": "ਪਹਿਲੀ ਕਾਰਵਾਈ ਤੋਂ ਦੋ ਸਾਲ ਬਾਅਦ ਮਈ 1988 ਵਿੱਚ ਦੂਜੀ ਕਾਰਵਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 191,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-702"
+    ],
+    "aliases": [
+      "GAP-702"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who became Punjab Chief Minister in 1992 after nearly five years of President’s Rule?",
+      "options": [
+        "Beant Singh",
+        "Surjit Singh Barnala",
+        "Giani Zail Singh",
+        "Darbara Singh"
+      ],
+      "explanation": "The Akali Dal boycotted the election and Beant Singh headed the new Congress government."
+    },
+    "hi": {
+      "stem": "लगभग पाँच साल के राष्ट्रपति शासन के बाद 1992 में पंजाब के मुख्यमंत्री कौन बने?",
+      "options": [
+        "बेअंत सिंह",
+        "सुरजीत सिंह बरनाला",
+        "ज्ञानी जैल सिंह",
+        "दरबारा सिंह"
+      ],
+      "explanation": "अकाली दल ने चुनाव का बहिष्कार किया। कांग्रेस की नई सरकार के मुखिया बेअंत सिंह बने।"
+    },
+    "pa": {
+      "stem": "ਲਗਭਗ ਪੰਜ ਸਾਲ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਮਗਰੋਂ 1992 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਬੇਅੰਤ ਸਿੰਘ",
+        "ਸੁਰਜੀਤ ਸਿੰਘ ਬਰਨਾਲਾ",
+        "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ",
+        "ਦਰਬਾਰਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਅਕਾਲੀ ਦਲ ਨੇ ਚੋਣਾਂ ਦਾ ਬਾਈਕਾਟ ਕੀਤਾ। ਕਾਂਗਰਸ ਦੀ ਨਵੀਂ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਬੇਅੰਤ ਸਿੰਘ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 192,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-703"
+    ],
+    "aliases": [
+      "GAP-703"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who immediately succeeded Beant Singh after his assassination in 1995?",
+      "options": [
+        "Parkash Singh Badal",
+        "Rajinder Kaur Bhattal",
+        "Amarinder Singh",
+        "Harcharan Singh Brar"
+      ],
+      "explanation": "Brar took office first. Bhattal succeeded him in November 1996."
+    },
+    "hi": {
+      "stem": "1995 में बेअंत सिंह की हत्या के तुरंत बाद पंजाब के मुख्यमंत्री कौन बने?",
+      "options": [
+        "प्रकाश सिंह बादल",
+        "राजिंदर कौर भट्ठल",
+        "अमरिंदर सिंह",
+        "हरचरण सिंह बराड़"
+      ],
+      "explanation": "पहले बराड़ ने पद सँभाला। नवंबर 1996 में भट्ठल उनकी जगह मुख्यमंत्री बनीं।"
+    },
+    "pa": {
+      "stem": "1995 ਵਿੱਚ ਬੇਅੰਤ ਸਿੰਘ ਦੇ ਕਤਲ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ",
+        "ਰਾਜਿੰਦਰ ਕੌਰ ਭੱਠਲ",
+        "ਅਮਰਿੰਦਰ ਸਿੰਘ",
+        "ਹਰਚਰਨ ਸਿੰਘ ਬਰਾੜ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਬਰਾੜ ਨੇ ਅਹੁਦਾ ਸੰਭਾਲਿਆ। ਨਵੰਬਰ 1996 ਵਿੱਚ ਭੱਠਲ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 193,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-704"
+    ],
+    "aliases": [
+      "GAP-704"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was the first woman to serve as Chief Minister of Punjab?",
+      "options": [
+        "Preneet Kaur",
+        "Harsimrat Kaur Badal",
+        "Rajinder Kaur Bhattal",
+        "Surjit Kaur Barnala"
+      ],
+      "explanation": "Bhattal headed the Punjab government from November 1996 to February 1997."
+    },
+    "hi": {
+      "stem": "पंजाब की पहली महिला मुख्यमंत्री कौन थीं?",
+      "options": [
+        "परनीत कौर",
+        "हरसिमरत कौर बादल",
+        "राजिंदर कौर भट्ठल",
+        "सुरजीत कौर बरनाला"
+      ],
+      "explanation": "भट्ठल नवंबर 1996 से फरवरी 1997 तक पंजाब की मुख्यमंत्री रहीं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਪਹਿਲੀ ਮਹਿਲਾ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਪ੍ਰਨੀਤ ਕੌਰ",
+        "ਹਰਸਿਮਰਤ ਕੌਰ ਬਾਦਲ",
+        "ਰਾਜਿੰਦਰ ਕੌਰ ਭੱਠਲ",
+        "ਸੁਰਜੀਤ ਕੌਰ ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਭੱਠਲ ਨਵੰਬਰ 1996 ਤੋਂ ਫ਼ਰਵਰੀ 1997 ਤੱਕ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 194,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-705"
+    ],
+    "aliases": [
+      "GAP-705"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which party partnered the Shiromani Akali Dal in the Punjab government formed in 1997?",
+      "options": [
+        "Janata Dal",
+        "Bharatiya Janata Party",
+        "Communist Party of India",
+        "Bahujan Samaj Party"
+      ],
+      "explanation": "The Akali Dal and BJP formed the government under Parkash Singh Badal."
+    },
+    "hi": {
+      "stem": "1997 में पंजाब की सरकार में शिरोमणि अकाली दल की साझेदार कौन सी पार्टी थी?",
+      "options": [
+        "जनता दल",
+        "भारतीय जनता पार्टी",
+        "भारतीय कम्युनिस्ट पार्टी",
+        "बहुजन समाज पार्टी"
+      ],
+      "explanation": "अकाली दल और भाजपा ने प्रकाश सिंह बादल के नेतृत्व में सरकार बनाई।"
+    },
+    "pa": {
+      "stem": "1997 ਵਿੱਚ ਪੰਜਾਬ ਸਰਕਾਰ ਵਿੱਚ ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਦੀ ਭਾਈਵਾਲ ਕਿਹੜੀ ਪਾਰਟੀ ਸੀ?",
+      "options": [
+        "ਜਨਤਾ ਦਲ",
+        "ਭਾਰਤੀ ਜਨਤਾ ਪਾਰਟੀ",
+        "ਭਾਰਤੀ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ",
+        "ਬਹੁਜਨ ਸਮਾਜ ਪਾਰਟੀ"
+      ],
+      "explanation": "ਅਕਾਲੀ ਦਲ ਅਤੇ ਭਾਜਪਾ ਨੇ ਪ੍ਰਕਾਸ਼ ਸਿੰਘ ਬਾਦਲ ਦੀ ਅਗਵਾਈ ਹੇਠ ਸਰਕਾਰ ਬਣਾਈ।"
+    }
+  },
+  {
+    "id": 195,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-706"
+    ],
+    "aliases": [
+      "GAP-706"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which election returned Punjab’s ruling Akali Dal–BJP alliance for a second consecutive term?",
+      "options": [
+        "2012",
+        "2002",
+        "2007",
+        "2017"
+      ],
+      "explanation": "The alliance took office in 2007 and retained power in 2012, governing until 2017."
+    },
+    "hi": {
+      "stem": "किस चुनाव में पंजाब का सत्तारूढ़ अकाली दल–भाजपा गठबंधन लगातार दूसरी बार जीता?",
+      "options": [
+        "2012",
+        "2002",
+        "2007",
+        "2017"
+      ],
+      "explanation": "गठबंधन 2007 में सत्ता में आया और 2012 में फिर जीता। इसकी सरकार 2017 तक रही।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀਆਂ ਚੋਣਾਂ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਸੱਤਾਧਾਰੀ ਅਕਾਲੀ ਦਲ–ਭਾਜਪਾ ਗੱਠਜੋੜ ਲਗਾਤਾਰ ਦੂਜੀ ਵਾਰ ਜਿੱਤਿਆ?",
+      "options": [
+        "2012",
+        "2002",
+        "2007",
+        "2017"
+      ],
+      "explanation": "ਗੱਠਜੋੜ 2007 ਵਿੱਚ ਸੱਤਾ ਵਿੱਚ ਆਇਆ ਅਤੇ 2012 ਵਿੱਚ ਮੁੜ ਜਿੱਤਿਆ। ਇਸ ਦੀ ਸਰਕਾਰ 2017 ਤੱਕ ਰਹੀ।"
+    }
+  },
+  {
+    "id": 196,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-707"
+    ],
+    "aliases": [
+      "GAP-707"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who succeeded Captain Amarinder Singh as Punjab Chief Minister in September 2021?",
+      "options": [
+        "Navjot Singh Sidhu",
+        "Bhagwant Mann",
+        "Sukhjinder Singh Randhawa",
+        "Charanjit Singh Channi"
+      ],
+      "explanation": "Channi served from September 2021 until Mann took office in March 2022."
+    },
+    "hi": {
+      "stem": "सितंबर 2021 में कैप्टन अमरिंदर सिंह के बाद पंजाब के मुख्यमंत्री कौन बने?",
+      "options": [
+        "नवजोत सिंह सिद्धू",
+        "भगवंत मान",
+        "सुखजिंदर सिंह रंधावा",
+        "चरणजीत सिंह चन्नी"
+      ],
+      "explanation": "चन्नी सितंबर 2021 से मार्च 2022 में मान के पद सँभालने तक मुख्यमंत्री रहे।"
+    },
+    "pa": {
+      "stem": "ਸਤੰਬਰ 2021 ਵਿੱਚ ਕੈਪਟਨ ਅਮਰਿੰਦਰ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਨਵਜੋਤ ਸਿੰਘ ਸਿੱਧੂ",
+        "ਭਗਵੰਤ ਮਾਨ",
+        "ਸੁਖਜਿੰਦਰ ਸਿੰਘ ਰੰਧਾਵਾ",
+        "ਚਰਨਜੀਤ ਸਿੰਘ ਚੰਨੀ"
+      ],
+      "explanation": "ਚੰਨੀ ਸਤੰਬਰ 2021 ਤੋਂ ਮਾਰਚ 2022 ਵਿੱਚ ਮਾਨ ਦੇ ਅਹੁਦਾ ਸੰਭਾਲਣ ਤੱਕ ਮੁੱਖ ਮੰਤਰੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 197,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-708"
+    ],
+    "aliases": [
+      "GAP-708"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many seats did the Aam Aadmi Party win in the 2022 Punjab Assembly election?",
+      "options": [
+        "68",
+        "85",
+        "92",
+        "77"
+      ],
+      "explanation": "The party won 92 of the 117 seats. Congress finished second with 18."
+    },
+    "hi": {
+      "stem": "2022 के पंजाब विधानसभा चुनाव में आम आदमी पार्टी ने कितनी सीटें जीतीं?",
+      "options": [
+        "68",
+        "85",
+        "92",
+        "77"
+      ],
+      "explanation": "पार्टी ने 117 में से 92 सीटें जीतीं। कांग्रेस 18 सीटों के साथ दूसरे स्थान पर रही।"
+    },
+    "pa": {
+      "stem": "2022 ਦੀਆਂ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਵਿੱਚ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਨੇ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਜਿੱਤੀਆਂ?",
+      "options": [
+        "68",
+        "85",
+        "92",
+        "77"
+      ],
+      "explanation": "ਪਾਰਟੀ ਨੇ 117 ਵਿੱਚੋਂ 92 ਸੀਟਾਂ ਜਿੱਤੀਆਂ। ਕਾਂਗਰਸ 18 ਸੀਟਾਂ ਨਾਲ ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਰਹੀ।"
+    }
+  },
+  {
+    "id": 198,
+    "ql": 125,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-709"
+    ],
+    "aliases": [
+      "GAP-709"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Bhagwant Mann take oath as Punjab Chief Minister in March 2022?",
+      "options": [
+        "Dhuri",
+        "Khatkar Kalan",
+        "Chandigarh",
+        "Sangrur"
+      ],
+      "explanation": "The ceremony took place at Khatkar Kalan, Bhagat Singh’s ancestral village."
+    },
+    "hi": {
+      "stem": "मार्च 2022 में भगवंत मान ने पंजाब के मुख्यमंत्री की शपथ कहाँ ली?",
+      "options": [
+        "धूरी",
+        "खटकड़ कलाँ",
+        "चंडीगढ़",
+        "संगरूर"
+      ],
+      "explanation": "शपथ समारोह भगत सिंह के पैतृक गाँव खटकड़ कलाँ में हुआ।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 2022 ਵਿੱਚ ਭਗਵੰਤ ਮਾਨ ਨੇ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਵਜੋਂ ਕਿੱਥੇ ਸਹੁੰ ਚੁੱਕੀ?",
+      "options": [
+        "ਧੂਰੀ",
+        "ਖਟਕੜ ਕਲਾਂ",
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਸੰਗਰੂਰ"
+      ],
+      "explanation": "ਸਹੁੰ ਚੁੱਕ ਸਮਾਗਮ ਭਗਤ ਸਿੰਘ ਦੇ ਜੱਦੀ ਪਿੰਡ ਖਟਕੜ ਕਲਾਂ ਵਿੱਚ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "AWARD"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did the Punjab Boundary Commission hold public sittings in July 1947?",
+      "options": [
+        "Delhi",
+        "Lahore",
+        "Shimla",
+        "Amritsar"
+      ],
+      "explanation": "The hearings took place in Lahore from 21 to 31 July, with a break on 27 July. The award was published in August."
+    },
+    "hi": {
+      "stem": "जुलाई 1947 में पंजाब सीमा आयोग की सार्वजनिक सुनवाई कहाँ हुई?",
+      "options": [
+        "दिल्ली",
+        "लाहौर",
+        "शिमला",
+        "अमृतसर"
+      ],
+      "explanation": "लाहौर में सुनवाई 21 से 31 जुलाई तक हुई। 27 जुलाई को अवकाश था। निर्णय अगस्त में प्रकाशित हुआ।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1947 ਵਿੱਚ ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਦੀ ਜਨਤਕ ਸੁਣਵਾਈ ਕਿੱਥੇ ਹੋਈ?",
+      "options": [
+        "ਦਿੱਲੀ",
+        "ਲਾਹੌਰ",
+        "ਸ਼ਿਮਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਵਿੱਚ ਸੁਣਵਾਈ 21 ਤੋਂ 31 ਜੁਲਾਈ ਤੱਕ ਹੋਈ। 27 ਜੁਲਾਈ ਨੂੰ ਛੁੱਟੀ ਸੀ। ਫ਼ੈਸਲਾ ਅਗਸਤ ਵਿੱਚ ਛਪਿਆ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "AWARD"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which tehsil of undivided Gurdaspur district went to West Punjab in 1947?",
+      "options": [
+        "Batala",
+        "Gurdaspur",
+        "Pathankot",
+        "Shakargarh"
+      ],
+      "explanation": "Shakargarh went to Pakistan. Batala, Gurdaspur and Pathankot remained on the Indian side."
+    },
+    "hi": {
+      "stem": "1947 में अविभाजित गुरदासपुर ज़िले की कौन सी तहसील पश्चिमी पंजाब में गई?",
+      "options": [
+        "बटाला",
+        "गुरदासपुर",
+        "पठानकोट",
+        "शकरगढ़"
+      ],
+      "explanation": "शकरगढ़ पाकिस्तान में गया। बटाला, गुरदासपुर और पठानकोट भारत में रहे।"
+    },
+    "pa": {
+      "stem": "1947 ਵਿੱਚ ਅਣਵੰਡੇ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਕਿਹੜੀ ਤਹਿਸੀਲ ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਗਈ?",
+      "options": [
+        "ਬਟਾਲਾ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਸ਼ਕਰਗੜ੍ਹ"
+      ],
+      "explanation": "ਸ਼ਕਰਗੜ੍ਹ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਗਿਆ। ਬਟਾਲਾ, ਗੁਰਦਾਸਪੁਰ ਤੇ ਪਠਾਨਕੋਟ ਭਾਰਤ ਵਿੱਚ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 119,
+    "difficulty": "Medium",
+    "sources": [
+      "AWARD"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In the Punjab Boundary Award, which river did the boundary follow immediately after the confluence with the Ujh?",
+      "options": [
+        "Sutlej",
+        "Ravi",
+        "Beas",
+        "Chenab"
+      ],
+      "explanation": "The line followed the Ujh to its junction with the Ravi. It then followed the Ravi between Gurdaspur and Shakargarh tehsils."
+    },
+    "hi": {
+      "stem": "पंजाब सीमा निर्णय में उज्ज के संगम के तुरंत बाद सीमा किस नदी के साथ चली?",
+      "options": [
+        "सतलुज",
+        "रावी",
+        "ब्यास",
+        "चिनाब"
+      ],
+      "explanation": "रेखा उज्ज से रावी के संगम तक गई। आगे गुरदासपुर और शकरगढ़ तहसीलों के बीच सीमा रावी के साथ चली।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਹੱਦਬੰਦੀ ਦੇ ਫ਼ੈਸਲੇ ਅਨੁਸਾਰ ਉੱਜ ਦੇ ਸੰਗਮ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਹੱਦ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਨਾਲ ਚੱਲੀ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ",
+        "ਝਨਾਂ"
+      ],
+      "explanation": "ਹੱਦ ਉੱਜ ਦੇ ਨਾਲ ਰਾਵੀ ਦੇ ਸੰਗਮ ਤੱਕ ਗਈ। ਅੱਗੇ ਗੁਰਦਾਸਪੁਰ ਤੇ ਸ਼ਕਰਗੜ੍ਹ ਤਹਿਸੀਲਾਂ ਵਿਚਕਾਰ ਹੱਦ ਰਾਵੀ ਦੇ ਨਾਲ ਚੱਲੀ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "CITY"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which sector did Le Corbusier describe as the heart of Chandigarh?",
+      "options": [
+        "26",
+        "1",
+        "17",
+        "22"
+      ],
+      "explanation": "Sector 17 is the City Centre. Sector 1 houses the Capitol Complex, described as the head."
+    },
+    "hi": {
+      "stem": "ले कोर्बुज़िए ने चंडीगढ़ के किस सेक्टर को शहर का हृदय माना?",
+      "options": [
+        "26",
+        "1",
+        "17",
+        "22"
+      ],
+      "explanation": "सेक्टर 17 नगर केंद्र है। सेक्टर 1 के कैपिटल कॉम्प्लेक्स को शहर का सिर कहा गया।"
+    },
+    "pa": {
+      "stem": "ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਕਿਹੜੇ ਸੈਕਟਰ ਨੂੰ ਸ਼ਹਿਰ ਦਾ ਦਿਲ ਮੰਨਿਆ?",
+      "options": [
+        "26",
+        "1",
+        "17",
+        "22"
+      ],
+      "explanation": "ਸੈਕਟਰ 17 ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ ਹੈ। ਸੈਕਟਰ 1 ਦੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਨੂੰ ਸ਼ਹਿਰ ਦਾ ਸਿਰ ਕਿਹਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 120,
+    "difficulty": "Medium",
+    "sources": [
+      "CITY"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What did the seven Vs in Chandigarh’s original master plan classify?",
+      "options": [
+        "City Centre",
+        "Road network",
+        "Industrial Area",
+        "Leisure Valley"
+      ],
+      "explanation": "The seven Vs organised roads by function. Le Corbusier compared this network to the circulatory system."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ की मूल योजना में सात वी किसके वर्गीकरण के लिए थे?",
+      "options": [
+        "नगर केंद्र",
+        "सड़क तंत्र",
+        "औद्योगिक क्षेत्र",
+        "लेज़र वैली"
+      ],
+      "explanation": "सात वी में सड़कों को काम के अनुसार बाँटा गया। ले कोर्बुज़िए ने इसकी तुलना रक्त संचार तंत्र से की।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦੀ ਮੁੱਢਲੀ ਯੋਜਨਾ ਵਿੱਚ ਸੱਤ ਵੀ ਕਿਸ ਦੀ ਵੰਡ ਲਈ ਸਨ?",
+      "options": [
+        "ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ",
+        "ਸੜਕਾਂ ਦਾ ਜਾਲ",
+        "ਸਨਅਤੀ ਇਲਾਕਾ",
+        "ਲੈਜ਼ਰ ਵੈਲੀ"
+      ],
+      "explanation": "ਸੱਤ ਵੀ ਵਿੱਚ ਸੜਕਾਂ ਦੀ ਵੰਡ ਕੰਮ ਅਨੁਸਾਰ ਕੀਤੀ ਗਈ। ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਇਸ ਦੀ ਤੁਲਨਾ ਖ਼ੂਨ ਦੇ ਗੇੜ ਨਾਲ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who was named the first Uprajpramukh of PEPSU?",
+      "options": [
+        "Jagatjit Singh",
+        "Yadavindra Singh",
+        "Gian Singh Rarewala",
+        "Raghbir Singh"
+      ],
+      "explanation": "Jagatjit Singh of Kapurthala was Uprajpramukh. Yadavindra Singh of Patiala held the office of Rajpramukh."
+    },
+    "hi": {
+      "stem": "पैप्सू के पहले उपराजप्रमुख कौन बनाए गए?",
+      "options": [
+        "जगतजीत सिंह",
+        "यादविंद्र सिंह",
+        "ज्ञान सिंह राड़ेवाला",
+        "रघबीर सिंह"
+      ],
+      "explanation": "कपूरथला के जगतजीत सिंह उपराजप्रमुख थे। पटियाला के यादविंदर सिंह राजप्रमुख थे।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੇ ਪਹਿਲੇ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਜਗਤਜੀਤ ਸਿੰਘ",
+        "ਯਾਦਵਿੰਦਰ ਸਿੰਘ",
+        "ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ",
+        "ਰਘਬੀਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਕਪੂਰਥਲਾ ਦੇ ਜਗਤਜੀਤ ਸਿੰਘ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ ਸਨ। ਪਟਿਆਲਾ ਦੇ ਯਾਦਵਿੰਦਰ ਸਿੰਘ ਰਾਜਪ੍ਰਮੁੱਖ ਸਨ।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was Deputy Chief Minister in Raghbir Singh’s PEPSU ministry formed in May 1951?",
+      "options": [
+        "Hukam Singh",
+        "Gian Singh Rarewala",
+        "Brish Bhan",
+        "Raghbir Singh"
+      ],
+      "explanation": "Brish Bhan became Deputy Chief Minister under Raghbir Singh. Rarewala headed a different government in 1952."
+    },
+    "hi": {
+      "stem": "मई 1951 में बनी रघबीर सिंह की पैप्सू सरकार में उपमुख्यमंत्री कौन थे?",
+      "options": [
+        "हुकम सिंह",
+        "ज्ञान सिंह राड़ेवाला",
+        "बृश भान",
+        "रघबीर सिंह"
+      ],
+      "explanation": "रघबीर सिंह की सरकार में बृश भान उपमुख्यमंत्री बने। 1952 की अलग सरकार के मुखिया राड़ेवाला थे।"
+    },
+    "pa": {
+      "stem": "ਮਈ 1951 ਵਿੱਚ ਬਣੀ ਰਘਬੀਰ ਸਿੰਘ ਦੀ ਪੈਪਸੂ ਸਰਕਾਰ ਵਿੱਚ ਉਪ ਮੁੱਖ ਮੰਤਰੀ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਹੁਕਮ ਸਿੰਘ",
+        "ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ",
+        "ਬ੍ਰਿਸ਼ ਭਾਨ",
+        "ਰਘਬੀਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਰਘਬੀਰ ਸਿੰਘ ਦੀ ਸਰਕਾਰ ਵਿੱਚ ਬ੍ਰਿਸ਼ ਭਾਨ ਉਪ ਮੁੱਖ ਮੰਤਰੀ ਬਣੇ। 1952 ਦੀ ਦੂਜੀ ਸਰਕਾਰ ਦੇ ਮੁਖੀ ਰਾੜੇਵਾਲਾ ਸਨ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 121,
+    "difficulty": "Medium",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which of these was a district of PEPSU even though it was not one of the eight founding princely states?",
+      "options": [
+        "Gurdaspur",
+        "Hoshiarpur",
+        "Ambala",
+        "Mahendragarh"
+      ],
+      "explanation": "Mahendragarh was an administrative district of PEPSU. The names of its districts differed from the list of princely states."
+    },
+    "hi": {
+      "stem": "इनमें से कौन सा पैप्सू का ज़िला था लेकिन आठ संस्थापक रियासतों में शामिल नहीं था?",
+      "options": [
+        "गुरदासपुर",
+        "होशियारपुर",
+        "अंबाला",
+        "महेंद्रगढ़"
+      ],
+      "explanation": "महेंद्रगढ़ पैप्सू का प्रशासनिक ज़िला था। ज़िलों की सूची और रियासतों की सूची अलग थीं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੈਪਸੂ ਦਾ ਜ਼ਿਲ੍ਹਾ ਸੀ ਪਰ ਅੱਠ ਬਾਨੀ ਰਿਆਸਤਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਸੀ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਅੰਬਾਲਾ",
+        "ਮਹਿੰਦਰਗੜ੍ਹ"
+      ],
+      "explanation": "ਮਹਿੰਦਰਗੜ੍ਹ ਪੈਪਸੂ ਦਾ ਪ੍ਰਬੰਧਕੀ ਜ਼ਿਲ੍ਹਾ ਸੀ। ਜ਼ਿਲ੍ਹਿਆਂ ਤੇ ਰਿਆਸਤਾਂ ਦੀਆਂ ਸੂਚੀਆਂ ਵੱਖ ਸਨ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT56"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which section of the States Reorganisation Act, 1956 formed the new Punjab State?",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "12"
+      ],
+      "explanation": "Section 11 combined the territories of the existing Punjab and PEPSU. Section 12 dealt with the First Schedule of the Constitution."
+    },
+    "hi": {
+      "stem": "राज्य पुनर्गठन अधिनियम, 1956 की किस धारा से नया पंजाब राज्य बना?",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "12"
+      ],
+      "explanation": "धारा 11 ने तत्कालीन पंजाब और पैप्सू के क्षेत्र मिलाए। धारा 12 संविधान की पहली अनुसूची के संशोधन से संबंधित थी।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956 ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਨਾਲ ਨਵਾਂ ਪੰਜਾਬ ਰਾਜ ਬਣਿਆ?",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "12"
+      ],
+      "explanation": "ਧਾਰਾ 11 ਨੇ ਉਸ ਵੇਲੇ ਦੇ ਪੰਜਾਬ ਤੇ ਪੈਪਸੂ ਦੇ ਇਲਾਕੇ ਮਿਲਾਏ। ਧਾਰਾ 12 ਸੰਵਿਧਾਨ ਦੀ ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਸੋਧ ਬਾਰੇ ਸੀ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT56"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many sitting Rajya Sabha members from Punjab and PEPSU together continued to represent the new Punjab in 1956?",
+      "options": [
+        "11",
+        "8",
+        "10",
+        "13"
+      ],
+      "explanation": "Section 24(6) carried all eleven sitting members over to the eleven seats allotted to the new state."
+    },
+    "hi": {
+      "stem": "1956 में पंजाब और पैप्सू के कुल कितने मौजूदा राज्यसभा सदस्य नए पंजाब के प्रतिनिधि बने रहे?",
+      "options": [
+        "11",
+        "8",
+        "10",
+        "13"
+      ],
+      "explanation": "धारा 24(6) के अनुसार सभी ग्यारह मौजूदा सदस्य नए राज्य की ग्यारह सीटों पर निर्वाचित माने गए।"
+    },
+    "pa": {
+      "stem": "1956 ਵਿੱਚ ਪੰਜਾਬ ਤੇ ਪੈਪਸੂ ਦੇ ਕੁੱਲ ਕਿੰਨੇ ਮੌਜੂਦਾ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਨਵੇਂ ਪੰਜਾਬ ਦੇ ਨੁਮਾਇੰਦੇ ਬਣੇ ਰਹੇ?",
+      "options": [
+        "11",
+        "8",
+        "10",
+        "13"
+      ],
+      "explanation": "ਧਾਰਾ 24(6) ਅਨੁਸਾਰ ਸਾਰੇ ਗਿਆਰਾਂ ਮੌਜੂਦਾ ਮੈਂਬਰ ਨਵੇਂ ਰਾਜ ਦੀਆਂ ਗਿਆਰਾਂ ਸੀਟਾਂ ਲਈ ਚੁਣੇ ਹੋਏ ਮੰਨੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 122,
+    "difficulty": "Medium",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "When was the States Reorganisation Commission whose recommendations preceded the PEPSU merger appointed?",
+      "options": [
+        "1956",
+        "1963",
+        "1953",
+        "1948"
+      ],
+      "explanation": "The commission was appointed in 1953. Its recommendations preceded the legislation of 1956."
+    },
+    "hi": {
+      "stem": "पैप्सू के विलय से पहले सिफ़ारिशें देने वाला राज्य पुनर्गठन आयोग किस वर्ष नियुक्त हुआ?",
+      "options": [
+        "1956",
+        "1963",
+        "1953",
+        "1948"
+      ],
+      "explanation": "आयोग 1953 में बना। उसकी सिफ़ारिशों के बाद 1956 में पुनर्गठन का कानून आया।"
+    },
+    "pa": {
+      "stem": "ਪੈਪਸੂ ਦੇ ਰਲੇਵੇਂ ਤੋਂ ਪਹਿਲਾਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਦੇਣ ਵਾਲਾ ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?",
+      "options": [
+        "1956",
+        "1963",
+        "1953",
+        "1948"
+      ],
+      "explanation": "ਕਮਿਸ਼ਨ 1953 ਵਿੱਚ ਬਣਿਆ। ਇਸ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਮਗਰੋਂ 1956 ਵਿੱਚ ਪੁਨਰਗਠਨ ਦਾ ਕਾਨੂੰਨ ਆਇਆ।"
+    }
+  },
+  {
+    "id": 312,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which section of the Punjab Reorganisation Act established the common High Court for Punjab, Haryana and Chandigarh?",
+      "options": [
+        "29",
+        "20",
+        "36",
+        "38"
+      ],
+      "explanation": "Section 29 established the common court. Section 36 dealt with its principal seat and other places of sitting."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम की किस धारा ने पंजाब, हरियाणा और चंडीगढ़ के लिए साझा उच्च न्यायालय बनाया?",
+      "options": [
+        "29",
+        "20",
+        "36",
+        "38"
+      ],
+      "explanation": "धारा 29 ने साझा उच्च न्यायालय बनाया। धारा 36 उसके मुख्य स्थान और अन्य बैठक स्थलों के बारे में थी।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਨੇ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਤੇ ਚੰਡੀਗੜ੍ਹ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਈ?",
+      "options": [
+        "29",
+        "20",
+        "36",
+        "38"
+      ],
+      "explanation": "ਧਾਰਾ 29 ਨੇ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਈ। ਧਾਰਾ 36 ਇਸ ਦੇ ਮੁੱਖ ਤੇ ਹੋਰ ਬੈਠਕ ਸਥਾਨਾਂ ਬਾਰੇ ਸੀ।"
+    }
+  },
+  {
+    "id": 313,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which state’s Legislative Council was expressly dealt with in Section 20 of the 1966 Act?",
+      "options": [
+        "Himachal Pradesh",
+        "Haryana",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "explanation": "Section 20 concerned the Punjab Legislative Council. Section 16 dealt with the term of Haryana’s Legislative Assembly."
+    },
+    "hi": {
+      "stem": "1966 के पंजाब पुनर्गठन अधिनियम की धारा 20 किस राज्य की विधान परिषद के बारे में थी?",
+      "options": [
+        "हिमाचल प्रदेश",
+        "हरियाणा",
+        "राजस्थान",
+        "पंजाब"
+      ],
+      "explanation": "धारा 20 पंजाब विधान परिषद के बारे में थी। धारा 16 हरियाणा विधानसभा के कार्यकाल से संबंधित थी।"
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਦੀ ਧਾਰਾ 20 ਕਿਹੜੇ ਰਾਜ ਦੀ ਵਿਧਾਨ ਪ੍ਰੀਸ਼ਦ ਬਾਰੇ ਸੀ?",
+      "options": [
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਹਰਿਆਣਾ",
+        "ਰਾਜਸਥਾਨ",
+        "ਪੰਜਾਬ"
+      ],
+      "explanation": "ਧਾਰਾ 20 ਪੰਜਾਬ ਵਿਧਾਨ ਪ੍ਰੀਸ਼ਦ ਬਾਰੇ ਸੀ। ਧਾਰਾ 16 ਹਰਿਆਣਾ ਵਿਧਾਨ ਸਭਾ ਦੀ ਮਿਆਦ ਬਾਰੇ ਸੀ।"
+    }
+  },
+  {
+    "id": 314,
+    "ql": 123,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which section of the 1966 Act specifically provided for the Bhakra Management Board?",
+      "options": [
+        "76",
+        "80",
+        "79",
+        "78"
+      ],
+      "explanation": "Section 79 concerns the Board. Section 78 deals with rights and liabilities relating to the Bhakra-Nangal and Beas projects."
+    },
+    "hi": {
+      "stem": "1966 के पंजाब पुनर्गठन अधिनियम की किस धारा में भाखड़ा प्रबंध बोर्ड का विशेष प्रावधान था?",
+      "options": [
+        "76",
+        "80",
+        "79",
+        "78"
+      ],
+      "explanation": "धारा 79 बोर्ड के बारे में है। धारा 78 भाखड़ा-नंगल और ब्यास परियोजनाओं के अधिकारों और देनदारियों से संबंधित है।"
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਵਿੱਚ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਦੀ ਖ਼ਾਸ ਵਿਵਸਥਾ ਸੀ?",
+      "options": [
+        "76",
+        "80",
+        "79",
+        "78"
+      ],
+      "explanation": "ਧਾਰਾ 79 ਬੋਰਡ ਬਾਰੇ ਹੈ। ਧਾਰਾ 78 ਭਾਖੜਾ-ਨੰਗਲ ਤੇ ਬਿਆਸ ਪ੍ਰਾਜੈਕਟਾਂ ਦੇ ਹੱਕਾਂ ਤੇ ਦੇਣਦਾਰੀਆਂ ਬਾਰੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 315,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which two kanungo circles supplied the specified areas for Chandigarh under Section 4 of the 1966 Act?",
+      "options": [
+        "Manimajra and Pinjore",
+        "Una and Pinjore",
+        "Manauli and Una",
+        "Manimajra and Manauli"
+      ],
+      "explanation": "The Second Schedule specified parts of Manimajra and Manauli. Both were in Kharar tehsil of Ambala district."
+    },
+    "hi": {
+      "stem": "1966 के अधिनियम की धारा 4 में चंडीगढ़ के लिए किन दो कानूनगो हलकों के चुनिंदा क्षेत्र लिए गए?",
+      "options": [
+        "मनीमाजरा और पिंजौर",
+        "ऊना और पिंजौर",
+        "मनौली और ऊना",
+        "मनीमाजरा और मनौली"
+      ],
+      "explanation": "दूसरी अनुसूची में मनीमाजरा और मनौली के हिस्से दिए गए। दोनों अंबाला ज़िले की खरड़ तहसील में थे।"
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਐਕਟ ਦੀ ਧਾਰਾ 4 ਹੇਠ ਚੰਡੀਗੜ੍ਹ ਲਈ ਕਿਹੜੇ ਦੋ ਕਾਨੂੰਗੋ ਹਲਕਿਆਂ ਦੇ ਚੁਣੇ ਹੋਏ ਇਲਾਕੇ ਲਏ ਗਏ?",
+      "options": [
+        "ਮਨੀਮਾਜਰਾ ਤੇ ਪਿੰਜੌਰ",
+        "ਊਨਾ ਤੇ ਪਿੰਜੌਰ",
+        "ਮਨੌਲੀ ਤੇ ਊਨਾ",
+        "ਮਨੀਮਾਜਰਾ ਤੇ ਮਨੌਲੀ"
+      ],
+      "explanation": "ਦੂਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਮਨੀਮਾਜਰਾ ਤੇ ਮਨੌਲੀ ਦੇ ਹਿੱਸੇ ਦੱਸੇ ਗਏ। ਦੋਵੇਂ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਖਰੜ ਤਹਿਸੀਲ ਵਿੱਚ ਸਨ।"
+    }
+  },
+  {
+    "id": 316,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Immediately after the 1966 transfer, in which district was Nalagarh tehsil included?",
+      "options": [
+        "Shimla",
+        "Kangra",
+        "Chamba",
+        "Kullu"
+      ],
+      "explanation": "Section 5(2) placed Nalagarh in Shimla district. It had been part of Ambala district in Punjab."
+    },
+    "hi": {
+      "stem": "1966 के हस्तांतरण के तुरंत बाद नालागढ़ तहसील किस ज़िले में रखी गई?",
+      "options": [
+        "शिमला",
+        "कांगड़ा",
+        "चंबा",
+        "कुल्लू"
+      ],
+      "explanation": "धारा 5(2) ने नालागढ़ को शिमला ज़िले में रखा। पहले यह पंजाब के अंबाला ज़िले में था।"
+    },
+    "pa": {
+      "stem": "1966 ਦੀ ਤਬਦੀਲੀ ਵੇਲੇ ਨਾਲਾਗੜ੍ਹ ਤਹਿਸੀਲ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀ ਗਈ?",
+      "options": [
+        "ਸ਼ਿਮਲਾ",
+        "ਕਾਂਗੜਾ",
+        "ਚੰਬਾ",
+        "ਕੁੱਲੂ"
+      ],
+      "explanation": "ਧਾਰਾ 5(2) ਨੇ ਨਾਲਾਗੜ੍ਹ ਨੂੰ ਸ਼ਿਮਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਰੱਖਿਆ। ਪਹਿਲਾਂ ਇਹ ਪੰਜਾਬ ਦੇ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 317,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "To which district were the transferred parts of Una tehsil assigned in 1966?",
+      "options": [
+        "Chamba",
+        "Kangra",
+        "Kullu",
+        "Shimla"
+      ],
+      "explanation": "They were assigned to Kangra district under Section 5(3). Before the transfer, Una tehsil belonged to Hoshiarpur."
+    },
+    "hi": {
+      "stem": "1966 में ऊना तहसील के हस्तांतरित भाग किस ज़िले में शामिल किए गए?",
+      "options": [
+        "चंबा",
+        "कांगड़ा",
+        "कुल्लू",
+        "शिमला"
+      ],
+      "explanation": "धारा 5(3) के तहत ये हिस्से कांगड़ा में गए। पहले ऊना तहसील होशियारपुर में थी।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਤਬਦੀਲ ਹੋਏ ਇਲਾਕੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ ਗਏ?",
+      "options": [
+        "ਚੰਬਾ",
+        "ਕਾਂਗੜਾ",
+        "ਕੁੱਲੂ",
+        "ਸ਼ਿਮਲਾ"
+      ],
+      "explanation": "ਧਾਰਾ 5(3) ਹੇਠ ਇਹ ਹਿੱਸੇ ਕਾਂਗੜੇ ਵਿੱਚ ਗਏ। ਪਹਿਲਾਂ ਊਨਾ ਤਹਿਸੀਲ ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 318,
+    "ql": 124,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Haryana district received the Pinjore kanungo circle in 1966?",
+      "options": [
+        "Karnal",
+        "Rohtak",
+        "Ambala",
+        "Jind"
+      ],
+      "explanation": "Pinjore became part of Naraingarh tehsil in Ambala district. Jind district was formed from Jind and Narwana tehsils."
+    },
+    "hi": {
+      "stem": "1966 में पिंजौर कानूनगो हलका हरियाणा के किस ज़िले में गया?",
+      "options": [
+        "करनाल",
+        "रोहतक",
+        "अंबाला",
+        "जींद"
+      ],
+      "explanation": "पिंजौर अंबाला ज़िले की नारायणगढ़ तहसील में गया। जींद ज़िला जींद और नरवाना तहसीलों से बना।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਪਿੰਜੌਰ ਕਾਨੂੰਗੋ ਹਲਕਾ ਹਰਿਆਣਾ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਗਿਆ?",
+      "options": [
+        "ਕਰਨਾਲ",
+        "ਰੋਹਤਕ",
+        "ਅੰਬਾਲਾ",
+        "ਜੀਂਦ"
+      ],
+      "explanation": "ਪਿੰਜੌਰ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਨਾਰਾਇਣਗੜ੍ਹ ਤਹਿਸੀਲ ਵਿੱਚ ਗਿਆ। ਜੀਂਦ ਜ਼ਿਲ੍ਹਾ ਜੀਂਦ ਤੇ ਨਰਵਾਣਾ ਤਹਿਸੀਲਾਂ ਤੋਂ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 319,
+    "ql": 125,
+    "difficulty": "Medium",
+    "sources": [
+      "BBMB"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which body handed the completed Beas project works to the Bhakra Management Board?",
+      "options": [
+        "Beas Construction Board",
+        "Punjab State Electricity Board",
+        "Central Water Commission",
+        "Bhakra Management Board"
+      ],
+      "explanation": "The works passed from the Beas Construction Board to the Bhakra Management Board. The latter became BBMB in 1976."
+    },
+    "hi": {
+      "stem": "ब्यास परियोजना के पूरे हुए काम किस संस्था से भाखड़ा प्रबंध बोर्ड को सौंपे गए?",
+      "options": [
+        "ब्यास निर्माण बोर्ड",
+        "पंजाब राज्य बिजली बोर्ड",
+        "केंद्रीय जल आयोग",
+        "भाखड़ा प्रबंध बोर्ड"
+      ],
+      "explanation": "काम ब्यास निर्माण बोर्ड से भाखड़ा प्रबंध बोर्ड को मिले। 1976 में इसका नाम बीबीएमबी हुआ।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਦੇ ਮੁਕੰਮਲ ਹੋਏ ਕੰਮ ਕਿਸ ਸੰਸਥਾ ਤੋਂ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੂੰ ਸੌਂਪੇ ਗਏ?",
+      "options": [
+        "ਬਿਆਸ ਉਸਾਰੀ ਬੋਰਡ",
+        "ਪੰਜਾਬ ਰਾਜ ਬਿਜਲੀ ਬੋਰਡ",
+        "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+        "ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ"
+      ],
+      "explanation": "ਕੰਮ ਬਿਆਸ ਉਸਾਰੀ ਬੋਰਡ ਤੋਂ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੂੰ ਮਿਲੇ। 1976 ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਬੀਬੀਐੱਮਬੀ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 119,
+    "difficulty": "Hard",
+    "sources": [
+      "AWARD"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the Punjab Boundary Commission of 1947 are correct?\n1. The commission was to identify contiguous Muslim and non-Muslim majority areas.\n2. Every district had to remain intact.\n3. The commission could take other factors into account.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The terms allowed other factors alongside contiguous majorities. Gurdaspur illustrates how the line could divide a district."
+    },
+    "hi": {
+      "stem": "1947 के पंजाब सीमा आयोग के बारे में कौन से कथन सही हैं?\n1. आयोग को मुस्लिम और गैर-मुस्लिम बहुमत वाले सटे हुए क्षेत्र पहचानने थे।\n2. हर ज़िले को अविभाजित रखना अनिवार्य था।\n3. आयोग अन्य पहलुओं पर भी विचार कर सकता था।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "बहुमत वाले सटे क्षेत्रों के साथ दूसरे पहलू भी विचारणीय थे। गुरदासपुर का विभाजन दिखाता है कि ज़िला बाँटा जा सकता था।"
+    },
+    "pa": {
+      "stem": "1947 ਦੇ ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਕਮਿਸ਼ਨ ਨੇ ਮੁਸਲਿਮ ਤੇ ਗ਼ੈਰ-ਮੁਸਲਿਮ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਨਾਲ ਲੱਗਦੇ ਇਲਾਕੇ ਪਛਾਣਨੇ ਸਨ।\n2. ਹਰੇਕ ਜ਼ਿਲ੍ਹੇ ਨੂੰ ਅਣਵੰਡਿਆ ਰੱਖਣਾ ਲਾਜ਼ਮੀ ਸੀ।\n3. ਕਮਿਸ਼ਨ ਹੋਰ ਪੱਖ ਵੀ ਵਿਚਾਰ ਸਕਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਨਾਲ ਲੱਗਦੇ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਇਲਾਕਿਆਂ ਦੇ ਨਾਲ ਹੋਰ ਪੱਖ ਵੀ ਵਿਚਾਰੇ ਜਾ ਸਕਦੇ ਸਨ। ਗੁਰਦਾਸਪੁਰ ਦੀ ਵੰਡ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਜ਼ਿਲ੍ਹਾ ਵੰਡਿਆ ਜਾ ਸਕਦਾ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 502,
+    "ql": 119,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1269",
+      "GAP-1270"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Equal physical areas could represent different numbers of standard acres.\n2. The percentage cut increased for larger claims.\n3. Each claimant lost the same fixed number of acres.",
+      "options": [
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Standard acres reflected productivity. Graded cuts varied with the size of the claim, so the deduction was not uniform."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. बराबर क्षेत्रफल की ज़मीन के मानक एकड़ अलग हो सकते थे।\n2. बड़े दावों पर कटौती का प्रतिशत बढ़ता था।\n3. हर दावेदार के एक समान निश्चित एकड़ काटे जाते थे।",
+      "options": [
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "मानक एकड़ में उपज क्षमता का ध्यान रखा गया। कटौती दावे के आकार पर निर्भर थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਬਰਾਬਰ ਰਕਬੇ ਵਾਲੀ ਜ਼ਮੀਨ ਦੇ ਮਿਆਰੀ ਏਕੜ ਵੱਖ ਹੋ ਸਕਦੇ ਸਨ।\n2. ਵੱਡੇ ਦਾਅਵਿਆਂ ਉੱਤੇ ਕਟੌਤੀ ਦੀ ਫ਼ੀਸਦੀ ਵਧਦੀ ਸੀ।\n3. ਹਰੇਕ ਦਾਅਵੇਦਾਰ ਦੇ ਇੱਕੋ ਜਿੰਨੇ ਏਕੜ ਕੱਟੇ ਜਾਂਦੇ ਸਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਮਿਆਰੀ ਏਕੜਾਂ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀ ਉਪਜਾਊ ਸ਼ਕਤੀ ਦਾ ਧਿਆਨ ਰੱਖਿਆ ਗਿਆ। ਕਟੌਤੀ ਦਾਅਵੇ ਦੇ ਆਕਾਰ ਅਨੁਸਾਰ ਹੁੰਦੀ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 503,
+    "ql": 119,
+    "difficulty": "Hard",
+    "sources": [
+      "AWARD",
+      "PEPSU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Boundary Award published\n2. High Court moves to Chandigarh\n3. Chandigarh foundation stone\n4. PEPSU inaugurated",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "1 → 4 → 2 → 3",
+        "3 → 4 → 1 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "Boundary Award published (1947) → PEPSU inaugurated (1948) → Chandigarh foundation stone (1952) → High Court moves to Chandigarh (1955)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. सीमा निर्णय का प्रकाशन\n2. उच्च न्यायालय का चंडीगढ़ स्थानांतरण\n3. चंडीगढ़ का शिलान्यास\n4. पैप्सू का उद्घाटन",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "1 → 4 → 2 → 3",
+        "3 → 4 → 1 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "सीमा निर्णय का प्रकाशन (1947) → पैप्सू का उद्घाटन (1948) → चंडीगढ़ का शिलान्यास (1952) → उच्च न्यायालय का चंडीगढ़ स्थानांतरण (1955)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਹੱਦਬੰਦੀ ਦੇ ਫ਼ੈਸਲੇ ਦਾ ਐਲਾਨ\n2. ਹਾਈ ਕੋਰਟ ਦਾ ਚੰਡੀਗੜ੍ਹ ਆਉਣਾ\n3. ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ\n4. ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "1 → 4 → 2 → 3",
+        "3 → 4 → 1 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "ਹੱਦਬੰਦੀ ਦੇ ਫ਼ੈਸਲੇ ਦਾ ਐਲਾਨ (1947) → ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ (1948) → ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ (1952) → ਹਾਈ ਕੋਰਟ ਦਾ ਚੰਡੀਗੜ੍ਹ ਆਉਣਾ (1955)."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 504,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "CITY"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match Chandigarh’s features with Le Corbusier’s comparison to the human body.\nA. Capitol Complex\nB. City Centre\nC. Leisure Valley\nD. Road network\n1. Circulatory system\n2. Lungs\n3. Head\n4. Heart",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Capitol Complex — Head; City Centre — Heart; Leisure Valley — Lungs; Road network — Circulatory system."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ की विशेषताओं को ले कोर्बुज़िए की मानव शरीर वाली उपमा से मिलाइए।\nA. कैपिटल कॉम्प्लेक्स\nB. नगर केंद्र\nC. लेज़र वैली\nD. सड़क तंत्र\n1. रक्त संचार तंत्र\n2. फेफड़े\n3. सिर\n4. हृदय",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "कैपिटल कॉम्प्लेक्स — सिर; नगर केंद्र — हृदय; लेज़र वैली — फेफड़े; सड़क तंत्र — रक्त संचार तंत्र."
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਥਾਵਾਂ ਤੇ ਪ੍ਰਬੰਧਾਂ ਦਾ ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਵੱਲੋਂ ਦਿੱਤੀਆਂ ਮਨੁੱਖੀ ਸਰੀਰ ਦੀਆਂ ਮਿਸਾਲਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ\nB. ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ\nC. ਲੈਜ਼ਰ ਵੈਲੀ\nD. ਸੜਕਾਂ ਦਾ ਜਾਲ\n1. ਖ਼ੂਨ ਦੇ ਗੇੜ ਦਾ ਪ੍ਰਬੰਧ\n2. ਫੇਫੜੇ\n3. ਸਿਰ\n4. ਦਿਲ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ — ਸਿਰ; ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ — ਦਿਲ; ਲੈਜ਼ਰ ਵੈਲੀ — ਫੇਫੜੇ; ਸੜਕਾਂ ਦਾ ਜਾਲ — ਖ਼ੂਨ ਦੇ ਗੇੜ ਦਾ ਪ੍ਰਬੰਧ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "CITY"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Chandigarh foundation stone\n2. Chandigarh inaugurated\n3. Capitol Complex listed by UNESCO\n4. Sukhna Lake created",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 4 → 2 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "Chandigarh foundation stone (1952) → Chandigarh inaugurated (1953) → Sukhna Lake created (1958) → Capitol Complex listed by UNESCO (2016)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. चंडीगढ़ का शिलान्यास\n2. चंडीगढ़ का उद्घाटन\n3. कैपिटल कॉम्प्लेक्स की यूनेस्को सूची में प्रविष्टि\n4. सुखना झील का निर्माण",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 4 → 2 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "चंडीगढ़ का शिलान्यास (1952) → चंडीगढ़ का उद्घाटन (1953) → सुखना झील का निर्माण (1958) → कैपिटल कॉम्प्लेक्स की यूनेस्को सूची में प्रविष्टि (2016)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ\n2. ਚੰਡੀਗੜ੍ਹ ਦਾ ਉਦਘਾਟਨ\n3. ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦਾ ਯੂਨੈਸਕੋ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣਾ\n4. ਸੁਖਨਾ ਝੀਲ ਬਣੀ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 4 → 2 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਨੀਂਹ ਪੱਥਰ (1952) → ਚੰਡੀਗੜ੍ਹ ਦਾ ਉਦਘਾਟਨ (1953) → ਸੁਖਨਾ ਝੀਲ ਬਣੀ (1958) → ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦਾ ਯੂਨੈਸਕੋ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣਾ (2016)."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 120,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-651",
+      "GAP-652"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Le Corbusier prepared the original fan-shaped layout.\n2. Albert Mayer worked with Matthew Nowicki.\n3. Le Corbusier’s team took over in 1951.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Mayer and Nowicki prepared the earlier plan. The team led by Le Corbusier revised it after taking over in 1951."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. मूल पंखे जैसी योजना ले कोर्बुज़िए ने बनाई।\n2. अल्बर्ट मेयर ने मैथ्यू नोविकी के साथ काम किया।\n3. ले कोर्बुज़िए की टीम ने 1951 में काम सँभाला।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "पहली योजना मेयर और नोविकी ने बनाई। 1951 में काम सँभालने के बाद ले कोर्बुज़िए की टीम ने इसमें बदलाव किए।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਮੁੱਢਲੀ ਪੱਖੇ ਵਰਗੀ ਯੋਜਨਾ ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਬਣਾਈ।\n2. ਐਲਬਰਟ ਮੇਅਰ ਨੇ ਮੈਥਿਊ ਨੋਵਿਕੀ ਨਾਲ ਕੰਮ ਕੀਤਾ।\n3. ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਦੀ ਟੀਮ ਨੇ 1951 ਵਿੱਚ ਕੰਮ ਸੰਭਾਲਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੀ ਯੋਜਨਾ ਮੇਅਰ ਤੇ ਨੋਵਿਕੀ ਨੇ ਬਣਾਈ। 1951 ਵਿੱਚ ਕੰਮ ਸੰਭਾਲਣ ਮਗਰੋਂ ਲੇ ਕੋਰਬੂਜ਼ੀਏ ਦੀ ਟੀਮ ਨੇ ਇਸ ਵਿੱਚ ਤਬਦੀਲੀਆਂ ਕੀਤੀਆਂ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The rulers signed the PEPSU covenant in May 1948.\n2. The formal inauguration followed in July.\n3. The new union began functioning before the covenant was signed.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "The covenant came in May and Patel inaugurated the union on 15 July. Its government began functioning on 20 August 1948."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. पैप्सू का समझौता मई 1948 में हुआ।\n2. औपचारिक उद्घाटन जुलाई में हुआ।\n3. नए संघ की सरकार समझौते से पहले काम करने लगी।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "समझौता मई में हुआ और पटेल ने 15 जुलाई को उद्घाटन किया। सरकार ने 20 अगस्त 1948 को काम शुरू किया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਪੈਪਸੂ ਦਾ ਸਮਝੌਤਾ ਮਈ 1948 ਵਿੱਚ ਹੋਇਆ।\n2. ਰਸਮੀ ਉਦਘਾਟਨ ਜੁਲਾਈ ਵਿੱਚ ਹੋਇਆ।\n3. ਨਵੇਂ ਸੰਘ ਦੀ ਸਰਕਾਰ ਸਮਝੌਤੇ ਤੋਂ ਪਹਿਲਾਂ ਕੰਮ ਕਰਨ ਲੱਗੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਮਝੌਤਾ ਮਈ ਵਿੱਚ ਹੋਇਆ ਤੇ ਪਟੇਲ ਨੇ 15 ਜੁਲਾਈ ਨੂੰ ਉਦਘਾਟਨ ਕੀਤਾ। ਸਰਕਾਰ ਨੇ 20 ਅਗਸਤ 1948 ਨੂੰ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 121,
+    "difficulty": "Hard",
+    "sources": [
+      "PEPSU"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the public figures with their roles in PEPSU.\nA. Vallabhbhai Patel\nB. Yadavindra Singh\nC. Jagatjit Singh\nD. Gian Singh Rarewala\n1. First Uprajpramukh\n2. Deputy Prime Minister who inaugurated PEPSU\n3. First Rajpramukh\n4. Head of the 1952 non-Congress ministry",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Vallabhbhai Patel — Deputy Prime Minister who inaugurated PEPSU; Yadavindra Singh — First Rajpramukh; Jagatjit Singh — First Uprajpramukh; Gian Singh Rarewala — Head of the 1952 non-Congress ministry."
+    },
+    "hi": {
+      "stem": "व्यक्तियों का पैप्सू में उनकी भूमिकाओं से मिलान कीजिए।\nA. वल्लभभाई पटेल\nB. यादविंद्र सिंह\nC. जगतजीत सिंह\nD. ज्ञान सिंह राड़ेवाला\n1. पहले उपराजप्रमुख\n2. पैप्सू का उद्घाटन करने वाले उपप्रधानमंत्री\n3. पहले राजप्रमुख\n4. 1952 की गैर-कांग्रेसी सरकार के मुखिया",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "वल्लभभाई पटेल — पैप्सू का उद्घाटन करने वाले उपप्रधानमंत्री; यादविंद्र सिंह — पहले राजप्रमुख; जगतजीत सिंह — पहले उपराजप्रमुख; ज्ञान सिंह राड़ेवाला — 1952 की गैर-कांग्रेसी सरकार के मुखिया."
+    },
+    "pa": {
+      "stem": "ਵਿਅਕਤੀਆਂ ਦਾ ਪੈਪਸੂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਭੂਮਿਕਾ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਵੱਲਭਭਾਈ ਪਟੇਲ\nB. ਯਾਦਵਿੰਦਰ ਸਿੰਘ\nC. ਜਗਤਜੀਤ ਸਿੰਘ\nD. ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ\n1. ਪਹਿਲੇ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ\n2. ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਕਰਨ ਵਾਲੇ ਉਪ ਪ੍ਰਧਾਨ ਮੰਤਰੀ\n3. ਪਹਿਲੇ ਰਾਜਪ੍ਰਮੁੱਖ\n4. 1952 ਦੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰ ਦੇ ਮੁਖੀ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਵੱਲਭਭਾਈ ਪਟੇਲ — ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ ਕਰਨ ਵਾਲੇ ਉਪ ਪ੍ਰਧਾਨ ਮੰਤਰੀ; ਯਾਦਵਿੰਦਰ ਸਿੰਘ — ਪਹਿਲੇ ਰਾਜਪ੍ਰਮੁੱਖ; ਜਗਤਜੀਤ ਸਿੰਘ — ਪਹਿਲੇ ਉਪ ਰਾਜਪ੍ਰਮੁੱਖ; ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ — 1952 ਦੀ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰ ਦੇ ਮੁਖੀ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 509,
+    "ql": 122,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT56"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The 1956 merger cancelled all earlier orders of the PEPSU High Court.\n2. Those orders also had effect as orders of the Punjab High Court.\n3. The new Punjab included both former states’ territories.",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The law preserved earlier judicial orders. The territorial merger under Section 11 did not invalidate them."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 1956 के विलय से पैप्सू उच्च न्यायालय के सभी पुराने आदेश रद्द हो गए।\n2. वे आदेश पंजाब उच्च न्यायालय के आदेशों के रूप में भी प्रभावी रहे।\n3. नए पंजाब में दोनों पुराने राज्यों के क्षेत्र शामिल थे।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "कानून ने पुराने न्यायिक आदेशों को मान्यता दी। धारा 11 के तहत क्षेत्रों के विलय से वे रद्द नहीं हुए।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 1956 ਦੇ ਰਲੇਵੇਂ ਨਾਲ ਪੈਪਸੂ ਹਾਈ ਕੋਰਟ ਦੇ ਸਾਰੇ ਪੁਰਾਣੇ ਹੁਕਮ ਰੱਦ ਹੋ ਗਏ।\n2. ਉਹ ਹੁਕਮ ਪੰਜਾਬ ਹਾਈ ਕੋਰਟ ਦੇ ਹੁਕਮਾਂ ਵਜੋਂ ਵੀ ਲਾਗੂ ਰਹੇ।\n3. ਨਵੇਂ ਪੰਜਾਬ ਵਿੱਚ ਦੋਵਾਂ ਪੁਰਾਣੇ ਰਾਜਾਂ ਦੇ ਇਲਾਕੇ ਸ਼ਾਮਲ ਸਨ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਕਾਨੂੰਨ ਨੇ ਪੁਰਾਣੇ ਅਦਾਲਤੀ ਹੁਕਮਾਂ ਨੂੰ ਮਾਨਤਾ ਦਿੱਤੀ। ਧਾਰਾ 11 ਹੇਠ ਇਲਾਕਿਆਂ ਦੇ ਰਲੇਵੇਂ ਨਾਲ ਉਹ ਰੱਦ ਨਹੀਂ ਹੋਏ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 122,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT56",
+      "GAP-658"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The 1956 Regional Formula envisaged two language regions within Punjab.\n2. PEPSU ceased to be a separate state in 1956.\n3. The same arrangement created Haryana immediately.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The formula identified Punjabi and Hindi regions in one state. Haryana became a state ten years later, in 1966."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 1956 के क्षेत्रीय फ़ॉर्मूले में पंजाब के भीतर दो भाषाई क्षेत्र प्रस्तावित थे।\n2. 1956 में पैप्सू अलग राज्य नहीं रहा।\n3. उसी व्यवस्था ने तुरंत हरियाणा बना दिया।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "फ़ॉर्मूले में एक राज्य के भीतर पंजाबी और हिंदी क्षेत्र थे। हरियाणा दस वर्ष बाद 1966 में बना।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 1956 ਦੇ ਖੇਤਰੀ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਪੰਜਾਬ ਅੰਦਰ ਦੋ ਭਾਸ਼ਾਈ ਖੇਤਰ ਤਜਵੀਜ਼ ਕੀਤੇ ਗਏ ਸਨ।\n2. 1956 ਵਿੱਚ ਪੈਪਸੂ ਵੱਖਰਾ ਰਾਜ ਨਾ ਰਿਹਾ।\n3. ਉਸੇ ਪ੍ਰਬੰਧ ਨਾਲ ਤੁਰੰਤ ਹਰਿਆਣਾ ਬਣ ਗਿਆ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਇੱਕ ਰਾਜ ਅੰਦਰ ਪੰਜਾਬੀ ਤੇ ਹਿੰਦੀ ਖੇਤਰ ਸਨ। ਹਰਿਆਣਾ ਦਸ ਸਾਲ ਬਾਅਦ 1966 ਵਿੱਚ ਬਣਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 511,
+    "ql": 122,
+    "difficulty": "Hard",
+    "sources": [
+      "PEPSU",
+      "ACT56"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Fateh Singh begins his first Punjabi Suba fast\n2. States Reorganisation Commission appointed\n3. PEPSU merger\n4. PEPSU inaugurated",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "PEPSU inaugurated (1948) → States Reorganisation Commission appointed (1953) → PEPSU merger (1956) → Fateh Singh begins his first Punjabi Suba fast (1960)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. फतेह सिंह का पहला पंजाबी सूबा उपवास\n2. राज्य पुनर्गठन आयोग की नियुक्ति\n3. पैप्सू का विलय\n4. पैप्सू का उद्घाटन",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "पैप्सू का उद्घाटन (1948) → राज्य पुनर्गठन आयोग की नियुक्ति (1953) → पैप्सू का विलय (1956) → फतेह सिंह का पहला पंजाबी सूबा उपवास (1960)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਪਹਿਲੀ ਭੁੱਖ ਹੜਤਾਲ\n2. ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ ਦੀ ਨਿਯੁਕਤੀ\n3. ਪੈਪਸੂ ਦਾ ਰਲੇਵਾਂ\n4. ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ",
+      "options": [
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "ਪੈਪਸੂ ਦਾ ਉਦਘਾਟਨ (1948) → ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ ਦੀ ਨਿਯੁਕਤੀ (1953) → ਪੈਪਸੂ ਦਾ ਰਲੇਵਾਂ (1956) → ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਪਹਿਲੀ ਭੁੱਖ ਹੜਤਾਲ (1960)."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 512,
+    "ql": 123,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the sections of the Punjab Reorganisation Act, 1966 with their subjects.\nA. Section 3\nB. Section 4\nC. Section 5\nD. Section 6\n1. Transfer to Himachal Pradesh\n2. Haryana formed\n3. Chandigarh becomes a Union Territory\n4. Remaining territory of Punjab",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "Section 3 — Haryana formed; Section 4 — Chandigarh becomes a Union Territory; Section 5 — Transfer to Himachal Pradesh; Section 6 — Remaining territory of Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की धाराओं का उनके विषयों से मिलान कीजिए।\nA. धारा 3\nB. धारा 4\nC. धारा 5\nD. धारा 6\n1. हिमाचल प्रदेश को क्षेत्र सौंपना\n2. हरियाणा का गठन\n3. चंडीगढ़ केंद्रशासित प्रदेश बना\n4. पंजाब का शेष क्षेत्र",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "धारा 3 — हरियाणा का गठन; धारा 4 — चंडीगढ़ केंद्रशासित प्रदेश बना; धारा 5 — हिमाचल प्रदेश को क्षेत्र सौंपना; धारा 6 — पंजाब का शेष क्षेत्र."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀਆਂ ਧਾਰਾਵਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਵਿਸ਼ਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਧਾਰਾ 3\nB. ਧਾਰਾ 4\nC. ਧਾਰਾ 5\nD. ਧਾਰਾ 6\n1. ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣੇ\n2. ਹਰਿਆਣਾ ਬਣਿਆ\n3. ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ\n4. ਪੰਜਾਬ ਦਾ ਬਾਕੀ ਇਲਾਕਾ",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ਧਾਰਾ 3 — ਹਰਿਆਣਾ ਬਣਿਆ; ਧਾਰਾ 4 — ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ; ਧਾਰਾ 5 — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣੇ; ਧਾਰਾ 6 — ਪੰਜਾਬ ਦਾ ਬਾਕੀ ਇਲਾਕਾ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 513,
+    "ql": 123,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the Punjab Reorganisation Act, 1966 are correct?\n1. The Act was enacted before its appointed day.\n2. Himachal Pradesh was already a full state on the appointed day.\n3. The Act provided for a common High Court for Punjab, Haryana and Chandigarh.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "The Act dates to September 1966 and the appointed day was 1 November. Himachal Pradesh received territory as a Union Territory. Section 29 established the common court."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के बारे में कौन से कथन सही हैं?\n1. कानून तय दिन से पहले बन चुका था।\n2. तय दिन पर हिमाचल प्रदेश पहले से पूर्ण राज्य था।\n3. अधिनियम ने पंजाब, हरियाणा और चंडीगढ़ के लिए साझा उच्च न्यायालय बनाया।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "कानून सितंबर 1966 में बना और तय दिन 1 नवंबर था। हिमाचल प्रदेश को क्षेत्र केंद्रशासित प्रदेश के रूप में मिले। धारा 29 ने साझा अदालत बनाई।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਐਕਟ ਮਿੱਥੇ ਦਿਨ ਤੋਂ ਪਹਿਲਾਂ ਬਣ ਗਿਆ ਸੀ।\n2. ਮਿੱਥੇ ਦਿਨ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਪਹਿਲਾਂ ਹੀ ਪੂਰਾ ਰਾਜ ਸੀ।\n3. ਐਕਟ ਨੇ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਤੇ ਚੰਡੀਗੜ੍ਹ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਕਾਨੂੰਨ ਸਤੰਬਰ 1966 ਵਿੱਚ ਬਣਿਆ ਤੇ ਮਿੱਥਿਆ ਦਿਨ 1 ਨਵੰਬਰ ਸੀ। ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਵਜੋਂ ਮਿਲੇ। ਧਾਰਾ 29 ਨੇ ਸਾਂਝੀ ਅਦਾਲਤ ਬਣਾਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 514,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each area with its receiving district under the 1966 Act.\nA. Nalagarh\nB. Transferred parts of Una tehsil\nC. Pinjore\nD. Dalhousie and Bakloh\n1. Kangra\n2. Chamba\n3. Ambala\n4. Shimla",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Nalagarh — Shimla; Transferred parts of Una tehsil — Kangra; Pinjore — Ambala; Dalhousie and Bakloh — Chamba."
+    },
+    "hi": {
+      "stem": "1966 के अधिनियम के अनुसार प्रत्येक क्षेत्र को उस ज़िले से मिलाइए जिसमें वह शामिल हुआ।\nA. नालागढ़\nB. ऊना तहसील के हस्तांतरित हिस्से\nC. पिंजौर\nD. डलहौज़ी और बकलोह\n1. कांगड़ा\n2. चंबा\n3. अंबाला\n4. शिमला",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "नालागढ़ — शिमला; ऊना तहसील के हस्तांतरित हिस्से — कांगड़ा; पिंजौर — अंबाला; डलहौज़ी और बकलोह — चंबा."
+    },
+    "pa": {
+      "stem": "1966 ਦੇ ਐਕਟ ਅਨੁਸਾਰ ਹਰੇਕ ਇਲਾਕੇ ਦਾ ਉਸ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮੇਲ ਕਰੋ ਜਿਸ ਵਿੱਚ ਉਹ ਸ਼ਾਮਲ ਹੋਇਆ।\nA. ਨਾਲਾਗੜ੍ਹ\nB. ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਤਬਦੀਲ ਕੀਤੇ ਹਿੱਸੇ\nC. ਪਿੰਜੌਰ\nD. ਡਲਹੌਜ਼ੀ ਤੇ ਬਕਲੋਹ\n1. ਕਾਂਗੜਾ\n2. ਚੰਬਾ\n3. ਅੰਬਾਲਾ\n4. ਸ਼ਿਮਲਾ",
+      "options": [
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਨਾਲਾਗੜ੍ਹ — ਸ਼ਿਮਲਾ; ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਤਬਦੀਲ ਕੀਤੇ ਹਿੱਸੇ — ਕਾਂਗੜਾ; ਪਿੰਜੌਰ — ਅੰਬਾਲਾ; ਡਲਹੌਜ਼ੀ ਤੇ ਬਕਲੋਹ — ਚੰਬਾ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 515,
+    "ql": 124,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the territorial changes of 1966 are correct?\n1. The whole of Hoshiarpur district went to Himachal Pradesh.\n2. Kullu and Kangra were among the districts transferred to Himachal Pradesh.\n3. Karnal and Rohtak were included in Haryana.",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Section 5 transferred specified parts of Una tehsil along with whole hill districts. Section 3 included Karnal and Rohtak in Haryana."
+    },
+    "hi": {
+      "stem": "1966 के क्षेत्रीय बदलावों के बारे में कौन से कथन सही हैं?\n1. पूरा होशियारपुर ज़िला हिमाचल प्रदेश को मिला।\n2. कुल्लू और कांगड़ा हिमाचल प्रदेश में गए ज़िलों में थे।\n3. करनाल और रोहतक हरियाणा में गए।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "धारा 5 में पहाड़ी ज़िलों के साथ ऊना तहसील के चुनिंदा हिस्से गए। धारा 3 ने करनाल और रोहतक को हरियाणा में रखा।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਇਲਾਕਿਆਂ ਦੀ ਵੰਡ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਾਰਾ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹਾ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਮਿਲਿਆ।\n2. ਕੁੱਲੂ ਤੇ ਕਾਂਗੜਾ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਗਏ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਸਨ।\n3. ਕਰਨਾਲ ਤੇ ਰੋਹਤਕ ਹਰਿਆਣਾ ਵਿੱਚ ਗਏ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਧਾਰਾ 5 ਹੇਠ ਪਹਾੜੀ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਨਾਲ ਊਨਾ ਤਹਿਸੀਲ ਦੇ ਚੁਣੇ ਹੋਏ ਹਿੱਸੇ ਗਏ। ਧਾਰਾ 3 ਨੇ ਕਰਨਾਲ ਤੇ ਰੋਹਤਕ ਹਰਿਆਣਾ ਵਿੱਚ ਰੱਖੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 516,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66",
+      "AWARD"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each commission or committee with its chairperson.\nA. Punjab Boundary Commission, 1947\nB. States Reorganisation Commission\nC. Parliamentary committee on Punjabi Suba\nD. Punjab Boundary Commission, 1966\n1. Cyril Radcliffe\n2. Fazl Ali\n3. Hukam Singh\n4. J. C. Shah",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "Punjab Boundary Commission, 1947 — Cyril Radcliffe; States Reorganisation Commission — Fazl Ali; Parliamentary committee on Punjabi Suba — Hukam Singh; Punjab Boundary Commission, 1966 — J. C. Shah."
+    },
+    "hi": {
+      "stem": "आयोगों और समितियों का उनके अध्यक्षों से मिलान कीजिए।\nA. पंजाब सीमा आयोग, 1947\nB. राज्य पुनर्गठन आयोग\nC. पंजाबी सूबा संसदीय समिति\nD. पंजाब सीमा आयोग, 1966\n1. सिरिल रेडक्लिफ\n2. फ़ज़ल अली\n3. हुकम सिंह\n4. जे. सी. शाह",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "पंजाब सीमा आयोग, 1947 — सिरिल रेडक्लिफ; राज्य पुनर्गठन आयोग — फ़ज़ल अली; पंजाबी सूबा संसदीय समिति — हुकम सिंह; पंजाब सीमा आयोग, 1966 — जे. सी. शाह."
+    },
+    "pa": {
+      "stem": "ਕਮਿਸ਼ਨਾਂ ਤੇ ਕਮੇਟੀਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਮੁਖੀਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ, 1947\nB. ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ\nC. ਪੰਜਾਬੀ ਸੂਬੇ ਬਾਰੇ ਸੰਸਦੀ ਕਮੇਟੀ\nD. ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ, 1966\n1. ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼\n2. ਫ਼ਜ਼ਲ ਅਲੀ\n3. ਹੁਕਮ ਸਿੰਘ\n4. ਜੇ. ਸੀ. ਸ਼ਾਹ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–2, C–3, D–4"
+      ],
+      "explanation": "ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ, 1947 — ਸਿਰਿਲ ਰੈਡਕਲਿਫ਼; ਰਾਜ ਪੁਨਰਗਠਨ ਕਮਿਸ਼ਨ — ਫ਼ਜ਼ਲ ਅਲੀ; ਪੰਜਾਬੀ ਸੂਬੇ ਬਾਰੇ ਸੰਸਦੀ ਕਮੇਟੀ — ਹੁਕਮ ਸਿੰਘ; ਪੰਜਾਬ ਹੱਦਬੰਦੀ ਕਮਿਸ਼ਨ, 1966 — ਜੇ. ਸੀ. ਸ਼ਾਹ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 517,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "BBMB"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Haryana formed\n2. Punjab Accord\n3. Board renamed BBMB\n4. Bhakra Management Board takes charge",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "Haryana formed (1966) → Bhakra Management Board takes charge (1967) → Board renamed BBMB (1976) → Punjab Accord (1985)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. हरियाणा का गठन\n2. पंजाब समझौता\n3. बोर्ड का नाम बीबीएमबी रखा गया\n4. भाखड़ा प्रबंध बोर्ड ने काम सँभाला",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "हरियाणा का गठन (1966) → भाखड़ा प्रबंध बोर्ड ने काम सँभाला (1967) → बोर्ड का नाम बीबीएमबी रखा गया (1976) → पंजाब समझौता (1985)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਹਰਿਆਣਾ ਬਣਿਆ\n2. ਪੰਜਾਬ ਸਮਝੌਤਾ\n3. ਬੋਰਡ ਦਾ ਨਾਂ ਬੀਬੀਐੱਮਬੀ ਰੱਖਿਆ ਗਿਆ\n4. ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੇ ਕੰਮ ਸੰਭਾਲਿਆ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "2 → 3 → 4 → 1",
+        "1 → 4 → 3 → 2",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "ਹਰਿਆਣਾ ਬਣਿਆ (1966) → ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੇ ਕੰਮ ਸੰਭਾਲਿਆ (1967) → ਬੋਰਡ ਦਾ ਨਾਂ ਬੀਬੀਐੱਮਬੀ ਰੱਖਿਆ ਗਿਆ (1976) → ਪੰਜਾਬ ਸਮਝੌਤਾ (1985)."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 518,
+    "ql": 125,
+    "difficulty": "Hard",
+    "sources": [
+      "ACT66",
+      "GAP-673"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Fateh Singh begins his first Punjabi Suba fast\n2. Chandigarh becomes a Union Territory\n3. Punjab Official Language Act\n4. Anandpur Sahib Resolution",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "3 → 2 → 1 → 4",
+        "1 → 3 → 2 → 4"
+      ],
+      "explanation": "Fateh Singh begins his first Punjabi Suba fast (1960) → Chandigarh becomes a Union Territory (1966) → Punjab Official Language Act (1967) → Anandpur Sahib Resolution (1973)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. फतेह सिंह का पहला पंजाबी सूबा उपवास\n2. चंडीगढ़ केंद्रशासित प्रदेश बना\n3. पंजाब राजभाषा अधिनियम\n4. आनंदपुर साहिब प्रस्ताव",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "3 → 2 → 1 → 4",
+        "1 → 3 → 2 → 4"
+      ],
+      "explanation": "फतेह सिंह का पहला पंजाबी सूबा उपवास (1960) → चंडीगढ़ केंद्रशासित प्रदेश बना (1966) → पंजाब राजभाषा अधिनियम (1967) → आनंदपुर साहिब प्रस्ताव (1973)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਪਹਿਲੀ ਭੁੱਖ ਹੜਤਾਲ\n2. ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ\n3. ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ\n4. ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਮਤਾ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "3 → 2 → 1 → 4",
+        "1 → 3 → 2 → 4"
+      ],
+      "explanation": "ਫ਼ਤਹਿ ਸਿੰਘ ਦੀ ਪੰਜਾਬੀ ਸੂਬੇ ਲਈ ਪਹਿਲੀ ਭੁੱਖ ਹੜਤਾਲ (1960) → ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ (1966) → ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ (1967) → ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਮਤਾ (1973)."
+    },
+    "correctIndex": 0
+  }
+]
