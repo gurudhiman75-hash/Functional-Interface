@@ -1,0 +1,4083 @@
+[
+  {
+    "id": 101,
+    "ql": 168,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-168-R01"
+    ],
+    "aliases": [
+      "QL-168-R01"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which title is used for Milkha Singh?",
+      "options": [
+        "Hockey Wizard",
+        "Punjab Kesari",
+        "Flying Sikh",
+        "Payyoli Express"
+      ],
+      "explanation": "Milkha Singh became famous as the Flying Sikh. The title followed his victory in a race held in Lahore in 1960."
+    },
+    "hi": {
+      "stem": "मिल्खा सिंह के लिए कौन-सी उपाधि प्रसिद्ध है?",
+      "options": [
+        "हॉकी जादूगर",
+        "पंजाब केसरी",
+        "फ्लाइंग सिख",
+        "पय्योली एक्सप्रेस"
+      ],
+      "explanation": "मिल्खा सिंह फ्लाइंग सिख के नाम से प्रसिद्ध हुए। यह उपाधि 1960 में लाहौर में हुई एक दौड़ के बाद उनसे जुड़ी।"
+    },
+    "pa": {
+      "stem": "ਮਿਲਖਾ ਸਿੰਘ ਕਿਸ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਸਨ?",
+      "options": [
+        "ਹਾਕੀ ਜਾਦੂਗਰ",
+        "ਪੰਜਾਬ ਕੇਸਰੀ",
+        "ਫਲਾਇੰਗ ਸਿੱਖ",
+        "ਪਯੋਲੀ ਐਕਸਪ੍ਰੈਸ"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ ਫਲਾਇੰਗ ਸਿੱਖ ਦੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਹੋਏ। ਇਹ ਪਦਵੀ 1960 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਹੋਈ ਇੱਕ ਦੌੜ ਤੋਂ ਬਾਅਦ ਉਨ੍ਹਾਂ ਨਾਲ ਜੁੜੀ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 168,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-168-R02"
+    ],
+    "aliases": [
+      "QL-168-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Milkha Singh represented India in which sport?",
+      "options": [
+        "Hockey",
+        "Wrestling",
+        "Football",
+        "Athletics"
+      ],
+      "explanation": "Milkha Singh was one of India's leading track athletes. His major international event was the 400 metres."
+    },
+    "hi": {
+      "stem": "मिल्खा सिंह ने भारत का प्रतिनिधित्व किस खेल में किया?",
+      "options": [
+        "हॉकी",
+        "कुश्ती",
+        "फुटबॉल",
+        "एथलेटिक्स"
+      ],
+      "explanation": "मिल्खा सिंह भारत के प्रमुख ट्रैक एथलीटों में से एक थे। उनका सबसे प्रसिद्ध अंतरराष्ट्रीय इवेंट 400 मीटर था।"
+    },
+    "pa": {
+      "stem": "ਮਿਲਖਾ ਸਿੰਘ ਨੇ ਭਾਰਤ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਿਹੜੀ ਖੇਡ ਵਿੱਚ ਕੀਤੀ?",
+      "options": [
+        "ਹਾਕੀ",
+        "ਕੁਸ਼ਤੀ",
+        "ਫੁੱਟਬਾਲ",
+        "ਐਥਲੈਟਿਕਸ"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ ਭਾਰਤ ਦੇ ਮੁੱਖ ਟਰੈਕ ਐਥਲੀਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਕੌਮਾਂਤਰੀ ਦੌੜ 400 ਮੀਟਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 168,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-168-R05"
+    ],
+    "aliases": [
+      "QL-168-R05"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who gave Milkha Singh the title 'Flying Sikh' after a race in Pakistan?",
+      "options": [
+        "Ayub Khan",
+        "Liaquat Ali Khan",
+        "Yahya Khan",
+        "Zulfikar Ali Bhutto"
+      ],
+      "explanation": "Pakistan's President Ayub Khan gave Milkha Singh the title Flying Sikh after his race in Lahore. The title became inseparable from Milkha Singh's public identity."
+    },
+    "hi": {
+      "stem": "पाकिस्तान में एक दौड़ के बाद मिल्खा सिंह को 'फ्लाइंग सिख' की उपाधि किसने दी?",
+      "options": [
+        "अयूब खान",
+        "लियाकत अली खान",
+        "याह्या खान",
+        "जुल्फिकार अली भुट्टो"
+      ],
+      "explanation": "पाकिस्तान के राष्ट्रपति अयूब खान ने लाहौर की दौड़ के बाद मिल्खा सिंह को फ्लाइंग सिख कहा। यह उपाधि उनकी सार्वजनिक पहचान का स्थायी हिस्सा बन गई।"
+    },
+    "pa": {
+      "stem": "ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਇੱਕ ਦੌੜ ਤੋਂ ਬਾਅਦ ਮਿਲਖਾ ਸਿੰਘ ਨੂੰ 'ਫਲਾਇੰਗ ਸਿੱਖ' ਦੀ ਪਦਵੀ ਕਿਸ ਨੇ ਦਿੱਤੀ?",
+      "options": [
+        "ਅਯੂਬ ਖ਼ਾਨ",
+        "ਲਿਆਕਤ ਅਲੀ ਖ਼ਾਨ",
+        "ਯਾਹਿਆ ਖ਼ਾਨ",
+        "ਜ਼ੁਲਫ਼ਿਕਾਰ ਅਲੀ ਭੁੱਟੋ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਵਿੱਚ ਹੋਈ ਦੌੜ ਮਗਰੋਂ ਪਾਕਿਸਤਾਨ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਅਯੂਬ ਖ਼ਾਨ ਨੇ ਮਿਲਖਾ ਸਿੰਘ ਨੂੰ ‘ਫਲਾਇੰਗ ਸਿੱਖ’ ਕਿਹਾ। ਬਾਅਦ ਵਿੱਚ ਉਹ ਇਸੇ ਨਾਂ ਨਾਲ ਮਸ਼ਹੂਰ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 168,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-168-R06"
+    ],
+    "aliases": [
+      "QL-168-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which event did Abhinav Bindra win India's first individual Olympic gold in 2008?",
+      "options": [
+        "50 metre rifle prone",
+        "25 metre rapid-fire pistol",
+        "10 metre air rifle",
+        "Double trap"
+      ],
+      "explanation": "Abhinav Bindra, whose family lives near Zirakpur in Punjab, won the gold medal at the Beijing Olympics."
+    },
+    "hi": {
+      "stem": "अभिनव बिंद्रा ने 2008 में किस स्पर्धा में भारत का पहला व्यक्तिगत ओलंपिक स्वर्ण जीता?",
+      "options": [
+        "50 मीटर राइफल प्रोन",
+        "25 मीटर रैपिड फायर पिस्टल",
+        "10 मीटर एयर राइफल",
+        "डबल ट्रैप"
+      ],
+      "explanation": "अभिनव बिंद्रा ने बीजिंग ओलंपिक में स्वर्ण पदक जीता। उनका परिवार पंजाब में जीरकपुर के निकट रहता है।"
+    },
+    "pa": {
+      "stem": "ਅਭਿਨਵ ਬਿੰਦਰਾ ਨੇ 2008 ਵਿੱਚ ਕਿਸ ਮੁਕਾਬਲੇ ਵਿੱਚ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਨਿੱਜੀ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਪ੍ਰੋਨ",
+        "25 ਮੀਟਰ ਰੈਪਿਡ ਫ਼ਾਇਰ ਪਿਸਤੌਲ",
+        "10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ",
+        "ਡਬਲ ਟਰੈਪ"
+      ],
+      "explanation": "ਅਭਿਨਵ ਬਿੰਦਰਾ ਨੇ ਬੀਜਿੰਗ ਓਲੰਪਿਕ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ। ਉਨ੍ਹਾਂ ਦਾ ਪਰਿਵਾਰ ਪੰਜਾਬ ਵਿੱਚ ਜ਼ੀਰਕਪੁਰ ਦੇ ਨੇੜੇ ਰਹਿੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 168,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R02"
+    ],
+    "aliases": [
+      "QL-174-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Fauja Singh, the 'Turbaned Tornado' from Beas Pind near Jalandhar, was famous in which sport?",
+      "options": [
+        "Marathon running",
+        "Hockey",
+        "Weightlifting",
+        "Wrestling"
+      ],
+      "explanation": "He took up long-distance running at the age of 89 and finished the Toronto marathon in 2011, when his stated age was 100. He died in July 2025."
+    },
+    "hi": {
+      "stem": "जालंधर के निकट ब्यास पिंड के 'टर्बन्ड टॉरनेडो' फौजा सिंह किस खेल के लिए प्रसिद्ध थे?",
+      "options": [
+        "मैराथन दौड़",
+        "हॉकी",
+        "भारोत्तोलन",
+        "कुश्ती"
+      ],
+      "explanation": "उन्होंने 89 वर्ष की आयु में लंबी दौड़ शुरू की और 2011 में टोरंटो मैराथन पूरी की, जब उनकी बताई गई आयु 100 वर्ष थी। जुलाई 2025 में उनका निधन हुआ।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਦੇ ਨੇੜੇ ਬਿਆਸ ਪਿੰਡ ਦੇ 'ਟਰਬਨਡ ਟੌਰਨੈਡੋ' ਫੌਜਾ ਸਿੰਘ ਕਿਸ ਖੇਡ ਲਈ ਮਸ਼ਹੂਰ ਸਨ?",
+      "options": [
+        "ਮੈਰਾਥਨ ਦੌੜ",
+        "ਹਾਕੀ",
+        "ਭਾਰ ਚੁੱਕਣਾ",
+        "ਕੁਸ਼ਤੀ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਨੇ 89 ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ ਲੰਮੀ ਦੌੜ ਸ਼ੁਰੂ ਕੀਤੀ ਅਤੇ 2011 ਵਿੱਚ ਟੋਰਾਂਟੋ ਮੈਰਾਥਨ ਪੂਰੀ ਕੀਤੀ, ਜਦੋਂ ਉਨ੍ਹਾਂ ਦੀ ਦੱਸੀ ਗਈ ਉਮਰ 100 ਸਾਲ ਸੀ। ਜੁਲਾਈ 2025 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਦਿਹਾਂਤ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-169-R03"
+    ],
+    "aliases": [
+      "QL-169-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Balbir Singh Sr. captained India to Olympic hockey gold at which Games?",
+      "options": [
+        "1964 Tokyo Olympics",
+        "1956 Melbourne Olympics",
+        "1952 Helsinki Olympics",
+        "1960 Rome Olympics"
+      ],
+      "explanation": "Balbir Singh Sr. captained India at the 1956 Melbourne Olympics. India won the men's hockey gold medal at those Games."
+    },
+    "hi": {
+      "stem": "बलबीर सिंह सीनियर ने किस ओलंपिक में भारत को हॉकी स्वर्ण दिलाने वाली टीम की कप्तानी की?",
+      "options": [
+        "1964 टोक्यो ओलंपिक",
+        "1956 मेलबर्न ओलंपिक",
+        "1952 हेलसिंकी ओलंपिक",
+        "1960 रोम ओलंपिक"
+      ],
+      "explanation": "बलबीर सिंह सीनियर ने 1956 मेलबर्न ओलंपिक में भारतीय टीम की कप्तानी की। भारत ने उन खेलों में पुरुष हॉकी का स्वर्ण पदक जीता।"
+    },
+    "pa": {
+      "stem": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਕਿਹੜੇ ਓਲੰਪਿਕ ਵਿੱਚ ਭਾਰਤ ਦੀ ਸੋਨ ਤਗ਼ਮਾ ਜੇਤੂ ਹਾਕੀ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ?",
+      "options": [
+        "1964 ਟੋਕੀਓ ਓਲੰਪਿਕ",
+        "1956 ਮੈਲਬਰਨ ਓਲੰਪਿਕ",
+        "1952 ਹੇਲਸਿੰਕੀ ਓਲੰਪਿਕ",
+        "1960 ਰੋਮ ਓਲੰਪਿਕ"
+      ],
+      "explanation": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ 1956 ਮੈਲਬਰਨ ਓਲੰਪਿਕ ਵਿੱਚ ਭਾਰਤੀ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ। ਭਾਰਤ ਨੇ ਉੱਥੇ ਪੁਰਸ਼ ਹਾਕੀ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-169-R04"
+    ],
+    "aliases": [
+      "QL-169-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many goals did Balbir Singh Sr. score in the 1952 Olympic hockey final?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Two"
+      ],
+      "explanation": "Balbir Singh Sr. scored five goals in the 1952 Olympic final against the Netherlands. Hockey India records this as the most goals by an individual in an Olympic men's hockey final."
+    },
+    "hi": {
+      "stem": "1952 ओलंपिक हॉकी फाइनल में बलबीर सिंह सीनियर ने कितने गोल किए?",
+      "options": [
+        "तीन",
+        "चार",
+        "पाँच",
+        "दो"
+      ],
+      "explanation": "बलबीर सिंह सीनियर ने 1952 ओलंपिक फाइनल में नीदरलैंड के विरुद्ध पाँच गोल किए। यह पुरुष ओलंपिक हॉकी फाइनल में किसी एक खिलाड़ी द्वारा किए गए सर्वाधिक गोलों का उल्लेखनीय रिकॉर्ड है।"
+    },
+    "pa": {
+      "stem": "1952 ਓਲੰਪਿਕ ਹਾਕੀ ਫਾਈਨਲ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਕਿੰਨੇ ਗੋਲ ਕੀਤੇ?",
+      "options": [
+        "ਤਿੰਨ",
+        "ਚਾਰ",
+        "ਪੰਜ",
+        "ਦੋ"
+      ],
+      "explanation": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ 1952 ਓਲੰਪਿਕ ਫਾਈਨਲ ਵਿੱਚ ਨੀਦਰਲੈਂਡ ਖ਼ਿਲਾਫ਼ ਪੰਜ ਗੋਲ ਕੀਤੇ। ਇਹ ਪੁਰਸ਼ ਓਲੰਪਿਕ ਹਾਕੀ ਫਾਈਨਲ ਵਿੱਚ ਇੱਕ ਖਿਡਾਰੀ ਵੱਲੋਂ ਕੀਤੇ ਗੋਲਾਂ ਦਾ ਅਹਿਮ ਰਿਕਾਰਡ ਹੈ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-169-R05"
+    ],
+    "aliases": [
+      "QL-169-R05",
+      "QL-169-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Balbir Singh Sr. was part of which three Olympic gold-medal teams?",
+      "options": [
+        "1948, 1952 and 1956",
+        "1936, 1948 and 1952",
+        "1956, 1964 and 1980",
+        "1952, 1956 and 1964"
+      ],
+      "explanation": "Balbir Singh Sr. played in India's gold-medal teams at London 1948, Helsinki 1952 and Melbourne 1956. He captained the 1956 team."
+    },
+    "hi": {
+      "stem": "बलबीर सिंह सीनियर किन तीन ओलंपिक स्वर्ण पदक विजेता टीमों का हिस्सा थे?",
+      "options": [
+        "1948, 1952 और 1956",
+        "1936, 1948 और 1952",
+        "1956, 1964 और 1980",
+        "1952, 1956 और 1964"
+      ],
+      "explanation": "बलबीर सिंह सीनियर लंदन 1948, हेलसिंकी 1952 और मेलबर्न 1956 की स्वर्ण पदक विजेता भारतीय टीमों में खेले। 1956 में उन्होंने टीम की कप्तानी भी की।"
+    },
+    "pa": {
+      "stem": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਭਾਰਤੀ ਹਾਕੀ ਟੀਮ ਵੱਲੋਂ ਖੇਡਦਿਆਂ ਕਿਹੜੇ ਤਿੰਨ ਸਾਲਾਂ ਵਿੱਚ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ?",
+      "options": [
+        "1948, 1952 ਅਤੇ 1956",
+        "1936, 1948 ਅਤੇ 1952",
+        "1956, 1964 ਅਤੇ 1980",
+        "1952, 1956 ਅਤੇ 1964"
+      ],
+      "explanation": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਲੰਡਨ 1948, ਹੇਲਸਿੰਕੀ 1952 ਅਤੇ ਮੈਲਬਰਨ 1956 ਦੀਆਂ ਸੋਨ ਤਗ਼ਮਾ ਜੇਤੂ ਭਾਰਤੀ ਟੀਮਾਂ ਵਿੱਚ ਖੇਡੇ। 1956 ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਵੀ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 169,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-169-R06"
+    ],
+    "aliases": [
+      "QL-169-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab wrestler won Asian Games gold medals in 1978 and 1986?",
+      "options": [
+        "Jagdish Singh",
+        "Palwinder Singh Cheema",
+        "Dara Singh",
+        "Kartar Singh"
+      ],
+      "explanation": "Kartar Singh of Sur Singh village, now in Tarn Taran district, won at Bangkok and at Seoul."
+    },
+    "hi": {
+      "stem": "पंजाब के किस पहलवान ने 1978 और 1986 में एशियाई खेलों के स्वर्ण पदक जीते?",
+      "options": [
+        "जगदीश सिंह",
+        "पलविंदर सिंह चीमा",
+        "दारा सिंह",
+        "करतार सिंह"
+      ],
+      "explanation": "अब तरनतारन जिले में आने वाले सुर सिंह गाँव के करतार सिंह ने बैंकॉक और सियोल में स्वर्ण जीते।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਪਹਿਲਵਾਨ ਨੇ 1978 ਅਤੇ 1986 ਵਿੱਚ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਦੇ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ?",
+      "options": [
+        "ਜਗਦੀਸ਼ ਸਿੰਘ",
+        "ਪਲਵਿੰਦਰ ਸਿੰਘ ਚੀਮਾ",
+        "ਦਾਰਾ ਸਿੰਘ",
+        "ਕਰਤਾਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਹੁਣ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੈਂਦੇ ਸੁਰ ਸਿੰਘ ਪਿੰਡ ਦੇ ਕਰਤਾਰ ਸਿੰਘ ਨੇ ਬੈਂਕਾਕ ਅਤੇ ਸਿਓਲ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 169,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1257"
+    ],
+    "aliases": [
+      "GAP-1257"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which equipment is commonly used in a traditional Gatka sparring bout in Punjab?",
+      "options": [
+        "Spear and net",
+        "Wooden stick and shield",
+        "Mace and chain",
+        "Bow and arrow"
+      ],
+      "explanation": "One hand controls the stick for striking while the other holds the shield to block the opponent’s blows."
+    },
+    "hi": {
+      "stem": "पंजाब में गतके के पारंपरिक मुकाबले में आम तौर पर किस जोड़ी का इस्तेमाल होता है?",
+      "options": [
+        "भाला और जाल",
+        "लकड़ी की छड़ी और ढाल",
+        "गदा और जंजीर",
+        "धनुष और बाण"
+      ],
+      "explanation": "खिलाड़ी एक हाथ से छड़ी चलाता है और दूसरे हाथ में ढाल लेकर वार रोकता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਗਤਕੇ ਦੇ ਰਵਾਇਤੀ ਮੁਕਾਬਲੇ ਵਿੱਚ ਆਮ ਕਰਕੇ ਕਿਹੜੀ ਜੋੜੀ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਬਰਛਾ ਅਤੇ ਜਾਲ",
+        "ਲੱਕੜ ਦੀ ਸੋਟੀ ਅਤੇ ਢਾਲ",
+        "ਗੁਰਜ ਅਤੇ ਸੰਗਲ",
+        "ਤੀਰ ਅਤੇ ਕਮਾਨ"
+      ],
+      "explanation": "ਖਿਡਾਰੀ ਇੱਕ ਹੱਥ ਨਾਲ ਸੋਟੀ ਚਲਾਉਂਦਾ ਹੈ ਅਤੇ ਦੂਜੇ ਹੱਥ ਵਿੱਚ ਢਾਲ ਫੜ ਕੇ ਵਾਰ ਰੋਕਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1258"
+    ],
+    "aliases": [
+      "GAP-1258"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In Punjab’s circle-style kabaddi, how many defenders may a raider touch in a single raid?",
+      "options": [
+        "Four",
+        "Two",
+        "One",
+        "Three"
+      ],
+      "explanation": "The raider may touch only one defender. That defender must then try to stop the raider alone."
+    },
+    "hi": {
+      "stem": "पंजाब की सर्कल कबड्डी में एक रेड के दौरान रेडर कितने रक्षकों को छू सकता है?",
+      "options": [
+        "चार",
+        "दो",
+        "एक",
+        "तीन"
+      ],
+      "explanation": "रेडर केवल एक रक्षक को छू सकता है। उसी रक्षक को अकेले रेडर को रोकना होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਸਰਕਲ ਕਬੱਡੀ ਵਿੱਚ ਧਾਵੀ ਇੱਕ ਧਾਵੇ ਦੌਰਾਨ ਕਿੰਨੇ ਜਾਫ਼ੀਆਂ ਨੂੰ ਛੂਹ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਚਾਰ",
+        "ਦੋ",
+        "ਇੱਕ",
+        "ਤਿੰਨ"
+      ],
+      "explanation": "ਧਾਵੀ ਸਿਰਫ਼ ਇੱਕ ਜਾਫ਼ੀ ਨੂੰ ਛੂਹ ਸਕਦਾ ਹੈ। ਉਸੇ ਜਾਫ਼ੀ ਨੇ ਇਕੱਲਿਆਂ ਧਾਵੀ ਨੂੰ ਰੋਕਣਾ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1326"
+    ],
+    "aliases": [
+      "GAP-1326"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under AKFI circle-style kabaddi rules, what is the radius of the men’s playing field?",
+      "options": [
+        "22 m",
+        "20 m",
+        "16 m",
+        "24 m"
+      ],
+      "explanation": "The radius is 22 m for men and junior boys. The women’s field has a radius of 16 m."
+    },
+    "hi": {
+      "stem": "भारतीय एमेच्योर कबड्डी महासंघ के सर्कल कबड्डी नियमों के अनुसार पुरुषों के मैदान की त्रिज्या कितनी है?",
+      "options": [
+        "22 मीटर",
+        "20 मीटर",
+        "16 मीटर",
+        "24 मीटर"
+      ],
+      "explanation": "पुरुषों और जूनियर लड़कों के मैदान की त्रिज्या 22 मीटर है। महिलाओं के लिए यह 16 मीटर है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਐਮੇਚੁਅਰ ਕਬੱਡੀ ਫੈਡਰੇਸ਼ਨ ਦੇ ਸਰਕਲ ਕਬੱਡੀ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਮਰਦਾਂ ਦੇ ਮੈਦਾਨ ਦੇ ਕੇਂਦਰ ਤੋਂ ਘੇਰੇ ਤੱਕ ਦੀ ਦੂਰੀ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "22 ਮੀਟਰ",
+        "20 ਮੀਟਰ",
+        "16 ਮੀਟਰ",
+        "24 ਮੀਟਰ"
+      ],
+      "explanation": "ਮਰਦਾਂ ਅਤੇ ਜੂਨੀਅਰ ਮੁੰਡਿਆਂ ਲਈ ਇਹ ਦੂਰੀ 22 ਮੀਟਰ ਹੈ। ਔਰਤਾਂ ਲਈ ਇਹ 16 ਮੀਟਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 170,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-170-R01"
+    ],
+    "aliases": [
+      "QL-170-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who captained India to the 1975 Men's Hockey World Cup title?",
+      "options": [
+        "Balbir Singh Sr.",
+        "Prithipal Singh",
+        "Pargat Singh",
+        "Ajit Pal Singh"
+      ],
+      "explanation": "Ajit Pal Singh captained India to the 1975 Men's Hockey World Cup title. India won the tournament in Kuala Lumpur."
+    },
+    "hi": {
+      "stem": "भारत को 1975 पुरुष हॉकी विश्व कप खिताब किसने कप्तानी में दिलाया?",
+      "options": [
+        "बलबीर सिंह सीनियर",
+        "पृथीपाल सिंह",
+        "परगट सिंह",
+        "अजीत पाल सिंह"
+      ],
+      "explanation": "अजीत पाल सिंह ने भारत को 1975 पुरुष हॉकी विश्व कप खिताब दिलाने वाली टीम की कप्तानी की। भारत ने कुआलालंपुर में यह टूर्नामेंट जीता।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੂੰ 1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਖ਼ਿਤਾਬ ਕਿਸ ਦੀ ਕਪਤਾਨੀ ਵਿੱਚ ਮਿਲਿਆ?",
+      "options": [
+        "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ",
+        "ਪ੍ਰਿਥੀਪਾਲ ਸਿੰਘ",
+        "ਪਰਗਟ ਸਿੰਘ",
+        "ਅਜੀਤ ਪਾਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਨੇ 1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਜੇਤੂ ਭਾਰਤੀ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ। ਭਾਰਤ ਨੇ ਕੁਆਲਾਲੰਪੁਰ ਵਿੱਚ ਇਹ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 170,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-170-R02"
+    ],
+    "aliases": [
+      "QL-170-R02"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "India won its first Men's Hockey World Cup title in which year?",
+      "options": [
+        "1982",
+        "1971",
+        "1975",
+        "1973"
+      ],
+      "explanation": "India won the 1975 final in Kuala Lumpur under Ajit Pal Singh’s captaincy, defeating Pakistan 2–1."
+    },
+    "hi": {
+      "stem": "भारत ने अपना पहला पुरुष हॉकी विश्व कप किस वर्ष जीता?",
+      "options": [
+        "1982",
+        "1971",
+        "1975",
+        "1973"
+      ],
+      "explanation": "1975 में कुआलालंपुर में भारत ने अजीत पाल सिंह की कप्तानी में पाकिस्तान को 2–1 से हराकर फाइनल जीता।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੇ ਆਪਣਾ ਪਹਿਲਾ ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਕਿਹੜੇ ਸਾਲ ਜਿੱਤਿਆ?",
+      "options": [
+        "1982",
+        "1971",
+        "1975",
+        "1973"
+      ],
+      "explanation": "1975 ਵਿੱਚ ਕੁਆਲਾਲੰਪੁਰ ਵਿਖੇ ਭਾਰਤ ਨੇ ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਦੀ ਕਪਤਾਨੀ ਹੇਠ ਪਾਕਿਸਤਾਨ ਨੂੰ 2–1 ਨਾਲ ਹਰਾ ਕੇ ਫਾਈਨਲ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-170-R03"
+    ],
+    "aliases": [
+      "QL-170-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The 1975 Men's Hockey World Cup won by India was held in which city?",
+      "options": [
+        "Amsterdam",
+        "Kuala Lumpur",
+        "Barcelona",
+        "London"
+      ],
+      "explanation": "The 1975 Men's Hockey World Cup was held in Kuala Lumpur. Ajit Pal Singh led India to the title there."
+    },
+    "hi": {
+      "stem": "1975 पुरुष हॉकी विश्व कप किस शहर में आयोजित हुआ था?",
+      "options": [
+        "एम्स्टर्डम",
+        "कुआलालंपुर",
+        "बार्सिलोना",
+        "लंदन"
+      ],
+      "explanation": "1975 पुरुष हॉकी विश्व कप कुआलालंपुर में आयोजित हुआ था। अजीत पाल सिंह की कप्तानी में भारत ने वहीं खिताब जीता।"
+    },
+    "pa": {
+      "stem": "1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਐਮਸਟਰਡਮ",
+        "ਕੁਆਲਾਲੰਪੁਰ",
+        "ਬਾਰਸਿਲੋਨਾ",
+        "ਲੰਡਨ"
+      ],
+      "explanation": "1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਕੁਆਲਾਲੰਪੁਰ ਵਿੱਚ ਹੋਇਆ ਸੀ। ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਦੀ ਕਪਤਾਨੀ ਹੇਠ ਭਾਰਤ ਨੇ ਉੱਥੇ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-170-R04"
+    ],
+    "aliases": [
+      "QL-170-R04"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which country did India defeat in the 1975 Men's Hockey World Cup final?",
+      "options": [
+        "Pakistan",
+        "Malaysia",
+        "West Germany",
+        "Australia"
+      ],
+      "explanation": "India defeated Pakistan in the 1975 Men's Hockey World Cup final. The victory gave India the World Cup title in Kuala Lumpur."
+    },
+    "hi": {
+      "stem": "भारत ने 1975 पुरुष हॉकी विश्व कप फाइनल में किस देश को हराया?",
+      "options": [
+        "पाकिस्तान",
+        "मलेशिया",
+        "पश्चिम जर्मनी",
+        "ऑस्ट्रेलिया"
+      ],
+      "explanation": "भारत ने 1975 पुरुष हॉकी विश्व कप फाइनल में पाकिस्तान को हराया। इस जीत से भारत ने कुआलालंपुर में विश्व कप खिताब जीता।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੇ 1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਫਾਈਨਲ ਵਿੱਚ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ ਹਰਾਇਆ?",
+      "options": [
+        "ਪਾਕਿਸਤਾਨ",
+        "ਮਲੇਸ਼ੀਆ",
+        "ਪੱਛਮੀ ਜਰਮਨੀ",
+        "ਆਸਟ੍ਰੇਲੀਆ"
+      ],
+      "explanation": "ਭਾਰਤ ਨੇ 1975 ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਫਾਈਨਲ ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਨੂੰ ਹਰਾਇਆ। ਇਸ ਜਿੱਤ ਨਾਲ ਭਾਰਤ ਨੇ ਕੁਆਲਾਲੰਪੁਰ ਵਿੱਚ ਵਿਸ਼ਵ ਕੱਪ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-170-R05"
+    ],
+    "aliases": [
+      "QL-170-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which village in Jalandhar district, known for producing hockey Olympians, is Ajit Pal Singh’s birthplace?",
+      "options": [
+        "Kila Raipur",
+        "Attari",
+        "Mithapur",
+        "Sansarpur"
+      ],
+      "explanation": "Hockey India records Ajit Pal Singh's birthplace as Sansarpur in Punjab. Sansarpur has a strong place in Punjab's hockey history."
+    },
+    "hi": {
+      "stem": "हॉकी के कई ओलंपियन देने वाले जालंधर ज़िले के किस गाँव में अजीत पाल सिंह का जन्म हुआ था?",
+      "options": [
+        "किला रायपुर",
+        "अटारी",
+        "मिठापुर",
+        "संसारपुर"
+      ],
+      "explanation": "अजीत पाल सिंह का जन्म पंजाब के संसारपुर में हुआ था। संसारपुर का पंजाब और भारतीय हॉकी इतिहास में महत्वपूर्ण स्थान है।"
+    },
+    "pa": {
+      "stem": "ਹਾਕੀ ਦੇ ਕਈ ਓਲੰਪੀਅਨ ਦੇਣ ਵਾਲੇ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਦਾ ਜਨਮ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਕਿਲਾ ਰਾਏਪੁਰ",
+        "ਅਟਾਰੀ",
+        "ਮਿੱਠਾਪੁਰ",
+        "ਸੰਸਾਰਪੁਰ"
+      ],
+      "explanation": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਦਾ ਜਨਮ ਪੰਜਾਬ ਦੇ ਸੰਸਾਰਪੁਰ ਵਿੱਚ ਹੋਇਆ ਸੀ। ਸੰਸਾਰਪੁਰ ਦਾ ਪੰਜਾਬ ਅਤੇ ਭਾਰਤੀ ਹਾਕੀ ਇਤਿਹਾਸ ਵਿੱਚ ਅਹਿਮ ਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 170,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-170-R06"
+    ],
+    "aliases": [
+      "QL-170-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which sequence correctly shows India's World Cup medals during Ajit Pal Singh's three World Cup appearances?",
+      "options": [
+        "1971 silver — 1973 gold — 1975 bronze",
+        "1971 gold — 1973 bronze — 1975 silver",
+        "1971 bronze — 1973 silver — 1975 gold",
+        "1971 bronze — 1973 gold — 1975 silver"
+      ],
+      "explanation": "Ajit Pal Singh was part of India's bronze in 1971, silver in 1973 and gold in 1975. He captained the side that won the 1975 title."
+    },
+    "hi": {
+      "stem": "अजीत पाल सिंह के तीन विश्व कपों में भारत के पदकों का सही क्रम कौन-सा है?",
+      "options": [
+        "1971 रजत — 1973 स्वर्ण — 1975 कांस्य",
+        "1971 स्वर्ण — 1973 कांस्य — 1975 रजत",
+        "1971 कांस्य — 1973 रजत — 1975 स्वर्ण",
+        "1971 कांस्य — 1973 स्वर्ण — 1975 रजत"
+      ],
+      "explanation": "अजीत पाल सिंह 1971 के कांस्य, 1973 के रजत और 1975 के स्वर्ण पदक विजेता भारतीय दलों का हिस्सा थे। 1975 में उन्होंने विश्व कप विजेता टीम की कप्तानी की।"
+    },
+    "pa": {
+      "stem": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਦੀ ਸ਼ਮੂਲੀਅਤ ਵਾਲੇ ਤਿੰਨ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪਾਂ ਵਿੱਚ ਭਾਰਤ ਨੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਤਗ਼ਮੇ ਜਿੱਤੇ?",
+      "options": [
+        "1971 ਚਾਂਦੀ — 1973 ਸੋਨਾ — 1975 ਕਾਂਸੀ",
+        "1971 ਸੋਨਾ — 1973 ਕਾਂਸੀ — 1975 ਚਾਂਦੀ",
+        "1971 ਕਾਂਸੀ — 1973 ਚਾਂਦੀ — 1975 ਸੋਨਾ",
+        "1971 ਕਾਂਸੀ — 1973 ਸੋਨਾ — 1975 ਚਾਂਦੀ"
+      ],
+      "explanation": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਉਸ ਭਾਰਤੀ ਟੀਮ ਦੇ ਮੈਂਬਰ ਸਨ ਜਿਸ ਨੇ 1971 ਵਿੱਚ ਕਾਂਸੀ, 1973 ਵਿੱਚ ਚਾਂਦੀ ਅਤੇ 1975 ਵਿੱਚ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ। 1975 ਦਾ ਵਿਸ਼ਵ ਕੱਪ ਉਨ੍ਹਾਂ ਦੀ ਕਪਤਾਨੀ ਹੇਠ ਜਿੱਤਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 171,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-171-R01"
+    ],
+    "aliases": [
+      "QL-171-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who captained the Indian men's hockey team at both the 1992 and 1996 Olympic Games?",
+      "options": [
+        "Ajit Pal Singh",
+        "Harmanpreet Singh",
+        "Manpreet Singh",
+        "Pargat Singh"
+      ],
+      "explanation": "Pargat Singh captained India at the 1992 Barcelona and 1996 Atlanta Olympics. He was born at Mithapur in Punjab."
+    },
+    "hi": {
+      "stem": "1992 और 1996 दोनों ओलंपिक खेलों में भारतीय पुरुष हॉकी टीम की कप्तानी किसने की?",
+      "options": [
+        "अजीत पाल सिंह",
+        "हरमनप्रीत सिंह",
+        "मनप्रीत सिंह",
+        "परगट सिंह"
+      ],
+      "explanation": "परगट सिंह ने 1992 बार्सिलोना और 1996 अटलांटा ओलंपिक में भारत की कप्तानी की। उनका जन्म पंजाब के मिठापुर में हुआ था।"
+    },
+    "pa": {
+      "stem": "1992 ਅਤੇ 1996 ਦੀਆਂ ਦੋਵਾਂ ਓਲੰਪਿਕ ਖੇਡਾਂ ਵਿੱਚ ਭਾਰਤੀ ਪੁਰਸ਼ ਹਾਕੀ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਅਜੀਤ ਪਾਲ ਸਿੰਘ",
+        "ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਪਰਗਟ ਸਿੰਘ"
+      ],
+      "explanation": "ਪਰਗਟ ਸਿੰਘ ਨੇ 1992 ਬਾਰਸਿਲੋਨਾ ਅਤੇ 1996 ਐਟਲਾਂਟਾ ਓਲੰਪਿਕ ਵਿੱਚ ਭਾਰਤ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਪੰਜਾਬ ਦੇ ਮਿੱਠਾਪੁਰ ਵਿੱਚ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-171-R03"
+    ],
+    "aliases": [
+      "QL-171-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who captained India's men's hockey team to the bronze medal at the Paris 2024 Olympics?",
+      "options": [
+        "Manpreet Singh",
+        "Harmanpreet Singh",
+        "Pargat Singh",
+        "Ajit Pal Singh"
+      ],
+      "explanation": "Harmanpreet Singh captained India at the Paris 2024 Olympics. The men's team won the bronze medal."
+    },
+    "hi": {
+      "stem": "पेरिस 2024 ओलंपिक में पुरुष हॉकी कांस्य पदक जीतने वाली भारतीय टीम के कप्तान कौन थे?",
+      "options": [
+        "मनप्रीत सिंह",
+        "हरमनप्रीत सिंह",
+        "परगट सिंह",
+        "अजीत पाल सिंह"
+      ],
+      "explanation": "हरमनप्रीत सिंह ने पेरिस 2024 ओलंपिक में भारत की कप्तानी की। भारतीय पुरुष हॉकी टीम ने कांस्य पदक जीता।"
+    },
+    "pa": {
+      "stem": "ਪੈਰਿਸ 2024 ਓਲੰਪਿਕ ਵਿੱਚ ਕਾਂਸੀ ਦਾ ਤਗ਼ਮਾ ਜਿੱਤਣ ਵਾਲੀ ਭਾਰਤੀ ਪੁਰਸ਼ ਹਾਕੀ ਟੀਮ ਦੇ ਕਪਤਾਨ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਪਰਗਟ ਸਿੰਘ",
+        "ਅਜੀਤ ਪਾਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ ਨੇ ਪੈਰਿਸ 2024 ਓਲੰਪਿਕ ਵਿੱਚ ਭਾਰਤ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ। ਭਾਰਤੀ ਪੁਰਸ਼ ਹਾਕੀ ਟੀਮ ਨੇ ਕਾਂਸੀ ਦਾ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-171-R05"
+    ],
+    "aliases": [
+      "QL-171-R05",
+      "QL-171-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which two Indian hockey captains were born at Mithapur in Punjab?",
+      "options": [
+        "Balbir Singh Sr. and Manpreet Singh",
+        "Harmanpreet Singh and Ajit Pal Singh",
+        "Pargat Singh and Manpreet Singh",
+        "Ajit Pal Singh and Pargat Singh"
+      ],
+      "explanation": "Pargat Singh and Manpreet Singh were both born at Mithapur in Punjab. Both later captained the Indian men's hockey team at the Olympics."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-से दो भारतीय हॉकी कप्तान पंजाब के मिठापुर में जन्मे थे?",
+      "options": [
+        "बलबीर सिंह सीनियर और मनप्रीत सिंह",
+        "हरमनप्रीत सिंह और अजीत पाल सिंह",
+        "परगट सिंह और मनप्रीत सिंह",
+        "अजीत पाल सिंह और परगट सिंह"
+      ],
+      "explanation": "परगट सिंह और मनप्रीत सिंह दोनों का जन्म पंजाब के मिठापुर में हुआ था। दोनों ने आगे चलकर ओलंपिक में भारतीय पुरुष हॉकी टीम की कप्तानी की।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਦੋ ਭਾਰਤੀ ਹਾਕੀ ਕਪਤਾਨ ਪੰਜਾਬ ਦੇ ਮਿੱਠਾਪੁਰ ਵਿੱਚ ਜਨਮੇ ਸਨ?",
+      "options": [
+        "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਅਤੇ ਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ ਅਤੇ ਅਜੀਤ ਪਾਲ ਸਿੰਘ",
+        "ਪਰਗਟ ਸਿੰਘ ਅਤੇ ਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਅਤੇ ਪਰਗਟ ਸਿੰਘ"
+      ],
+      "explanation": "ਪਰਗਟ ਸਿੰਘ ਅਤੇ ਮਨਪ੍ਰੀਤ ਸਿੰਘ ਦੋਵੇਂ ਪੰਜਾਬ ਦੇ ਮਿੱਠਾਪੁਰ ਵਿੱਚ ਜਨਮੇ ਸਨ। ਦੋਵਾਂ ਨੇ ਬਾਅਦ ਵਿੱਚ ਓਲੰਪਿਕ ਵਿੱਚ ਭਾਰਤੀ ਪੁਰਸ਼ ਹਾਕੀ ਟੀਮ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 171,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R03"
+    ],
+    "aliases": [
+      "QL-174-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whose goal against Australia took India's women to their first Olympic hockey semi-final, at Tokyo?",
+      "options": [
+        "Savita Punia",
+        "Gurjit Kaur",
+        "Rani Rampal",
+        "Vandana Katariya"
+      ],
+      "explanation": "Gurjit Kaur of Miadi Kalan village in Amritsar district scored from a penalty corner in the 1–0 win in August 2021."
+    },
+    "hi": {
+      "stem": "टोक्यो ओलंपिक में ऑस्ट्रेलिया के विरुद्ध किसके गोल से भारतीय महिला हॉकी टीम पहली बार सेमीफाइनल में पहुँची?",
+      "options": [
+        "सविता पूनिया",
+        "गुरजीत कौर",
+        "रानी रामपाल",
+        "वंदना कटारिया"
+      ],
+      "explanation": "अमृतसर जिले के मियादी कलाँ गाँव की गुरजीत कौर ने अगस्त 2021 की 1–0 की जीत में पेनल्टी कॉर्नर से गोल किया।"
+    },
+    "pa": {
+      "stem": "ਟੋਕੀਓ ਓਲੰਪਿਕ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਵਿਰੁੱਧ ਕਿਸ ਦੇ ਗੋਲ ਨਾਲ ਭਾਰਤੀ ਮਹਿਲਾ ਹਾਕੀ ਟੀਮ ਪਹਿਲੀ ਵਾਰ ਸੈਮੀਫ਼ਾਈਨਲ ਵਿੱਚ ਪਹੁੰਚੀ?",
+      "options": [
+        "ਸਵਿਤਾ ਪੂਨੀਆ",
+        "ਗੁਰਜੀਤ ਕੌਰ",
+        "ਰਾਣੀ ਰਾਮਪਾਲ",
+        "ਵੰਦਨਾ ਕਟਾਰੀਆ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮਿਆਦੀ ਕਲਾਂ ਪਿੰਡ ਦੀ ਗੁਰਜੀਤ ਕੌਰ ਨੇ ਅਗਸਤ 2021 ਦੀ 1–0 ਦੀ ਜਿੱਤ ਵਿੱਚ ਪੈਨਲਟੀ ਕਾਰਨਰ ਤੋਂ ਗੋਲ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 171,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-022"
+    ],
+    "aliases": [
+      "MTF-022"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Match List I with List II and select the correct code.\n\nList I\nA. Pargat Singh\nB. Manpreet Singh\nC. Harmanpreet Singh\nD. Balbir Singh Sr.\n\nList II\n1. Paris 2024 bronze-medal captain\n2. Tokyo 2020 bronze-medal captain\n3. Melbourne 1956 gold-medal captain\n4. India captain at both 1992 and 1996 Olympics",
+      "options": [
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "Pargat Singh captained India at the 1992 and 1996 Olympics, Manpreet at Tokyo 2020, Harmanpreet at Paris 2024, and Balbir Singh Sr. at Melbourne 1956."
+    },
+    "hi": {
+      "stem": "सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. परगट सिंह\nB. मनप्रीत सिंह\nC. हरमनप्रीत सिंह\nD. बलबीर सिंह सीनियर\n\nसूची-2\n1. पेरिस 2024 कांस्य पदक विजेता कप्तान\n2. टोक्यो 2020 कांस्य पदक विजेता कप्तान\n3. मेलबर्न 1956 स्वर्ण पदक विजेता कप्तान\n4. 1992 और 1996 दोनों ओलंपिक में भारत के कप्तान",
+      "options": [
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "परगट सिंह 1992 और 1996, मनप्रीत सिंह टोक्यो 2020, हरमनप्रीत सिंह पेरिस 2024 और बलबीर सिंह सीनियर मेलबर्न 1956 में भारतीय हॉकी टीम के कप्तान थे।"
+    },
+    "pa": {
+      "stem": "ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਪਰਗਟ ਸਿੰਘ\nB. ਮਨਪ੍ਰੀਤ ਸਿੰਘ\nC. ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ\nD. ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ\n\nਸੂਚੀ-2\n1. ਪੈਰਿਸ 2024 ਕਾਂਸੀ ਤਗ਼ਮਾ ਜੇਤੂ ਕਪਤਾਨ\n2. ਟੋਕੀਓ 2020 ਕਾਂਸੀ ਤਗ਼ਮਾ ਜੇਤੂ ਕਪਤਾਨ\n3. ਮੈਲਬਰਨ 1956 ਸੋਨ ਤਗ਼ਮਾ ਜੇਤੂ ਕਪਤਾਨ\n4. 1992 ਅਤੇ 1996 ਦੀਆਂ ਦੋਵਾਂ ਓਲੰਪਿਕ ਖੇਡਾਂ ਵਿੱਚ ਭਾਰਤ ਦੇ ਕਪਤਾਨ",
+      "options": [
+        "A-4, B-2, C-1, D-3",
+        "A-4, B-3, C-1, D-2",
+        "A-1, B-2, C-4, D-3",
+        "A-1, B-3, C-4, D-2"
+      ],
+      "explanation": "ਪਰਗਟ ਸਿੰਘ 1992 ਅਤੇ 1996, ਮਨਪ੍ਰੀਤ ਸਿੰਘ ਟੋਕੀਓ 2020, ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ ਪੈਰਿਸ 2024 ਅਤੇ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਮੈਲਬਰਨ 1956 ਵਿੱਚ ਭਾਰਤੀ ਹਾਕੀ ਟੀਮ ਦੇ ਕਪਤਾਨ ਸਨ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1327"
+    ],
+    "aliases": [
+      "GAP-1327"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which Punjab city is the Olympian Surjit Hockey Stadium at Burlton Park?",
+      "options": [
+        "Amritsar",
+        "Patiala",
+        "Ludhiana",
+        "Jalandhar"
+      ],
+      "explanation": "Burlton Park in Jalandhar hosts the Surjit Hockey Tournament at the stadium named after the Olympian."
+    },
+    "hi": {
+      "stem": "बर्लटन पार्क का ओलंपियन सुरजीत हॉकी स्टेडियम पंजाब के किस शहर में है?",
+      "options": [
+        "अमृतसर",
+        "पटियाला",
+        "लुधियाना",
+        "जालंधर"
+      ],
+      "explanation": "जालंधर के बर्लटन पार्क में ओलंपियन सुरजीत सिंह के नाम पर बने इस स्टेडियम में सुरजीत हॉकी टूर्नामेंट होता है।"
+    },
+    "pa": {
+      "stem": "ਬਰਲਟਨ ਪਾਰਕ ਦਾ ਓਲੰਪੀਅਨ ਸੁਰਜੀਤ ਹਾਕੀ ਸਟੇਡੀਅਮ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਦੇ ਬਰਲਟਨ ਪਾਰਕ ਵਿੱਚ ਓਲੰਪੀਅਨ ਸੁਰਜੀਤ ਸਿੰਘ ਦੇ ਨਾਂ ਉੱਤੇ ਬਣੇ ਇਸ ਸਟੇਡੀਅਮ ਵਿੱਚ ਸੁਰਜੀਤ ਹਾਕੀ ਟੂਰਨਾਮੈਂਟ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 172,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-172-R01"
+    ],
+    "aliases": [
+      "QL-172-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Gurbachan Singh Randhawa represented India in which sport?",
+      "options": [
+        "Boxing",
+        "Wrestling",
+        "Hockey",
+        "Athletics"
+      ],
+      "explanation": "Gurbachan Singh Randhawa was an Indian athlete from Punjab. He competed in events including the decathlon and 110 metres hurdles."
+    },
+    "hi": {
+      "stem": "गुरबचन सिंह रंधावा ने भारत का प्रतिनिधित्व किस खेल में किया?",
+      "options": [
+        "मुक्केबाजी",
+        "कुश्ती",
+        "हॉकी",
+        "एथलेटिक्स"
+      ],
+      "explanation": "गुरबचन सिंह रंधावा पंजाब के भारतीय एथलीट थे। उन्होंने डेकाथलॉन और 110 मीटर बाधा दौड़ सहित कई स्पर्धाओं में भाग लिया।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੇ ਭਾਰਤ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਿਹੜੀ ਖੇਡ ਵਿੱਚ ਕੀਤੀ?",
+      "options": [
+        "ਮੁੱਕੇਬਾਜ਼ੀ",
+        "ਕੁਸ਼ਤੀ",
+        "ਹਾਕੀ",
+        "ਐਥਲੈਟਿਕਸ"
+      ],
+      "explanation": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਪੰਜਾਬ ਦੇ ਭਾਰਤੀ ਐਥਲੀਟ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਡਿਕੈਥਲਨ ਅਤੇ 110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ ਸਮੇਤ ਕਈ ਮੁਕਾਬਲਿਆਂ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 172,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-172-R02"
+    ],
+    "aliases": [
+      "QL-172-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Gurbachan Singh Randhawa won the decathlon gold medal at which major event?",
+      "options": [
+        "1962 Asian Games",
+        "1964 Tokyo Olympics",
+        "1960 Rome Olympics",
+        "1966 Commonwealth Games"
+      ],
+      "explanation": "Gurbachan Singh Randhawa won the decathlon gold medal at the 1962 Asian Games in Jakarta. It was one of his major international achievements."
+    },
+    "hi": {
+      "stem": "गुरबचन सिंह रंधावा ने डेकाथलॉन स्वर्ण किस प्रमुख प्रतियोगिता में जीता?",
+      "options": [
+        "1962 एशियाई खेल",
+        "1964 टोक्यो ओलंपिक",
+        "1960 रोम ओलंपिक",
+        "1966 राष्ट्रमंडल खेल"
+      ],
+      "explanation": "गुरबचन सिंह रंधावा ने 1962 जकार्ता एशियाई खेलों में डेकाथलॉन स्वर्ण जीता। यह उनकी प्रमुख अंतरराष्ट्रीय उपलब्धियों में से एक था।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੇ ਕਿਹੜੀਆਂ ਖੇਡਾਂ ਵਿੱਚ ਡਿਕੈਥਲਨ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ ਸੀ?",
+      "options": [
+        "1962 ਏਸ਼ੀਆਈ ਖੇਡਾਂ",
+        "1964 ਟੋਕੀਓ ਓਲੰਪਿਕ",
+        "1960 ਰੋਮ ਓਲੰਪਿਕ",
+        "1966 ਰਾਸ਼ਟਰਮੰਡਲ ਖੇਡਾਂ"
+      ],
+      "explanation": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੇ 1962 ਵਿੱਚ ਜਕਾਰਤਾ ਵਿਖੇ ਹੋਈਆਂ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਵਿੱਚ ਡਿਕੈਥਲਨ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-172-R03"
+    ],
+    "aliases": [
+      "QL-172-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which event did Gurbachan Singh Randhawa finish fifth at the 1964 Tokyo Olympics?",
+      "options": [
+        "Decathlon",
+        "110 metres hurdles",
+        "High jump",
+        "400 metres"
+      ],
+      "explanation": "Randhawa reached the Olympic final of the 110 metres hurdles at Tokyo 1964. He finished fifth in the event."
+    },
+    "hi": {
+      "stem": "1964 टोक्यो ओलंपिक में गुरबचन सिंह रंधावा किस स्पर्धा में पाँचवें स्थान पर रहे?",
+      "options": [
+        "डेकाथलॉन",
+        "110 मीटर बाधा दौड़",
+        "ऊँची कूद",
+        "400 मीटर"
+      ],
+      "explanation": "रंधावा टोक्यो 1964 में 110 मीटर बाधा दौड़ के ओलंपिक फाइनल तक पहुँचे। वह इस स्पर्धा में पाँचवें स्थान पर रहे।"
+    },
+    "pa": {
+      "stem": "1964 ਟੋਕੀਓ ਓਲੰਪਿਕ ਵਿੱਚ ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਕਿਹੜੀ ਦੌੜ ਵਿੱਚ ਪੰਜਵੇਂ ਸਥਾਨ ਉੱਤੇ ਰਹੇ?",
+      "options": [
+        "ਡਿਕੈਥਲਨ",
+        "110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ",
+        "ਉੱਚੀ ਛਾਲ",
+        "400 ਮੀਟਰ"
+      ],
+      "explanation": "ਰੰਧਾਵਾ ਟੋਕੀਓ 1964 ਵਿੱਚ 110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ ਦੇ ਓਲੰਪਿਕ ਫਾਈਨਲ ਤੱਕ ਪਹੁੰਚੇ। ਉਹ ਇਸ ਦੌੜ ਵਿੱਚ ਪੰਜਵੇਂ ਸਥਾਨ ਉੱਤੇ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-172-R05"
+    ],
+    "aliases": [
+      "QL-172-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which civilian honour was awarded to Gurbachan Singh Randhawa in 2005?",
+      "options": [
+        "Padma Vibhushan",
+        "Bharat Ratna",
+        "Padma Shri",
+        "Padma Bhushan"
+      ],
+      "explanation": "Gurbachan Singh Randhawa received the Padma Shri in 2005. He had earlier received the Arjuna Award in 1961."
+    },
+    "hi": {
+      "stem": "गुरबचन सिंह रंधावा को 2005 में कौन-सा नागरिक सम्मान मिला?",
+      "options": [
+        "पद्म विभूषण",
+        "भारत रत्न",
+        "पद्म श्री",
+        "पद्म भूषण"
+      ],
+      "explanation": "गुरबचन सिंह रंधावा को 2005 में पद्म श्री से सम्मानित किया गया। इससे पहले उन्हें 1961 में अर्जुन पुरस्कार भी मिला था।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੂੰ 2005 ਵਿੱਚ ਕਿਹੜਾ ਨਾਗਰਿਕ ਸਨਮਾਨ ਮਿਲਿਆ?",
+      "options": [
+        "ਪਦਮ ਵਿਭੂਸ਼ਣ",
+        "ਭਾਰਤ ਰਤਨ",
+        "ਪਦਮ ਸ੍ਰੀ",
+        "ਪਦਮ ਭੂਸ਼ਣ"
+      ],
+      "explanation": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੂੰ 2005 ਵਿੱਚ ਪਦਮ ਸ੍ਰੀ ਨਾਲ ਸਨਮਾਨਿਤ ਕੀਤਾ ਗਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ 1961 ਵਿੱਚ ਅਰਜੁਨ ਪੁਰਸਕਾਰ ਵੀ ਮਿਲਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 172,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-172-R06"
+    ],
+    "aliases": [
+      "QL-172-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which event did Tajinderpal Singh Toor of Moga win gold at two Asian Games in a row?",
+      "options": [
+        "Shot put",
+        "Discus throw",
+        "Javelin throw",
+        "Hammer throw"
+      ],
+      "explanation": "He won at Jakarta in 2018 and at the Hangzhou Games held in 2023."
+    },
+    "hi": {
+      "stem": "मोगा के तजिंदरपाल सिंह तूर ने लगातार दो एशियाई खेलों में किस स्पर्धा का स्वर्ण जीता?",
+      "options": [
+        "गोला फेंक",
+        "चक्का फेंक",
+        "भाला फेंक",
+        "तार गोला फेंक"
+      ],
+      "explanation": "उन्होंने 2018 में जकार्ता और 2023 में हुए हांगझोऊ खेलों में स्वर्ण जीता।"
+    },
+    "pa": {
+      "stem": "ਮੋਗੇ ਦੇ ਤਜਿੰਦਰਪਾਲ ਸਿੰਘ ਤੂਰ ਨੇ ਲਗਾਤਾਰ ਦੋ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਵਿੱਚ ਕਿਸ ਮੁਕਾਬਲੇ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "ਗੋਲਾ ਸੁੱਟਣਾ",
+        "ਡਿਸਕਸ ਸੁੱਟਣਾ",
+        "ਨੇਜ਼ਾ ਸੁੱਟਣਾ",
+        "ਹੈਮਰ ਸੁੱਟਣਾ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਨੇ 2018 ਵਿੱਚ ਜਕਾਰਤਾ ਅਤੇ 2023 ਵਿੱਚ ਹੋਈਆਂ ਹਾਂਗਜ਼ੂ ਖੇਡਾਂ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "TRIB"
+    ],
+    "aliases": [
+      "QL-173-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who ran the 400 m in 45.70 seconds at the 1998 national championships in Kolkata?",
+      "options": [
+        "Pargat Singh",
+        "Paramjit Singh",
+        "Milkha Singh",
+        "Gurbachan Singh Randhawa"
+      ],
+      "explanation": "Paramjit Singh ran 45.70 seconds, improving on the converted national mark of 45.74 seconds."
+    },
+    "hi": {
+      "stem": "1998 में कोलकाता की राष्ट्रीय चैंपियनशिप में 400 मीटर की दौड़ 45.70 सेकंड में किसने पूरी की?",
+      "options": [
+        "परगट सिंह",
+        "परमजीत सिंह",
+        "मिल्खा सिंह",
+        "गुरबचन सिंह रंधावा"
+      ],
+      "explanation": "परमजीत सिंह ने 45.70 सेकंड का समय लिया। पुराने राष्ट्रीय रिकॉर्ड का इलेक्ट्रॉनिक समय 45.74 सेकंड माना गया था।"
+    },
+    "pa": {
+      "stem": "1998 ਵਿੱਚ ਕੋਲਕਾਤਾ ਵਿਖੇ ਕੌਮੀ ਚੈਂਪੀਅਨਸ਼ਿਪ ਵਿੱਚ 400 ਮੀਟਰ ਦੀ ਦੌੜ 45.70 ਸਕਿੰਟਾਂ ਵਿੱਚ ਕਿਸ ਨੇ ਪੂਰੀ ਕੀਤੀ ਸੀ?",
+      "options": [
+        "ਪਰਗਟ ਸਿੰਘ",
+        "ਪਰਮਜੀਤ ਸਿੰਘ",
+        "ਮਿਲਖਾ ਸਿੰਘ",
+        "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ"
+      ],
+      "explanation": "ਪਰਮਜੀਤ ਸਿੰਘ ਨੇ 45.70 ਸਕਿੰਟ ਲਏ। ਪੁਰਾਣੇ ਕੌਮੀ ਰਿਕਾਰਡ ਦਾ ਇਲੈਕਟ੍ਰਾਨਿਕ ਸਮਾਂ 45.74 ਸਕਿੰਟ ਮੰਨਿਆ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-173-R05"
+    ],
+    "aliases": [
+      "QL-173-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whose national 400 m record stood from the Rome Olympics until Paramjit Singh bettered it in 1998?",
+      "options": [
+        "Gurbachan Singh Randhawa",
+        "Bahadur Prasad",
+        "Milkha Singh",
+        "Sriram Singh"
+      ],
+      "explanation": "Milkha Singh set the mark in Rome in 1960. It stood for 38 years."
+    },
+    "hi": {
+      "stem": "रोम ओलंपिक से 1998 तक 400 मीटर का राष्ट्रीय रिकॉर्ड किसके नाम था, जिसे परमजीत सिंह ने तोड़ा?",
+      "options": [
+        "गुरबचन सिंह रंधावा",
+        "बहादुर प्रसाद",
+        "मिल्खा सिंह",
+        "श्रीराम सिंह"
+      ],
+      "explanation": "मिल्खा सिंह ने 1960 में रोम में यह रिकॉर्ड बनाया था। यह 38 साल तक कायम रहा।"
+    },
+    "pa": {
+      "stem": "ਰੋਮ ਓਲੰਪਿਕ ਤੋਂ 1998 ਤੱਕ 400 ਮੀਟਰ ਦਾ ਕੌਮੀ ਰਿਕਾਰਡ ਕਿਸ ਦੇ ਨਾਂ ਸੀ ਜਿਸ ਨੂੰ ਪਰਮਜੀਤ ਸਿੰਘ ਨੇ ਤੋੜਿਆ?",
+      "options": [
+        "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ",
+        "ਬਹਾਦੁਰ ਪ੍ਰਸਾਦ",
+        "ਮਿਲਖਾ ਸਿੰਘ",
+        "ਸ੍ਰੀਰਾਮ ਸਿੰਘ"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ ਨੇ 1960 ਵਿੱਚ ਰੋਮ ਵਿਖੇ ਇਹ ਰਿਕਾਰਡ ਬਣਾਇਆ ਸੀ। ਇਹ 38 ਸਾਲ ਕਾਇਮ ਰਿਹਾ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 172,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-173-R06"
+    ],
+    "aliases": [
+      "QL-173-R06"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Sift Kaur Samra, the Asian Games gold medallist shooter, is from which district?",
+      "options": [
+        "Sangrur",
+        "Patiala",
+        "Bathinda",
+        "Faridkot"
+      ],
+      "explanation": "She won the women's 50 metre rifle three positions at Hangzhou in 2023 with a world record score of 469.6."
+    },
+    "hi": {
+      "stem": "एशियाई खेलों की स्वर्ण विजेता निशानेबाज सिफ्त कौर समरा किस जिले की हैं?",
+      "options": [
+        "संगरूर",
+        "पटियाला",
+        "बठिंडा",
+        "फरीदकोट"
+      ],
+      "explanation": "उन्होंने 2023 में हांगझोऊ में महिलाओं की 50 मीटर राइफल थ्री पोजीशन में 469.6 के विश्व रिकॉर्ड अंक से स्वर्ण जीता।"
+    },
+    "pa": {
+      "stem": "ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਦੀ ਸੋਨ ਤਗ਼ਮਾ ਜੇਤੂ ਨਿਸ਼ਾਨੇਬਾਜ਼ ਸਿਫ਼ਤ ਕੌਰ ਸਮਰਾ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੈ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਉਸ ਨੇ 2023 ਵਿੱਚ ਹਾਂਗਜ਼ੂ ਵਿੱਚ ਔਰਤਾਂ ਦੀ 50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਥ੍ਰੀ ਪੁਜ਼ੀਸ਼ਨ ਵਿੱਚ 469.6 ਦੇ ਵਿਸ਼ਵ ਰਿਕਾਰਡ ਅੰਕ ਨਾਲ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "MTF-021"
+    ],
+    "aliases": [
+      "MTF-021"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Match List I with List II and select the correct code.\n\nList I\nA. Milkha Singh\nB. Balbir Singh Sr.\nC. Ajit Pal Singh\nD. Gurbachan Singh Randhawa\n\nList II\n1. 1975 Hockey World Cup-winning captain\n2. 1962 Asian Games decathlon gold\n3. Fourth in 400 m at Rome 1960\n4. Three Olympic hockey gold medals as a player",
+      "options": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1"
+      ],
+      "explanation": "Milkha Singh was fourth in the 400 m at Rome 1960; Balbir Singh Sr. won three Olympic hockey golds; Ajit Pal Singh captained the 1975 World Cup winners; Randhawa won the 1962 Asian Games decathlon."
+    },
+    "hi": {
+      "stem": "सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. मिल्खा सिंह\nB. बलबीर सिंह सीनियर\nC. अजीत पाल सिंह\nD. गुरबचन सिंह रंधावा\n\nसूची-2\n1. 1975 हॉकी विश्व कप विजेता कप्तान\n2. 1962 एशियाई खेल डेकाथलॉन स्वर्ण\n3. रोम 1960 में 400 मीटर में चौथा स्थान\n4. खिलाड़ी के रूप में तीन ओलंपिक हॉकी स्वर्ण",
+      "options": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1"
+      ],
+      "explanation": "मिल्खा सिंह रोम 1960 में 400 मीटर में चौथे, बलबीर सिंह सीनियर तीन ओलंपिक स्वर्ण विजेता, अजीत पाल सिंह 1975 विश्व कप कप्तान और रंधावा 1962 एशियाई खेल डेकाथलॉन विजेता थे।"
+    },
+    "pa": {
+      "stem": "ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਮਿਲਖਾ ਸਿੰਘ\nB. ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ\nC. ਅਜੀਤ ਪਾਲ ਸਿੰਘ\nD. ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ\n\nਸੂਚੀ-2\n1. 1975 ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਜੇਤੂ ਕਪਤਾਨ\n2. 1962 ਦੀਆਂ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਵਿੱਚ ਡਿਕੈਥਲਨ ਦਾ ਸੋਨ ਤਗ਼ਮਾ\n3. ਰੋਮ 1960 ਵਿੱਚ 400 ਮੀਟਰ ਵਿੱਚ ਚੌਥਾ ਸਥਾਨ\n4. ਹਾਕੀ ਵਿੱਚ ਤਿੰਨ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮੇ",
+      "options": [
+        "A-4, B-3, C-1, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-4, C-2, D-1",
+        "A-4, B-3, C-2, D-1"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ 1960 ਦੇ ਰੋਮ ਓਲੰਪਿਕ ਵਿੱਚ 400 ਮੀਟਰ ਦੌੜ ਵਿੱਚ ਚੌਥੇ ਸਥਾਨ ਉੱਤੇ ਰਹੇ। ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਹਾਕੀ ਵਿੱਚ ਤਿੰਨ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ। ਅਜੀਤ ਪਾਲ ਸਿੰਘ 1975 ਦਾ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਜਿੱਤਣ ਵਾਲੀ ਟੀਮ ਦੇ ਕਪਤਾਨ ਸਨ। ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੇ 1962 ਦੀਆਂ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਵਿੱਚ ਡਿਕੈਥਲਨ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 173,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-173-R01"
+    ],
+    "aliases": [
+      "QL-173-R01"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "The Maharaja Ranjit Singh Award is given by which state government?",
+      "options": [
+        "Punjab Government",
+        "Himachal Pradesh Government",
+        "Haryana Government",
+        "Rajasthan Government"
+      ],
+      "explanation": "The Maharaja Ranjit Singh Award is a sports honour of the Punjab Government. It recognises achievement in sports."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह पुरस्कार किस राज्य सरकार द्वारा दिया जाता है?",
+      "options": [
+        "पंजाब सरकार",
+        "हिमाचल प्रदेश सरकार",
+        "हरियाणा सरकार",
+        "राजस्थान सरकार"
+      ],
+      "explanation": "महाराजा रणजीत सिंह पुरस्कार पंजाब सरकार का खेल सम्मान है। यह खेलों में उल्लेखनीय उपलब्धियों के लिए दिया जाता है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਐਵਾਰਡ ਕਿਹੜੀ ਰਾਜ ਸਰਕਾਰ ਵੱਲੋਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਜਾਬ ਸਰਕਾਰ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਸਰਕਾਰ",
+        "ਹਰਿਆਣਾ ਸਰਕਾਰ",
+        "ਰਾਜਸਥਾਨ ਸਰਕਾਰ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਐਵਾਰਡ ਪੰਜਾਬ ਸਰਕਾਰ ਦਾ ਖੇਡ ਸਨਮਾਨ ਹੈ। ਇਹ ਖੇਡਾਂ ਵਿੱਚ ਅਹਿਮ ਉਪਲਬਧੀਆਂ ਲਈ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 173,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R05"
+    ],
+    "aliases": [
+      "QL-174-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which city is the Maharaja Bhupinder Singh Punjab Sports University?",
+      "options": [
+        "S.A.S. Nagar",
+        "Jalandhar",
+        "Ludhiana",
+        "Patiala"
+      ],
+      "explanation": "The State set up this sports university in 2019. It is named after the Patiala ruler who was a great patron of cricket."
+    },
+    "hi": {
+      "stem": "महाराजा भूपिंदर सिंह पंजाब खेल विश्वविद्यालय किस शहर में है?",
+      "options": [
+        "एस.ए.एस. नगर",
+        "जालंधर",
+        "लुधियाना",
+        "पटियाला"
+      ],
+      "explanation": "राज्य ने यह खेल विश्वविद्यालय 2019 में बनाया। इसका नाम क्रिकेट के बड़े संरक्षक रहे पटियाला के शासक पर है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ ਪੰਜਾਬ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਰਾਜ ਨੇ ਇਹ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ 2019 ਵਿੱਚ ਬਣਾਈ। ਇਸ ਦਾ ਨਾਂ ਕ੍ਰਿਕਟ ਦੇ ਵੱਡੇ ਸਰਪ੍ਰਸਤ ਰਹੇ ਪਟਿਆਲੇ ਦੇ ਹਾਕਮ ਉੱਤੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 173,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1254"
+    ],
+    "aliases": [
+      "GAP-1254"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who founded Pingalwara in Amritsar?",
+      "options": [
+        "Bhai Vir Singh",
+        "Sant Attar Singh",
+        "Bhagat Puran Singh",
+        "Bhai Jodh Singh"
+      ],
+      "explanation": "Bhagat Puran Singh established Pingalwara to shelter and care for people without a home or anyone to look after them."
+    },
+    "hi": {
+      "stem": "अमृतसर में पिंगलवाड़ा की स्थापना किसने की?",
+      "options": [
+        "भाई वीर सिंह",
+        "संत अत्तर सिंह",
+        "भगत पूरन सिंह",
+        "भाई जोध सिंह"
+      ],
+      "explanation": "भगत पूरन सिंह ने बेघर और बेसहारा लोगों को आश्रय और देखभाल देने के लिए पिंगलवाड़ा बनाया।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਪਿੰਗਲਵਾੜੇ ਦੀ ਸਥਾਪਨਾ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਭਾਈ ਵੀਰ ਸਿੰਘ",
+        "ਸੰਤ ਅਤਰ ਸਿੰਘ",
+        "ਭਗਤ ਪੂਰਨ ਸਿੰਘ",
+        "ਭਾਈ ਜੋਧ ਸਿੰਘ"
+      ],
+      "explanation": "ਭਗਤ ਪੂਰਨ ਸਿੰਘ ਨੇ ਬੇਘਰ ਅਤੇ ਬੇਸਹਾਰਾ ਲੋਕਾਂ ਨੂੰ ਆਸਰਾ ਦੇਣ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸੇਵਾ ਕਰਨ ਲਈ ਪਿੰਗਲਵਾੜਾ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1255"
+    ],
+    "aliases": [
+      "GAP-1255"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which scientist educated at Punjab University, Lahore, shared the 1968 Nobel Prize for work on the genetic code?",
+      "options": [
+        "C. V. Raman",
+        "Har Gobind Khorana",
+        "Subrahmanyan Chandrasekhar",
+        "Abdus Salam"
+      ],
+      "explanation": "Khorana earned his master’s degree in Lahore. He shared the prize in physiology or medicine with Robert Holley and Marshall Nirenberg."
+    },
+    "hi": {
+      "stem": "लाहौर के पंजाब विश्वविद्यालय में पढ़े किस वैज्ञानिक को आनुवंशिक कोड पर शोध के लिए 1968 का नोबेल पुरस्कार संयुक्त रूप से मिला?",
+      "options": [
+        "सी. वी. रमण",
+        "हरगोविंद खुराना",
+        "सुब्रह्मण्यन चंद्रशेखर",
+        "अब्दुस सलाम"
+      ],
+      "explanation": "खुराना ने लाहौर से स्नातकोत्तर उपाधि ली। उन्हें शरीर क्रिया विज्ञान या चिकित्सा का पुरस्कार रॉबर्ट हॉली और मार्शल निरेनबर्ग के साथ मिला।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ ਵਿੱਚ ਪੜ੍ਹੇ ਕਿਹੜੇ ਵਿਗਿਆਨੀ ਨੂੰ ਜੈਨੇਟਿਕ ਕੋਡ ਬਾਰੇ ਖੋਜ ਲਈ 1968 ਦਾ ਨੋਬੇਲ ਪੁਰਸਕਾਰ ਸਾਂਝਾ ਮਿਲਿਆ?",
+      "options": [
+        "ਸੀ. ਵੀ. ਰਮਨ",
+        "ਹਰਗੋਬਿੰਦ ਖੁਰਾਣਾ",
+        "ਸੁਬਰਾਮਣੀਅਨ ਚੰਦਰਸ਼ੇਖਰ",
+        "ਅਬਦੁਸ ਸਲਾਮ"
+      ],
+      "explanation": "ਖੁਰਾਣਾ ਨੇ ਲਾਹੌਰ ਤੋਂ ਮਾਸਟਰ ਡਿਗਰੀ ਲਈ। ਉਨ੍ਹਾਂ ਨੂੰ ਸਰੀਰ ਵਿਗਿਆਨ ਜਾਂ ਡਾਕਟਰੀ ਦਾ ਪੁਰਸਕਾਰ ਰਾਬਰਟ ਹੌਲੀ ਅਤੇ ਮਾਰਸ਼ਲ ਨਿਰੇਨਬਰਗ ਨਾਲ ਸਾਂਝਾ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1256"
+    ],
+    "aliases": [
+      "GAP-1256"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjabi artist painted several versions of Sohni Mahiwal and made Andretta his home?",
+      "options": [
+        "Sobha Singh",
+        "Satish Gujral",
+        "Gurcharan Singh",
+        "Thakur Singh"
+      ],
+      "explanation": "Sobha Singh first painted this love story in 1937. His gallery at Andretta displays a later version painted in 1978."
+    },
+    "hi": {
+      "stem": "किस पंजाबी चित्रकार ने ‘सोहनी महीवाल’ के कई चित्र बनाए और अंद्रेटा को अपना घर बनाया?",
+      "options": [
+        "सोभा सिंह",
+        "सतीश गुजराल",
+        "गुरचरण सिंह",
+        "ठाकुर सिंह"
+      ],
+      "explanation": "सोभा सिंह ने 1937 में पहली बार इस प्रेमकथा को चित्रित किया। अंद्रेटा की उनकी गैलरी में 1978 में बनाया गया चित्र है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਪੰਜਾਬੀ ਚਿੱਤਰਕਾਰ ਨੇ ‘ਸੋਹਣੀ ਮਹੀਂਵਾਲ’ ਦੇ ਕਈ ਚਿੱਤਰ ਬਣਾਏ ਅਤੇ ਅੰਦਰੇਟੇ ਨੂੰ ਆਪਣਾ ਘਰ ਬਣਾਇਆ?",
+      "options": [
+        "ਸੋਭਾ ਸਿੰਘ",
+        "ਸਤੀਸ਼ ਗੁਜਰਾਲ",
+        "ਗੁਰਚਰਨ ਸਿੰਘ",
+        "ਠਾਕੁਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਸੋਭਾ ਸਿੰਘ ਨੇ 1937 ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਇਸ ਪ੍ਰੇਮ ਕਥਾ ਦਾ ਚਿੱਤਰ ਬਣਾਇਆ। 1978 ਵਾਲਾ ਚਿੱਤਰ ਅੰਦਰੇਟੇ ਦੀ ਸੋਭਾ ਸਿੰਘ ਆਰਟ ਗੈਲਰੀ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1291"
+    ],
+    "aliases": [
+      "GAP-1291"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who founded the girls’ institution in Jalandhar in 1886 that became Kanya Maha Vidyalaya?",
+      "options": [
+        "Lala Lajpat Rai",
+        "Lala Har Dayal",
+        "Lala Dev Raj",
+        "Lala Hans Raj"
+      ],
+      "explanation": "Lala Dev Raj started the school to promote girls’ education in Jalandhar. It grew into Kanya Maha Vidyalaya."
+    },
+    "hi": {
+      "stem": "जालंधर में 1886 में लड़कियों के लिए उस संस्था की नींव किसने रखी जो आगे चलकर कन्या महाविद्यालय बनी?",
+      "options": [
+        "लाला लाजपत राय",
+        "लाला हरदयाल",
+        "लाला देव राज",
+        "लाला हंस राज"
+      ],
+      "explanation": "लाला देव राज ने जालंधर में लड़कियों की शिक्षा के लिए यह स्कूल खोला। बाद में यही कन्या महाविद्यालय बना।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਵਿੱਚ 1886 ਵਿੱਚ ਕੁੜੀਆਂ ਲਈ ਉਸ ਸੰਸਥਾ ਦੀ ਨੀਂਹ ਕਿਸ ਨੇ ਰੱਖੀ ਜੋ ਅੱਗੇ ਚੱਲ ਕੇ ਕੰਨਿਆ ਮਹਾਂਵਿਦਿਆਲਾ ਬਣੀ?",
+      "options": [
+        "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+        "ਲਾਲਾ ਹਰਦਿਆਲ",
+        "ਲਾਲਾ ਦੇਵ ਰਾਜ",
+        "ਲਾਲਾ ਹੰਸ ਰਾਜ"
+      ],
+      "explanation": "ਲਾਲਾ ਦੇਵ ਰਾਜ ਨੇ ਜਲੰਧਰ ਵਿੱਚ ਕੁੜੀਆਂ ਦੀ ਪੜ੍ਹਾਈ ਲਈ ਇਹ ਸਕੂਲ ਖੋਲ੍ਹਿਆ। ਅੱਗੇ ਚੱਲ ਕੇ ਇਹੀ ਕੰਨਿਆ ਮਹਾਂਵਿਦਿਆਲਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1324"
+    ],
+    "aliases": [
+      "GAP-1324"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which scientist graduated in Lahore in 1911 and later pioneered the study of fossil plants in India?",
+      "options": [
+        "Meghnad Saha",
+        "Hargobind Khorana",
+        "Shanti Swarup Bhatnagar",
+        "Birbal Sahni"
+      ],
+      "explanation": "Birbal Sahni studied botany at Cambridge after Lahore. His research on fossil plants helped establish palaeobotany in India."
+    },
+    "hi": {
+      "stem": "किस वैज्ञानिक ने 1911 में लाहौर से स्नातक की पढ़ाई पूरी की और बाद में भारत में पौधों के जीवाश्मों के अध्ययन की नींव रखी?",
+      "options": [
+        "मेघनाद साहा",
+        "हरगोबिंद खुराना",
+        "शांति स्वरूप भटनागर",
+        "बीरबल साहनी"
+      ],
+      "explanation": "लाहौर के बाद बीरबल साहनी ने कैम्ब्रिज में वनस्पति विज्ञान पढ़ा। उनके शोध से भारत में पुरावनस्पति विज्ञान को बढ़ावा मिला।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਵਿਗਿਆਨੀ ਨੇ 1911 ਵਿੱਚ ਲਾਹੌਰ ਤੋਂ ਗ੍ਰੈਜੂਏਸ਼ਨ ਕੀਤੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਪੌਦਿਆਂ ਦੇ ਜੀਵਾਸ਼ਮਾਂ ਦੀ ਖੋਜ ਦੀ ਨੀਂਹ ਰੱਖੀ?",
+      "options": [
+        "ਮੇਘਨਾਦ ਸਾਹਾ",
+        "ਹਰਗੋਬਿੰਦ ਖੁਰਾਣਾ",
+        "ਸ਼ਾਂਤੀ ਸਰੂਪ ਭਟਨਾਗਰ",
+        "ਬੀਰਬਲ ਸਾਹਨੀ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਤੋਂ ਬਾਅਦ ਬੀਰਬਲ ਸਾਹਨੀ ਨੇ ਕੈਂਬਰਿਜ ਵਿੱਚ ਬਨਸਪਤੀ ਵਿਗਿਆਨ ਪੜ੍ਹਿਆ। ਉਨ੍ਹਾਂ ਦੀ ਖੋਜ ਨਾਲ ਪੁਰਾਣੇ ਪੌਦਿਆਂ ਦੇ ਅਵਸ਼ੇਸ਼ਾਂ ਦੇ ਅਧਿਐਨ ਨੂੰ ਹੁਲਾਰਾ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1325"
+    ],
+    "aliases": [
+      "GAP-1325"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which painter, whose paternal family came from Majitha near Amritsar, painted Group of Three Girls?",
+      "options": [
+        "Satish Gujral",
+        "Amrita Sher-Gil",
+        "S. G. Thakur Singh",
+        "Sobha Singh"
+      ],
+      "explanation": "Amrita Sher-Gil’s father Umrao Singh belonged to Majitha. Group of Three Girls is among her paintings exhibited by the National Gallery of Modern Art."
+    },
+    "hi": {
+      "stem": "अमृतसर के पास मजीठा से पैतृक संबंध रखने वाले किस कलाकार ने ग्रुप ऑफ थ्री गर्ल्स चित्र बनाया?",
+      "options": [
+        "सतीश गुजराल",
+        "अमृता शेरगिल",
+        "एस. जी. ठाकुर सिंह",
+        "सोभा सिंह"
+      ],
+      "explanation": "अमृता शेरगिल के पिता उमराव सिंह मजीठा के थे। राष्ट्रीय आधुनिक कला संग्रहालय ने उनकी इस पेंटिंग को प्रदर्शित किया है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਨੇੜੇ ਮਜੀਠੇ ਨਾਲ ਜੱਦੀ ਸਾਂਝ ਰੱਖਣ ਵਾਲੇ ਕਿਸ ਕਲਾਕਾਰ ਨੇ ਗਰੁੱਪ ਆਫ਼ ਥ੍ਰੀ ਗਰਲਜ਼ ਚਿੱਤਰ ਬਣਾਇਆ?",
+      "options": [
+        "ਸਤੀਸ਼ ਗੁਜਰਾਲ",
+        "ਅੰਮ੍ਰਿਤਾ ਸ਼ੇਰਗਿੱਲ",
+        "ਐੱਸ. ਜੀ. ਠਾਕੁਰ ਸਿੰਘ",
+        "ਸੋਭਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਾ ਸ਼ੇਰਗਿੱਲ ਦੇ ਪਿਤਾ ਉਮਰਾਓ ਸਿੰਘ ਮਜੀਠੇ ਦੇ ਸਨ। ਨੈਸ਼ਨਲ ਗੈਲਰੀ ਆਫ਼ ਮਾਡਰਨ ਆਰਟ ਨੇ ਉਨ੍ਹਾਂ ਦਾ ਇਹ ਚਿੱਤਰ ਪ੍ਰਦਰਸ਼ਿਤ ਕੀਤਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-171-R06"
+    ],
+    "aliases": [
+      "QL-171-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which bowler from Jalandhar took India's first hat-trick in Test cricket?",
+      "options": [
+        "Harbhajan Singh",
+        "Bishan Singh Bedi",
+        "Maninder Singh",
+        "Yograj Singh"
+      ],
+      "explanation": "Harbhajan Singh took it against Australia at Kolkata in March 2001."
+    },
+    "hi": {
+      "stem": "टेस्ट क्रिकेट में भारत की पहली हैट्रिक जालंधर के किस गेंदबाज ने ली?",
+      "options": [
+        "हरभजन सिंह",
+        "बिशन सिंह बेदी",
+        "मनिंदर सिंह",
+        "योगराज सिंह"
+      ],
+      "explanation": "हरभजन सिंह ने मार्च 2001 में कोलकाता में ऑस्ट्रेलिया के विरुद्ध यह हैट्रिक ली।"
+    },
+    "pa": {
+      "stem": "ਟੈਸਟ ਕ੍ਰਿਕਟ ਵਿੱਚ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਹੈਟ੍ਰਿਕ ਜਲੰਧਰ ਦੇ ਕਿਸ ਗੇਂਦਬਾਜ਼ ਨੇ ਲਈ?",
+      "options": [
+        "ਹਰਭਜਨ ਸਿੰਘ",
+        "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ",
+        "ਮਨਿੰਦਰ ਸਿੰਘ",
+        "ਯੋਗਰਾਜ ਸਿੰਘ"
+      ],
+      "explanation": "ਹਰਭਜਨ ਸਿੰਘ ਨੇ ਮਾਰਚ 2001 ਵਿੱਚ ਕੋਲਕਾਤਾ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਵਿਰੁੱਧ ਇਹ ਹੈਟ੍ਰਿਕ ਲਈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-172-R04"
+    ],
+    "aliases": [
+      "QL-172-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under which captain from Moga did India win the 2025 Women's Cricket World Cup?",
+      "options": [
+        "Smriti Mandhana",
+        "Amanjot Kaur",
+        "Harmanpreet Kaur",
+        "Mithali Raj"
+      ],
+      "explanation": "India beat South Africa by 52 runs in the final at Navi Mumbai on 2 November 2025 for its first title."
+    },
+    "hi": {
+      "stem": "मोगा की किस कप्तान के नेतृत्व में भारत ने 2025 का महिला क्रिकेट विश्व कप जीता?",
+      "options": [
+        "स्मृति मंधाना",
+        "अमनजोत कौर",
+        "हरमनप्रीत कौर",
+        "मिताली राज"
+      ],
+      "explanation": "भारत ने 2 नवंबर 2025 को नवी मुंबई में फाइनल में दक्षिण अफ्रीका को 52 रन से हराकर पहला खिताब जीता।"
+    },
+    "pa": {
+      "stem": "ਮੋਗੇ ਦੀ ਕਿਸ ਕਪਤਾਨ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਭਾਰਤ ਨੇ 2025 ਦਾ ਮਹਿਲਾ ਕ੍ਰਿਕਟ ਵਿਸ਼ਵ ਕੱਪ ਜਿੱਤਿਆ?",
+      "options": [
+        "ਸਮ੍ਰਿਤੀ ਮੰਧਾਨਾ",
+        "ਅਮਨਜੋਤ ਕੌਰ",
+        "ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ",
+        "ਮਿਤਾਲੀ ਰਾਜ"
+      ],
+      "explanation": "ਭਾਰਤ ਨੇ 2 ਨਵੰਬਰ 2025 ਨੂੰ ਨਵੀ ਮੁੰਬਈ ਵਿੱਚ ਫ਼ਾਈਨਲ ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨੂੰ 52 ਦੌੜਾਂ ਨਾਲ ਹਰਾ ਕੇ ਪਹਿਲਾ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 174,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-173-R02"
+    ],
+    "aliases": [
+      "QL-173-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who hit six sixes in an over at the 2007 T20 World Cup?",
+      "options": [
+        "Navjot Singh Sidhu",
+        "Kapil Dev",
+        "Harbhajan Singh",
+        "Yuvraj Singh"
+      ],
+      "explanation": "Yuvraj Singh, who played for Punjab, did it off England's Stuart Broad at Durban."
+    },
+    "hi": {
+      "stem": "2007 के टी-20 विश्व कप में एक ओवर में छह छक्के किसने लगाए?",
+      "options": [
+        "नवजोत सिंह सिद्धू",
+        "कपिल देव",
+        "हरभजन सिंह",
+        "युवराज सिंह"
+      ],
+      "explanation": "पंजाब की ओर से खेलने वाले युवराज सिंह ने डरबन में इंग्लैंड के स्टुअर्ट ब्रॉड के ओवर में यह किया।"
+    },
+    "pa": {
+      "stem": "2007 ਦੇ ਟੀ-20 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਇੱਕ ਓਵਰ ਵਿੱਚ ਛੇ ਛੱਕੇ ਕਿਸ ਨੇ ਮਾਰੇ?",
+      "options": [
+        "ਨਵਜੋਤ ਸਿੰਘ ਸਿੱਧੂ",
+        "ਕਪਿਲ ਦੇਵ",
+        "ਹਰਭਜਨ ਸਿੰਘ",
+        "ਯੁਵਰਾਜ ਸਿੰਘ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਵੱਲੋਂ ਖੇਡਣ ਵਾਲੇ ਯੁਵਰਾਜ ਸਿੰਘ ਨੇ ਡਰਬਨ ਵਿੱਚ ਇੰਗਲੈਂਡ ਦੇ ਸਟੁਅਰਟ ਬ੍ਰਾਡ ਦੇ ਓਵਰ ਵਿੱਚ ਇਹ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-173-R04"
+    ],
+    "aliases": [
+      "QL-173-R04"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which present-day Punjab district was Shubman Gill born?",
+      "options": [
+        "Ludhiana",
+        "Fazilka",
+        "Amritsar",
+        "Moga"
+      ],
+      "explanation": "Shubman Gill was born in Fazilka in 1999. He became India's Test captain in 2025."
+    },
+    "hi": {
+      "stem": "शुभमन गिल का जन्म पंजाब के वर्तमान ज़िलों में से किसमें हुआ था?",
+      "options": [
+        "लुधियाना",
+        "फाजिल्का",
+        "अमृतसर",
+        "मोगा"
+      ],
+      "explanation": "शुभमन गिल का जन्म 1999 में फाजिल्का में हुआ। वे 2025 में भारत के टेस्ट कप्तान बने।"
+    },
+    "pa": {
+      "stem": "ਸ਼ੁਭਮਨ ਗਿੱਲ ਦਾ ਜਨਮ ਅੱਜ ਦੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਸ਼ੁਭਮਨ ਗਿੱਲ ਦਾ ਜਨਮ 1999 ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਵਿੱਚ ਹੋਇਆ। ਉਹ 2025 ਵਿੱਚ ਭਾਰਤ ਦੇ ਟੈਸਟ ਕਪਤਾਨ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R01"
+    ],
+    "aliases": [
+      "QL-174-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which cricketer, born in Kapurthala, scored India's first Test century?",
+      "options": [
+        "C. K. Nayudu",
+        "Vijay Merchant",
+        "Vijay Hazare",
+        "Lala Amarnath"
+      ],
+      "explanation": "Lala Amarnath made 118 against England at Bombay in 1933 and was independent India's first Test captain."
+    },
+    "hi": {
+      "stem": "भारत का पहला टेस्ट शतक कपूरथला में जन्मे किस क्रिकेटर ने बनाया?",
+      "options": [
+        "सी. के. नायडू",
+        "विजय मर्चेंट",
+        "विजय हजारे",
+        "लाला अमरनाथ"
+      ],
+      "explanation": "लाला अमरनाथ ने 1933 में बंबई में इंग्लैंड के विरुद्ध 118 रन बनाए और वे स्वतंत्र भारत के पहले टेस्ट कप्तान रहे।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਟੈਸਟ ਸੈਂਕੜਾ ਕਪੂਰਥਲੇ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਕ੍ਰਿਕਟਰ ਨੇ ਬਣਾਇਆ?",
+      "options": [
+        "ਸੀ. ਕੇ. ਨਾਇਡੂ",
+        "ਵਿਜੇ ਮਰਚੈਂਟ",
+        "ਵਿਜੇ ਹਜ਼ਾਰੇ",
+        "ਲਾਲਾ ਅਮਰਨਾਥ"
+      ],
+      "explanation": "ਲਾਲਾ ਅਮਰਨਾਥ ਨੇ 1933 ਵਿੱਚ ਬੰਬਈ ਵਿੱਚ ਇੰਗਲੈਂਡ ਵਿਰੁੱਧ 118 ਦੌੜਾਂ ਬਣਾਈਆਂ ਅਤੇ ਉਹ ਆਜ਼ਾਦ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਟੈਸਟ ਕਪਤਾਨ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R04"
+    ],
+    "aliases": [
+      "QL-174-R04"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjab bowler was the joint highest wicket-taker of the 2024 T20 World Cup?",
+      "options": [
+        "Arshdeep Singh",
+        "Siddarth Kaul",
+        "Harpreet Brar",
+        "Sandeep Sharma"
+      ],
+      "explanation": "Arshdeep Singh took 17 wickets as India won the title. Fazalhaq Farooqi of Afghanistan also took 17."
+    },
+    "hi": {
+      "stem": "2024 के टी-20 विश्व कप में संयुक्त रूप से सबसे अधिक विकेट पंजाब के किस गेंदबाज ने लिए?",
+      "options": [
+        "अर्शदीप सिंह",
+        "सिद्धार्थ कौल",
+        "हरप्रीत बराड़",
+        "संदीप शर्मा"
+      ],
+      "explanation": "भारत की खिताबी जीत में अर्शदीप सिंह ने 17 विकेट लिए। अफगानिस्तान के फजलहक फारूकी ने भी 17 विकेट लिए।"
+    },
+    "pa": {
+      "stem": "2024 ਦੇ ਟੀ-20 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਸਾਂਝੇ ਰੂਪ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਵਿਕਟਾਂ ਪੰਜਾਬ ਦੇ ਕਿਸ ਗੇਂਦਬਾਜ਼ ਨੇ ਲਈਆਂ?",
+      "options": [
+        "ਅਰਸ਼ਦੀਪ ਸਿੰਘ",
+        "ਸਿਧਾਰਥ ਕੌਲ",
+        "ਹਰਪ੍ਰੀਤ ਬਰਾੜ",
+        "ਸੰਦੀਪ ਸ਼ਰਮਾ"
+      ],
+      "explanation": "ਭਾਰਤ ਦੀ ਖ਼ਿਤਾਬੀ ਜਿੱਤ ਵਿੱਚ ਅਰਸ਼ਦੀਪ ਸਿੰਘ ਨੇ 17 ਵਿਕਟਾਂ ਲਈਆਂ। ਅਫ਼ਗਾਨਿਸਤਾਨ ਦੇ ਫ਼ਜ਼ਲਹੱਕ ਫ਼ਾਰੂਕੀ ਨੇ ਵੀ 17 ਵਿਕਟਾਂ ਲਈਆਂ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-174-R06"
+    ],
+    "aliases": [
+      "QL-174-R06"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Amritsar-born left-arm spinner took 266 Test wickets and captained India?",
+      "options": [
+        "Maninder Singh",
+        "Vinoo Mankad",
+        "Bishan Singh Bedi",
+        "Harbhajan Singh"
+      ],
+      "explanation": "Bishan Singh Bedi was one of India's famous spin quartet of the 1960s and 1970s."
+    },
+    "hi": {
+      "stem": "अमृतसर में जन्मे किस बाएँ हाथ के स्पिनर ने 266 टेस्ट विकेट लिए और भारत की कप्तानी की?",
+      "options": [
+        "मनिंदर सिंह",
+        "वीनू मांकड़",
+        "बिशन सिंह बेदी",
+        "हरभजन सिंह"
+      ],
+      "explanation": "बिशन सिंह बेदी 1960 और 1970 के दशक की भारत की प्रसिद्ध स्पिन चौकड़ी में शामिल थे।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਖੱਬੇ ਹੱਥ ਦੇ ਸਪਿਨਰ ਨੇ 266 ਟੈਸਟ ਵਿਕਟਾਂ ਲਈਆਂ ਅਤੇ ਭਾਰਤ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ?",
+      "options": [
+        "ਮਨਿੰਦਰ ਸਿੰਘ",
+        "ਵੀਨੂ ਮਾਂਕੜ",
+        "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ",
+        "ਹਰਭਜਨ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ 1960 ਅਤੇ 1970 ਦੇ ਦਹਾਕਿਆਂ ਦੀ ਭਾਰਤ ਦੀ ਮਸ਼ਹੂਰ ਸਪਿਨ ਚੌਕੜੀ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ।"
+    }
+  },
+  {
+    "id": 401,
+    "ql": 168,
+    "difficulty": "Medium",
+    "sources": [
+      "MIL"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which race did Milkha Singh win gold at the 1958 Commonwealth Games in Cardiff?",
+      "options": [
+        "880 yards",
+        "220 yards",
+        "100 yards",
+        "440 yards"
+      ],
+      "explanation": "The Cardiff race was 440 yards, about 402 metres, slightly longer than 400 m."
+    },
+    "hi": {
+      "stem": "कार्डिफ़ में 1958 के राष्ट्रमंडल खेलों में मिल्खा सिंह ने किस दौड़ में स्वर्ण जीता?",
+      "options": [
+        "880 गज",
+        "220 गज",
+        "100 गज",
+        "440 गज"
+      ],
+      "explanation": "कार्डिफ़ की दौड़ 440 गज यानी लगभग 402 मीटर की थी। यह 400 मीटर से थोड़ी लंबी थी।"
+    },
+    "pa": {
+      "stem": "ਕਾਰਡਿਫ਼ ਵਿੱਚ 1958 ਦੀਆਂ ਰਾਸ਼ਟਰਮੰਡਲ ਖੇਡਾਂ ਦੌਰਾਨ ਮਿਲਖਾ ਸਿੰਘ ਨੇ ਕਿਹੜੀ ਦੌੜ ਵਿੱਚ ਸੋਨਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "880 ਗਜ਼",
+        "220 ਗਜ਼",
+        "100 ਗਜ਼",
+        "440 ਗਜ਼"
+      ],
+      "explanation": "ਕਾਰਡਿਫ਼ ਦੀ ਦੌੜ 440 ਗਜ਼ ਭਾਵ ਲਗਭਗ 402 ਮੀਟਰ ਦੀ ਸੀ। ਇਹ 400 ਮੀਟਰ ਤੋਂ ਥੋੜ੍ਹੀ ਲੰਮੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 402,
+    "ql": 168,
+    "difficulty": "Medium",
+    "sources": [
+      "MIL"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Milkha Singh win both the 200 m and 400 m at the 1958 Asian Games?",
+      "options": [
+        "Rome",
+        "Tokyo",
+        "Melbourne",
+        "Jakarta"
+      ],
+      "explanation": "In Tokyo he won the 400 m on 28 May and the 200 m the next day."
+    },
+    "hi": {
+      "stem": "1958 के एशियाई खेलों में मिल्खा सिंह ने 200 और 400 मीटर की दोनों दौड़ें कहाँ जीतीं?",
+      "options": [
+        "रोम",
+        "टोक्यो",
+        "मेलबर्न",
+        "जकार्ता"
+      ],
+      "explanation": "टोक्यो में उन्होंने 28 मई को 400 मीटर और अगले दिन 200 मीटर की दौड़ जीती।"
+    },
+    "pa": {
+      "stem": "1958 ਦੀਆਂ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਵਿੱਚ ਮਿਲਖਾ ਸਿੰਘ ਨੇ 200 ਅਤੇ 400 ਮੀਟਰ ਦੀਆਂ ਦੋਵੇਂ ਦੌੜਾਂ ਕਿੱਥੇ ਜਿੱਤੀਆਂ?",
+      "options": [
+        "ਰੋਮ",
+        "ਟੋਕੀਓ",
+        "ਮੈਲਬਰਨ",
+        "ਜਕਾਰਤਾ"
+      ],
+      "explanation": "ਟੋਕੀਓ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ 28 ਮਈ ਨੂੰ 400 ਮੀਟਰ ਅਤੇ ਅਗਲੇ ਦਿਨ 200 ਮੀਟਰ ਦੀ ਦੌੜ ਜਿੱਤੀ।"
+    }
+  },
+  {
+    "id": 403,
+    "ql": 168,
+    "difficulty": "Medium",
+    "sources": [
+      "ISSF"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What was Abhinav Bindra’s combined score in his Olympic gold medal event at Beijing?",
+      "options": [
+        "702.5",
+        "701.5",
+        "700.5",
+        "699.5"
+      ],
+      "explanation": "Under the scoring system then in use, his 596 in qualification and 104.5 in the final added up to 700.5."
+    },
+    "hi": {
+      "stem": "बीजिंग में ओलंपिक स्वर्ण जीतने वाले अभिनव बिंद्रा का कुल स्कोर कितना था?",
+      "options": [
+        "702.5",
+        "701.5",
+        "700.5",
+        "699.5"
+      ],
+      "explanation": "तब की अंक प्रणाली में क्वालिफ़िकेशन के 596 और फ़ाइनल के 104.5 अंक जोड़कर 700.5 बने।"
+    },
+    "pa": {
+      "stem": "ਬੀਜਿੰਗ ਵਿੱਚ ਓਲੰਪਿਕ ਸੋਨਾ ਜਿੱਤਣ ਵਾਲੇ ਅਭਿਨਵ ਬਿੰਦਰਾ ਦਾ ਕੁੱਲ ਸਕੋਰ ਕਿੰਨਾ ਸੀ?",
+      "options": [
+        "702.5",
+        "701.5",
+        "700.5",
+        "699.5"
+      ],
+      "explanation": "ਉਸ ਵੇਲੇ ਦੇ ਨਿਯਮਾਂ ਮੁਤਾਬਕ ਕੁਆਲੀਫਿਕੇਸ਼ਨ ਦੇ 596 ਅਤੇ ਫਾਈਨਲ ਦੇ 104.5 ਅੰਕ ਜੋੜ ਕੇ 700.5 ਬਣੇ।"
+    }
+  },
+  {
+    "id": 404,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "BAL"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many of India’s four goals in the London 1948 hockey final were scored by Balbir Singh Sr.?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "He scored twice in the 4–0 win over hosts Great Britain."
+    },
+    "hi": {
+      "stem": "लंदन 1948 के हॉकी फ़ाइनल में भारत के चार में से कितने गोल बलबीर सिंह सीनियर ने किए?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "मेज़बान ग्रेट ब्रिटेन पर 4–0 की जीत में उन्होंने दो गोल किए।"
+    },
+    "pa": {
+      "stem": "ਲੰਡਨ 1948 ਦੇ ਹਾਕੀ ਫਾਈਨਲ ਵਿੱਚ ਭਾਰਤ ਦੇ ਚਾਰ ਵਿੱਚੋਂ ਕਿੰਨੇ ਗੋਲ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਕੀਤੇ?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explanation": "ਮੇਜ਼ਬਾਨ ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਵਿਰੁੱਧ 4–0 ਦੀ ਜਿੱਤ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਦੋ ਗੋਲ ਕੀਤੇ।"
+    }
+  },
+  {
+    "id": 405,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "BAL"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Against which side did Balbir Singh Sr. score five times in an Olympic hockey final?",
+      "options": [
+        "Great Britain",
+        "Germany",
+        "Pakistan",
+        "Netherlands"
+      ],
+      "explanation": "In Helsinki in 1952 India beat the Netherlands 6–1. Balbir scored five of the six."
+    },
+    "hi": {
+      "stem": "बलबीर सिंह सीनियर ने ओलंपिक हॉकी फ़ाइनल में किस टीम के विरुद्ध पाँच गोल किए?",
+      "options": [
+        "ग्रेट ब्रिटेन",
+        "जर्मनी",
+        "पाकिस्तान",
+        "नीदरलैंड"
+      ],
+      "explanation": "1952 में हेलसिंकी में भारत ने नीदरलैंड को 6–1 से हराया। छह में से पाँच गोल बलबीर ने किए।"
+    },
+    "pa": {
+      "stem": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਨੇ ਓਲੰਪਿਕ ਹਾਕੀ ਫਾਈਨਲ ਵਿੱਚ ਕਿਹੜੀ ਟੀਮ ਵਿਰੁੱਧ ਪੰਜ ਗੋਲ ਕੀਤੇ?",
+      "options": [
+        "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ",
+        "ਜਰਮਨੀ",
+        "ਪਾਕਿਸਤਾਨ",
+        "ਨੀਦਰਲੈਂਡਜ਼"
+      ],
+      "explanation": "1952 ਵਿੱਚ ਹੇਲਸਿੰਕੀ ਵਿਖੇ ਭਾਰਤ ਨੇ ਨੀਦਰਲੈਂਡਜ਼ ਨੂੰ 6–1 ਨਾਲ ਹਰਾਇਆ। ਛੇ ਵਿੱਚੋਂ ਪੰਜ ਗੋਲ ਬਲਬੀਰ ਨੇ ਕੀਤੇ।"
+    }
+  },
+  {
+    "id": 406,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "WRE"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which weight class, in kilograms, did Punjab’s Kartar Singh win freestyle gold at Seoul in 1986?",
+      "options": [
+        "82",
+        "100",
+        "74",
+        "90"
+      ],
+      "explanation": "He moved up from the 90 kg class in 1978 and 1982 to 100 kg at Seoul."
+    },
+    "hi": {
+      "stem": "पंजाब के करतार सिंह ने 1986 में सियोल में कितने किलोग्राम भार वर्ग में फ्रीस्टाइल कुश्ती का स्वर्ण जीता?",
+      "options": [
+        "82",
+        "100",
+        "74",
+        "90"
+      ],
+      "explanation": "1978 और 1982 में वे 90 किग्रा वर्ग में थे। सियोल में वे 100 किग्रा वर्ग में उतरे।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਰਤਾਰ ਸਿੰਘ ਨੇ 1986 ਵਿੱਚ ਸਿਓਲ ਵਿਖੇ ਕਿੰਨੇ ਕਿਲੋਗ੍ਰਾਮ ਭਾਰ ਵਰਗ ਵਿੱਚ ਫ੍ਰੀਸਟਾਈਲ ਕੁਸ਼ਤੀ ਦਾ ਸੋਨਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "82",
+        "100",
+        "74",
+        "90"
+      ],
+      "explanation": "1978 ਅਤੇ 1982 ਵਿੱਚ ਉਹ 90 ਕਿਲੋ ਵਰਗ ਵਿੱਚ ਸਨ। ਸਿਓਲ ਵਿੱਚ ਉਹ 100 ਕਿਲੋ ਵਰਗ ਵਿੱਚ ਉਤਰੇ।"
+    }
+  },
+  {
+    "id": 407,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "WRE"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Asian Games edition did Kartar Singh win silver in the 90 kg freestyle class?",
+      "options": [
+        "1990",
+        "1986",
+        "1982",
+        "1978"
+      ],
+      "explanation": "The 1982 silver came between his gold medals at Bangkok and Seoul."
+    },
+    "hi": {
+      "stem": "करतार सिंह ने किस वर्ष के एशियाई खेलों में 90 किग्रा फ्रीस्टाइल कुश्ती में रजत जीता?",
+      "options": [
+        "1990",
+        "1986",
+        "1982",
+        "1978"
+      ],
+      "explanation": "बैंकॉक और सियोल के स्वर्ण पदकों के बीच उन्होंने 1982 में रजत जीता।"
+    },
+    "pa": {
+      "stem": "ਕਰਤਾਰ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਸਾਲ ਦੀਆਂ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਵਿੱਚ 90 ਕਿਲੋ ਫ੍ਰੀਸਟਾਈਲ ਕੁਸ਼ਤੀ ਵਿੱਚ ਚਾਂਦੀ ਜਿੱਤੀ?",
+      "options": [
+        "1990",
+        "1986",
+        "1982",
+        "1978"
+      ],
+      "explanation": "ਬੈਂਕਾਕ ਅਤੇ ਸਿਓਲ ਦੇ ਸੋਨ ਤਗ਼ਮਿਆਂ ਵਿਚਕਾਰ ਉਨ੍ਹਾਂ ਨੇ 1982 ਵਿੱਚ ਚਾਂਦੀ ਜਿੱਤੀ।"
+    }
+  },
+  {
+    "id": 408,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "AJ"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which position did Ajit Pal Singh normally play in the Indian hockey team?",
+      "options": [
+        "Centre-half",
+        "Right winger",
+        "Centre-forward",
+        "Goalkeeper"
+      ],
+      "explanation": "As centre-half he linked the defence and the forwards in midfield."
+    },
+    "hi": {
+      "stem": "अजीत पाल सिंह भारतीय हॉकी टीम में आम तौर पर किस स्थान पर खेलते थे?",
+      "options": [
+        "सेंटर हाफ",
+        "दायाँ विंगर",
+        "सेंटर फ़ॉरवर्ड",
+        "गोलकीपर"
+      ],
+      "explanation": "सेंटर हाफ के रूप में वे मध्य पंक्ति से रक्षा और आक्रमण को जोड़ते थे।"
+    },
+    "pa": {
+      "stem": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਭਾਰਤੀ ਹਾਕੀ ਟੀਮ ਵਿੱਚ ਆਮ ਤੌਰ ’ਤੇ ਕਿਸ ਸਥਾਨ ਉੱਤੇ ਖੇਡਦੇ ਸਨ?",
+      "options": [
+        "ਸੈਂਟਰ ਹਾਫ਼",
+        "ਸੱਜਾ ਵਿੰਗਰ",
+        "ਸੈਂਟਰ ਫਾਰਵਰਡ",
+        "ਗੋਲਕੀਪਰ"
+      ],
+      "explanation": "ਸੈਂਟਰ ਹਾਫ਼ ਵਜੋਂ ਉਹ ਮੱਧ ਮੈਦਾਨ ਵਿੱਚ ਰੱਖਿਆ ਅਤੇ ਹਮਲਾਵਰ ਕਤਾਰਾਂ ਨੂੰ ਜੋੜਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 409,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "AJ"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Ajit Pal Singh win a silver medal with India in the 1973 Hockey World Cup?",
+      "options": [
+        "London",
+        "Amsterdam",
+        "Barcelona",
+        "Kuala Lumpur"
+      ],
+      "explanation": "Amsterdam hosted the second edition, between Barcelona in 1971 and Kuala Lumpur in 1975."
+    },
+    "hi": {
+      "stem": "अजीत पाल सिंह ने 1973 के हॉकी विश्व कप में भारत के साथ कहाँ रजत पदक जीता?",
+      "options": [
+        "लंदन",
+        "एम्स्टर्डम",
+        "बार्सिलोना",
+        "कुआलालंपुर"
+      ],
+      "explanation": "1971 में बार्सिलोना और 1975 में कुआलालंपुर के बीच दूसरा विश्व कप एम्स्टर्डम में हुआ।"
+    },
+    "pa": {
+      "stem": "ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਨੇ 1973 ਦੇ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਭਾਰਤ ਨਾਲ ਕਿੱਥੇ ਚਾਂਦੀ ਦਾ ਤਗ਼ਮਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "ਲੰਡਨ",
+        "ਐਮਸਟਰਡਮ",
+        "ਬਾਰਸੀਲੋਨਾ",
+        "ਕੁਆਲਾਲੰਪੁਰ"
+      ],
+      "explanation": "1971 ਦੇ ਬਾਰਸੀਲੋਨਾ ਅਤੇ 1975 ਦੇ ਕੁਆਲਾਲੰਪੁਰ ਵਿਚਕਾਰ ਦੂਜਾ ਵਿਸ਼ਵ ਕੱਪ ਐਮਸਟਰਡਮ ਵਿੱਚ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 410,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "WC"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who scored India’s extra-time winner against Malaysia in the 1975 Hockey World Cup semi-final?",
+      "options": [
+        "Aslam Sher Khan",
+        "Surjit Singh",
+        "Harcharan Singh",
+        "Ashok Kumar"
+      ],
+      "explanation": "Aslam Sher Khan made it 2–2. Harcharan Singh then secured a 3–2 win."
+    },
+    "hi": {
+      "stem": "1975 हॉकी विश्व कप के सेमीफ़ाइनल में मलेशिया के विरुद्ध अतिरिक्त समय में भारत का विजयी गोल किसने किया?",
+      "options": [
+        "असलम शेर ख़ान",
+        "सुरजीत सिंह",
+        "हरचरण सिंह",
+        "अशोक कुमार"
+      ],
+      "explanation": "असलम शेर ख़ान ने स्कोर 2–2 किया। फिर हरचरण सिंह ने भारत को 3–2 से जीत दिलाई।"
+    },
+    "pa": {
+      "stem": "1975 ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਦੇ ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਮਲੇਸ਼ੀਆ ਵਿਰੁੱਧ ਵਾਧੂ ਸਮੇਂ ਵਿੱਚ ਭਾਰਤ ਲਈ ਜਿੱਤ ਦਾ ਗੋਲ ਕਿਸ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਅਸਲਮ ਸ਼ੇਰ ਖ਼ਾਨ",
+        "ਸੁਰਜੀਤ ਸਿੰਘ",
+        "ਹਰਚਰਨ ਸਿੰਘ",
+        "ਅਸ਼ੋਕ ਕੁਮਾਰ"
+      ],
+      "explanation": "ਅਸਲਮ ਸ਼ੇਰ ਖ਼ਾਨ ਨੇ ਸਕੋਰ 2–2 ਕੀਤਾ। ਫਿਰ ਹਰਚਰਨ ਸਿੰਘ ਨੇ ਭਾਰਤ ਨੂੰ 3–2 ਨਾਲ ਜਿਤਾਇਆ।"
+    }
+  },
+  {
+    "id": 411,
+    "ql": 170,
+    "difficulty": "Medium",
+    "sources": [
+      "WC"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who converted a penalty corner to draw India level in the 1975 men’s Hockey World Cup final?",
+      "options": [
+        "Aslam Sher Khan",
+        "Ajit Pal Singh",
+        "Ashok Kumar",
+        "Surjit Singh"
+      ],
+      "explanation": "Surjit Singh equalised against Pakistan before Ashok Kumar scored the winner."
+    },
+    "hi": {
+      "stem": "1975 के पुरुष हॉकी विश्व कप फ़ाइनल में किसने पेनल्टी कॉर्नर पर गोल करके भारत को बराबरी दिलाई?",
+      "options": [
+        "असलम शेर ख़ान",
+        "अजीत पाल सिंह",
+        "अशोक कुमार",
+        "सुरजीत सिंह"
+      ],
+      "explanation": "पाकिस्तान के विरुद्ध सुरजीत सिंह ने बराबरी की और अशोक कुमार ने विजयी गोल किया।"
+    },
+    "pa": {
+      "stem": "1975 ਦੇ ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਫਾਈਨਲ ਵਿੱਚ ਕਿਸ ਨੇ ਪੈਨਲਟੀ ਕਾਰਨਰ ਤੋਂ ਗੋਲ ਕਰ ਕੇ ਭਾਰਤ ਨੂੰ ਬਰਾਬਰੀ ਦਿਵਾਈ?",
+      "options": [
+        "ਅਸਲਮ ਸ਼ੇਰ ਖ਼ਾਨ",
+        "ਅਜੀਤ ਪਾਲ ਸਿੰਘ",
+        "ਅਸ਼ੋਕ ਕੁਮਾਰ",
+        "ਸੁਰਜੀਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਪਾਕਿਸਤਾਨ ਵਿਰੁੱਧ ਸੁਰਜੀਤ ਸਿੰਘ ਨੇ ਬਰਾਬਰੀ ਕੀਤੀ ਤੇ ਅਸ਼ੋਕ ਕੁਮਾਰ ਨੇ ਜਿੱਤ ਦਾ ਗੋਲ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 412,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "TOK"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who scored twice for Manpreet Singh’s team in the Tokyo Olympic bronze medal match?",
+      "options": [
+        "Rupinder Pal Singh",
+        "Harmanpreet Singh",
+        "Simranjeet Singh",
+        "Hardik Singh"
+      ],
+      "explanation": "Simranjeet scored in the 17th and 34th minutes as India beat Germany 5–4."
+    },
+    "hi": {
+      "stem": "टोक्यो ओलंपिक के कांस्य पदक मैच में मनप्रीत सिंह की टीम के लिए दो गोल किसने किए?",
+      "options": [
+        "रुपिंदर पाल सिंह",
+        "हरमनप्रीत सिंह",
+        "सिमरनजीत सिंह",
+        "हार्दिक सिंह"
+      ],
+      "explanation": "सिमरनजीत ने 17वें और 34वें मिनट में गोल किए। भारत ने जर्मनी को 5–4 से हराया।"
+    },
+    "pa": {
+      "stem": "ਟੋਕੀਓ ਓਲੰਪਿਕ ਦੇ ਕਾਂਸੀ ਦੇ ਮੈਚ ਵਿੱਚ ਮਨਪ੍ਰੀਤ ਸਿੰਘ ਦੀ ਟੀਮ ਲਈ ਦੋ ਗੋਲ ਕਿਸ ਨੇ ਕੀਤੇ?",
+      "options": [
+        "ਰੁਪਿੰਦਰ ਪਾਲ ਸਿੰਘ",
+        "ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ",
+        "ਸਿਮਰਨਜੀਤ ਸਿੰਘ",
+        "ਹਾਰਦਿਕ ਸਿੰਘ"
+      ],
+      "explanation": "ਸਿਮਰਨਜੀਤ ਨੇ 17ਵੇਂ ਅਤੇ 34ਵੇਂ ਮਿੰਟ ਵਿੱਚ ਗੋਲ ਕੀਤੇ। ਭਾਰਤ ਨੇ ਜਰਮਨੀ ਨੂੰ 5–4 ਨਾਲ ਹਰਾਇਆ।"
+    }
+  },
+  {
+    "id": 413,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "PAR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many goals did Harmanpreet Singh score as the leading scorer in men’s hockey at Paris 2024?",
+      "options": [
+        "10",
+        "12",
+        "8",
+        "9"
+      ],
+      "explanation": "His ten goals included both Indian goals in the bronze medal match against Spain."
+    },
+    "hi": {
+      "stem": "पेरिस 2024 में पुरुष हॉकी में सबसे अधिक गोल करने वाले हरमनप्रीत सिंह ने कुल कितने गोल किए?",
+      "options": [
+        "10",
+        "12",
+        "8",
+        "9"
+      ],
+      "explanation": "उनके दस गोलों में स्पेन के विरुद्ध कांस्य पदक मैच में भारत के दोनों गोल शामिल थे।"
+    },
+    "pa": {
+      "stem": "ਪੈਰਿਸ 2024 ਵਿੱਚ ਪੁਰਸ਼ ਹਾਕੀ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਗੋਲ ਕਰਨ ਵਾਲੇ ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ ਨੇ ਕੁੱਲ ਕਿੰਨੇ ਗੋਲ ਕੀਤੇ?",
+      "options": [
+        "10",
+        "12",
+        "8",
+        "9"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਦਸ ਗੋਲਾਂ ਵਿੱਚ ਸਪੇਨ ਵਿਰੁੱਧ ਕਾਂਸੀ ਦੇ ਮੈਚ ਵਿੱਚ ਭਾਰਤ ਦੇ ਦੋਵੇਂ ਗੋਲ ਸ਼ਾਮਲ ਸਨ।"
+    }
+  },
+  {
+    "id": 414,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "PAR"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which team did India eliminate in a shoot-out after losing a player to a red card in the Paris 2024 men’s hockey quarter-final?",
+      "options": [
+        "Spain",
+        "Belgium",
+        "Germany",
+        "Great Britain"
+      ],
+      "explanation": "After Amit Rohidas was sent off, India held Great Britain to a draw and won the shoot-out."
+    },
+    "hi": {
+      "stem": "पेरिस 2024 पुरुष हॉकी क्वार्टर फ़ाइनल में एक खिलाड़ी को लाल कार्ड मिलने के बाद भारत ने किस टीम को शूटआउट में हराया?",
+      "options": [
+        "स्पेन",
+        "बेल्जियम",
+        "जर्मनी",
+        "ग्रेट ब्रिटेन"
+      ],
+      "explanation": "अमित रोहिदास के बाहर होने पर भी भारत ने ग्रेट ब्रिटेन को बराबरी पर रोका और शूटआउट जीता।"
+    },
+    "pa": {
+      "stem": "ਪੈਰਿਸ 2024 ਦੇ ਪੁਰਸ਼ ਹਾਕੀ ਕੁਆਰਟਰ ਫਾਈਨਲ ਵਿੱਚ ਇੱਕ ਖਿਡਾਰੀ ਨੂੰ ਲਾਲ ਕਾਰਡ ਮਿਲਣ ਮਗਰੋਂ ਭਾਰਤ ਨੇ ਕਿਸ ਟੀਮ ਨੂੰ ਸ਼ੂਟਆਊਟ ਵਿੱਚ ਹਰਾਇਆ?",
+      "options": [
+        "ਸਪੇਨ",
+        "ਬੈਲਜੀਅਮ",
+        "ਜਰਮਨੀ",
+        "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ"
+      ],
+      "explanation": "ਅਮਿਤ ਰੋਹਿਦਾਸ ਦੇ ਬਾਹਰ ਹੋਣ ਮਗਰੋਂ ਵੀ ਭਾਰਤ ਨੇ ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਨੂੰ ਬਰਾਬਰੀ ਉੱਤੇ ਰੋਕਿਆ ਤੇ ਸ਼ੂਟਆਊਟ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 415,
+    "ql": 171,
+    "difficulty": "Medium",
+    "sources": [
+      "JR"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which team did Harjeet Singh’s India defeat in the 2016 men’s Junior Hockey World Cup final in Lucknow?",
+      "options": [
+        "Australia",
+        "Belgium",
+        "Netherlands",
+        "Germany"
+      ],
+      "explanation": "India beat Belgium 2–1 in the junior final."
+    },
+    "hi": {
+      "stem": "लखनऊ में 2016 के जूनियर पुरुष हॉकी विश्व कप फ़ाइनल में हरजीत सिंह की भारतीय टीम ने किसे हराया?",
+      "options": [
+        "ऑस्ट्रेलिया",
+        "बेल्जियम",
+        "नीदरलैंड",
+        "जर्मनी"
+      ],
+      "explanation": "भारत ने जूनियर फ़ाइनल में बेल्जियम को 2–1 से हराया।"
+    },
+    "pa": {
+      "stem": "ਲਖਨਊ ਵਿੱਚ 2016 ਦੇ ਜੂਨੀਅਰ ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਫਾਈਨਲ ਵਿੱਚ ਹਰਜੀਤ ਸਿੰਘ ਦੀ ਭਾਰਤੀ ਟੀਮ ਨੇ ਕਿਸ ਨੂੰ ਹਰਾਇਆ?",
+      "options": [
+        "ਆਸਟ੍ਰੇਲੀਆ",
+        "ਬੈਲਜੀਅਮ",
+        "ਨੀਦਰਲੈਂਡਜ਼",
+        "ਜਰਮਨੀ"
+      ],
+      "explanation": "ਭਾਰਤ ਨੇ ਜੂਨੀਅਰ ਫਾਈਨਲ ਵਿੱਚ ਬੈਲਜੀਅਮ ਨੂੰ 2–1 ਨਾਲ ਹਰਾਇਆ।"
+    }
+  },
+  {
+    "id": 416,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "OLY"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who carried India’s flag at the opening ceremony of the 1964 Tokyo Olympics?",
+      "options": [
+        "Gurbachan Singh Randhawa",
+        "Kartar Singh",
+        "Balbir Singh Sr.",
+        "Milkha Singh"
+      ],
+      "explanation": "Gurbachan Singh Randhawa carried the flag and later reached the hurdles final."
+    },
+    "hi": {
+      "stem": "1964 के टोक्यो ओलंपिक के उद्घाटन समारोह में भारत के ध्वजवाहक कौन थे?",
+      "options": [
+        "गुरबचन सिंह रंधावा",
+        "करतार सिंह",
+        "बलबीर सिंह सीनियर",
+        "मिल्खा सिंह"
+      ],
+      "explanation": "गुरबचन सिंह रंधावा ध्वजवाहक थे और बाद में बाधा दौड़ के फ़ाइनल तक पहुँचे।"
+    },
+    "pa": {
+      "stem": "1964 ਦੀਆਂ ਟੋਕੀਓ ਓਲੰਪਿਕ ਖੇਡਾਂ ਦੇ ਉਦਘਾਟਨੀ ਸਮਾਗਮ ਵਿੱਚ ਭਾਰਤ ਦਾ ਝੰਡਾ ਕਿਸ ਨੇ ਚੁੱਕਿਆ ਸੀ?",
+      "options": [
+        "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ",
+        "ਕਰਤਾਰ ਸਿੰਘ",
+        "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ",
+        "ਮਿਲਖਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ ਨੇ ਝੰਡਾ ਚੁੱਕਿਆ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਰੁਕਾਵਟ ਦੌੜ ਦੇ ਫਾਈਨਲ ਤੱਕ ਪਹੁੰਚੇ।"
+    }
+  },
+  {
+    "id": 417,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "OLY"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which event did Punjab’s Khushbir Kaur win silver at the 2014 Incheon Asian Games?",
+      "options": [
+        "Marathon running",
+        "110 metres hurdles",
+        "20 km race walk",
+        "Decathlon"
+      ],
+      "explanation": "She won the women’s 20 km race walk silver. Race walking requires continuous visible contact with the ground."
+    },
+    "hi": {
+      "stem": "पंजाब की खुशबीर कौर ने 2014 के इंचियोन एशियाई खेलों में किस स्पर्धा में रजत जीता?",
+      "options": [
+        "मैराथन दौड़",
+        "110 मीटर बाधा दौड़",
+        "20 किमी पैदल चाल",
+        "डेकाथलॉन"
+      ],
+      "explanation": "उन्होंने महिलाओं की 20 किमी पैदल चाल में रजत जीता। इसमें ज़मीन से पैरों का संपर्क टूटता हुआ नहीं दिखना चाहिए।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਖੁਸ਼ਬੀਰ ਕੌਰ ਨੇ 2014 ਦੀਆਂ ਇੰਚੀਓਨ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਵਿੱਚ ਕਿਸ ਮੁਕਾਬਲੇ ਵਿੱਚ ਚਾਂਦੀ ਜਿੱਤੀ?",
+      "options": [
+        "ਮੈਰਾਥਨ ਦੌੜ",
+        "110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ",
+        "20 ਕਿਲੋਮੀਟਰ ਪੈਦਲ ਚਾਲ",
+        "ਡੈਕਾਥਲੌਨ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਔਰਤਾਂ ਦੀ 20 ਕਿਲੋਮੀਟਰ ਪੈਦਲ ਚਾਲ ਵਿੱਚ ਚਾਂਦੀ ਜਿੱਤੀ। ਇਸ ਵਿੱਚ ਪੈਰਾਂ ਦਾ ਜ਼ਮੀਨ ਨਾਲੋਂ ਸੰਪਰਕ ਟੁੱਟਦਾ ਨਹੀਂ ਦਿਸਣਾ ਚਾਹੀਦਾ।"
+    }
+  },
+  {
+    "id": 418,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "WA"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Arpinder Singh won Asian Games gold in Jakarta in 2018 with a mark of 16.77 m. What was his event?",
+      "options": [
+        "Discus throw",
+        "High jump",
+        "Long jump",
+        "Triple jump"
+      ],
+      "explanation": "The 16.77 m mark covered the hop, step and jump of the triple jump."
+    },
+    "hi": {
+      "stem": "अरपिंदर सिंह ने 2018 के जकार्ता एशियाई खेलों में 16.77 मीटर के प्रदर्शन से किस स्पर्धा में स्वर्ण जीता?",
+      "options": [
+        "चक्का फेंक",
+        "ऊँची कूद",
+        "लंबी कूद",
+        "त्रिकूद"
+      ],
+      "explanation": "त्रिकूद में हॉप, स्टेप और जंप की कुल दूरी 16.77 मीटर थी।"
+    },
+    "pa": {
+      "stem": "ਅਰਪਿੰਦਰ ਸਿੰਘ ਨੇ 2018 ਦੀਆਂ ਜਕਾਰਤਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਵਿੱਚ 16.77 ਮੀਟਰ ਦੇ ਪ੍ਰਦਰਸ਼ਨ ਨਾਲ ਕਿਸ ਮੁਕਾਬਲੇ ਵਿੱਚ ਸੋਨਾ ਜਿੱਤਿਆ?",
+      "options": [
+        "ਡਿਸਕਸ ਥਰੋ",
+        "ਉੱਚੀ ਛਾਲ",
+        "ਲੰਮੀ ਛਾਲ",
+        "ਤੀਹਰੀ ਛਾਲ"
+      ],
+      "explanation": "ਤੀਹਰੀ ਛਾਲ ਵਿੱਚ ਹੌਪ, ਸਟੈੱਪ ਤੇ ਜੰਪ ਦੀ ਕੁੱਲ ਦੂਰੀ 16.77 ਮੀਟਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 419,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "WA"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What distance, in metres, did Tajinderpal Singh Toor achieve in the shot put at Bhubaneswar in June 2023?",
+      "options": [
+        "20.77",
+        "21.77",
+        "21.07",
+        "22.07"
+      ],
+      "explanation": "Toor’s 21.77 m throw set an Asian record at the time."
+    },
+    "hi": {
+      "stem": "जून 2023 में भुवनेश्वर में तजिंदरपाल सिंह तूर ने कितने मीटर दूर गोला फेंका?",
+      "options": [
+        "20.77",
+        "21.77",
+        "21.07",
+        "22.07"
+      ],
+      "explanation": "तूर के 21.77 मीटर के थ्रो ने उस समय एशियाई रिकॉर्ड बनाया।"
+    },
+    "pa": {
+      "stem": "ਜੂਨ 2023 ਵਿੱਚ ਭੁਵਨੇਸ਼ਵਰ ਵਿਖੇ ਤਜਿੰਦਰਪਾਲ ਸਿੰਘ ਤੂਰ ਨੇ ਕਿੰਨੇ ਮੀਟਰ ਦੂਰ ਗੋਲਾ ਸੁੱਟਿਆ?",
+      "options": [
+        "20.77",
+        "21.77",
+        "21.07",
+        "22.07"
+      ],
+      "explanation": "ਤੂਰ ਨੇ 21.77 ਮੀਟਰ ਗੋਲਾ ਸੁੱਟ ਕੇ ਉਸ ਵੇਲੇ ਏਸ਼ਿਆਈ ਰਿਕਾਰਡ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 420,
+    "ql": 172,
+    "difficulty": "Medium",
+    "sources": [
+      "OCA"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which final did Sift Kaur Samra set a world record of 469.6 points in Hangzhou?",
+      "options": [
+        "50 m rifle three positions",
+        "25 m pistol",
+        "10 metre air rifle",
+        "10 m air pistol"
+      ],
+      "explanation": "Samra won the women’s 50 m rifle event contested kneeling, prone and standing."
+    },
+    "hi": {
+      "stem": "हांगझोउ में सिफ़्ट कौर समरा ने किस फ़ाइनल में 469.6 अंकों का विश्व रिकॉर्ड बनाया?",
+      "options": [
+        "50 मीटर राइफल तीन पोज़िशन",
+        "25 मीटर पिस्टल",
+        "10 मीटर एयर राइफल",
+        "10 मीटर एयर पिस्टल"
+      ],
+      "explanation": "समरा ने महिलाओं की 50 मीटर राइफल स्पर्धा जीती जिसमें घुटने टेककर, लेटकर और खड़े होकर निशाना लगाया जाता है।"
+    },
+    "pa": {
+      "stem": "ਹਾਂਗਝੂ ਵਿੱਚ ਸਿਫ਼ਟ ਕੌਰ ਸਮਰਾ ਨੇ ਕਿਸ ਫਾਈਨਲ ਵਿੱਚ 469.6 ਅੰਕਾਂ ਦਾ ਵਿਸ਼ਵ ਰਿਕਾਰਡ ਬਣਾਇਆ?",
+      "options": [
+        "50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਤਿੰਨ ਪੁਜ਼ੀਸ਼ਨਾਂ",
+        "25 ਮੀਟਰ ਪਿਸਟਲ",
+        "10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ",
+        "10 ਮੀਟਰ ਏਅਰ ਪਿਸਟਲ"
+      ],
+      "explanation": "ਸਮਰਾ ਨੇ ਔਰਤਾਂ ਦਾ 50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਮੁਕਾਬਲਾ ਜਿੱਤਿਆ ਜਿਸ ਵਿੱਚ ਗੋਡਾ ਟੇਕ ਕੇ, ਲੇਟ ਕੇ ਤੇ ਖੜ੍ਹ ਕੇ ਨਿਸ਼ਾਨਾ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 421,
+    "ql": 169,
+    "difficulty": "Medium",
+    "sources": [
+      "AKFI"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under AKFI circle-style kabaddi rules, what is the radius in metres for junior girls and sub-junior boys?",
+      "options": [
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "explanation": "Both groups use a 16 m radius. Junior boys use the larger 22 m radius."
+    },
+    "hi": {
+      "stem": "एकेएफआई सर्कल कबड्डी नियमों में जूनियर लड़कियों और सब-जूनियर लड़कों के मैदान की त्रिज्या कितने मीटर है?",
+      "options": [
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "explanation": "दोनों वर्गों में त्रिज्या 16 मीटर है। जूनियर लड़कों के लिए यह 22 मीटर है।"
+    },
+    "pa": {
+      "stem": "ਏਕੇਐੱਫਆਈ ਸਰਕਲ ਕਬੱਡੀ ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਜੂਨੀਅਰ ਕੁੜੀਆਂ ਤੇ ਸਬ-ਜੂਨੀਅਰ ਮੁੰਡਿਆਂ ਦੇ ਮੈਦਾਨ ਦਾ ਅਰਧ ਵਿਆਸ ਕਿੰਨੇ ਮੀਟਰ ਹੈ?",
+      "options": [
+        "16",
+        "20",
+        "22",
+        "18"
+      ],
+      "explanation": "ਦੋਵਾਂ ਵਰਗਾਂ ਵਿੱਚ ਅਰਧ ਵਿਆਸ 16 ਮੀਟਰ ਹੈ। ਜੂਨੀਅਰ ਮੁੰਡਿਆਂ ਲਈ ਇਹ 22 ਮੀਟਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 422,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "SAI"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year was the National Institute of Sports inaugurated at Patiala?",
+      "options": [
+        "1973",
+        "1956",
+        "1987",
+        "1961"
+      ],
+      "explanation": "It opened on 7 May 1961 to provide scientific training for coaches."
+    },
+    "hi": {
+      "stem": "पटियाला में राष्ट्रीय खेल संस्थान का उद्घाटन किस वर्ष हुआ?",
+      "options": [
+        "1973",
+        "1956",
+        "1987",
+        "1961"
+      ],
+      "explanation": "प्रशिक्षकों को वैज्ञानिक प्रशिक्षण देने के लिए यह 7 मई 1961 को खुला।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਵਿਖੇ ਕੌਮੀ ਖੇਡ ਸੰਸਥਾ ਦਾ ਉਦਘਾਟਨ ਕਿਸ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1973",
+        "1956",
+        "1987",
+        "1961"
+      ],
+      "explanation": "ਕੋਚਾਂ ਨੂੰ ਵਿਗਿਆਨਕ ਸਿਖਲਾਈ ਦੇਣ ਲਈ ਇਹ 7 ਮਈ 1961 ਨੂੰ ਖੁੱਲ੍ਹੀ।"
+    }
+  },
+  {
+    "id": 423,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "SAI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "After the 1987 merger, the Patiala sports institute became the academic wing of which body?",
+      "options": [
+        "Indian Olympic Association",
+        "Sports Authority of India",
+        "Athletics Federation of India",
+        "Hockey India"
+      ],
+      "explanation": "The merger brought the institute’s coaching education under the Sports Authority of India."
+    },
+    "hi": {
+      "stem": "1987 के विलय के बाद पटियाला का खेल संस्थान किस संगठन की शैक्षणिक शाखा बना?",
+      "options": [
+        "भारतीय ओलंपिक संघ",
+        "भारतीय खेल प्राधिकरण",
+        "भारतीय एथलेटिक्स महासंघ",
+        "हॉकी इंडिया"
+      ],
+      "explanation": "विलय से संस्थान की कोच प्रशिक्षण व्यवस्था भारतीय खेल प्राधिकरण के अधीन आ गई।"
+    },
+    "pa": {
+      "stem": "1987 ਦੇ ਰਲੇਵੇਂ ਮਗਰੋਂ ਪਟਿਆਲਾ ਦੀ ਖੇਡ ਸੰਸਥਾ ਕਿਸ ਜਥੇਬੰਦੀ ਦੀ ਅਕਾਦਮਿਕ ਸ਼ਾਖਾ ਬਣੀ?",
+      "options": [
+        "ਭਾਰਤੀ ਓਲੰਪਿਕ ਸੰਘ",
+        "ਭਾਰਤੀ ਖੇਡ ਅਥਾਰਟੀ",
+        "ਭਾਰਤੀ ਐਥਲੈਟਿਕਸ ਫੈਡਰੇਸ਼ਨ",
+        "ਹਾਕੀ ਇੰਡੀਆ"
+      ],
+      "explanation": "ਰਲੇਵੇਂ ਨਾਲ ਸੰਸਥਾ ਦਾ ਕੋਚ ਸਿਖਲਾਈ ਪ੍ਰਬੰਧ ਭਾਰਤੀ ਖੇਡ ਅਥਾਰਟੀ ਅਧੀਨ ਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 424,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "ACT"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year was the Act establishing Maharaja Bhupinder Singh Punjab Sports University published in the Punjab Gazette?",
+      "options": [
+        "2022",
+        "2020",
+        "2019",
+        "2017"
+      ],
+      "explanation": "The Punjab Gazette published the Act on 29 August 2019."
+    },
+    "hi": {
+      "stem": "महाराजा भूपिंदर सिंह पंजाब खेल विश्वविद्यालय की स्थापना का अधिनियम किस वर्ष पंजाब राजपत्र में प्रकाशित हुआ?",
+      "options": [
+        "2022",
+        "2020",
+        "2019",
+        "2017"
+      ],
+      "explanation": "यह अधिनियम 29 अगस्त 2019 को पंजाब राजपत्र में प्रकाशित हुआ।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ ਪੰਜਾਬ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਦਾ ਐਕਟ ਕਿਸ ਸਾਲ ਪੰਜਾਬ ਗਜ਼ਟ ਵਿੱਚ ਛਪਿਆ?",
+      "options": [
+        "2022",
+        "2020",
+        "2019",
+        "2017"
+      ],
+      "explanation": "ਇਹ ਐਕਟ 29 ਅਗਸਤ 2019 ਨੂੰ ਪੰਜਾਬ ਗਜ਼ਟ ਵਿੱਚ ਛਪਿਆ।"
+    }
+  },
+  {
+    "id": 425,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "KVP"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which stadium in Jalandhar was the venue for the opening of Khedan Watan Punjab Diyan in August 2022?",
+      "options": [
+        "Guru Gobind Singh Stadium",
+        "Olympian Surjit Hockey Stadium",
+        "Dhruv Pandove Stadium",
+        "Guru Nanak Stadium"
+      ],
+      "explanation": "Guru Gobind Singh Stadium hosted the opening on 29 August. The programme included a district march past."
+    },
+    "hi": {
+      "stem": "अगस्त 2022 में खेलां वतन पंजाब दीयां का उद्घाटन जालंधर के किस स्टेडियम में हुआ?",
+      "options": [
+        "गुरु गोबिंद सिंह स्टेडियम",
+        "ओलंपियन सुरजीत हॉकी स्टेडियम",
+        "ध्रुव पांडोव स्टेडियम",
+        "गुरु नानक स्टेडियम"
+      ],
+      "explanation": "29 अगस्त को गुरु गोबिंद सिंह स्टेडियम में उद्घाटन हुआ। कार्यक्रम में ज़िलों की टीमों का मार्च पास्ट भी था।"
+    },
+    "pa": {
+      "stem": "ਅਗਸਤ 2022 ਵਿੱਚ ਖੇਡਾਂ ਵਤਨ ਪੰਜਾਬ ਦੀਆਂ ਦਾ ਉਦਘਾਟਨ ਜਲੰਧਰ ਦੇ ਕਿਹੜੇ ਸਟੇਡੀਅਮ ਵਿੱਚ ਹੋਇਆ?",
+      "options": [
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸਟੇਡੀਅਮ",
+        "ਓਲੰਪੀਅਨ ਸੁਰਜੀਤ ਹਾਕੀ ਸਟੇਡੀਅਮ",
+        "ਧਰੁਵ ਪਾਂਡੋਵ ਸਟੇਡੀਅਮ",
+        "ਗੁਰੂ ਨਾਨਕ ਸਟੇਡੀਅਮ"
+      ],
+      "explanation": "29 ਅਗਸਤ ਨੂੰ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸਟੇਡੀਅਮ ਵਿੱਚ ਉਦਘਾਟਨ ਹੋਇਆ। ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀਆਂ ਟੀਮਾਂ ਦਾ ਮਾਰਚ ਪਾਸਟ ਵੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 426,
+    "ql": 173,
+    "difficulty": "Medium",
+    "sources": [
+      "MYAS"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which award did G. S. Randhawa receive for athletics in 1961?",
+      "options": [
+        "Dronacharya Award",
+        "Padma Shri",
+        "Arjuna Award",
+        "Maharaja Ranjit Singh Award"
+      ],
+      "explanation": "Randhawa appears in the athletics section of the 1961 Arjuna Awards list. His Padma Shri came in 2005."
+    },
+    "hi": {
+      "stem": "जी. एस. रंधावा को 1961 में एथलेटिक्स के लिए कौन सा पुरस्कार मिला?",
+      "options": [
+        "द्रोणाचार्य पुरस्कार",
+        "पद्म श्री",
+        "अर्जुन पुरस्कार",
+        "महाराजा रणजीत सिंह पुरस्कार"
+      ],
+      "explanation": "1961 की अर्जुन पुरस्कार सूची में रंधावा का नाम एथलेटिक्स में है। पद्म श्री उन्हें 2005 में मिला।"
+    },
+    "pa": {
+      "stem": "ਜੀ. ਐੱਸ. ਰੰਧਾਵਾ ਨੂੰ 1961 ਵਿੱਚ ਐਥਲੈਟਿਕਸ ਲਈ ਕਿਹੜਾ ਪੁਰਸਕਾਰ ਮਿਲਿਆ?",
+      "options": [
+        "ਦ੍ਰੋਣਾਚਾਰੀਆ ਪੁਰਸਕਾਰ",
+        "ਪਦਮ ਸ੍ਰੀ",
+        "ਅਰਜੁਨ ਪੁਰਸਕਾਰ",
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਪੁਰਸਕਾਰ"
+      ],
+      "explanation": "1961 ਦੀ ਅਰਜੁਨ ਪੁਰਸਕਾਰ ਸੂਚੀ ਵਿੱਚ ਰੰਧਾਵਾ ਦਾ ਨਾਂ ਐਥਲੈਟਿਕਸ ਵਿੱਚ ਹੈ। ਪਦਮ ਸ੍ਰੀ ਉਨ੍ਹਾਂ ਨੂੰ 2005 ਵਿੱਚ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 427,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Against which side did Harmanpreet Kaur score an unbeaten 171 in the 2017 Women’s World Cup semi-final?",
+      "options": [
+        "South Africa",
+        "Australia",
+        "New Zealand",
+        "England"
+      ],
+      "explanation": "Her innings helped India beat Australia to set up a final against England."
+    },
+    "hi": {
+      "stem": "2017 महिला विश्व कप सेमीफ़ाइनल में हरमनप्रीत कौर ने किस टीम के ख़िलाफ़ नाबाद 171 रन बनाए?",
+      "options": [
+        "दक्षिण अफ्रीका",
+        "ऑस्ट्रेलिया",
+        "न्यूज़ीलैंड",
+        "इंग्लैंड"
+      ],
+      "explanation": "उनकी पारी से भारत ने ऑस्ट्रेलिया को हराया और फ़ाइनल में इंग्लैंड से खेला।"
+    },
+    "pa": {
+      "stem": "2017 ਮਹਿਲਾ ਵਿਸ਼ਵ ਕੱਪ ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ ਨੇ ਕਿਸ ਟੀਮ ਵਿਰੁੱਧ ਨਾਬਾਦ 171 ਦੌੜਾਂ ਬਣਾਈਆਂ?",
+      "options": [
+        "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+        "ਆਸਟ੍ਰੇਲੀਆ",
+        "ਨਿਊਜ਼ੀਲੈਂਡ",
+        "ਇੰਗਲੈਂਡ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਦੀ ਪਾਰੀ ਸਦਕਾ ਭਾਰਤ ਨੇ ਆਸਟ੍ਰੇਲੀਆ ਨੂੰ ਹਰਾਇਆ ਤੇ ਫਾਈਨਲ ਵਿੱਚ ਇੰਗਲੈਂਡ ਨਾਲ ਖੇਡਿਆ।"
+    }
+  },
+  {
+    "id": 428,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who bowled the over in which Yuvraj Singh hit six sixes at Durban in 2007?",
+      "options": [
+        "James Anderson",
+        "Dimitri Mascarenhas",
+        "Andrew Flintoff",
+        "Stuart Broad"
+      ],
+      "explanation": "Stuart Broad bowled all six deliveries for England in the T20 World Cup match."
+    },
+    "hi": {
+      "stem": "2007 में डरबन में युवराज सिंह ने किस गेंदबाज़ के एक ओवर में छह छक्के लगाए?",
+      "options": [
+        "जेम्स एंडरसन",
+        "दिमित्री मस्कारेन्हास",
+        "एंड्रयू फ़्लिंटॉफ़",
+        "स्टुअर्ट ब्रॉड"
+      ],
+      "explanation": "टी20 विश्व कप के इस मैच में इंग्लैंड के लिए छहों गेंदें स्टुअर्ट ब्रॉड ने फेंकीं।"
+    },
+    "pa": {
+      "stem": "2007 ਵਿੱਚ ਡਰਬਨ ਵਿਖੇ ਯੁਵਰਾਜ ਸਿੰਘ ਨੇ ਕਿਸ ਗੇਂਦਬਾਜ਼ ਦੇ ਇੱਕ ਓਵਰ ਵਿੱਚ ਛੇ ਛੱਕੇ ਲਾਏ?",
+      "options": [
+        "ਜੇਮਜ਼ ਐਂਡਰਸਨ",
+        "ਦਿਮਿਤਰੀ ਮਸਕਾਰੇਨਸ",
+        "ਐਂਡਰਿਊ ਫਲਿੰਟਾਫ਼",
+        "ਸਟੂਅਰਟ ਬ੍ਰੌਡ"
+      ],
+      "explanation": "ਟੀ20 ਵਿਸ਼ਵ ਕੱਪ ਦੇ ਇਸ ਮੈਚ ਵਿੱਚ ਇੰਗਲੈਂਡ ਵੱਲੋਂ ਸਾਰੀਆਂ ਛੇ ਗੇਂਦਾਂ ਸਟੂਅਰਟ ਬ੍ਰੌਡ ਨੇ ਸੁੱਟੀਆਂ।"
+    }
+  },
+  {
+    "id": 429,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Against which team did Yuvraj Singh take five wickets and score an unbeaten fifty in the same 2011 World Cup match?",
+      "options": [
+        "Australia",
+        "Ireland",
+        "England",
+        "New Zealand"
+      ],
+      "explanation": "Against Ireland in Bengaluru he took 5 for 31 and then scored 50 not out."
+    },
+    "hi": {
+      "stem": "2011 विश्व कप में युवराज सिंह ने किस टीम के विरुद्ध एक ही मैच में पाँच विकेट लिए और नाबाद अर्धशतक बनाया?",
+      "options": [
+        "ऑस्ट्रेलिया",
+        "आयरलैंड",
+        "इंग्लैंड",
+        "न्यूज़ीलैंड"
+      ],
+      "explanation": "बेंगलुरु में आयरलैंड के विरुद्ध उन्होंने 31 रन देकर पाँच विकेट लिए और फिर नाबाद 50 रन बनाए।"
+    },
+    "pa": {
+      "stem": "2011 ਦੇ ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਯੁਵਰਾਜ ਸਿੰਘ ਨੇ ਕਿਸ ਟੀਮ ਵਿਰੁੱਧ ਇੱਕੋ ਮੈਚ ਵਿੱਚ ਪੰਜ ਵਿਕਟਾਂ ਲਈਆਂ ਤੇ ਨਾਬਾਦ ਅਰਧ ਸੈਂਕੜਾ ਬਣਾਇਆ?",
+      "options": [
+        "ਆਸਟ੍ਰੇਲੀਆ",
+        "ਆਇਰਲੈਂਡ",
+        "ਇੰਗਲੈਂਡ",
+        "ਨਿਊਜ਼ੀਲੈਂਡ"
+      ],
+      "explanation": "ਬੈਂਗਲੁਰੂ ਵਿੱਚ ਆਇਰਲੈਂਡ ਵਿਰੁੱਧ ਉਨ੍ਹਾਂ ਨੇ 31 ਦੌੜਾਂ ਦੇ ਕੇ ਪੰਜ ਵਿਕਟਾਂ ਲਈਆਂ ਤੇ ਫਿਰ ਨਾਬਾਦ 50 ਦੌੜਾਂ ਬਣਾਈਆਂ।"
+    }
+  },
+  {
+    "id": 430,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many wickets did Arshdeep Singh take in eight matches at the 2024 Men’s T20 World Cup?",
+      "options": [
+        "21",
+        "15",
+        "17",
+        "19"
+      ],
+      "explanation": "His 17 wickets put him joint first on the tournament wicket list."
+    },
+    "hi": {
+      "stem": "2024 पुरुष टी20 विश्व कप के आठ मैचों में अर्शदीप सिंह ने कितने विकेट लिए?",
+      "options": [
+        "21",
+        "15",
+        "17",
+        "19"
+      ],
+      "explanation": "17 विकेट के साथ वे प्रतियोगिता में संयुक्त रूप से पहले स्थान पर रहे।"
+    },
+    "pa": {
+      "stem": "2024 ਪੁਰਸ਼ ਟੀ20 ਵਿਸ਼ਵ ਕੱਪ ਦੇ ਅੱਠ ਮੈਚਾਂ ਵਿੱਚ ਅਰਸ਼ਦੀਪ ਸਿੰਘ ਨੇ ਕਿੰਨੀਆਂ ਵਿਕਟਾਂ ਲਈਆਂ?",
+      "options": [
+        "21",
+        "15",
+        "17",
+        "19"
+      ],
+      "explanation": "17 ਵਿਕਟਾਂ ਨਾਲ ਉਹ ਮੁਕਾਬਲੇ ਵਿੱਚ ਸਾਂਝੇ ਤੌਰ ’ਤੇ ਪਹਿਲੇ ਸਥਾਨ ਉੱਤੇ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 431,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many runs did Shubman Gill score in his double-century innings against New Zealand at Hyderabad in 2023?",
+      "options": [
+        "208",
+        "210",
+        "219",
+        "200"
+      ],
+      "explanation": "Gill scored 208 runs off 149 balls in the first ODI of the series."
+    },
+    "hi": {
+      "stem": "2023 में हैदराबाद में न्यूज़ीलैंड के विरुद्ध शुभमन गिल ने अपनी दोहरे शतक वाली पारी में कितने रन बनाए?",
+      "options": [
+        "208",
+        "210",
+        "219",
+        "200"
+      ],
+      "explanation": "गिल ने शृंखला के पहले वनडे में 149 गेंदों पर 208 रन बनाए।"
+    },
+    "pa": {
+      "stem": "2023 ਵਿੱਚ ਹੈਦਰਾਬਾਦ ਵਿਖੇ ਨਿਊਜ਼ੀਲੈਂਡ ਵਿਰੁੱਧ ਸ਼ੁਭਮਨ ਗਿੱਲ ਨੇ ਦੂਹਰੇ ਸੈਂਕੜੇ ਵਾਲੀ ਪਾਰੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਦੌੜਾਂ ਬਣਾਈਆਂ?",
+      "options": [
+        "208",
+        "210",
+        "219",
+        "200"
+      ],
+      "explanation": "ਗਿੱਲ ਨੇ ਲੜੀ ਦੇ ਪਹਿਲੇ ਇੱਕ ਰੋਜ਼ਾ ਮੈਚ ਵਿੱਚ 149 ਗੇਂਦਾਂ ਉੱਤੇ 208 ਦੌੜਾਂ ਬਣਾਈਆਂ।"
+    }
+  },
+  {
+    "id": 432,
+    "ql": 174,
+    "difficulty": "Medium",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many five-wicket hauls did Amritsar’s Bishan Singh Bedi take in Test innings?",
+      "options": [
+        "18",
+        "22",
+        "10",
+        "14"
+      ],
+      "explanation": "The left-arm spinner took 266 Test wickets, including 14 innings with five or more wickets."
+    },
+    "hi": {
+      "stem": "अमृतसर के बिशन सिंह बेदी ने टेस्ट क्रिकेट में कितनी बार एक पारी में कम से कम पाँच विकेट लिए?",
+      "options": [
+        "18",
+        "22",
+        "10",
+        "14"
+      ],
+      "explanation": "बाएँ हाथ के इस स्पिनर ने 266 टेस्ट विकेट लिए। 14 पारियों में उन्होंने कम से कम पाँच विकेट लिए।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ ਨੇ ਟੈਸਟ ਕ੍ਰਿਕਟ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਇੱਕ ਪਾਰੀ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਪੰਜ ਵਿਕਟਾਂ ਲਈਆਂ?",
+      "options": [
+        "18",
+        "22",
+        "10",
+        "14"
+      ],
+      "explanation": "ਖੱਬੇ ਹੱਥ ਦੇ ਇਸ ਸਪਿੰਨਰ ਨੇ 266 ਟੈਸਟ ਵਿਕਟਾਂ ਲਈਆਂ। 14 ਪਾਰੀਆਂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਘੱਟੋ-ਘੱਟ ਪੰਜ ਵਿਕਟਾਂ ਲਈਆਂ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 168,
+    "difficulty": "Hard",
+    "sources": [
+      "MIL",
+      "ISSF",
+      "TRIB",
+      "OLY"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Randhawa’s Asian Games decathlon gold\n2. Bindra’s Olympic gold\n3. Paramjit Singh’s national 400 m record\n4. Milkha Singh’s Commonwealth gold",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "Milkha Singh’s Commonwealth gold (1958) → Randhawa’s Asian Games decathlon gold (1962) → Paramjit Singh’s national 400 m record (1998) → Bindra’s Olympic gold (2008)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. रंधावा का एशियाई खेलों का डेकाथलॉन स्वर्ण\n2. बिंद्रा का ओलंपिक स्वर्ण\n3. परमजीत सिंह का 400 मीटर का राष्ट्रीय रिकॉर्ड\n4. मिल्खा सिंह का राष्ट्रमंडल स्वर्ण",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "मिल्खा सिंह का राष्ट्रमंडल स्वर्ण (1958) → रंधावा का एशियाई खेलों का डेकाथलॉन स्वर्ण (1962) → परमजीत सिंह का 400 मीटर का राष्ट्रीय रिकॉर्ड (1998) → बिंद्रा का ओलंपिक स्वर्ण (2008)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਰੰਧਾਵਾ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਡੈਕਾਥਲੌਨ ਸੋਨ ਤਗ਼ਮਾ\n2. ਬਿੰਦਰਾ ਦਾ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ\n3. ਪਰਮਜੀਤ ਸਿੰਘ ਦਾ 400 ਮੀਟਰ ਦਾ ਕੌਮੀ ਰਿਕਾਰਡ\n4. ਮਿਲਖਾ ਸਿੰਘ ਦਾ ਰਾਸ਼ਟਰਮੰਡਲ ਸੋਨ ਤਗ਼ਮਾ",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "2 → 1 → 3 → 4",
+        "4 → 3 → 1 → 2",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ ਦਾ ਰਾਸ਼ਟਰਮੰਡਲ ਸੋਨ ਤਗ਼ਮਾ (1958) → ਰੰਧਾਵਾ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਡੈਕਾਥਲੌਨ ਸੋਨ ਤਗ਼ਮਾ (1962) → ਪਰਮਜੀਤ ਸਿੰਘ ਦਾ 400 ਮੀਟਰ ਦਾ ਕੌਮੀ ਰਿਕਾਰਡ (1998) → ਬਿੰਦਰਾ ਦਾ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ (2008)."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 502,
+    "ql": 168,
+    "difficulty": "Hard",
+    "sources": [
+      "MIL",
+      "ISSF",
+      "OLY"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the sportspersons with their best-known events.\nA. Milkha Singh\nB. Abhinav Bindra\nC. Fauja Singh\nD. Gurbachan Singh Randhawa\n1. 400 m\n2. 110 metres hurdles\n3. 10 metre air rifle\n4. Marathon running",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Milkha Singh — 400 m; Abhinav Bindra — 10 metre air rifle; Fauja Singh — Marathon running; Gurbachan Singh Randhawa — 110 metres hurdles."
+    },
+    "hi": {
+      "stem": "खिलाड़ियों का उनकी प्रमुख स्पर्धाओं से मिलान कीजिए।\nA. मिल्खा सिंह\nB. अभिनव बिंद्रा\nC. फौजा सिंह\nD. गुरबचन सिंह रंधावा\n1. 400 मीटर\n2. 110 मीटर बाधा दौड़\n3. 10 मीटर एयर राइफल\n4. मैराथन दौड़",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "मिल्खा सिंह — 400 मीटर; अभिनव बिंद्रा — 10 मीटर एयर राइफल; फौजा सिंह — मैराथन दौड़; गुरबचन सिंह रंधावा — 110 मीटर बाधा दौड़."
+    },
+    "pa": {
+      "stem": "ਖਿਡਾਰੀਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਮੁੱਖ ਮੁਕਾਬਲਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਮਿਲਖਾ ਸਿੰਘ\nB. ਅਭਿਨਵ ਬਿੰਦਰਾ\nC. ਫੌਜਾ ਸਿੰਘ\nD. ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ\n1. 400 ਮੀਟਰ\n2. 110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ\n3. 10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ\n4. ਮੈਰਾਥਨ ਦੌੜ",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਮਿਲਖਾ ਸਿੰਘ — 400 ਮੀਟਰ; ਅਭਿਨਵ ਬਿੰਦਰਾ — 10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ; ਫੌਜਾ ਸਿੰਘ — ਮੈਰਾਥਨ ਦੌੜ; ਗੁਰਬਚਨ ਸਿੰਘ ਰੰਧਾਵਾ — 110 ਮੀਟਰ ਰੁਕਾਵਟ ਦੌੜ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 168,
+    "difficulty": "Hard",
+    "sources": [
+      "MIL",
+      "ISSF"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Milkha Singh won gold at both the Asian Games and the Commonwealth Games in 1958.\n2. The Cardiff final was run over a distance measured in yards.\n3. Bindra won his Beijing gold in a pistol event.",
+      "options": [
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Milkha won in Tokyo and over 440 yards in Cardiff. Bindra competed in the 10 m air rifle."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. मिल्खा सिंह ने 1958 में एशियाई और राष्ट्रमंडल दोनों खेलों में स्वर्ण जीता।\n2. कार्डिफ़ के फ़ाइनल की दूरी गज में मापी गई थी।\n3. बिंद्रा ने बीजिंग में पिस्टल स्पर्धा में स्वर्ण जीता।",
+      "options": [
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "मिल्खा टोक्यो में और कार्डिफ़ में 440 गज की दौड़ में जीते। बिंद्रा की स्पर्धा 10 मीटर एयर राइफल थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਮਿਲਖਾ ਸਿੰਘ ਨੇ 1958 ਵਿੱਚ ਏਸ਼ਿਆਈ ਅਤੇ ਰਾਸ਼ਟਰਮੰਡਲ ਦੋਵਾਂ ਖੇਡਾਂ ਵਿੱਚ ਸੋਨਾ ਜਿੱਤਿਆ।\n2. ਕਾਰਡਿਫ਼ ਦੇ ਫਾਈਨਲ ਦੀ ਦੂਰੀ ਗਜ਼ਾਂ ਵਿੱਚ ਮਾਪੀ ਗਈ ਸੀ।\n3. ਬਿੰਦਰਾ ਨੇ ਬੀਜਿੰਗ ਵਿੱਚ ਪਿਸਤੌਲ ਦੇ ਮੁਕਾਬਲੇ ਵਿੱਚ ਸੋਨਾ ਜਿੱਤਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਮਿਲਖਾ ਟੋਕੀਓ ਵਿੱਚ ਅਤੇ ਕਾਰਡਿਫ਼ ਦੀ 440 ਗਜ਼ ਦੀ ਦੌੜ ਵਿੱਚ ਜਿੱਤੇ। ਬਿੰਦਰਾ ਦਾ ਮੁਕਾਬਲਾ 10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ ਦਾ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 504,
+    "ql": 169,
+    "difficulty": "Hard",
+    "sources": [
+      "BAL",
+      "WC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Olympic final or World Cup semi-final with India’s opponents in men’s hockey.\nA. Balbir Singh Sr. at London\nB. Balbir Singh Sr. at Helsinki\nC. Balbir Singh Sr. at Melbourne\nD. 1975 World Cup semi-final\n1. Malaysia\n2. Pakistan\n3. Great Britain\n4. Netherlands",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Balbir Singh Sr. at London — Great Britain; Balbir Singh Sr. at Helsinki — Netherlands; Balbir Singh Sr. at Melbourne — Pakistan; 1975 World Cup semi-final — Malaysia."
+    },
+    "hi": {
+      "stem": "पुरुष हॉकी के हर ओलंपिक फ़ाइनल या विश्व कप सेमीफ़ाइनल का भारत की विरोधी टीम से मिलान कीजिए।\nA. लंदन में बलबीर सिंह सीनियर\nB. हेलसिंकी में बलबीर सिंह सीनियर\nC. मेलबर्न में बलबीर सिंह सीनियर\nD. 1975 विश्व कप सेमीफ़ाइनल\n1. मलेशिया\n2. पाकिस्तान\n3. ग्रेट ब्रिटेन\n4. नीदरलैंड",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "लंदन में बलबीर सिंह सीनियर — ग्रेट ब्रिटेन; हेलसिंकी में बलबीर सिंह सीनियर — नीदरलैंड; मेलबर्न में बलबीर सिंह सीनियर — पाकिस्तान; 1975 विश्व कप सेमीफ़ाइनल — मलेशिया."
+    },
+    "pa": {
+      "stem": "ਪੁਰਸ਼ ਹਾਕੀ ਦੇ ਹਰੇਕ ਓਲੰਪਿਕ ਫਾਈਨਲ ਜਾਂ ਵਿਸ਼ਵ ਕੱਪ ਸੈਮੀਫਾਈਨਲ ਦਾ ਭਾਰਤ ਦੀ ਵਿਰੋਧੀ ਟੀਮ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਲੰਡਨ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ\nB. ਹੈਲਸਿੰਕੀ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ\nC. ਮੈਲਬਰਨ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ\nD. 1975 ਵਿਸ਼ਵ ਕੱਪ ਸੈਮੀਫਾਈਨਲ\n1. ਮਲੇਸ਼ੀਆ\n2. ਪਾਕਿਸਤਾਨ\n3. ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ\n4. ਨੀਦਰਲੈਂਡਜ਼",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਲੰਡਨ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ — ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ; ਹੈਲਸਿੰਕੀ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ — ਨੀਦਰਲੈਂਡਜ਼; ਮੈਲਬਰਨ ਵਿੱਚ ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ — ਪਾਕਿਸਤਾਨ; 1975 ਵਿਸ਼ਵ ਕੱਪ ਸੈਮੀਫਾਈਨਲ — ਮਲੇਸ਼ੀਆ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 169,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. In circle kabaddi only one defender may stop the raider at a time.\n2. The men’s playing circle has a diameter of 22 m under AKFI rules.\n3. A gatka player may use a shield for defence.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The contest is one against one. A radius of 22 m gives a diameter of 44 m. A shield blocks strikes in gatka."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. सर्कल कबड्डी में एक समय पर केवल एक रक्षक रेडर को रोक सकता है।\n2. एकेएफआई नियमों में पुरुषों के खेल वृत्त का व्यास 22 मीटर है।\n3. गतका खिलाड़ी बचाव के लिए ढाल इस्तेमाल कर सकता है।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "मुकाबला एक के विरुद्ध एक होता है। 22 मीटर त्रिज्या से व्यास 44 मीटर बनता है। गतके में ढाल वार रोकती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਰਕਲ ਕਬੱਡੀ ਵਿੱਚ ਇੱਕ ਵੇਲੇ ਇੱਕੋ ਜਾਫ਼ੀ ਧਾਵੀ ਨੂੰ ਰੋਕ ਸਕਦਾ ਹੈ।\n2. ਏਕੇਐੱਫਆਈ ਦੇ ਨਿਯਮਾਂ ਮੁਤਾਬਕ ਮਰਦਾਂ ਦੇ ਮੈਦਾਨ ਦਾ ਵਿਆਸ 22 ਮੀਟਰ ਹੈ।\n3. ਗਤਕੇ ਦਾ ਖਿਡਾਰੀ ਬਚਾਅ ਲਈ ਢਾਲ ਵਰਤ ਸਕਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਮੁਕਾਬਲਾ ਇੱਕ ਦਾ ਇੱਕ ਨਾਲ ਹੁੰਦਾ ਹੈ। 22 ਮੀਟਰ ਅਰਧ ਵਿਆਸ ਤੋਂ ਵਿਆਸ 44 ਮੀਟਰ ਬਣਦਾ ਹੈ। ਗਤਕੇ ਵਿੱਚ ਢਾਲ ਵਾਰ ਰੋਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 506,
+    "ql": 170,
+    "difficulty": "Hard",
+    "sources": [
+      "WC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Indian scorers with their goals in the last two matches of the 1975 Hockey World Cup.\nA. Aslam Sher Khan\nB. Harcharan Singh\nC. Surjit Singh\nD. Ashok Kumar\n1. Semi-final equaliser\n2. Semi-final winner\n3. Final winner\n4. Final equaliser",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Aslam Sher Khan — Semi-final equaliser; Harcharan Singh — Semi-final winner; Surjit Singh — Final equaliser; Ashok Kumar — Final winner."
+    },
+    "hi": {
+      "stem": "1975 हॉकी विश्व कप के अंतिम दो मैचों में भारतीय खिलाड़ियों का उनके गोल से मिलान कीजिए।\nA. असलम शेर ख़ान\nB. हरचरण सिंह\nC. सुरजीत सिंह\nD. अशोक कुमार\n1. सेमीफ़ाइनल में बराबरी का गोल\n2. सेमीफ़ाइनल में निर्णायक गोल\n3. फ़ाइनल में निर्णायक गोल\n4. फ़ाइनल में बराबरी का गोल",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "असलम शेर ख़ान — सेमीफ़ाइनल में बराबरी का गोल; हरचरण सिंह — सेमीफ़ाइनल में निर्णायक गोल; सुरजीत सिंह — फ़ाइनल में बराबरी का गोल; अशोक कुमार — फ़ाइनल में निर्णायक गोल."
+    },
+    "pa": {
+      "stem": "1975 ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਦੇ ਆਖ਼ਰੀ ਦੋ ਮੈਚਾਂ ਵਿੱਚ ਭਾਰਤੀ ਖਿਡਾਰੀਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਗੋਲਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਅਸਲਮ ਸ਼ੇਰ ਖ਼ਾਨ\nB. ਹਰਚਰਨ ਸਿੰਘ\nC. ਸੁਰਜੀਤ ਸਿੰਘ\nD. ਅਸ਼ੋਕ ਕੁਮਾਰ\n1. ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਬਰਾਬਰੀ ਦਾ ਗੋਲ\n2. ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਜਿੱਤ ਦਾ ਗੋਲ\n3. ਫਾਈਨਲ ਵਿੱਚ ਜਿੱਤ ਦਾ ਗੋਲ\n4. ਫਾਈਨਲ ਵਿੱਚ ਬਰਾਬਰੀ ਦਾ ਗੋਲ",
+      "options": [
+        "A–1, B–2, C–4, D–3",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਅਸਲਮ ਸ਼ੇਰ ਖ਼ਾਨ — ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਬਰਾਬਰੀ ਦਾ ਗੋਲ; ਹਰਚਰਨ ਸਿੰਘ — ਸੈਮੀਫਾਈਨਲ ਵਿੱਚ ਜਿੱਤ ਦਾ ਗੋਲ; ਸੁਰਜੀਤ ਸਿੰਘ — ਫਾਈਨਲ ਵਿੱਚ ਬਰਾਬਰੀ ਦਾ ਗੋਲ; ਅਸ਼ੋਕ ਕੁਮਾਰ — ਫਾਈਨਲ ਵਿੱਚ ਜਿੱਤ ਦਾ ਗੋਲ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 170,
+    "difficulty": "Hard",
+    "sources": [
+      "AJ",
+      "WC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Ajit Pal Singh played his first World Cup in Amsterdam.\n2. India needed extra time to reach the 1975 final.\n3. India won both the semi-final and the final by a one-goal margin.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "His first World Cup was in Barcelona. India beat Malaysia 3–2 after extra time and Pakistan 2–1."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. अजीत पाल सिंह ने अपना पहला विश्व कप एम्स्टर्डम में खेला।\n2. भारत को 1975 के फ़ाइनल में पहुँचने के लिए अतिरिक्त समय खेलना पड़ा।\n3. भारत ने सेमीफ़ाइनल और फ़ाइनल दोनों एक गोल के अंतर से जीते।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "उनका पहला विश्व कप बार्सिलोना में था। भारत ने अतिरिक्त समय में मलेशिया को 3–2 और फ़ाइनल में पाकिस्तान को 2–1 से हराया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਅਜੀਤ ਪਾਲ ਸਿੰਘ ਨੇ ਆਪਣਾ ਪਹਿਲਾ ਵਿਸ਼ਵ ਕੱਪ ਐਮਸਟਰਡਮ ਵਿੱਚ ਖੇਡਿਆ।\n2. ਭਾਰਤ ਨੂੰ 1975 ਦੇ ਫਾਈਨਲ ਵਿੱਚ ਪਹੁੰਚਣ ਲਈ ਵਾਧੂ ਸਮਾਂ ਖੇਡਣਾ ਪਿਆ।\n3. ਭਾਰਤ ਨੇ ਸੈਮੀਫਾਈਨਲ ਅਤੇ ਫਾਈਨਲ ਦੋਵੇਂ ਇੱਕ ਗੋਲ ਦੇ ਫ਼ਰਕ ਨਾਲ ਜਿੱਤੇ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਪਹਿਲਾ ਵਿਸ਼ਵ ਕੱਪ ਬਾਰਸੀਲੋਨਾ ਵਿੱਚ ਸੀ। ਭਾਰਤ ਨੇ ਵਾਧੂ ਸਮੇਂ ਵਿੱਚ ਮਲੇਸ਼ੀਆ ਨੂੰ 3–2 ਤੇ ਫਾਈਨਲ ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਨੂੰ 2–1 ਨਾਲ ਹਰਾਇਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 171,
+    "difficulty": "Hard",
+    "sources": [
+      "TOK",
+      "PAR",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Olympic hockey fixture with India’s opponents.\nA. Tokyo women’s quarter-final\nB. Tokyo men’s bronze match\nC. Paris men’s quarter-final\nD. Paris men’s bronze match\n1. Great Britain\n2. Australia\n3. Germany\n4. Spain",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Tokyo women’s quarter-final — Australia; Tokyo men’s bronze match — Germany; Paris men’s quarter-final — Great Britain; Paris men’s bronze match — Spain."
+    },
+    "hi": {
+      "stem": "ओलंपिक हॉकी के हर मैच का भारत की विरोधी टीम से मिलान कीजिए।\nA. टोक्यो महिला क्वार्टर फ़ाइनल\nB. टोक्यो पुरुष कांस्य मुकाबला\nC. पेरिस पुरुष क्वार्टर फ़ाइनल\nD. पेरिस पुरुष कांस्य मुकाबला\n1. ग्रेट ब्रिटेन\n2. ऑस्ट्रेलिया\n3. जर्मनी\n4. स्पेन",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "टोक्यो महिला क्वार्टर फ़ाइनल — ऑस्ट्रेलिया; टोक्यो पुरुष कांस्य मुकाबला — जर्मनी; पेरिस पुरुष क्वार्टर फ़ाइनल — ग्रेट ब्रिटेन; पेरिस पुरुष कांस्य मुकाबला — स्पेन."
+    },
+    "pa": {
+      "stem": "ਓਲੰਪਿਕ ਹਾਕੀ ਦੇ ਹਰੇਕ ਮੈਚ ਦਾ ਭਾਰਤ ਦੀ ਵਿਰੋਧੀ ਟੀਮ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਟੋਕੀਓ ਮਹਿਲਾ ਕੁਆਰਟਰ ਫਾਈਨਲ\nB. ਟੋਕੀਓ ਪੁਰਸ਼ ਕਾਂਸੀ ਦਾ ਮੈਚ\nC. ਪੈਰਿਸ ਪੁਰਸ਼ ਕੁਆਰਟਰ ਫਾਈਨਲ\nD. ਪੈਰਿਸ ਪੁਰਸ਼ ਕਾਂਸੀ ਦਾ ਮੈਚ\n1. ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ\n2. ਆਸਟ੍ਰੇਲੀਆ\n3. ਜਰਮਨੀ\n4. ਸਪੇਨ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਟੋਕੀਓ ਮਹਿਲਾ ਕੁਆਰਟਰ ਫਾਈਨਲ — ਆਸਟ੍ਰੇਲੀਆ; ਟੋਕੀਓ ਪੁਰਸ਼ ਕਾਂਸੀ ਦਾ ਮੈਚ — ਜਰਮਨੀ; ਪੈਰਿਸ ਪੁਰਸ਼ ਕੁਆਰਟਰ ਫਾਈਨਲ — ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ; ਪੈਰਿਸ ਪੁਰਸ਼ ਕਾਂਸੀ ਦਾ ਮੈਚ — ਸਪੇਨ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 171,
+    "difficulty": "Hard",
+    "sources": [
+      "BAL",
+      "JR",
+      "WC",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. India wins the junior men’s hockey title in Lucknow\n2. Balbir Singh Sr.’s first Olympic gold\n3. Pargat Singh’s second Olympics as captain\n4. India wins the men’s Hockey World Cup",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "2 → 1 → 3 → 4",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "Balbir Singh Sr.’s first Olympic gold (1948) → India wins the men’s Hockey World Cup (1975) → Pargat Singh’s second Olympics as captain (1996) → India wins the junior men’s hockey title in Lucknow (2016)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. लखनऊ में भारत की जूनियर पुरुष हॉकी खिताबी जीत\n2. बलबीर सिंह सीनियर का पहला ओलंपिक स्वर्ण\n3. कप्तान के रूप में परगट सिंह का दूसरा ओलंपिक\n4. भारत की पुरुष हॉकी विश्व कप जीत",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "2 → 1 → 3 → 4",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "बलबीर सिंह सीनियर का पहला ओलंपिक स्वर्ण (1948) → भारत की पुरुष हॉकी विश्व कप जीत (1975) → कप्तान के रूप में परगट सिंह का दूसरा ओलंपिक (1996) → लखनऊ में भारत की जूनियर पुरुष हॉकी खिताबी जीत (2016)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਲਖਨਊ ਵਿੱਚ ਭਾਰਤ ਦੀ ਜੂਨੀਅਰ ਪੁਰਸ਼ ਹਾਕੀ ਖ਼ਿਤਾਬੀ ਜਿੱਤ\n2. ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਦਾ ਪਹਿਲਾ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ\n3. ਕਪਤਾਨ ਵਜੋਂ ਪਰਗਟ ਸਿੰਘ ਦੀਆਂ ਦੂਜੀਆਂ ਓਲੰਪਿਕ ਖੇਡਾਂ\n4. ਭਾਰਤ ਦੀ ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਜਿੱਤ",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "2 → 1 → 3 → 4",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਨੀਅਰ ਦਾ ਪਹਿਲਾ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ (1948) → ਭਾਰਤ ਦੀ ਪੁਰਸ਼ ਹਾਕੀ ਵਿਸ਼ਵ ਕੱਪ ਜਿੱਤ (1975) → ਕਪਤਾਨ ਵਜੋਂ ਪਰਗਟ ਸਿੰਘ ਦੀਆਂ ਦੂਜੀਆਂ ਓਲੰਪਿਕ ਖੇਡਾਂ (1996) → ਲਖਨਊ ਵਿੱਚ ਭਾਰਤ ਦੀ ਜੂਨੀਅਰ ਪੁਰਸ਼ ਹਾਕੀ ਖ਼ਿਤਾਬੀ ਜਿੱਤ (2016)."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 510,
+    "ql": 171,
+    "difficulty": "Hard",
+    "sources": [
+      "TOK",
+      "PAR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Harmanpreet Singh scored in the bronze medal matches at both Tokyo and Paris.\n2. He captained India in both matches.\n3. India won each match by one goal.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Harmanpreet scored in the 5–4 and 2–1 wins. Manpreet captained India in Tokyo and Harmanpreet in Paris."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. हरमनप्रीत सिंह ने टोक्यो और पेरिस दोनों के कांस्य पदक मैचों में गोल किए।\n2. दोनों मैचों में वे भारत के कप्तान थे।\n3. भारत ने दोनों मैच एक गोल के अंतर से जीते।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3"
+      ],
+      "explanation": "हरमनप्रीत ने 5–4 और 2–1 की जीत में गोल किए। टोक्यो में कप्तान मनप्रीत और पेरिस में हरमनप्रीत थे।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਹਰਮਨਪ੍ਰੀਤ ਸਿੰਘ ਨੇ ਟੋਕੀਓ ਅਤੇ ਪੈਰਿਸ ਦੋਵਾਂ ਦੇ ਕਾਂਸੀ ਦੇ ਮੈਚਾਂ ਵਿੱਚ ਗੋਲ ਕੀਤੇ।\n2. ਦੋਵਾਂ ਮੈਚਾਂ ਵਿੱਚ ਉਹ ਭਾਰਤ ਦੇ ਕਪਤਾਨ ਸਨ।\n3. ਭਾਰਤ ਨੇ ਦੋਵੇਂ ਮੈਚ ਇੱਕ ਗੋਲ ਦੇ ਫ਼ਰਕ ਨਾਲ ਜਿੱਤੇ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਹਰਮਨਪ੍ਰੀਤ ਨੇ 5–4 ਤੇ 2–1 ਦੀਆਂ ਜਿੱਤਾਂ ਵਿੱਚ ਗੋਲ ਕੀਤੇ। ਟੋਕੀਓ ਵਿੱਚ ਕਪਤਾਨ ਮਨਪ੍ਰੀਤ ਤੇ ਪੈਰਿਸ ਵਿੱਚ ਹਰਮਨਪ੍ਰੀਤ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 511,
+    "ql": 172,
+    "difficulty": "Hard",
+    "sources": [
+      "WA",
+      "OLY",
+      "OCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Punjab medallists with their Asian Games events.\nA. Tajinderpal Singh Toor\nB. Khushbir Kaur\nC. Arpinder Singh\nD. Sift Kaur Samra\n1. 20 km race walk\n2. Triple jump\n3. Shot put\n4. 50 m rifle three positions",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Tajinderpal Singh Toor — Shot put; Khushbir Kaur — 20 km race walk; Arpinder Singh — Triple jump; Sift Kaur Samra — 50 m rifle three positions."
+    },
+    "hi": {
+      "stem": "पंजाब के पदक विजेताओं का उनकी एशियाई खेल स्पर्धाओं से मिलान कीजिए।\nA. तजिंदरपाल सिंह तूर\nB. खुशबीर कौर\nC. अरपिंदर सिंह\nD. सिफ़्ट कौर समरा\n1. 20 किमी पैदल चाल\n2. त्रिकूद\n3. गोला फेंक\n4. 50 मीटर राइफल तीन पोज़िशन",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "तजिंदरपाल सिंह तूर — गोला फेंक; खुशबीर कौर — 20 किमी पैदल चाल; अरपिंदर सिंह — त्रिकूद; सिफ़्ट कौर समरा — 50 मीटर राइफल तीन पोज़िशन."
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਤਗ਼ਮਾ ਜੇਤੂਆਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਏਸ਼ਿਆਈ ਖੇਡ ਮੁਕਾਬਲਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਤਜਿੰਦਰਪਾਲ ਸਿੰਘ ਤੂਰ\nB. ਖੁਸ਼ਬੀਰ ਕੌਰ\nC. ਅਰਪਿੰਦਰ ਸਿੰਘ\nD. ਸਿਫ਼ਟ ਕੌਰ ਸਮਰਾ\n1. 20 ਕਿਲੋਮੀਟਰ ਪੈਦਲ ਚਾਲ\n2. ਤੀਹਰੀ ਛਾਲ\n3. ਗੋਲਾ ਸੁੱਟਣਾ\n4. 50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਤਿੰਨ ਪੁਜ਼ੀਸ਼ਨਾਂ",
+      "options": [
+        "A–3, B–2, C–1, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਤਜਿੰਦਰਪਾਲ ਸਿੰਘ ਤੂਰ — ਗੋਲਾ ਸੁੱਟਣਾ; ਖੁਸ਼ਬੀਰ ਕੌਰ — 20 ਕਿਲੋਮੀਟਰ ਪੈਦਲ ਚਾਲ; ਅਰਪਿੰਦਰ ਸਿੰਘ — ਤੀਹਰੀ ਛਾਲ; ਸਿਫ਼ਟ ਕੌਰ ਸਮਰਾ — 50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਤਿੰਨ ਪੁਜ਼ੀਸ਼ਨਾਂ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 512,
+    "ql": 172,
+    "difficulty": "Hard",
+    "sources": [
+      "WRE",
+      "OLY",
+      "WA",
+      "OCA"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Samra’s Asian Games individual gold\n2. Kartar Singh’s first Asian Games gold\n3. Khushbir Kaur’s Asian Games silver\n4. Arpinder Singh’s Asian Games gold",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "2 → 1 → 4 → 3",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "Kartar Singh’s first Asian Games gold (1978) → Khushbir Kaur’s Asian Games silver (2014) → Arpinder Singh’s Asian Games gold (2018) → Samra’s Asian Games individual gold (2023)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. समरा का एशियाई खेल व्यक्तिगत स्वर्ण\n2. करतार सिंह का पहला एशियाई खेल स्वर्ण\n3. खुशबीर कौर का एशियाई खेल रजत\n4. अरपिंदर सिंह का एशियाई खेल स्वर्ण",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "2 → 1 → 4 → 3",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "करतार सिंह का पहला एशियाई खेल स्वर्ण (1978) → खुशबीर कौर का एशियाई खेल रजत (2014) → अरपिंदर सिंह का एशियाई खेल स्वर्ण (2018) → समरा का एशियाई खेल व्यक्तिगत स्वर्ण (2023)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਸਮਰਾ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਵਿਅਕਤੀਗਤ ਸੋਨ ਤਗ਼ਮਾ\n2. ਕਰਤਾਰ ਸਿੰਘ ਦਾ ਪਹਿਲਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਸੋਨ ਤਗ਼ਮਾ\n3. ਖੁਸ਼ਬੀਰ ਕੌਰ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਚਾਂਦੀ ਦਾ ਤਗ਼ਮਾ\n4. ਅਰਪਿੰਦਰ ਸਿੰਘ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਸੋਨ ਤਗ਼ਮਾ",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "2 → 1 → 4 → 3",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "ਕਰਤਾਰ ਸਿੰਘ ਦਾ ਪਹਿਲਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਸੋਨ ਤਗ਼ਮਾ (1978) → ਖੁਸ਼ਬੀਰ ਕੌਰ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਚਾਂਦੀ ਦਾ ਤਗ਼ਮਾ (2014) → ਅਰਪਿੰਦਰ ਸਿੰਘ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਸੋਨ ਤਗ਼ਮਾ (2018) → ਸਮਰਾ ਦਾ ਏਸ਼ਿਆਈ ਖੇਡਾਂ ਦਾ ਵਿਅਕਤੀਗਤ ਸੋਨ ਤਗ਼ਮਾ (2023)."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 513,
+    "ql": 172,
+    "difficulty": "Hard",
+    "sources": [
+      "OCA",
+      "ISSF"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Samra and Bindra won their individual gold medals over the same shooting distance at Hangzhou and Beijing respectively.\n2. Samra also won a team silver in the three-position event at Hangzhou.\n3. Bindra’s Olympic gold came in a team event.",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "1 only",
+        "3 only"
+      ],
+      "explanation": "Samra won individual gold and team silver at 50 m. Bindra won individual gold at 10 m."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. समरा और बिंद्रा ने क्रमशः हांगझोउ और बीजिंग में समान दूरी की निशानेबाज़ी में व्यक्तिगत स्वर्ण जीते।\n2. समरा ने हांगझोउ में तीन पोज़िशन स्पर्धा में टीम रजत भी जीता।\n3. बिंद्रा का ओलंपिक स्वर्ण टीम स्पर्धा में आया।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2",
+        "केवल 1",
+        "केवल 3"
+      ],
+      "explanation": "समरा ने 50 मीटर में व्यक्तिगत स्वर्ण और टीम रजत जीता। बिंद्रा ने 10 मीटर में व्यक्तिगत स्वर्ण जीता।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਮਰਾ ਤੇ ਬਿੰਦਰਾ ਨੇ ਕ੍ਰਮਵਾਰ ਹਾਂਗਝੂ ਤੇ ਬੀਜਿੰਗ ਵਿੱਚ ਇੱਕੋ ਦੂਰੀ ਦੇ ਨਿਸ਼ਾਨੇਬਾਜ਼ੀ ਮੁਕਾਬਲੇ ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਸੋਨਾ ਜਿੱਤਿਆ।\n2. ਸਮਰਾ ਨੇ ਹਾਂਗਝੂ ਵਿੱਚ ਤਿੰਨ ਪੁਜ਼ੀਸ਼ਨਾਂ ਵਾਲੇ ਮੁਕਾਬਲੇ ਵਿੱਚ ਟੀਮ ਨਾਲ ਚਾਂਦੀ ਵੀ ਜਿੱਤੀ।\n3. ਬਿੰਦਰਾ ਦਾ ਓਲੰਪਿਕ ਸੋਨਾ ਟੀਮ ਮੁਕਾਬਲੇ ਵਿੱਚ ਆਇਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2",
+        "ਕੇਵਲ 1",
+        "ਕੇਵਲ 3"
+      ],
+      "explanation": "ਸਮਰਾ ਨੇ 50 ਮੀਟਰ ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਸੋਨਾ ਤੇ ਟੀਮ ਨਾਲ ਚਾਂਦੀ ਜਿੱਤੀ। ਬਿੰਦਰਾ ਨੇ 10 ਮੀਟਰ ਵਿੱਚ ਵਿਅਕਤੀਗਤ ਸੋਨਾ ਜਿੱਤਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 514,
+    "ql": 173,
+    "difficulty": "Hard",
+    "sources": [
+      "SAI",
+      "ACT",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Inauguration of NIS Patiala\n2. Khorana’s Nobel Prize\n3. Dedication of NIS to Netaji\n4. Punjab Sports University Act",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "Inauguration of NIS Patiala (1961) → Khorana’s Nobel Prize (1968) → Dedication of NIS to Netaji (1973) → Punjab Sports University Act (2019)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. एनआईएस पटियाला का उद्घाटन\n2. खुराना का नोबेल पुरस्कार\n3. एनआईएस को नेताजी को समर्पित करना\n4. पंजाब खेल विश्वविद्यालय अधिनियम",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "एनआईएस पटियाला का उद्घाटन (1961) → खुराना का नोबेल पुरस्कार (1968) → एनआईएस को नेताजी को समर्पित करना (1973) → पंजाब खेल विश्वविद्यालय अधिनियम (2019)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਐੱਨਆਈਐੱਸ ਪਟਿਆਲਾ ਦਾ ਉਦਘਾਟਨ\n2. ਖੁਰਾਣਾ ਦਾ ਨੋਬਲ ਪੁਰਸਕਾਰ\n3. ਐੱਨਆਈਐੱਸ ਨੂੰ ਨੇਤਾਜੀ ਨੂੰ ਸਮਰਪਿਤ ਕਰਨਾ\n4. ਪੰਜਾਬ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ ਐਕਟ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 2 → 4 → 3",
+        "3 → 2 → 1 → 4",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "ਐੱਨਆਈਐੱਸ ਪਟਿਆਲਾ ਦਾ ਉਦਘਾਟਨ (1961) → ਖੁਰਾਣਾ ਦਾ ਨੋਬਲ ਪੁਰਸਕਾਰ (1968) → ਐੱਨਆਈਐੱਸ ਨੂੰ ਨੇਤਾਜੀ ਨੂੰ ਸਮਰਪਿਤ ਕਰਨਾ (1973) → ਪੰਜਾਬ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ ਐਕਟ (2019)."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 515,
+    "ql": 173,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the scientists and artists with their research or artwork.\nA. Har Gobind Khorana\nB. Birbal Sahni\nC. Sobha Singh\nD. Amrita Sher-Gil\n1. Genetic code\n2. Group of Three Girls\n3. Sohni Mahiwal paintings\n4. Fossil plants",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "Har Gobind Khorana — Genetic code; Birbal Sahni — Fossil plants; Sobha Singh — Sohni Mahiwal paintings; Amrita Sher-Gil — Group of Three Girls."
+    },
+    "hi": {
+      "stem": "वैज्ञानिकों और कलाकारों का उनके शोध या कलाकृति से मिलान कीजिए।\nA. हरगोविंद खुराना\nB. बीरबल साहनी\nC. सोभा सिंह\nD. अमृता शेरगिल\n1. आनुवंशिक कूट\n2. ग्रुप ऑफ़ थ्री गर्ल्स\n3. सोहनी महिवाल के चित्र\n4. वनस्पति जीवाश्म",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "हरगोविंद खुराना — आनुवंशिक कूट; बीरबल साहनी — वनस्पति जीवाश्म; सोभा सिंह — सोहनी महिवाल के चित्र; अमृता शेरगिल — ग्रुप ऑफ़ थ्री गर्ल्स."
+    },
+    "pa": {
+      "stem": "ਵਿਗਿਆਨੀਆਂ ਤੇ ਕਲਾਕਾਰਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੀ ਖੋਜ ਜਾਂ ਕਲਾਕ੍ਰਿਤੀ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਹਰਗੋਬਿੰਦ ਖੁਰਾਣਾ\nB. ਬੀਰਬਲ ਸਾਹਨੀ\nC. ਸੋਭਾ ਸਿੰਘ\nD. ਅੰਮ੍ਰਿਤਾ ਸ਼ੇਰਗਿੱਲ\n1. ਜੈਨੇਟਿਕ ਕੋਡ\n2. ਗਰੁੱਪ ਆਫ਼ ਥ੍ਰੀ ਗਰਲਜ਼\n3. ਸੋਹਣੀ ਮਹੀਂਵਾਲ ਦੇ ਚਿੱਤਰ\n4. ਪੌਦਿਆਂ ਦੇ ਜੀਵਾਸ਼ਮ",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–1, B–4, C–3, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3"
+      ],
+      "explanation": "ਹਰਗੋਬਿੰਦ ਖੁਰਾਣਾ — ਜੈਨੇਟਿਕ ਕੋਡ; ਬੀਰਬਲ ਸਾਹਨੀ — ਪੌਦਿਆਂ ਦੇ ਜੀਵਾਸ਼ਮ; ਸੋਭਾ ਸਿੰਘ — ਸੋਹਣੀ ਮਹੀਂਵਾਲ ਦੇ ਚਿੱਤਰ; ਅੰਮ੍ਰਿਤਾ ਸ਼ੇਰਗਿੱਲ — ਗਰੁੱਪ ਆਫ਼ ਥ੍ਰੀ ਗਰਲਜ਼."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 516,
+    "ql": 173,
+    "difficulty": "Hard",
+    "sources": [
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Bhagat Puran Singh founded Pingalwara in Amritsar.\n2. Lala Dev Raj’s school for girls began in Patiala.\n3. The hockey stadium at Burlton Park honours Olympian Surjit Singh.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Pingalwara is in Amritsar. The school that became Kanya Maha Vidyalaya and the Surjit stadium are both in Jalandhar."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भगत पूरन सिंह ने अमृतसर में पिंगलवाड़ा स्थापित किया।\n2. लाला देव राज का कन्या विद्यालय पटियाला में शुरू हुआ।\n3. बर्लटन पार्क का हॉकी स्टेडियम ओलंपियन सुरजीत सिंह के नाम पर है।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "पिंगलवाड़ा अमृतसर में है। कन्या महाविद्यालय बना स्कूल और सुरजीत स्टेडियम दोनों जालंधर में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭਗਤ ਪੂਰਨ ਸਿੰਘ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਪਿੰਗਲਵਾੜਾ ਸਥਾਪਿਤ ਕੀਤਾ।\n2. ਲਾਲਾ ਦੇਵ ਰਾਜ ਦਾ ਕੁੜੀਆਂ ਦਾ ਸਕੂਲ ਪਟਿਆਲਾ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।\n3. ਬਰਲਟਨ ਪਾਰਕ ਦਾ ਹਾਕੀ ਸਟੇਡੀਅਮ ਓਲੰਪੀਅਨ ਸੁਰਜੀਤ ਸਿੰਘ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਿੰਗਲਵਾੜਾ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੈ। ਕੰਨਿਆ ਮਹਾਂਵਿਦਿਆਲਾ ਬਣਿਆ ਸਕੂਲ ਅਤੇ ਸੁਰਜੀਤ ਸਟੇਡੀਅਮ ਦੋਵੇਂ ਜਲੰਧਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 517,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Harbhajan’s Test hat-trick\n2. Gill’s ODI double century\n3. Harmanpreet Kaur’s unbeaten 171\n4. Yuvraj’s six sixes in Durban",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "2 → 3 → 4 → 1",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "Harbhajan’s Test hat-trick (2001) → Yuvraj’s six sixes in Durban (2007) → Harmanpreet Kaur’s unbeaten 171 (2017) → Gill’s ODI double century (2023)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. हरभजन की टेस्ट हैट्रिक\n2. गिल का वनडे दोहरा शतक\n3. हरमनप्रीत कौर की नाबाद 171 रन की पारी\n4. डरबन में युवराज के छह छक्के",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "2 → 3 → 4 → 1",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "हरभजन की टेस्ट हैट्रिक (2001) → डरबन में युवराज के छह छक्के (2007) → हरमनप्रीत कौर की नाबाद 171 रन की पारी (2017) → गिल का वनडे दोहरा शतक (2023)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਹਰਭਜਨ ਦੀ ਟੈਸਟ ਹੈਟ੍ਰਿਕ\n2. ਗਿੱਲ ਦਾ ਇੱਕ ਰੋਜ਼ਾ ਦੂਹਰਾ ਸੈਂਕੜਾ\n3. ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ ਦੀ ਨਾਬਾਦ 171 ਦੌੜਾਂ ਦੀ ਪਾਰੀ\n4. ਡਰਬਨ ਵਿੱਚ ਯੁਵਰਾਜ ਦੇ ਛੇ ਛੱਕੇ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "2 → 3 → 4 → 1",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "ਹਰਭਜਨ ਦੀ ਟੈਸਟ ਹੈਟ੍ਰਿਕ (2001) → ਡਰਬਨ ਵਿੱਚ ਯੁਵਰਾਜ ਦੇ ਛੇ ਛੱਕੇ (2007) → ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ ਦੀ ਨਾਬਾਦ 171 ਦੌੜਾਂ ਦੀ ਪਾਰੀ (2017) → ਗਿੱਲ ਦਾ ਇੱਕ ਰੋਜ਼ਾ ਦੂਹਰਾ ਸੈਂਕੜਾ (2023)."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 518,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "ICC",
+      "CORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the batting or bowling performances with the opposing teams.\nA. Lala Amarnath’s first Test century\nB. Yuvraj’s 5 for 31 in the 2011 World Cup\nC. Harmanpreet Kaur’s unbeaten 171\nD. Gill’s ODI double century\n1. Ireland\n2. England\n3. Australia\n4. New Zealand",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Lala Amarnath’s first Test century — England; Yuvraj’s 5 for 31 in the 2011 World Cup — Ireland; Harmanpreet Kaur’s unbeaten 171 — Australia; Gill’s ODI double century — New Zealand."
+    },
+    "hi": {
+      "stem": "बल्लेबाज़ी या गेंदबाज़ी के प्रदर्शन का विरोधी टीम से मिलान कीजिए।\nA. लाला अमरनाथ का पहला टेस्ट शतक\nB. 2011 विश्व कप में युवराज के 31 रन पर पाँच विकेट\nC. हरमनप्रीत कौर की नाबाद 171 रन की पारी\nD. गिल का वनडे दोहरा शतक\n1. आयरलैंड\n2. इंग्लैंड\n3. ऑस्ट्रेलिया\n4. न्यूज़ीलैंड",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "लाला अमरनाथ का पहला टेस्ट शतक — इंग्लैंड; 2011 विश्व कप में युवराज के 31 रन पर पाँच विकेट — आयरलैंड; हरमनप्रीत कौर की नाबाद 171 रन की पारी — ऑस्ट्रेलिया; गिल का वनडे दोहरा शतक — न्यूज़ीलैंड."
+    },
+    "pa": {
+      "stem": "ਬੱਲੇਬਾਜ਼ੀ ਜਾਂ ਗੇਂਦਬਾਜ਼ੀ ਦੇ ਪ੍ਰਦਰਸ਼ਨ ਦਾ ਵਿਰੋਧੀ ਟੀਮ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਲਾਲਾ ਅਮਰਨਾਥ ਦਾ ਪਹਿਲਾ ਟੈਸਟ ਸੈਂਕੜਾ\nB. 2011 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਯੁਵਰਾਜ ਦੀਆਂ 31 ਦੌੜਾਂ ਬਦਲੇ ਪੰਜ ਵਿਕਟਾਂ\nC. ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ ਦੀ ਨਾਬਾਦ 171 ਦੌੜਾਂ ਦੀ ਪਾਰੀ\nD. ਗਿੱਲ ਦਾ ਇੱਕ ਰੋਜ਼ਾ ਦੂਹਰਾ ਸੈਂਕੜਾ\n1. ਆਇਰਲੈਂਡ\n2. ਇੰਗਲੈਂਡ\n3. ਆਸਟ੍ਰੇਲੀਆ\n4. ਨਿਊਜ਼ੀਲੈਂਡ",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਲਾਲਾ ਅਮਰਨਾਥ ਦਾ ਪਹਿਲਾ ਟੈਸਟ ਸੈਂਕੜਾ — ਇੰਗਲੈਂਡ; 2011 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਯੁਵਰਾਜ ਦੀਆਂ 31 ਦੌੜਾਂ ਬਦਲੇ ਪੰਜ ਵਿਕਟਾਂ — ਆਇਰਲੈਂਡ; ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ ਦੀ ਨਾਬਾਦ 171 ਦੌੜਾਂ ਦੀ ਪਾਰੀ — ਆਸਟ੍ਰੇਲੀਆ; ਗਿੱਲ ਦਾ ਇੱਕ ਰੋਜ਼ਾ ਦੂਹਰਾ ਸੈਂਕੜਾ — ਨਿਊਜ਼ੀਲੈਂਡ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 519,
+    "ql": 174,
+    "difficulty": "Hard",
+    "sources": [
+      "ICC"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Yuvraj Singh took 17 wickets in the 2011 World Cup.\n2. He scored more than 350 runs in the tournament.\n3. He was named Player of the Tournament.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Yuvraj scored 362 runs and took 15 wickets. His all-round performance earned him the tournament award."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. युवराज सिंह ने 2011 विश्व कप में 17 विकेट लिए।\n2. उन्होंने प्रतियोगिता में 350 से अधिक रन बनाए।\n3. उन्हें टूर्नामेंट का सर्वश्रेष्ठ खिलाड़ी चुना गया।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "युवराज ने 362 रन बनाए और 15 विकेट लिए। इस हरफनमौला प्रदर्शन पर उन्हें टूर्नामेंट का पुरस्कार मिला।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਯੁਵਰਾਜ ਸਿੰਘ ਨੇ 2011 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ 17 ਵਿਕਟਾਂ ਲਈਆਂ।\n2. ਉਨ੍ਹਾਂ ਨੇ ਮੁਕਾਬਲੇ ਵਿੱਚ 350 ਤੋਂ ਵੱਧ ਦੌੜਾਂ ਬਣਾਈਆਂ।\n3. ਉਨ੍ਹਾਂ ਨੂੰ ਟੂਰਨਾਮੈਂਟ ਦਾ ਸਰਬੋਤਮ ਖਿਡਾਰੀ ਚੁਣਿਆ ਗਿਆ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਯੁਵਰਾਜ ਨੇ 362 ਦੌੜਾਂ ਬਣਾਈਆਂ ਤੇ 15 ਵਿਕਟਾਂ ਲਈਆਂ। ਇਸ ਹਰਫ਼ਨਮੌਲਾ ਪ੍ਰਦਰਸ਼ਨ ਸਦਕਾ ਉਨ੍ਹਾਂ ਨੂੰ ਟੂਰਨਾਮੈਂਟ ਦਾ ਸਨਮਾਨ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 2
+  }
+]

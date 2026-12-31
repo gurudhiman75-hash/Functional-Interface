@@ -21,6 +21,7 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
   { label: "CP022", first: 147, sizes: [27, 15, 28, 24, 20, 29, 21], savedCount: 7, retiredCount: 122, overlaps: 0 },
   { label: "CP023", first: 154, sizes: [42, 56, 27, 24, 28, 49, 53], savedCount: 20, retiredCount: 215, overlaps: 2 },
   { label: "CP024", first: 161, sizes: [15, 21, 17, 38, 15, 22, 14], savedCount: 14, retiredCount: 89, overlaps: 6 },
+  { label: "CP025", first: 168, sizes: [13, 15, 12, 14, 17, 16, 16], savedCount: 4, retiredCount: 50, overlaps: 0 },
 ]) {
   const cp = "PGK-001-CP-" + label.slice(2);
   const request = { packageId: "PGK-001", canonicalProblemId: cp };
