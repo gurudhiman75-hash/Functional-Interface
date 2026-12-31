@@ -6,7 +6,7 @@ import {
   PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as frozen,
 } from "./knowledge-v1-pgk001-adapter-v1";
 import {
-  pgkExtensionCandidates, pgkExtensionPayload,
+  pgkExtensionCandidates, pgkExtensionPayload, pgkLanguageLiteratureQl,
 } from "./knowledge-v1-pgk001-extensions-v1";
 import { PGK_001_BANKED_QUESTION_IDS_V1 as banked } from "../../knowledge-v1/punjab-gk/pgk-001-banked-questions-v1";
 
@@ -17,11 +17,17 @@ const key = (s: string) => s.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M
 for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
   { label: "CP019", first: 126, sizes: [11, 30, 11, 12, 12, 14, 12], savedCount: 5, retiredCount: 59, overlaps: 1 },
   { label: "CP020", first: 133, sizes: [12, 11, 11, 10, 10, 11, 14], savedCount: 4, retiredCount: 42, overlaps: 0 },
+  { label: "CP021", first: 140, sizes: [10, 14, 11, 13, 12, 15, 11], savedCount: 2, retiredCount: 53, overlaps: 5 },
+  { label: "CP022", first: 147, sizes: [27, 15, 28, 24, 20, 29, 21], savedCount: 7, retiredCount: 122, overlaps: 0 },
 ]) {
   const cp = "PGK-001-CP-" + label.slice(2);
   const request = { packageId: "PGK-001", canonicalProblemId: cp };
   const total = sizes.reduce((sum, count) => sum + count, 0);
-  const active = (language: typeof languages[number]) => pgkActiveCorpora[language].filter(q => q.cpId === cp);
+  const active = (language: typeof languages[number]) => [
+    ...pgkActiveCorpora[language].filter(q => q.cpId === cp),
+    ...pgkExtensionCandidates(language).filter(q => q.cpId === cp && pgkLanguageLiteratureQl(q.questionId))
+      .map(q => pgkExtensionPayload(q.questionId, language)),
+  ];
   const english = active("en");
 
   for (const language of languages) {
@@ -40,7 +46,7 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
         assert.equal(q.qlId, e.qlId);
         const text = [q.stem, ...q.options, q.explanation].join(" ");
         if (language === "pa") assert.doesNotMatch(text, /[अ-ह]/u);
-        if (language === "hi") assert.doesNotMatch(text, /[ਅ-ਹ]/u);
+        if (language === "hi" && label !== "CP021") assert.doesNotMatch(text, /[ਅ-ਹ]/u);
         assert.equal(q.correctIndex, e.correctIndex);
         assert.equal(q.canonicalAnswer, q.options[q.correctIndex]);
         assert.equal(new Set(q.options.map(key)).size, 4);

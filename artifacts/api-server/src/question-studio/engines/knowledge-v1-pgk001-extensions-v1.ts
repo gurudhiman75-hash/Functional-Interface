@@ -139,6 +139,20 @@ export function pgkPartitionExtensionQl(id: string) {
   }
 }
 
+// Banked language and literature items retain their original GAP IDs.
+export function pgkLanguageLiteratureQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-016": return "PGK-001-QL-145";
+    case "PGK-001-GAP-009": return "PGK-001-QL-147";
+    case "PGK-001-GAP-875": return "PGK-001-QL-147";
+    case "PGK-001-GAP-881": return "PGK-001-QL-147";
+    case "PGK-001-GAP-1017": return "PGK-001-QL-148";
+    case "PGK-001-GAP-029": return "PGK-001-QL-149";
+    case "PGK-001-GAP-1158": return "PGK-001-QL-150";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -179,7 +193,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const ranjitQl = pgkRanjitExtensionQl(questionId);
   const reformQl = pgkReformExtensionQl(questionId);
   const partitionQl = pgkPartitionExtensionQl(questionId);
-  const mappedQl = partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const literaryQl = pgkLanguageLiteratureQl(questionId);
+  const mappedQl = literaryQl ?? partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -193,7 +208,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(literaryQl ? (literaryQl < "PGK-001-QL-147" ? "PGK-LANGUAGE-" : "PGK-LITERATURE-") : partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
