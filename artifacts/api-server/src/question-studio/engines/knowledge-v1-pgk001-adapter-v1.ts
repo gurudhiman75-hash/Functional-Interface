@@ -1,3 +1,4 @@
+import sportsRows from "../../knowledge-v1/punjab-gk/pgk-cp025-sports-v2.json";
 import festivalsRows from "../../knowledge-v1/punjab-gk/pgk-cp024-festivals-v2.json";
 import cultureRows from "../../knowledge-v1/punjab-gk/pgk-cp023-culture-v2.json";
 import literatureRows from "../../knowledge-v1/punjab-gk/pgk-cp022-literature-v2.json";
@@ -496,6 +497,10 @@ const replacedFestivalsIds = new Set(festivalsRows.flatMap(row => row.aliases.ma
 // Keep the already banked versions of the Hola and Maghi questions.
 replacedFestivalsIds.add("PGK-001-QL-161-R01");
 replacedFestivalsIds.add("PGK-001-QL-162-R01");
+const sportsCp = "PGK-001-CP-025";
+const sportsId = (n: number) => "PGK-001-CP025-Q" + String(n).padStart(3, "0");
+const replacedSportsIds = new Set(sportsRows.flatMap(row => row.aliases.map(id =>
+  /^\d{3}$/.test(id) ? sportsId(Number(id)) : "PGK-001-" + id)));
 const partitionCp = "PGK-001-CP-018";
 const partitionId = (n: number) => "PGK-001-CP018-Q" + String(n).padStart(3, "0");
 const replacedPartitionIds = new Set(partitionRows.flatMap(row => row.aliases.map(id =>
@@ -559,6 +564,7 @@ function retired(row: RegisteredPgkQuestion) {
     (row.cpId === literatureCp && replacedLiteratureIds.has(row.englishQuestionId)) ||
     (row.cpId === cultureCp && replacedCultureIds.has(row.englishQuestionId)) ||
     (row.cpId === festivalsCp && replacedFestivalsIds.has(row.englishQuestionId)) ||
+    (row.cpId === sportsCp && replacedSportsIds.has(row.englishQuestionId)) ||
     (row.cpId === partitionCp && replacedPartitionIds.has(row.englishQuestionId)) ||
     (row.cpId === ranjitCp && replacedRanjitIds.has(row.englishQuestionId)) ||
     (row.cpId === mislCp && replacedMislIds.has(row.englishQuestionId)) ||
@@ -574,7 +580,7 @@ function retired(row: RegisteredPgkQuestion) {
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
   const register = (
-    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number] | typeof ancientRows[number] | typeof medievalRows[number] | typeof guruRows[number] | typeof bandaRows[number] | typeof mislRows[number] | typeof ranjitRows[number] | typeof warsRows[number] | typeof reformRows[number] | typeof polityRows[number] | typeof censusRows[number] | typeof languageRows[number] | typeof literatureRows[number] | typeof cultureRows[number] | typeof festivalsRows[number] | typeof partitionRows[number])[],
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number] | typeof ancientRows[number] | typeof medievalRows[number] | typeof guruRows[number] | typeof bandaRows[number] | typeof mislRows[number] | typeof ranjitRows[number] | typeof warsRows[number] | typeof reformRows[number] | typeof polityRows[number] | typeof censusRows[number] | typeof languageRows[number] | typeof literatureRows[number] | typeof cultureRows[number] | typeof festivalsRows[number] | typeof sportsRows[number] | typeof partitionRows[number])[],
     cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
   ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
@@ -615,6 +621,7 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
     ...register(literatureRows, literatureCp, literatureId, "PGK-LITERATURE-", 147, 153),
     ...register(cultureRows, cultureCp, cultureId, "PGK-CULTURE-", 154, 160),
     ...register(festivalsRows, festivalsCp, festivalsId, "PGK-FESTIVALS-", 161, 167),
+    ...register(sportsRows, sportsCp, sportsId, "PGK-SPORTS-", 168, 174),
     ...register(partitionRows, partitionCp, partitionId, "PGK-PARTITION-", 119, 125),
     ...register(ranjitRows, ranjitCp, ranjitId, "PGK-RANJIT-", 98, 104),
     ...register(mislRows, mislCp, mislId, "PGK-MISLS-", 91, 97),
@@ -757,6 +764,7 @@ registerAliases(languageRows, languageId);
 registerAliases(literatureRows, literatureId);
 registerAliases(cultureRows, cultureId);
 registerAliases(festivalsRows, festivalsId);
+registerAliases(sportsRows, sportsId);
 registerAliases(partitionRows, partitionId);
 registerAliases(reformRows, reformId);
 registerAliases(warsRows, warsId);
@@ -774,6 +782,7 @@ const reviewedFacts = new Set([
   ...literatureRows.map(row => literatureId(row.id)),
   ...cultureRows.map(row => cultureId(row.id)),
   ...festivalsRows.map(row => festivalsId(row.id)),
+  ...sportsRows.map(row => sportsId(row.id)),
   ...partitionRows.map(row => partitionId(row.id)),
   ...ranjitRows.map(row => ranjitId(row.id)),
   ...mislRows.map(row => mislId(row.id)),
@@ -1040,6 +1049,7 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
       extensionsFor("en").filter(q => q.cpId === cultureCp && pgkCultureQl(q.questionId)).length,
     festivalsQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === festivalsCp).length +
       extensionsFor("en").filter(q => q.cpId === festivalsCp && pgkFestivalsQl(q.questionId)).length,
+    sportsQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === sportsCp).length,
     partitionQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === partitionCp).length +
       extensionsFor("en").filter(q => pgkPartitionExtensionQl(q.questionId)).length,
     ranjitQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === ranjitCp).length +
@@ -1167,6 +1177,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       (q.cpId !== literatureCp || !replacedLiteratureIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== cultureCp || !replacedCultureIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== festivalsCp || !replacedFestivalsIds.has(pgkBaseId(q.questionId))) &&
+      (q.cpId !== sportsCp || !replacedSportsIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== partitionCp || !replacedPartitionIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== ranjitCp || !replacedRanjitIds.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== mislCp || !replacedMislIds.has(pgkBaseId(q.questionId))) &&
@@ -1195,13 +1206,13 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       : cpId === irrigationCp || (qlId && candidates[0]?.cpId === irrigationCp) ? deterministicShuffle(candidates, seed + ":irrigation")
       : cpId === climateCp || (qlId && candidates[0]?.cpId === climateCp) ? deterministicShuffle(candidates, seed + ":climate")
       : mixedDraw ? deterministicShuffle([...candidates, ...extras], seed + (cpId === festivalsCp || cpId === cultureCp || literaryDraw ? ":" + cpId : partitionDraw ? ":partition" : reformDraw ? ":reform" : ranjitDraw ? ":ranjit" : mislDraw ? ":misls" : bandaDraw ? ":banda" : guruDraw ? ":gurus" : riverDraw ? ":rivers" : agricultureDraw ? ":agriculture" : ancientDraw ? ":ancient" : medievalDraw ? ":medieval" : ":wildlife")) : candidates;
-    const unique = ranked.filter(q => (excluded || q.cpId === polityCp || q.cpId === censusCp || q.cpId === languageCp || q.cpId === literatureCp || q.cpId === cultureCp || q.cpId === festivalsCp || q.cpId === partitionCp || q.cpId === reformCp || q.cpId === warsCp || q.cpId === ranjitCp || q.cpId === mislCp || q.cpId === bandaCp || q.cpId === guruCp || q.cpId === profileCp || q.cpId === adminCp ||
+    const unique = ranked.filter(q => (excluded || q.cpId === polityCp || q.cpId === censusCp || q.cpId === languageCp || q.cpId === literatureCp || q.cpId === cultureCp || q.cpId === festivalsCp || q.cpId === sportsCp || q.cpId === partitionCp || q.cpId === reformCp || q.cpId === warsCp || q.cpId === ranjitCp || q.cpId === mislCp || q.cpId === bandaCp || q.cpId === guruCp || q.cpId === profileCp || q.cpId === adminCp ||
       q.cpId === regionCp || q.cpId === riverCp || q.cpId === irrigationCp || q.cpId === climateCp || q.cpId === wildlifeCp ||
       q.cpId === agricultureCp || q.cpId === industryCp || q.cpId === ancientCp || q.cpId === medievalCp || isReviewedFact(q.questionId) ||
       regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
     const distinct = unique.filter((q): q is RegisteredPgkQuestion => !("kind" in q));
     const extPool = mixedDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
-      (!excluded && q.cpId !== polityCp && q.cpId !== censusCp && q.cpId !== languageCp && q.cpId !== literatureCp && q.cpId !== cultureCp && q.cpId !== festivalsCp && q.cpId !== partitionCp && q.cpId !== reformCp && q.cpId !== warsCp && q.cpId !== ranjitCp && q.cpId !== mislCp && q.cpId !== bandaCp && q.cpId !== guruCp && !isReviewedFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
+      (!excluded && q.cpId !== polityCp && q.cpId !== censusCp && q.cpId !== languageCp && q.cpId !== literatureCp && q.cpId !== cultureCp && q.cpId !== festivalsCp && q.cpId !== sportsCp && q.cpId !== partitionCp && q.cpId !== reformCp && q.cpId !== warsCp && q.cpId !== ranjitCp && q.cpId !== mislCp && q.cpId !== bandaCp && q.cpId !== guruCp && !isReviewedFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
         `Only ${distinct.length + extPool.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,
