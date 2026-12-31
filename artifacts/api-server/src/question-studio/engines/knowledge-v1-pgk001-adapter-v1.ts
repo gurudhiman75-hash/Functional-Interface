@@ -830,6 +830,71 @@ function extensionsFor(language: PgkLanguage) {
   return rows;
 }
 
+function extensionQl(id: string) {
+  return pgkDistrictsQl(id) ??
+    pgkFestivalsQl(id) ??
+    pgkCultureQl(id) ??
+    pgkLanguageLiteratureQl(id) ??
+    pgkPartitionExtensionQl(id) ??
+    pgkReformExtensionQl(id) ??
+    pgkRanjitExtensionQl(id) ??
+    pgkMislExtensionQl(id) ??
+    pgkBandaExtensionQl(id) ??
+    pgkGuruExtensionQl(id) ??
+    pgkRiverGapQl(id) ??
+    pgkWildlifeGapQl(id) ??
+    pgkAgricultureGapQl(id) ??
+    pgkAncientGapQl(id) ??
+    pgkMedievalGapQl(id);
+}
+
+// Replay and conflict lookup need every version. Only active versions enter new draws.
+const activeExtensionCache = new Map<PgkLanguage, ReturnType<typeof pgkExtensionCandidates>>();
+function activeExtensionsFor(language: PgkLanguage) {
+  const cached = activeExtensionCache.get(language);
+  if (cached) return cached;
+  const rows = extensionsFor(language).filter(q =>
+    (q.cpId !== warsCp || !replacedWarsIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== reformCp || !replacedReformIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== polityCp || !replacedPolityIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== censusCp || !replacedCensusIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== languageCp || !replacedLanguageIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== literatureCp || !replacedLiteratureIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== cultureCp || !replacedCultureIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== festivalsCp || !replacedFestivalsIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== sportsCp || !replacedSportsIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== districtsCp || !replacedDistrictsIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== partitionCp || !replacedPartitionIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== ranjitCp || !replacedRanjitIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== mislCp || !replacedMislIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== bandaCp || !replacedBandaIds.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== guruCp || !!pgkGuruExtensionQl(q.questionId)) &&
+    !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
+    !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
+    (q.cpId !== irrigationCp || !retiredIrrigationExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== climateCp || !retiredClimateExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== wildlifeCp || !retiredWildlifeExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== agricultureCp || !retiredAgricultureExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== industryCp || !retiredIndustryExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== ancientCp || !retiredAncientExtensions.has(pgkBaseId(q.questionId))) &&
+    (q.cpId !== medievalCp || !retiredMedievalExtensions.has(pgkBaseId(q.questionId))) &&
+    !retiredRiverExtensions.has(pgkBaseId(q.questionId)));
+  activeExtensionCache.set(language, rows);
+  return rows;
+}
+
+// Mixed difficulty, empty history. A shared fact counts once within each QL,
+// even when multiple saved variants can be chosen by different seeds.
+function selectableCountsByQl() {
+  const groups = new Map(qlIds.map(id => [id, new Set<string>()] as const));
+  for (const q of pgkActiveCorpora.en) groups.get(q.qlId)?.add(pgkFreshKey(q));
+  for (const q of activeExtensionsFor("en")) {
+    const id = extensionQl(q.questionId);
+    if (id) groups.get(id)?.add(pgkFreshKey(q));
+  }
+  return Object.fromEntries(Array.from(groups, ([id, keys]) => [id, keys.size]));
+}
+
 // Cache only immutable content. Each draw still reads its own saved IDs.
 const conflictsByLanguage = new Map<PgkLanguage, Map<string, string[]>>();
 function conflictIndex(language: PgkLanguage) {
@@ -1028,28 +1093,7 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
       pgkActiveCorpora.en.length * supportedLanguages.length,
     englishFreezeAuthorityId: PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
     frozenPayloadsPerPermanentQl: 6,
-    activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id,
-      pgkActiveCorpora.en.filter(q => q.qlId === id).length +
-      (/^PGK-001-QL-(14[0-9]|15[0-3])$/.test(id)
-        ? extensionsFor("en").filter(q => pgkLanguageLiteratureQl(q.questionId) === id).length : 0) +
-      (id === "PGK-001-QL-175"
-        ? extensionsFor("en").filter(q => pgkDistrictsQl(q.questionId) === id).length : 0) +
-      (/^PGK-001-QL-16[1-7]$/.test(id)
-        ? extensionsFor("en").filter(q => pgkFestivalsQl(q.questionId) === id).length : 0) +
-      (/^PGK-001-QL-(15[4-9]|160)$/.test(id)
-        ? extensionsFor("en").filter(q => pgkCultureQl(q.questionId) === id).length : 0) +
-      (/^PGK-001-QL-11[2-8]$/.test(id)
-        ? extensionsFor("en").filter(q => pgkReformExtensionQl(q.questionId) === id).length : 0) +
-      (/^PGK-001-QL-(119|12[0-5])$/.test(id)
-        ? extensionsFor("en").filter(q => pgkPartitionExtensionQl(q.questionId) === id).length : 0) +
-      (id === "PGK-001-QL-099" || id === "PGK-001-QL-104"
-        ? extensionsFor("en").filter(q => pgkRanjitExtensionQl(q.questionId) === id).length : 0) +
-      (id === "PGK-001-QL-091" || id === "PGK-001-QL-095"
-        ? extensionsFor("en").filter(q => pgkMislExtensionQl(q.questionId) === id).length : 0) +
-      (id === "PGK-001-QL-087" ? extensionsFor("en").filter(q => pgkBandaExtensionQl(q.questionId) === id).length : 0) +
-      (/^PGK-001-QL-0(7[7-9]|8[0-3])$/.test(id)
-        ? extensionsFor("en").filter(q => pgkGuruExtensionQl(q.questionId) === id).length : 0),
-    ])),
+    activePayloadsByQl: selectableCountsByQl(),
     warsQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === warsCp).length,
     reformQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === reformCp).length +
       extensionsFor("en").filter(q => pgkReformExtensionQl(q.questionId)).length,
@@ -1183,37 +1227,11 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     const partitionDraw = cpId === partitionCp || (!!qlId && /^PGK-001-QL-(119|12[0-5])$/.test(qlId));
     const literaryDraw = cpId === languageCp || cpId === literatureCp;
     const mixedDraw = cpId === districtsCp || cpId === festivalsCp || cpId === cultureCp || literaryDraw || partitionDraw || reformDraw || ranjitDraw || mislDraw || bandaDraw || guruDraw || riverDraw || wildlifeDraw || agricultureDraw || ancientDraw || medievalDraw;
-    const extras = qlId && !mixedDraw ? [] : extensionsFor(language).filter(q =>
+    const extras = qlId && !mixedDraw ? [] : activeExtensionsFor(language).filter(q =>
       (!cpId || q.cpId === cpId) &&
-      (q.cpId !== warsCp || !replacedWarsIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== reformCp || !replacedReformIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== polityCp || !replacedPolityIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== censusCp || !replacedCensusIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== languageCp || !replacedLanguageIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== literatureCp || !replacedLiteratureIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== cultureCp || !replacedCultureIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== festivalsCp || !replacedFestivalsIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== sportsCp || !replacedSportsIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== districtsCp || !replacedDistrictsIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== partitionCp || !replacedPartitionIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== ranjitCp || !replacedRanjitIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== mislCp || !replacedMislIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== bandaCp || !replacedBandaIds.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== guruCp || !!pgkGuruExtensionQl(q.questionId)) &&
-      (!qlId || (pgkDistrictsQl(q.questionId) ?? pgkFestivalsQl(q.questionId) ?? pgkCultureQl(q.questionId) ?? pgkLanguageLiteratureQl(q.questionId) ?? pgkPartitionExtensionQl(q.questionId) ?? pgkReformExtensionQl(q.questionId) ?? pgkRanjitExtensionQl(q.questionId) ?? pgkMislExtensionQl(q.questionId) ?? pgkBandaExtensionQl(q.questionId) ?? pgkGuruExtensionQl(q.questionId) ?? pgkRiverGapQl(q.questionId) ?? pgkWildlifeGapQl(q.questionId) ?? pgkAgricultureGapQl(q.questionId) ??
-        pgkAncientGapQl(q.questionId) ?? pgkMedievalGapQl(q.questionId)) === qlId) &&
+      (!qlId || extensionQl(q.questionId) === qlId) &&
       !blocked.has(q.questionId) &&
-      (difficulty === "Mixed" || q.difficulty === difficulty) &&
-      !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
-      !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
-      (q.cpId !== irrigationCp || !retiredIrrigationExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== climateCp || !retiredClimateExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== wildlifeCp || !retiredWildlifeExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== agricultureCp || !retiredAgricultureExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== industryCp || !retiredIndustryExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== ancientCp || !retiredAncientExtensions.has(pgkBaseId(q.questionId))) &&
-      (q.cpId !== medievalCp || !retiredMedievalExtensions.has(pgkBaseId(q.questionId))) &&
-      !retiredRiverExtensions.has(pgkBaseId(q.questionId)));
+      (difficulty === "Mixed" || q.difficulty === difficulty));
 
     // Rank banked gaps alongside revised questions before grouping. Otherwise a
     // core variant would permanently hide the corresponding banked gap.

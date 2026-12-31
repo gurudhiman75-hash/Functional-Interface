@@ -688,3 +688,29 @@ assert.ok(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1.length > 0);
 for (const q of PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1) {
   assert.doesNotMatch(JSON.stringify(q), /ਕਨੂੰਨ/u, q.questionId);
 }
+
+// Verify published QL sizes against actual draws, including QLs larger than one batch.
+const counts = pkg.metadata?.activePayloadsByQl as Record<string, number>;
+const patterns = [...new Set(PGK_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.qlId))].sort();
+
+assert.deepEqual(Object.keys(counts).sort(), patterns);
+for (const language of ["en", "hi", "pa"] as const) {
+  for (const patternId of patterns) {
+    const total = counts[patternId]!;
+    assert.ok(Number.isInteger(total) && total > 0, patternId);
+    const history = new Set<string>();
+    const request = { packageId: pkg.packageId, patternId, language, pgkExcludedQuestionIds: history };
+    for (let remaining = total; remaining > 0; remaining -= 50) {
+      const count = Math.min(50, remaining);
+      const result = await knowledgeV1Pgk001QuestionStudioAdapterV1.generate({ ...request, count, seed: patternId + "-" + remaining });
+      assert.equal(result.generationContext?.candidateCount, remaining, patternId);
+      assert.equal(result.questions.length, count, patternId);
+      for (const q of result.questions) {
+        assert.equal(q.qlId, patternId);
+        history.add(String(q.questionId));
+      }
+    }
+    assert.equal(history.size, total, patternId);
+    await assert.rejects(knowledgeV1Pgk001QuestionStudioAdapterV1.generate({ ...request, count: 1 }), { code: "PGK_UNUSED_POOL_EXHAUSTED" });
+  }
+}
