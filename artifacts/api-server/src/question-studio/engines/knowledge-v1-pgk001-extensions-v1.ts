@@ -180,6 +180,24 @@ export function pgkCultureQl(id: string) {
   }
 }
 
+// Banked festival items keep their original IDs on replay.
+export function pgkFestivalsQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-128": return "PGK-001-QL-161";
+    case "PGK-001-GAP-104": return "PGK-001-QL-162";
+    case "PGK-001-GAP-118": return "PGK-001-QL-162";
+    case "PGK-001-GAP-131": return "PGK-001-QL-162";
+    case "PGK-001-GAP-1110": return "PGK-001-QL-162";
+    case "PGK-001-GAP-136": return "PGK-001-QL-163";
+    case "PGK-001-GAP-108": return "PGK-001-QL-164";
+    case "PGK-001-GAP-112": return "PGK-001-QL-164";
+    case "PGK-001-GAP-120": return "PGK-001-QL-164";
+    case "PGK-001-GAP-122": return "PGK-001-QL-164";
+    case "PGK-001-GAP-143": return "PGK-001-QL-164";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -222,7 +240,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const partitionQl = pgkPartitionExtensionQl(questionId);
   const literaryQl = pgkLanguageLiteratureQl(questionId);
   const cultureQl = pgkCultureQl(questionId);
-  const mappedQl = cultureQl ?? literaryQl ?? partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const festivalsQl = pgkFestivalsQl(questionId);
+  const mappedQl = festivalsQl ?? cultureQl ?? literaryQl ?? partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -236,7 +255,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(cultureQl ? "PGK-CULTURE-" : literaryQl ? (literaryQl < "PGK-001-QL-147" ? "PGK-LANGUAGE-" : "PGK-LITERATURE-") : partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(festivalsQl ? "PGK-FESTIVALS-" : cultureQl ? "PGK-CULTURE-" : literaryQl ? (literaryQl < "PGK-001-QL-147" ? "PGK-LANGUAGE-" : "PGK-LITERATURE-") : partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
