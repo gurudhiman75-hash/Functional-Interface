@@ -1,0 +1,5306 @@
+[
+  {
+    "id": 103,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-161-R03"
+    ],
+    "aliases": [
+      "QL-161-R03"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which gurdwara at Anandpur Sahib marks the site of the creation of the Khalsa in 1699?",
+      "options": [
+        "Gurudwara Fatehgarh Sahib",
+        "Sri Harmandir Sahib",
+        "Gurudwara Tuti Gandi Sahib",
+        "Takht Sri Keshgarh Sahib"
+      ],
+      "explanation": "Takht Sri Keshgarh Sahib stands at the site where Guru Gobind Singh created the Khalsa in 1699. The event took place on Baisakhi at Anandpur Sahib."
+    },
+    "hi": {
+      "stem": "आनंदपुर साहिब का कौन-सा गुरुद्वारा 1699 में खालसा की स्थापना के स्थान को चिह्नित करता है?",
+      "options": [
+        "गुरुद्वारा फतेहगढ़ साहिब",
+        "श्री हरमंदिर साहिब",
+        "गुरुद्वारा टूटी गंडी साहिब",
+        "तख्त श्री केसगढ़ साहिब"
+      ],
+      "explanation": "तख्त श्री केसगढ़ साहिब उस स्थान को चिह्नित करता है जहाँ गुरु गोबिंद सिंह ने 1699 में खालसा की स्थापना की। यह घटना बैसाखी के दिन आनंदपुर साहिब में हुई थी।"
+    },
+    "pa": {
+      "stem": "ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ 1699 ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਵਾਲੇ ਸਥਾਨ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਗੁਰਦੁਆਰਾ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ",
+        "ਗੁਰਦੁਆਰਾ ਟੁੱਟੀ ਗੰਢੀ ਸਾਹਿਬ",
+        "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ ਉਸ ਸਥਾਨ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ ਜਿੱਥੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਨੇ 1699 ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਕੀਤੀ। ਇਹ ਘਟਨਾ ਵਿਸਾਖੀ ਦੇ ਦਿਨ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-161-R04"
+    ],
+    "aliases": [
+      "QL-161-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "The Khalsa was created at Anandpur Sahib in which year?",
+      "options": [
+        "1708",
+        "1710",
+        "1699",
+        "1675"
+      ],
+      "explanation": "Guru Gobind Singh created the Khalsa at Anandpur Sahib in 1699. Takht Sri Keshgarh Sahib commemorates this event."
+    },
+    "hi": {
+      "stem": "आनंदपुर साहिब में खालसा की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1708",
+        "1710",
+        "1699",
+        "1675"
+      ],
+      "explanation": "गुरु गोबिंद सिंह ने 1699 में आनंदपुर साहिब में खालसा की स्थापना की। तख्त श्री केसगढ़ साहिब इस ऐतिहासिक घटना की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1708",
+        "1710",
+        "1699",
+        "1675"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਨੇ 1699 ਵਿੱਚ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਕੀਤੀ। ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ ਇਸ ਇਤਿਹਾਸਕ ਘਟਨਾ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 161,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-161-R05"
+    ],
+    "aliases": [
+      "QL-161-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where is Virasat-e-Khalsa located?",
+      "options": [
+        "Jalandhar",
+        "Amritsar",
+        "Anandpur Sahib",
+        "Patiala"
+      ],
+      "explanation": "Virasat-e-Khalsa is a heritage museum at Anandpur Sahib. Its galleries present Sikh history and the cultural heritage of Punjab."
+    },
+    "hi": {
+      "stem": "विरासत-ए-खालसा कहाँ स्थित है?",
+      "options": [
+        "जालंधर",
+        "अमृतसर",
+        "आनंदपुर साहिब",
+        "पटियाला"
+      ],
+      "explanation": "विरासत-ए-खालसा आनंदपुर साहिब में स्थित एक विरासत संग्रहालय है। इसकी दीर्घाएँ सिख इतिहास और पंजाब की सांस्कृतिक विरासत को प्रस्तुत करती हैं।"
+    },
+    "pa": {
+      "stem": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਕਿੱਥੇ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਸਥਿਤ ਵਿਰਾਸਤੀ ਅਜਾਇਬਘਰ ਹੈ। ਇਸ ਦੀਆਂ ਗੈਲਰੀਆਂ ਸਿੱਖ ਇਤਿਹਾਸ ਅਤੇ ਪੰਜਾਬ ਦੀ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਨੂੰ ਪੇਸ਼ ਕਰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-166-R05"
+    ],
+    "aliases": [
+      "QL-166-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Virasat-e-Khalsa opened to the public in which year?",
+      "options": [
+        "2015",
+        "2001",
+        "1999",
+        "2011"
+      ],
+      "explanation": "Virasat-e-Khalsa opened to the public in November 2011. The museum was created at Anandpur Sahib as a major heritage complex."
+    },
+    "hi": {
+      "stem": "विरासत-ए-खालसा आम जनता के लिए किस वर्ष खोला गया?",
+      "options": [
+        "2015",
+        "2001",
+        "1999",
+        "2011"
+      ],
+      "explanation": "विरासत-ए-खालसा नवंबर 2011 में आम जनता के लिए खोला गया। यह आनंदपुर साहिब में बनाया गया एक प्रमुख विरासत परिसर है।"
+    },
+    "pa": {
+      "stem": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਆਮ ਲੋਕਾਂ ਲਈ ਕਿਹੜੇ ਸਾਲ ਖੋਲ੍ਹਿਆ ਗਿਆ?",
+      "options": [
+        "2015",
+        "2001",
+        "1999",
+        "2011"
+      ],
+      "explanation": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਨਵੰਬਰ 2011 ਵਿੱਚ ਆਮ ਲੋਕਾਂ ਲਈ ਖੋਲ੍ਹਿਆ ਗਿਆ। ਇਹ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਬਣਾਇਆ ਗਿਆ ਇੱਕ ਮੁੱਖ ਵਿਰਾਸਤੀ ਕੰਪਲੈਕਸ ਹੈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 161,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-166-R06"
+    ],
+    "aliases": [
+      "QL-166-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who designed Virasat-e-Khalsa at Anandpur Sahib?",
+      "options": [
+        "Moshe Safdie",
+        "Le Corbusier",
+        "Edwin Lutyens",
+        "Charles Correa"
+      ],
+      "explanation": "Architect Moshe Safdie designed Virasat-e-Khalsa. Its architecture forms a major part of the heritage landscape of Anandpur Sahib."
+    },
+    "hi": {
+      "stem": "आनंदपुर साहिब के विरासत-ए-खालसा का वास्तुकार कौन था?",
+      "options": [
+        "मोशे सफदी",
+        "ले कोर्बुजिए",
+        "एडविन लुटियंस",
+        "चार्ल्स कोरिया"
+      ],
+      "explanation": "विरासत-ए-खालसा का डिजाइन वास्तुकार मोशे सफदी ने किया था। इसकी वास्तुकला आनंदपुर साहिब के विरासत परिदृश्य का प्रमुख हिस्सा है।"
+    },
+    "pa": {
+      "stem": "ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦੇ ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਡਿਜ਼ਾਈਨ ਕਿਸ ਆਰਕੀਟੈਕਟ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਮੋਸ਼ੇ ਸਫ਼ਦੀ",
+        "ਲੇ ਕੋਰਬੂਜ਼ੀਏ",
+        "ਐਡਵਿਨ ਲੁਟਿਅਨਜ਼",
+        "ਚਾਰਲਜ਼ ਕੋਰੀਆ"
+      ],
+      "explanation": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਡਿਜ਼ਾਈਨ ਆਰਕੀਟੈਕਟ ਮੋਸ਼ੇ ਸਫ਼ਦੀ ਨੇ ਕੀਤਾ। ਇਸ ਦੀ ਇਮਾਰਤੀ ਸ਼ੈਲੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦੇ ਵਿਰਾਸਤੀ ਦ੍ਰਿਸ਼ ਦਾ ਮੁੱਖ ਹਿੱਸਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-117"
+    ],
+    "aliases": [
+      "GAP-117"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Guru instituted Hola Mohalla?",
+      "options": [
+        "Guru Tegh Bahadur",
+        "Guru Gobind Singh",
+        "Guru Arjan",
+        "Guru Hargobind"
+      ],
+      "explanation": "Guru Gobind Singh began the tradition, which includes displays of martial skill."
+    },
+    "hi": {
+      "stem": "होला मोहल्ला मनाने की परंपरा किस गुरु ने शुरू की?",
+      "options": [
+        "गुरु तेग बहादुर जी",
+        "गुरु गोबिंद सिंह जी",
+        "गुरु अर्जन देव जी",
+        "गुरु हरगोबिंद साहिब जी"
+      ],
+      "explanation": "गुरु गोबिंद सिंह जी ने होला मोहल्ला शुरू किया। इसमें युद्धकला का प्रदर्शन होता है।"
+    },
+    "pa": {
+      "stem": "ਹੋਲਾ ਮਹੱਲਾ ਮਨਾਉਣ ਦੀ ਰੀਤ ਕਿਸ ਗੁਰੂ ਸਾਹਿਬ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "options": [
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+        "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਹੋਲਾ ਮਹੱਲਾ ਸ਼ੁਰੂ ਕੀਤਾ। ਇਸ ਮੌਕੇ ਜੰਗੀ ਕਲਾ ਦੇ ਜੌਹਰ ਵਿਖਾਏ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 168,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-127"
+    ],
+    "aliases": [
+      "GAP-127"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who traditionally leads a Nagar Kirtan during a Gurpurab?",
+      "options": [
+        "A group of dhadis",
+        "A gatka team",
+        "A group of ragis",
+        "The Panj Pyare"
+      ],
+      "explanation": "The Panj Pyare lead the procession. The congregation follows the palanquin bearing Sri Guru Granth Sahib."
+    },
+    "hi": {
+      "stem": "गुरपर्व पर नगर कीर्तन की अगुवाई परंपरागत रूप से कौन करता है?",
+      "options": [
+        "ढाडी जत्था",
+        "गतका दल",
+        "रागी जत्था",
+        "पंज प्यारे"
+      ],
+      "explanation": "पंज प्यारे नगर कीर्तन की अगुवाई करते हैं। संगत श्री गुरु ग्रंथ साहिब जी की पालकी के पीछे चलती है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਪੁਰਬ ਮੌਕੇ ਸਜਾਏ ਜਾਂਦੇ ਨਗਰ ਕੀਰਤਨ ਦੀ ਅਗਵਾਈ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਢਾਡੀ ਜਥਾ",
+        "ਗਤਕਾ ਦਲ",
+        "ਰਾਗੀ ਜਥਾ",
+        "ਪੰਜ ਪਿਆਰੇ"
+      ],
+      "explanation": "ਪੰਜ ਪਿਆਰੇ ਨਗਰ ਕੀਰਤਨ ਦੀ ਅਗਵਾਈ ਕਰਦੇ ਹਨ। ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਪਾਲਕੀ ਪਿੱਛੇ ਸੰਗਤ ਚੱਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 178,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-137"
+    ],
+    "aliases": [
+      "GAP-137"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which town’s Jor Mela recalls Makhan Shah Lubana identifying the ninth Sikh Guru?",
+      "options": [
+        "Jaito",
+        "Talwandi Sabo",
+        "Baba Bakala",
+        "Chamkaur Sahib"
+      ],
+      "explanation": "Makhan Shah Lubana recognised Guru Tegh Bahadur at Baba Bakala."
+    },
+    "hi": {
+      "stem": "मक्खन शाह लुबाणा द्वारा नौवें गुरु की पहचान करने की घटना किस स्थान के जोड़ मेले से जुड़ी है?",
+      "options": [
+        "जैतो",
+        "तलवंडी साबो",
+        "बाबा बकाला",
+        "श्री चमकौर साहिब"
+      ],
+      "explanation": "बाबा बकाला में मक्खन शाह लुबाणा ने गुरु तेग बहादुर जी को पहचाना था।"
+    },
+    "pa": {
+      "stem": "ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ ਵੱਲੋਂ ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਪਛਾਣ ਕਰਨ ਦੀ ਘਟਨਾ ਕਿਸ ਥਾਂ ਦੇ ਜੋੜ ਮੇਲੇ ਨਾਲ ਜੁੜੀ ਹੈ?",
+      "options": [
+        "ਜੈਤੋ",
+        "ਤਲਵੰਡੀ ਸਾਬੋ",
+        "ਬਾਬਾ ਬਕਾਲਾ",
+        "ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਇਹ ਘਟਨਾ ਬਾਬਾ ਬਕਾਲਾ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਇੱਥੇ ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ ਨੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਪਛਾਣਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 179,
+    "ql": 161,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-138"
+    ],
+    "aliases": [
+      "GAP-138"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where in Bathinda district is the Vaisakhi fair at Takht Sri Damdama Sahib held?",
+      "options": [
+        "Talwandi Sabo",
+        "Maur Mandi",
+        "Goniana Mandi",
+        "Rampura Phul"
+      ],
+      "explanation": "The Takht in Talwandi Sabo draws a large gathering for Vaisakhi."
+    },
+    "hi": {
+      "stem": "बठिंडा जिले में तख्त श्री दमदमा साहिब का बैसाखी मेला कहाँ लगता है?",
+      "options": [
+        "तलवंडी साबो",
+        "मौड़ मंडी",
+        "गोनियाना मंडी",
+        "रामपुरा फूल"
+      ],
+      "explanation": "तख्त श्री दमदमा साहिब तलवंडी साबो में है। बैसाखी पर यहाँ बड़ी संख्या में श्रद्धालु आते हैं।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਦਾ ਵਿਸਾਖੀ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਤਲਵੰਡੀ ਸਾਬੋ",
+        "ਮੌੜ ਮੰਡੀ",
+        "ਗੋਨਿਆਣਾ ਮੰਡੀ",
+        "ਰਾਮਪੁਰਾ ਫੂਲ"
+      ],
+      "explanation": "ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ ਤਲਵੰਡੀ ਸਾਬੋ ਵਿੱਚ ਹੈ। ਵਿਸਾਖੀ ਮੌਕੇ ਇੱਥੇ ਵੱਡਾ ਇਕੱਠ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-162-R03"
+    ],
+    "aliases": [
+      "QL-162-R03"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the earlier name of the site where the Forty Mukte fought their last battle?",
+      "options": [
+        "Chamkor",
+        "Goindwal",
+        "Sirhind",
+        "Khidrana"
+      ],
+      "explanation": "The battle connected with the Forty Mukte was fought at Khidrana. The place later became known as Muktsar."
+    },
+    "hi": {
+      "stem": "चालीस मुक्तों से जुड़ा युद्ध उस स्थान पर हुआ था जिसे पहले क्या कहा जाता था?",
+      "options": [
+        "चमकौर",
+        "गोइंदवाल",
+        "सरहिंद",
+        "खिदराणा"
+      ],
+      "explanation": "चालीस मुक्तों से जुड़ा युद्ध खिदराणा में हुआ था। बाद में यही स्थान मुक्तसर के नाम से प्रसिद्ध हुआ।"
+    },
+    "pa": {
+      "stem": "ਚਾਲੀ ਮੁਕਤਿਆਂ ਨਾਲ ਜੁੜੀ ਜੰਗ ਉਸ ਥਾਂ ਹੋਈ ਸੀ ਜਿਸ ਨੂੰ ਪਹਿਲਾਂ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਚਮਕੌਰ",
+        "ਗੋਇੰਦਵਾਲ",
+        "ਸਰਹਿੰਦ",
+        "ਖਿਦਰਾਣਾ"
+      ],
+      "explanation": "ਚਾਲੀ ਮੁਕਤਿਆਂ ਨਾਲ ਜੁੜੀ ਜੰਗ ਖਿਦਰਾਣਾ ਵਿੱਚ ਹੋਈ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਇਹੀ ਸਥਾਨ ਮੁਕਤਸਰ ਦੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-162-R04"
+    ],
+    "aliases": [
+      "QL-162-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city name recalls the memory of the Forty Mukte and the idea of mukti?",
+      "options": [
+        "Ludhiana",
+        "Malerkotla",
+        "Kapurthala",
+        "Muktsar"
+      ],
+      "explanation": "Muktsar's name is tied to the memory of the Forty Mukte. The word recalls mukti, or liberation, in the historical memory of the event."
+    },
+    "hi": {
+      "stem": "किस नगर का नाम चालीस मुक्तों और मुक्ति की स्मृति से जुड़ा है?",
+      "options": [
+        "लुधियाना",
+        "मलेरकोटला",
+        "कपूरथला",
+        "मुक्तसर"
+      ],
+      "explanation": "मुक्तसर का नाम चालीस मुक्तों की स्मृति से जुड़ा है। ऐतिहासिक परंपरा में यह नाम मुक्ति या मुक्त होने के भाव से भी संबंधित है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਚਾਲੀ ਮੁਕਤਿਆਂ ਅਤੇ ਮੁਕਤੀ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਮੁਕਤਸਰ"
+      ],
+      "explanation": "ਮੁਕਤਸਰ ਦਾ ਨਾਂ ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਇਤਿਹਾਸਕ ਪਰੰਪਰਾ ਵਿੱਚ ਇਹ ਨਾਂ ਮੁਕਤੀ ਦੇ ਅਰਥ ਨਾਲ ਵੀ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 162,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-105"
+    ],
+    "aliases": [
+      "GAP-105"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which festival follows Lohri the very next day in Punjab?",
+      "options": [
+        "Maghi",
+        "Teeyan",
+        "Vaisakhi",
+        "Basant Panchami"
+      ],
+      "explanation": "Maghi is observed on the morning after Lohri."
+    },
+    "hi": {
+      "stem": "पंजाब में लोहड़ी के अगले दिन कौन-सा त्योहार मनाते हैं?",
+      "options": [
+        "माघी",
+        "तीयाँ",
+        "बैसाखी",
+        "बसंत पंचमी"
+      ],
+      "explanation": "लोहड़ी के बाद अगली सुबह माघी होती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਲੋਹੜੀ ਤੋਂ ਅਗਲੇ ਦਿਨ ਕਿਹੜਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਘੀ",
+        "ਤੀਆਂ",
+        "ਵਿਸਾਖੀ",
+        "ਬਸੰਤ ਪੰਚਮੀ"
+      ],
+      "explanation": "ਲੋਹੜੀ ਤੋਂ ਅਗਲੀ ਸਵੇਰ ਮਾਘੀ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 162,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-106"
+    ],
+    "aliases": [
+      "GAP-106"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Children sing from door to door in groups and neighbours gather around a bonfire at night. Which Punjabi festival is this?",
+      "options": [
+        "Diwali",
+        "Teeyan",
+        "Lohri",
+        "Basant Panchami"
+      ],
+      "explanation": "Children traditionally collect gifts before Lohri, and the community gathers around a fire in the evening."
+    },
+    "hi": {
+      "stem": "बच्चे टोलियों में घर-घर गीत गाते हैं और रात को लोग अलाव जलाते हैं। यह किस त्योहार का दृश्य है?",
+      "options": [
+        "दीवाली",
+        "तीयाँ",
+        "लोहड़ी",
+        "बसंत पंचमी"
+      ],
+      "explanation": "लोहड़ी से पहले बच्चे घरों से लोहड़ी माँगते हैं। शाम को लोग अलाव के पास जुटते हैं।"
+    },
+    "pa": {
+      "stem": "ਬੱਚੇ ਟੋਲੀਆਂ ਬਣਾ ਕੇ ਘਰ-ਘਰ ਗੀਤ ਗਾਉਂਦੇ ਹਨ ਅਤੇ ਰਾਤ ਨੂੰ ਲੋਕ ਧੂਣੀ ਬਾਲਦੇ ਹਨ। ਇਹ ਕਿਹੜੇ ਤਿਉਹਾਰ ਦਾ ਦ੍ਰਿਸ਼ ਹੈ?",
+      "options": [
+        "ਦੀਵਾਲੀ",
+        "ਤੀਆਂ",
+        "ਲੋਹੜੀ",
+        "ਬਸੰਤ ਪੰਚਮੀ"
+      ],
+      "explanation": "ਲੋਹੜੀ ਤੋਂ ਪਹਿਲਾਂ ਬੱਚੇ ਘਰਾਂ ਵਿੱਚੋਂ ਲੋਹੜੀ ਮੰਗਦੇ ਹਨ। ਸ਼ਾਮ ਨੂੰ ਲੋਕ ਅੱਗ ਦੁਆਲੇ ਇਕੱਠੇ ਹੁੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-125"
+    ],
+    "aliases": [
+      "GAP-125"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In the Bikrami calendar, what is the Punjabi name for the first day of a solar month?",
+      "options": [
+        "Sangrand",
+        "Massia",
+        "Punnia",
+        "Ikadashi"
+      ],
+      "explanation": "Sangrand marks the sun’s entry into a new zodiac sign and the beginning of a solar month."
+    },
+    "hi": {
+      "stem": "बिक्रमीय कैलेंडर में सौर महीने का पहला दिन पंजाबी में क्या कहलाता है?",
+      "options": [
+        "संगरांद",
+        "अमावस्या",
+        "पूर्णिमा",
+        "एकादशी"
+      ],
+      "explanation": "सूर्य के नई राशि में प्रवेश से सौर महीना शुरू होता है। इसे संगरांद कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਬਿਕਰਮੀ ਕੈਲੰਡਰ ਅਨੁਸਾਰ ਦੇਸੀ ਸੂਰਜੀ ਮਹੀਨੇ ਦੇ ਪਹਿਲੇ ਦਿਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਸੰਗਰਾਂਦ",
+        "ਮੱਸਿਆ",
+        "ਪੁੰਨਿਆ",
+        "ਇਕਾਦਸ਼ੀ"
+      ],
+      "explanation": "ਸੂਰਜ ਦੇ ਇੱਕ ਰਾਸ਼ੀ ਤੋਂ ਦੂਜੀ ਵਿੱਚ ਪ੍ਰਵੇਸ਼ ਕਰਨ ਨਾਲ ਨਵਾਂ ਸੂਰਜੀ ਮਹੀਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਇਹ ਦਿਨ ਸੰਗਰਾਂਦ ਅਖਵਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 170,
+    "ql": 162,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-129"
+    ],
+    "aliases": [
+      "GAP-129"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which well-known fair in Ludhiana district honours Gugga Pir?",
+      "options": [
+        "Jarag Fair",
+        "Baba Sodal Fair",
+        "Roshni Fair",
+        "Chhapar Fair"
+      ],
+      "explanation": "The village of Chhapar hosts the annual fair in honour of Gugga Pir."
+    },
+    "hi": {
+      "stem": "लुधियाना जिले में गुग्गा पीर की याद में कौन-सा प्रसिद्ध मेला लगता है?",
+      "options": [
+        "जरग का मेला",
+        "बाबा सोढल का मेला",
+        "रोशनी का मेला",
+        "छपार का मेला"
+      ],
+      "explanation": "छपार गाँव में हर वर्ष गुग्गा पीर की याद में मेला लगता है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਕਿਹੜਾ ਮਸ਼ਹੂਰ ਮੇਲਾ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਜਰਗ ਦਾ ਮੇਲਾ",
+        "ਬਾਬਾ ਸੋਢਲ ਦਾ ਮੇਲਾ",
+        "ਰੌਸ਼ਨੀ ਦਾ ਮੇਲਾ",
+        "ਛਪਾਰ ਦਾ ਮੇਲਾ"
+      ],
+      "explanation": "ਛਪਾਰ ਪਿੰਡ ਵਿੱਚ ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਹਰ ਸਾਲ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 171,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-130"
+    ],
+    "aliases": [
+      "GAP-130"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which fair in Ludhiana district is associated with the worship of Sheetala Mata?",
+      "options": [
+        "Roshni Fair",
+        "Chhapar Fair",
+        "Jarag Fair",
+        "Baba Sodal Fair"
+      ],
+      "explanation": "Devotees honour Sheetala Mata at the Jarag fair."
+    },
+    "hi": {
+      "stem": "लुधियाना जिले का कौन-सा मेला माता शीतला की पूजा से जुड़ा है?",
+      "options": [
+        "रोशनी का मेला",
+        "छपार का मेला",
+        "जरग का मेला",
+        "बाबा सोढल का मेला"
+      ],
+      "explanation": "जरग के मेले में श्रद्धालु माता शीतला की पूजा करते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਾਤਾ ਸ਼ੀਤਲਾ ਦੀ ਪੂਜਾ ਨਾਲ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕਿਹੜਾ ਮੇਲਾ ਸਬੰਧਤ ਹੈ?",
+      "options": [
+        "ਰੌਸ਼ਨੀ ਦਾ ਮੇਲਾ",
+        "ਛਪਾਰ ਦਾ ਮੇਲਾ",
+        "ਜਰਗ ਦਾ ਮੇਲਾ",
+        "ਬਾਬਾ ਸੋਢਲ ਦਾ ਮੇਲਾ"
+      ],
+      "explanation": "ਜਰਗ ਦੇ ਮੇਲੇ ਵਿੱਚ ਸ਼ਰਧਾਲੂ ਮਾਤਾ ਸ਼ੀਤਲਾ ਦੀ ਪੂਜਾ ਕਰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 173,
+    "ql": 162,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-132"
+    ],
+    "aliases": [
+      "GAP-132"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which Punjabi month is Jagraon’s Roshni fair held?",
+      "options": [
+        "Bhadon",
+        "Phagun",
+        "Kattak",
+        "Sawan"
+      ],
+      "explanation": "The traditional dates run from the fourteenth to the sixteenth of Phagun."
+    },
+    "hi": {
+      "stem": "जगराओं का रोशनी मेला किस देसी महीने में लगता है?",
+      "options": [
+        "भादों",
+        "फागुन",
+        "कार्तिक",
+        "सावन"
+      ],
+      "explanation": "यह मेला परंपरागत रूप से फागुन की चौदह से सोलह तारीख तक लगता है।"
+    },
+    "pa": {
+      "stem": "ਜਗਰਾਉਂ ਦਾ ਰੌਸ਼ਨੀ ਮੇਲਾ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਦੋਂ",
+        "ਫੱਗਣ",
+        "ਕੱਤਕ",
+        "ਸਾਉਣ"
+      ],
+      "explanation": "ਇਹ ਮੇਲਾ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਫੱਗਣ ਦੀ ਚੌਦਾਂ ਤੋਂ ਸੋਲਾਂ ਤਾਰੀਖ਼ ਤੱਕ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 181,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-140"
+    ],
+    "aliases": [
+      "GAP-140"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which Punjabi month is the Chhapar fair traditionally held?",
+      "options": [
+        "Bhadon",
+        "Chet",
+        "Phagun",
+        "Kattak"
+      ],
+      "explanation": "The fair in honour of Gugga Pir falls in Bhadon."
+    },
+    "hi": {
+      "stem": "छपार का मेला परंपरागत रूप से किस महीने में लगता है?",
+      "options": [
+        "भादों",
+        "चैत",
+        "फागुन",
+        "कार्तिक"
+      ],
+      "explanation": "गुग्गा पीर की याद में छपार का मेला भादों में लगता है।"
+    },
+    "pa": {
+      "stem": "ਛਪਾਰ ਦਾ ਮੇਲਾ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਦੋਂ",
+        "ਚੇਤ",
+        "ਫੱਗਣ",
+        "ਕੱਤਕ"
+      ],
+      "explanation": "ਗੁੱਗਾ ਪੀਰ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਣ ਵਾਲਾ ਛਪਾਰ ਦਾ ਮੇਲਾ ਭਾਦੋਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 163,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-163-R01"
+    ],
+    "aliases": [
+      "QL-163-R01"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which town hosts the Shaheedi Jor Mela in memory of the younger Sahibzadas?",
+      "options": [
+        "Sri Muktsar Sahib",
+        "Jalandhar",
+        "Fatehgarh Sahib",
+        "Anandpur Sahib"
+      ],
+      "explanation": "Shaheedi Jor Mela is held at Fatehgarh Sahib. The gathering commemorates the martyrdom of the younger Sahibzadas and Mata Gujri."
+    },
+    "hi": {
+      "stem": "छोटे साहिबज़ादों की याद में शहीदी जोड़ मेला किस नगर में लगता है?",
+      "options": [
+        "श्री मुक्तसर साहिब",
+        "जालंधर",
+        "फतेहगढ़ साहिब",
+        "आनंदपुर साहिब"
+      ],
+      "explanation": "शहीदी जोड़ मेला फतेहगढ़ साहिब में आयोजित होता है। यह छोटे साहिबजादों और माता गुजरी की शहादत की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਲੱਗਦਾ ਹੈ। ਇਹ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਅਤੇ ਮਾਤਾ ਗੁਜਰੀ ਦੀ ਸ਼ਹਾਦਤ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 163,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-163-R02"
+    ],
+    "aliases": [
+      "QL-163-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Along with the younger Sahibzadas, whom does the Shaheedi Jor Mela commemorate?",
+      "options": [
+        "Mata Khivi",
+        "Mata Gujri",
+        "Mata Sahib Kaur",
+        "Mata Sundari"
+      ],
+      "explanation": "The Fatehgarh Sahib commemoration remembers the younger Sahibzadas and Mata Gujri. Their martyrdom forms the central historical reason for the annual gathering."
+    },
+    "hi": {
+      "stem": "शहीदी जोड़ मेला छोटे साहिबजादों के साथ किसकी स्मृति में आयोजित होता है?",
+      "options": [
+        "माता खीवी",
+        "माता गुजरी",
+        "माता साहिब कौर",
+        "माता सुंदरी"
+      ],
+      "explanation": "फतेहगढ़ साहिब का आयोजन छोटे साहिबजादों और माता गुजरी की स्मृति में होता है। उनकी शहादत वार्षिक आयोजन का मुख्य ऐतिहासिक आधार है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੇ ਨਾਲ ਕਿਸ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਤਾ ਖੀਵੀ",
+        "ਮਾਤਾ ਗੁਜਰੀ",
+        "ਮਾਤਾ ਸਾਹਿਬ ਕੌਰ",
+        "ਮਾਤਾ ਸੁੰਦਰੀ"
+      ],
+      "explanation": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦਾ ਸਮਾਗਮ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਅਤੇ ਮਾਤਾ ਗੁਜਰੀ ਦੀ ਯਾਦ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਹਾਦਤ ਇਸ ਸਲਾਨਾ ਸਮਾਗਮ ਦਾ ਮੁੱਖ ਇਤਿਹਾਸਕ ਅਧਾਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-163-R03"
+    ],
+    "aliases": [
+      "QL-163-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which two Sahibzadas are remembered at Fatehgarh Sahib?",
+      "options": [
+        "Zorawar Singh and Fateh Singh",
+        "Ajit Singh and Jujhar Singh",
+        "Ajit Singh and Fateh Singh",
+        "Jujhar Singh and Zorawar Singh"
+      ],
+      "explanation": "Baba Zorawar Singh and Baba Fateh Singh were the younger Sahibzadas. Their martyrdom is commemorated at Fatehgarh Sahib."
+    },
+    "hi": {
+      "stem": "फतेहगढ़ साहिब में किन दो छोटे साहिबजादों की स्मृति जुड़ी है?",
+      "options": [
+        "जोरावर सिंह और फतेह सिंह",
+        "अजीत सिंह और जुझार सिंह",
+        "अजीत सिंह और फतेह सिंह",
+        "जुझार सिंह और जोरावर सिंह"
+      ],
+      "explanation": "बाबा जोरावर सिंह और बाबा फतेह सिंह छोटे साहिबजादे थे। उनकी शहादत फतेहगढ़ साहिब में स्मरण की जाती है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਯਾਦ ਜੁੜੀ ਹੈ?",
+      "options": [
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਅਤੇ ਫਤਿਹ ਸਿੰਘ",
+        "ਅਜੀਤ ਸਿੰਘ ਅਤੇ ਜੁਝਾਰ ਸਿੰਘ",
+        "ਅਜੀਤ ਸਿੰਘ ਅਤੇ ਫਤਿਹ ਸਿੰਘ",
+        "ਜੁਝਾਰ ਸਿੰਘ ਅਤੇ ਜ਼ੋਰਾਵਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਾਬਾ ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਅਤੇ ਬਾਬਾ ਫਤਿਹ ਸਿੰਘ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦੇ ਸਨ। ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਹਾਦਤ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਯਾਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 163,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-163-R04"
+    ],
+    "aliases": [
+      "QL-163-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Shaheedi Jor Mela at Fatehgarh Sahib is held in which month?",
+      "options": [
+        "March",
+        "July",
+        "December",
+        "September"
+      ],
+      "explanation": "Shaheedi Jor Mela is held in December at Fatehgarh Sahib. The dates correspond to the Poh commemoration of the younger Sahibzadas and Mata Gujri."
+    },
+    "hi": {
+      "stem": "फतेहगढ़ साहिब का शहीदी जोड़ मेला किस महीने में आयोजित होता है?",
+      "options": [
+        "मार्च",
+        "जुलाई",
+        "दिसंबर",
+        "सितंबर"
+      ],
+      "explanation": "शहीदी जोड़ मेला दिसंबर में फतेहगढ़ साहिब में आयोजित होता है। यह पौह महीने में छोटे साहिबजादों और माता गुजरी की शहादत की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦਾ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਰਚ",
+        "ਜੁਲਾਈ",
+        "ਦਸੰਬਰ",
+        "ਸਤੰਬਰ"
+      ],
+      "explanation": "ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਦਸੰਬਰ ਵਿੱਚ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਲੱਗਦਾ ਹੈ। ਇਹ ਪੋਹ ਮਹੀਨੇ ਵਿੱਚ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਅਤੇ ਮਾਤਾ ਗੁਜਰੀ ਦੀ ਸ਼ਹਾਦਤ ਦੀ ਯਾਦ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-163-R05"
+    ],
+    "aliases": [
+      "QL-163-R05"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which site at Fatehgarh Sahib preserves the memory of the historic wall connected with the younger Sahibzadas?",
+      "options": [
+        "Gobindgarh Fort",
+        "Ram Tirath",
+        "Takht Sri Keshgarh Sahib",
+        "Gurudwara Bhora Sahib"
+      ],
+      "explanation": "Gurudwara Bhora Sahib is part of the Fatehgarh Sahib complex. It preserves the memory of the wall connected with the martyrdom of the younger Sahibzadas."
+    },
+    "hi": {
+      "stem": "फतेहगढ़ साहिब का कौन-सा स्थल छोटे साहिबजादों से जुड़े ऐतिहासिक दीवार-स्थल की स्मृति सँजोता है?",
+      "options": [
+        "गोबिंदगढ़ किला",
+        "राम तीर्थ",
+        "तख्त श्री केसगढ़ साहिब",
+        "गुरुद्वारा भोरा साहिब"
+      ],
+      "explanation": "गुरुद्वारा भोरा साहिब फतेहगढ़ साहिब परिसर का हिस्सा है। यह छोटे साहिबजादों की शहादत से जुड़े ऐतिहासिक स्थल की स्मृति से जुड़ा है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦਾ ਕਿਹੜਾ ਸਥਾਨ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਨਾਲ ਜੁੜੀ ਇਤਿਹਾਸਕ ਕੰਧ ਦੀ ਯਾਦ ਸੰਭਾਲਦਾ ਹੈ?",
+      "options": [
+        "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ",
+        "ਰਾਮ ਤੀਰਥ",
+        "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਗੁਰਦੁਆਰਾ ਭੋਰਾ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਗੁਰਦੁਆਰਾ ਭੋਰਾ ਸਾਹਿਬ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਕੰਪਲੈਕਸ ਦਾ ਹਿੱਸਾ ਹੈ। ਇਹ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹਾਦਤ ਨਾਲ ਜੁੜੇ ਇਤਿਹਾਸਕ ਸਥਾਨ ਦੀ ਯਾਦ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 163,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-163-R06"
+    ],
+    "aliases": [
+      "QL-163-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which Punjab city is Gurdwara Dukh Nivaran Sahib, linked with Guru Tegh Bahadur?",
+      "options": [
+        "Ludhiana",
+        "Patiala",
+        "Jalandhar",
+        "Bathinda"
+      ],
+      "explanation": "The gurdwara stands at the old village of Lehal, where Guru Tegh Bahadur is believed to have stopped."
+    },
+    "hi": {
+      "stem": "गुरु तेग बहादुर से जुड़ा गुरुद्वारा दुख निवारण साहिब पंजाब के किस शहर में है?",
+      "options": [
+        "लुधियाना",
+        "पटियाला",
+        "जालंधर",
+        "बठिंडा"
+      ],
+      "explanation": "यह गुरुद्वारा पुराने लेहल गाँव के स्थान पर है, जहाँ गुरु तेग बहादुर के ठहरने की मान्यता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨਾਲ ਜੁੜਿਆ ਗੁਰਦੁਆਰਾ ਦੁੱਖ ਨਿਵਾਰਨ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਇਹ ਗੁਰਦੁਆਰਾ ਪੁਰਾਣੇ ਪਿੰਡ ਲਹਿਲ ਦੀ ਥਾਂ ਉੱਤੇ ਹੈ, ਜਿੱਥੇ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਦੇ ਰੁਕਣ ਦੀ ਮਾਨਤਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 175,
+    "ql": 163,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-134"
+    ],
+    "aliases": [
+      "GAP-134"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where in Sangrur district is the fair commemorating the martyrdom of Bhai Mani Singh held?",
+      "options": [
+        "Longowal",
+        "Dhuri",
+        "Sunam",
+        "Bhawanigarh"
+      ],
+      "explanation": "The three-day gathering takes place at Gurdwara Bhai Mani Singh in Longowal."
+    },
+    "hi": {
+      "stem": "संगरूर जिले में भाई मनी सिंह जी की शहादत की याद में मेला कहाँ लगता है?",
+      "options": [
+        "लौंगोवाल",
+        "धूरी",
+        "सुनाम",
+        "भवानीगढ़"
+      ],
+      "explanation": "लौंगोवाल के गुरुद्वारा भाई मनी सिंह में तीन दिन का शहीदी मेला लगता है।"
+    },
+    "pa": {
+      "stem": "ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਦੀ ਸ਼ਹੀਦੀ ਦੀ ਯਾਦ ਵਿੱਚ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਲੌਂਗੋਵਾਲ",
+        "ਧੂਰੀ",
+        "ਸੁਨਾਮ",
+        "ਭਵਾਨੀਗੜ੍ਹ"
+      ],
+      "explanation": "ਲੌਂਗੋਵਾਲ ਵਿਖੇ ਗੁਰਦੁਆਰਾ ਭਾਈ ਮਨੀ ਸਿੰਘ ਵਿੱਚ ਤਿੰਨ ਦਿਨਾਂ ਦਾ ਸ਼ਹੀਦੀ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 182,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-141"
+    ],
+    "aliases": [
+      "GAP-141"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where is the annual fair held on the tenth of Phagun at Gurdwara Tibbi Sahib in memory of the martyrs of a morcha?",
+      "options": [
+        "Muktsar Sahib",
+        "Chamkaur Sahib",
+        "Jaito",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "The gathering at Jaito remembers those who died during the Jaito Morcha."
+    },
+    "hi": {
+      "stem": "दस फागुन को गुरुद्वारा टिब्बी साहिब में मोर्चे के शहीदों की याद में मेला कहाँ लगता है?",
+      "options": [
+        "श्री मुक्तसर साहिब",
+        "श्री चमकौर साहिब",
+        "जैतो",
+        "श्री फतेहगढ़ साहिब"
+      ],
+      "explanation": "जैतो मोर्चे के शहीदों की याद में यहाँ हर साल दस फागुन को शहीदी जोड़ मेला लगता है।"
+    },
+    "pa": {
+      "stem": "ਮੋਰਚੇ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਦਸ ਫੱਗਣ ਨੂੰ ਕਿਸ ਕਸਬੇ ਦੇ ਗੁਰਦੁਆਰਾ ਟਿੱਬੀ ਸਾਹਿਬ ਵਿਖੇ ਮੇਲਾ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ",
+        "ਜੈਤੋ",
+        "ਸ੍ਰੀ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਜੈਤੋ ਦੇ ਮੋਰਚੇ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹਰ ਸਾਲ ਦਸ ਫੱਗਣ ਨੂੰ ਇੱਥੇ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 183,
+    "ql": 163,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-142"
+    ],
+    "aliases": [
+      "GAP-142"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Sufi saint is commemorated at the Urs of Rauza Sharif in Sirhind?",
+      "options": [
+        "Shah Hussain",
+        "Sheikh Farid",
+        "Bulleh Shah",
+        "Sheikh Ahmad Sirhindi"
+      ],
+      "explanation": "Rauza Sharif is the shrine of Sheikh Ahmad Sirhindi, also known as Mujaddid Alf Sani."
+    },
+    "hi": {
+      "stem": "सरहिंद के रोजा शरीफ में किस सूफी संत की याद में उर्स मनाया जाता है?",
+      "options": [
+        "शाह हुसैन",
+        "शेख फरीद",
+        "बुल्ले शाह",
+        "शेख अहमद सरहिंदी"
+      ],
+      "explanation": "रोजा शरीफ शेख अहमद सरहिंदी की दरगाह है। उन्हें मुजद्दिद अल्फ सानी भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੇ ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਵਿਖੇ ਕਿਸ ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਯਾਦ ਵਿੱਚ ਉਰਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਸ਼ਾਹ ਹੁਸੈਨ",
+        "ਸ਼ੇਖ਼ ਫ਼ਰੀਦ",
+        "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+        "ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ"
+      ],
+      "explanation": "ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੀ ਦਰਗਾਹ ਹੈ। ਉਨ੍ਹਾਂ ਨੂੰ ਮੁਜੱਦਦ ਅਲਫ਼ ਸਾਨੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 192,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1112"
+    ],
+    "aliases": [
+      "GAP-1112"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where is the Babe Da Viah fair held near Gurdwara Kandh Sahib?",
+      "options": [
+        "Sultanpur Lodhi",
+        "Batala",
+        "Goindwal Sahib",
+        "Dera Baba Nanak"
+      ],
+      "explanation": "Batala celebrates the wedding anniversary of Guru Nanak Dev Ji and Mata Sulakhni Ji with this fair."
+    },
+    "hi": {
+      "stem": "गुरुद्वारा कंध साहिब के पास ‘बाबे दा विआह’ मेला कहाँ लगता है?",
+      "options": [
+        "सुल्तानपुर लोधी",
+        "बटाला",
+        "गोइंदवाल साहिब",
+        "डेरा बाबा नानक"
+      ],
+      "explanation": "बटाला में यह मेला गुरु नानक देव जी और माता सुलखनी जी के विवाह की वर्षगाँठ पर लगता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦੁਆਰਾ ਕੰਧ ਸਾਹਿਬ ਨੇੜੇ ‘ਬਾਬੇ ਦਾ ਵਿਆਹ’ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ",
+        "ਬਟਾਲਾ",
+        "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ",
+        "ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ"
+      ],
+      "explanation": "ਬਟਾਲੇ ਵਿੱਚ ਇਹ ਮੇਲਾ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਮਾਤਾ ਸੁਲੱਖਣੀ ਜੀ ਦੇ ਵਿਆਹ ਪੁਰਬ ਮੌਕੇ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1298"
+    ],
+    "aliases": [
+      "GAP-1298"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "On which date is the Shaheedi Mela held at Hussainiwala every year?",
+      "options": [
+        "23 March",
+        "31 July",
+        "28 September",
+        "13 April"
+      ],
+      "explanation": "It marks the martyrdom of Bhagat Singh, Rajguru and Sukhdev in 1931. They were cremated near the Sutlej at Hussainiwala."
+    },
+    "hi": {
+      "stem": "हुसैनीवाला में शहीदी मेला हर साल किस तारीख को लगता है?",
+      "options": [
+        "23 मार्च",
+        "31 जुलाई",
+        "28 सितंबर",
+        "13 अप्रैल"
+      ],
+      "explanation": "यह 1931 में भगत सिंह, राजगुरु और सुखदेव की शहादत की याद में होता है। उनका अंतिम संस्कार हुसैनीवाला में सतलुज के निकट हुआ था।"
+    },
+    "pa": {
+      "stem": "ਹੁਸੈਨੀਵਾਲਾ ਵਿੱਚ ਸ਼ਹੀਦੀ ਮੇਲਾ ਹਰ ਸਾਲ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "23 ਮਾਰਚ",
+        "31 ਜੁਲਾਈ",
+        "28 ਸਤੰਬਰ",
+        "13 ਅਪਰੈਲ"
+      ],
+      "explanation": "ਇਹ 1931 ਵਿੱਚ ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਅਤੇ ਸੁਖਦੇਵ ਦੀ ਸ਼ਹਾਦਤ ਦੀ ਯਾਦ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਹੁਸੈਨੀਵਾਲਾ ਵਿੱਚ ਸਤਲੁਜ ਦੇ ਨੇੜੇ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-164-R01"
+    ],
+    "aliases": [
+      "QL-164-R01"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Baisakhi is a major Punjab festival connected with which season?",
+      "options": [
+        "Monsoon retreat",
+        "Autumn migration",
+        "Harvest season",
+        "Winter snowfall"
+      ],
+      "explanation": "Baisakhi is a major harvest festival of Punjab. It also has major historical importance because the Khalsa was created on Baisakhi in 1699."
+    },
+    "hi": {
+      "stem": "बैसाखी पंजाब में किस मौसम से जुड़ा प्रमुख पर्व है?",
+      "options": [
+        "मानसून की वापसी",
+        "शरद ऋतु का प्रवास",
+        "फसल कटाई का मौसम",
+        "शीतकालीन हिमपात"
+      ],
+      "explanation": "बैसाखी पंजाब का प्रमुख फसल उत्सव है। 1699 में बैसाखी के दिन खालसा की स्थापना होने के कारण इसका ऐतिहासिक महत्व भी बहुत बड़ा है।"
+    },
+    "pa": {
+      "stem": "ਵਿਸਾਖੀ ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੇ ਮੌਸਮ ਨਾਲ ਜੁੜਿਆ ਮੁੱਖ ਤਿਉਹਾਰ ਹੈ?",
+      "options": [
+        "ਮਾਨਸੂਨ ਦੀ ਵਾਪਸੀ",
+        "ਪਤਝੜ ਦਾ ਪ੍ਰਵਾਸ",
+        "ਫ਼ਸਲ ਕੱਟਣ ਦਾ ਮੌਸਮ",
+        "ਸਰਦੀਆਂ ਦੀ ਬਰਫ਼ਬਾਰੀ"
+      ],
+      "explanation": "ਵਿਸਾਖੀ ਪੰਜਾਬ ਦਾ ਮੁੱਖ ਫ਼ਸਲ ਤਿਉਹਾਰ ਹੈ। 1699 ਵਿੱਚ ਵਿਸਾਖੀ ਦੇ ਦਿਨ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਹੋਣ ਕਰਕੇ ਇਸ ਦਾ ਇਤਿਹਾਸਕ ਮਹੱਤਵ ਵੀ ਬਹੁਤ ਵੱਡਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-164-R02"
+    ],
+    "aliases": [
+      "QL-164-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which event gives Baisakhi special importance at Anandpur Sahib?",
+      "options": [
+        "Annexation of Punjab in 1849",
+        "Formation of PEPSU in 1948",
+        "Treaty of Amritsar in 1809",
+        "Creation of the Khalsa in 1699"
+      ],
+      "explanation": "Guru Gobind Singh created the Khalsa at Anandpur Sahib on Baisakhi in 1699. Takht Sri Keshgarh Sahib marks the site of the event."
+    },
+    "hi": {
+      "stem": "आनंदपुर साहिब में बैसाखी को विशेष महत्व किस घटना से मिलता है?",
+      "options": [
+        "1849 में पंजाब का विलय",
+        "1948 में पेंप्सू का गठन",
+        "1809 की अमृतसर संधि",
+        "1699 में खालसा की स्थापना"
+      ],
+      "explanation": "गुरु गोबिंद सिंह ने 1699 की बैसाखी पर आनंदपुर साहिब में खालसा की स्थापना की। तख्त श्री केसगढ़ साहिब इस घटना से जुड़ा प्रमुख स्थल है।"
+    },
+    "pa": {
+      "stem": "ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਵਿਸਾਖੀ ਨੂੰ ਖ਼ਾਸ ਮਹੱਤਵ ਕਿਹੜੀ ਘਟਨਾ ਕਰਕੇ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "1849 ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣਾ",
+        "1948 ਵਿੱਚ ਪੈਪਸੂ ਦਾ ਗਠਨ",
+        "1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ",
+        "1699 ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਨੇ 1699 ਦੀ ਵਿਸਾਖੀ ਉੱਤੇ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਕੀਤੀ। ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ ਇਸ ਘਟਨਾ ਨਾਲ ਜੁੜਿਆ ਮੁੱਖ ਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-164-R03"
+    ],
+    "aliases": [
+      "QL-164-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city is the Harballabh Sangeet Sammelan held?",
+      "options": [
+        "Firozpur",
+        "Bathinda",
+        "Jalandhar",
+        "Patiala"
+      ],
+      "explanation": "Harballabh Sangeet Sammelan is held at Jalandhar. It is one of Punjab's major classical-music festival traditions."
+    },
+    "hi": {
+      "stem": "हरबल्लभ संगीत सम्मेलन कहाँ आयोजित होता है?",
+      "options": [
+        "फिरोजपुर",
+        "बठिंडा",
+        "जालंधर",
+        "पटियाला"
+      ],
+      "explanation": "हरबल्लभ संगीत सम्मेलन जालंधर में आयोजित होता है। यह पंजाब की प्रमुख शास्त्रीय संगीत परंपराओं में से एक है।"
+    },
+    "pa": {
+      "stem": "ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਬਠਿੰਡਾ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਜਲੰਧਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਇਹ ਪੰਜਾਬ ਦੀਆਂ ਮੁੱਖ ਸ਼ਾਸਤਰੀ ਸੰਗੀਤ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-164-R04"
+    ],
+    "aliases": [
+      "QL-164-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "The first Harballabh Sangeet Sammelan was held in which year?",
+      "options": [
+        "1947",
+        "1907",
+        "1919",
+        "1875"
+      ],
+      "explanation": "The first Harballabh Sangeet Sammelan was held in 1875 at Shri Devi Talab in Jalandhar. The festival developed into a major gathering of Hindustani classical music."
+    },
+    "hi": {
+      "stem": "पहला हरबल्लभ संगीत सम्मेलन किस वर्ष आयोजित हुआ?",
+      "options": [
+        "1947",
+        "1907",
+        "1919",
+        "1875"
+      ],
+      "explanation": "पहला हरबल्लभ संगीत सम्मेलन 1875 में जालंधर के श्री देवी तालाब में आयोजित हुआ। आगे चलकर यह हिंदुस्तानी शास्त्रीय संगीत का प्रमुख आयोजन बना।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1947",
+        "1907",
+        "1919",
+        "1875"
+      ],
+      "explanation": "ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ 1875 ਵਿੱਚ ਜਲੰਧਰ ਦੇ ਸ੍ਰੀ ਦੇਵੀ ਤਲਾਬ ਵਿੱਚ ਹੋਇਆ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਹਿੰਦੁਸਤਾਨੀ ਸ਼ਾਸਤਰੀ ਸੰਗੀਤ ਦਾ ਮੁੱਖ ਸਮਾਗਮ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-164-R05"
+    ],
+    "aliases": [
+      "QL-164-R05"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Baba Sodal Mela is held in which Punjab city?",
+      "options": [
+        "Ludhiana",
+        "Jalandhar",
+        "Patiala",
+        "Amritsar"
+      ],
+      "explanation": "Baba Sodal Mela is held in Jalandhar. The fair takes place during the month of Bhadon, falling around September."
+    },
+    "hi": {
+      "stem": "बाबा सोढल मेला पंजाब के किस नगर में आयोजित होता है?",
+      "options": [
+        "लुधियाना",
+        "जालंधर",
+        "पटियाला",
+        "अमृतसर"
+      ],
+      "explanation": "बाबा सोढल मेला जालंधर में आयोजित होता है। यह भादों महीने में, लगभग सितंबर के आसपास, लगता है।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਸੋਢਲ ਮੇਲਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਬਾਬਾ ਸੋਢਲ ਮੇਲਾ ਜਲੰਧਰ ਵਿੱਚ ਲੱਗਦਾ ਹੈ। ਇਹ ਭਾਦੋਂ ਮਹੀਨੇ ਵਿੱਚ, ਲਗਭਗ ਸਤੰਬਰ ਦੇ ਆਲੇ ਦੁਆਲੇ, ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-164-R06"
+    ],
+    "aliases": [
+      "QL-164-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Kila Raipur Rural Olympics is identified with which district?",
+      "options": [
+        "Ludhiana",
+        "Patiala",
+        "Rupnagar",
+        "Jalandhar"
+      ],
+      "explanation": "Kila Raipur is in Ludhiana district and gives its name to the Rural Olympics or sports festival. The event is part of Punjab's rural sporting culture."
+    },
+    "hi": {
+      "stem": "किला रायपुर ग्रामीण ओलंपिक किस जिले से जुड़ा है?",
+      "options": [
+        "लुधियाना",
+        "पटियाला",
+        "रूपनगर",
+        "जालंधर"
+      ],
+      "explanation": "किला रायपुर लुधियाना जिले में है और ग्रामीण ओलंपिक नामक खेल आयोजन के लिए प्रसिद्ध है। यह पंजाब की ग्रामीण खेल संस्कृति का महत्वपूर्ण हिस्सा है।"
+    },
+    "pa": {
+      "stem": "ਕਿਲਾ ਰਾਏਪੁਰ ਪੇਂਡੂ ਓਲੰਪਿਕ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਪਟਿਆਲਾ",
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਕਿਲਾ ਰਾਏਪੁਰ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਪੇਂਡੂ ਓਲੰਪਿਕ ਨਾਂ ਦੇ ਖੇਡ ਸਮਾਗਮ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਪੰਜਾਬ ਦੀ ਪੇਂਡੂ ਖੇਡ ਸੱਭਿਆਚਾਰ ਦਾ ਅਹਿਮ ਹਿੱਸਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-107"
+    ],
+    "aliases": [
+      "GAP-107"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Punjabi month does Teeyan begin?",
+      "options": [
+        "Phagun",
+        "Assu",
+        "Sawan",
+        "Bhadon"
+      ],
+      "explanation": "The festivities begin on Teej in Sawan. Another Punjabi name for the festival is Saaven."
+    },
+    "hi": {
+      "stem": "पंजाब में तीयाँ किस देसी महीने में मनाई जाती हैं?",
+      "options": [
+        "फागुन",
+        "अस्सू",
+        "सावन",
+        "भादों"
+      ],
+      "explanation": "तीयाँ सावन की तीज से शुरू होती हैं। इन्हें सावें भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਤੀਆਂ ਦਾ ਤਿਉਹਾਰ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਵਿੱਚ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਫੱਗਣ",
+        "ਅੱਸੂ",
+        "ਸਾਉਣ",
+        "ਭਾਦੋਂ"
+      ],
+      "explanation": "ਤੀਆਂ ਸਾਉਣ ਦੀ ਤੀਜ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸੇ ਕਰਕੇ ਇਨ੍ਹਾਂ ਨੂੰ ਸਾਵੇਂ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-109"
+    ],
+    "aliases": [
+      "GAP-109"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which festival falls on the full moon of Sawan?",
+      "options": [
+        "Bhai Dooj",
+        "Basant Panchami",
+        "Karva Chauth",
+        "Rakhri"
+      ],
+      "explanation": "Rakhri is observed on this full moon, when sisters traditionally tie a thread on their brothers’ wrists."
+    },
+    "hi": {
+      "stem": "सावन की पूर्णिमा को कौन-सा त्योहार मनाते हैं?",
+      "options": [
+        "भाई दूज",
+        "बसंत पंचमी",
+        "करवा चौथ",
+        "राखी"
+      ],
+      "explanation": "इस दिन बहनें भाइयों की कलाई पर राखी बाँधती हैं।"
+    },
+    "pa": {
+      "stem": "ਸਾਉਣ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਨੂੰ ਕਿਹੜਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਈ ਦੂਜ",
+        "ਬਸੰਤ ਪੰਚਮੀ",
+        "ਕਰਵਾ ਚੌਥ",
+        "ਰੱਖੜੀ"
+      ],
+      "explanation": "ਸਾਉਣ ਦੀ ਪੂਰਨਮਾਸ਼ੀ ਨੂੰ ਭੈਣਾਂ ਭਰਾਵਾਂ ਦੇ ਗੁੱਟਾਂ ਉੱਤੇ ਰੱਖੜੀਆਂ ਬੰਨ੍ਹਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-110"
+    ],
+    "aliases": [
+      "GAP-110"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which festival is also called Tikke da Tyohaar in Punjab?",
+      "options": [
+        "Rakhri",
+        "Bhai Dooj",
+        "Karva Chauth",
+        "Teeyan"
+      ],
+      "explanation": "Bhai Dooj, celebrated after Diwali, takes this name from the ceremonial forehead mark."
+    },
+    "hi": {
+      "stem": "पंजाब में ‘टीके का त्योहार’ किसे कहते हैं?",
+      "options": [
+        "राखी",
+        "भाई दूज",
+        "करवा चौथ",
+        "तीयाँ"
+      ],
+      "explanation": "दीवाली के बाद आने वाली भाई दूज को टीके का त्योहार भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ‘ਟਿੱਕੇ ਦਾ ਤਿਉਹਾਰ’ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਰੱਖੜੀ",
+        "ਭਾਈ ਦੂਜ",
+        "ਕਰਵਾ ਚੌਥ",
+        "ਤੀਆਂ"
+      ],
+      "explanation": "ਦੀਵਾਲੀ ਤੋਂ ਪਿੱਛੋਂ ਆਉਣ ਵਾਲੀ ਭਾਈ ਦੂਜ ਨੂੰ ਟਿੱਕੇ ਦਾ ਤਿਉਹਾਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-111"
+    ],
+    "aliases": [
+      "GAP-111"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Basant Panchami falls on the fifth day of the waxing moon in which month?",
+      "options": [
+        "Poh",
+        "Chet",
+        "Magh",
+        "Phagun"
+      ],
+      "explanation": "It falls on the fifth lunar day of the bright fortnight of Magh."
+    },
+    "hi": {
+      "stem": "बसंत पंचमी किस महीने के शुक्ल पक्ष की पंचमी को आती है?",
+      "options": [
+        "पोह",
+        "चैत",
+        "माघ",
+        "फागुन"
+      ],
+      "explanation": "यह त्योहार माघ के शुक्ल पक्ष की पाँचवीं तिथि को आता है।"
+    },
+    "pa": {
+      "stem": "ਬਸੰਤ ਪੰਚਮੀ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨੇ ਦੀ ਸੁਦੀ ਪੰਚਮੀ ਨੂੰ ਆਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਪੋਹ",
+        "ਚੇਤ",
+        "ਮਾਘ",
+        "ਫੱਗਣ"
+      ],
+      "explanation": "ਇਹ ਤਿਉਹਾਰ ਮਾਘ ਦੇ ਚਾਨਣ ਪੱਖ ਦੀ ਪੰਜਵੀਂ ਤਿੱਥ ਨੂੰ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-113"
+    ],
+    "aliases": [
+      "GAP-113"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Diwali falls on the new moon of which Punjabi month?",
+      "options": [
+        "Kattak",
+        "Magh",
+        "Bhadon",
+        "Assu"
+      ],
+      "explanation": "Homes are lit with lamps on the new moon night of Kattak."
+    },
+    "hi": {
+      "stem": "दीवाली किस महीने की अमावस्या को मनाई जाती है?",
+      "options": [
+        "कार्तिक",
+        "माघ",
+        "भादों",
+        "अस्सू"
+      ],
+      "explanation": "दीवाली कार्तिक की अमावस्या को आती है। उस रात घरों में दीप जलाते हैं।"
+    },
+    "pa": {
+      "stem": "ਦੀਵਾਲੀ ਕਿਹੜੇ ਮਹੀਨੇ ਦੀ ਮੱਸਿਆ ਨੂੰ ਮਨਾਈ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਕੱਤਕ",
+        "ਮਾਘ",
+        "ਭਾਦੋਂ",
+        "ਅੱਸੂ"
+      ],
+      "explanation": "ਦੀਵਾਲੀ ਕੱਤਕ ਦੀ ਮੱਸਿਆ ਨੂੰ ਆਉਂਦੀ ਹੈ। ਉਸ ਰਾਤ ਘਰਾਂ ਵਿੱਚ ਦੀਵੇ ਜਗਾਏ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-114"
+    ],
+    "aliases": [
+      "GAP-114"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Sikh Guru earned the title Bandi Chhor?",
+      "options": [
+        "Guru Tegh Bahadur",
+        "Guru Arjan",
+        "Guru Ram Das",
+        "Guru Hargobind"
+      ],
+      "explanation": "Guru Hargobind secured the freedom of fellow prisoners along with his own release."
+    },
+    "hi": {
+      "stem": "‘बंदी छोड़’ की उपाधि किस सिख गुरु को मिली?",
+      "options": [
+        "गुरु तेग बहादुर जी",
+        "गुरु अर्जन देव जी",
+        "गुरु राम दास जी",
+        "गुरु हरगोबिंद साहिब जी"
+      ],
+      "explanation": "गुरु हरगोबिंद साहिब जी ने अपनी रिहाई के साथ अन्य बंदियों को भी मुक्त करवाया। इसी कारण उन्हें बंदी छोड़ कहा गया।"
+    },
+    "pa": {
+      "stem": "‘ਬੰਦੀ ਛੋੜ’ ਦਾ ਖ਼ਿਤਾਬ ਕਿਸ ਸਿੱਖ ਗੁਰੂ ਨੂੰ ਮਿਲਿਆ?",
+      "options": [
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+        "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+        "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ"
+      ],
+      "explanation": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਨੇ ਆਪਣੀ ਰਿਹਾਈ ਵੇਲੇ ਹੋਰ ਕੈਦੀਆਂ ਦੀ ਰਿਹਾਈ ਵੀ ਕਰਵਾਈ। ਇਸੇ ਕਰਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਬੰਦੀ ਛੋੜ ਕਿਹਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-115"
+    ],
+    "aliases": [
+      "GAP-115"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which festival falls on the tenth lunar day following the nine nights of Navratri?",
+      "options": [
+        "Holi",
+        "Dussehra",
+        "Vaisakhi",
+        "Diwali"
+      ],
+      "explanation": "Dussehra follows Navratri. Burning an effigy of Ravana is a familiar observance."
+    },
+    "hi": {
+      "stem": "नौ नवरात्रों के बाद दशमी को कौन-सा त्योहार आता है?",
+      "options": [
+        "होली",
+        "दशहरा",
+        "बैसाखी",
+        "दीवाली"
+      ],
+      "explanation": "नवरात्रों के बाद दशमी को दशहरा मनाते हैं। इस दिन रावण का पुतला जलाने की परंपरा है।"
+    },
+    "pa": {
+      "stem": "ਨੌਂ ਨਰਾਤਿਆਂ ਤੋਂ ਬਾਅਦ ਦਸਵੀਂ ਤਿੱਥ ਨੂੰ ਕਿਹੜਾ ਤਿਉਹਾਰ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਹੋਲੀ",
+        "ਦੁਸਹਿਰਾ",
+        "ਵਿਸਾਖੀ",
+        "ਦੀਵਾਲੀ"
+      ],
+      "explanation": "ਨਰਾਤਿਆਂ ਮਗਰੋਂ ਦਸਵੀਂ ਤਿੱਥ ਨੂੰ ਦੁਸਹਿਰਾ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਿਨ ਰਾਵਣ ਦਾ ਪੁਤਲਾ ਸਾੜਨ ਦਾ ਰਿਵਾਜ ਹੈ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-116"
+    ],
+    "aliases": [
+      "GAP-116"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which festival is linked to the story of Prahlad and Holika?",
+      "options": [
+        "Diwali",
+        "Lohri",
+        "Holi",
+        "Dussehra"
+      ],
+      "explanation": "The story is recalled during Holika Dahan on the eve of Holi."
+    },
+    "hi": {
+      "stem": "प्रह्लाद और होलिका की कथा किस त्योहार से जुड़ी है?",
+      "options": [
+        "दीवाली",
+        "लोहड़ी",
+        "होली",
+        "दशहरा"
+      ],
+      "explanation": "होली से पहले की रात होलिका दहन की परंपरा इसी कथा से जुड़ी है।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਹਿਲਾਦ ਅਤੇ ਹੋਲਿਕਾ ਦੀ ਲੋਕਪ੍ਰਚਲਿਤ ਕਥਾ ਕਿਹੜੇ ਤਿਉਹਾਰ ਨਾਲ ਸਬੰਧਤ ਹੈ?",
+      "options": [
+        "ਦੀਵਾਲੀ",
+        "ਲੋਹੜੀ",
+        "ਹੋਲੀ",
+        "ਦੁਸਹਿਰਾ"
+      ],
+      "explanation": "ਹੋਲੀ ਤੋਂ ਪਹਿਲੀ ਰਾਤ ਹੋਲਿਕਾ ਦਹਿਨ ਦੀ ਰਸਮ ਇਸ ਕਥਾ ਨਾਲ ਜੁੜੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-119"
+    ],
+    "aliases": [
+      "GAP-119"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In some Punjabi villages, which special form of giddha marked the last day of Teeyan?",
+      "options": [
+        "Ballho",
+        "Jhummar",
+        "Sammi",
+        "Luddi"
+      ],
+      "explanation": "Ballho was performed when the women gathered for the close of Teeyan."
+    },
+    "hi": {
+      "stem": "पंजाब के कुछ गाँवों में तीयाँ के अंतिम दिन किए जाने वाले खास गिद्धे को क्या कहते हैं?",
+      "options": [
+        "बल्ल्हो",
+        "झूमर",
+        "सम्मी",
+        "लुड्डी"
+      ],
+      "explanation": "बल्ल्हो गिद्धे का एक रूप है जिसे तीयाँ की समाप्ति पर किया जाता था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕੁਝ ਪਿੰਡਾਂ ਵਿੱਚ ਤੀਆਂ ਦੇ ਆਖ਼ਰੀ ਦਿਨ ਪਾਏ ਜਾਂਦੇ ਖ਼ਾਸ ਗਿੱਧੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬੱਲ੍ਹੋ",
+        "ਝੂਮਰ",
+        "ਸੰਮੀ",
+        "ਲੁੱਡੀ"
+      ],
+      "explanation": "ਬੱਲ੍ਹੋ ਤੀਆਂ ਦੇ ਗਿੱਧੇ ਦਾ ਇੱਕ ਰੂਪ ਹੈ। ਇਹ ਤੀਆਂ ਵਿਛੜਨ ਵਾਲੇ ਦਿਨ ਪਾਇਆ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-121"
+    ],
+    "aliases": [
+      "GAP-121"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which relationship does the traditional tying of a rakhri celebrate?",
+      "options": [
+        "Maternal aunt and niece",
+        "Paternal aunt and niece",
+        "Maternal uncle and nephew",
+        "Sister and brother"
+      ],
+      "explanation": "A sister traditionally ties a rakhri around her brother’s wrist."
+    },
+    "hi": {
+      "stem": "राखी बाँधने की परंपरा मुख्य रूप से किस रिश्ते से जुड़ी है?",
+      "options": [
+        "मौसी और भानजी",
+        "बुआ और भतीजी",
+        "मामा और भानजा",
+        "बहन और भाई"
+      ],
+      "explanation": "रक्षाबंधन पर बहन अपने भाई की कलाई पर राखी बाँधती है।"
+    },
+    "pa": {
+      "stem": "ਰੱਖੜੀ ਬੰਨ੍ਹਣ ਦੀ ਰਵਾਇਤ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਰਿਸ਼ਤੇ ਨਾਲ ਸਬੰਧਤ ਹੈ?",
+      "options": [
+        "ਮਾਸੀ ਅਤੇ ਭਾਣਜੀ",
+        "ਭੂਆ ਅਤੇ ਭਤੀਜੀ",
+        "ਮਾਮਾ ਅਤੇ ਭਾਣਜਾ",
+        "ਭੈਣ ਅਤੇ ਭਰਾ"
+      ],
+      "explanation": "ਰੱਖੜੀ ਵਾਲੇ ਦਿਨ ਭੈਣ ਆਪਣੇ ਭਰਾ ਦੇ ਗੁੱਟ ਉੱਤੇ ਰੱਖੜੀ ਬੰਨ੍ਹਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-123"
+    ],
+    "aliases": [
+      "GAP-123"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is the traditional staging of the story of Rama before Dussehra called?",
+      "options": [
+        "Raslila",
+        "Ramlila",
+        "Naqalan",
+        "Bhagat"
+      ],
+      "explanation": "Ramlila presents episodes from the life of Rama as a play."
+    },
+    "hi": {
+      "stem": "दशहरे से पहले रामकथा के नाट्य मंचन को क्या कहते हैं?",
+      "options": [
+        "रासलीला",
+        "रामलीला",
+        "नकलें",
+        "भगत"
+      ],
+      "explanation": "रामलीला में श्रीराम के जीवन की घटनाओं का मंचन होता है।"
+    },
+    "pa": {
+      "stem": "ਦੁਸਹਿਰੇ ਤੋਂ ਪਹਿਲਾਂ ਰਾਮ ਕਥਾ ਨੂੰ ਮੰਚ ਉੱਤੇ ਨਾਟਕ ਦੇ ਰੂਪ ਵਿੱਚ ਪੇਸ਼ ਕਰਨ ਦੀ ਰਵਾਇਤ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਰਾਸਲੀਲ੍ਹਾ",
+        "ਰਾਮਲੀਲ੍ਹਾ",
+        "ਨਕਲਾਂ",
+        "ਭਗਤ"
+      ],
+      "explanation": "ਰਾਮਲੀਲ੍ਹਾ ਵਿੱਚ ਸ੍ਰੀ ਰਾਮ ਦੇ ਜੀਵਨ ਦੀਆਂ ਘਟਨਾਵਾਂ ਮੰਚ ਉੱਤੇ ਵਿਖਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-124"
+    ],
+    "aliases": [
+      "GAP-124"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "To whom is water traditionally offered before breaking the Karva Chauth fast?",
+      "options": [
+        "The rising sun",
+        "The setting sun",
+        "The moon",
+        "The Pole Star"
+      ],
+      "explanation": "After moonrise, water from a karva is offered to the moon before the fast ends."
+    },
+    "hi": {
+      "stem": "करवा चौथ का व्रत परंपरागत रूप से किसे अर्घ्य देकर खोला जाता है?",
+      "options": [
+        "उगते सूर्य को",
+        "डूबते सूर्य को",
+        "चंद्रमा को",
+        "ध्रुव तारे को"
+      ],
+      "explanation": "चाँद निकलने पर करवे के जल से चंद्रमा को अर्घ्य दिया जाता है और फिर व्रत खोला जाता है।"
+    },
+    "pa": {
+      "stem": "ਕਰਵਾ ਚੌਥ ਦਾ ਵਰਤ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕਿਸ ਨੂੰ ਅਰਘ ਦੇ ਕੇ ਖੋਲ੍ਹਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਚੜ੍ਹਦੇ ਸੂਰਜ ਨੂੰ",
+        "ਡੁੱਬਦੇ ਸੂਰਜ ਨੂੰ",
+        "ਚੰਦਰਮਾ ਨੂੰ",
+        "ਧਰੂ ਤਾਰੇ ਨੂੰ"
+      ],
+      "explanation": "ਚੰਦ ਚੜ੍ਹਨ ਮਗਰੋਂ ਕਰਵੇ ਦੇ ਪਾਣੀ ਨਾਲ ਚੰਦ ਨੂੰ ਅਰਘ ਦੇ ਕੇ ਵਰਤ ਖੋਲ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-126"
+    ],
+    "aliases": [
+      "GAP-126"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which Punjabi months do the two main Navratri observances begin?",
+      "options": [
+        "Chet and Assu",
+        "Sawan and Magh",
+        "Jeth and Maghar",
+        "Vaisakh and Kattak"
+      ],
+      "explanation": "The two observances begin on the first lunar day of Chet and Assu respectively."
+    },
+    "hi": {
+      "stem": "पंजाब में दो मुख्य नवरात्र किन देसी महीनों में शुरू होते हैं?",
+      "options": [
+        "चैत और अस्सू",
+        "सावन और माघ",
+        "जेठ और मघहर",
+        "बैसाख और कार्तिक"
+      ],
+      "explanation": "एक नवरात्र चैत की प्रतिपदा से और दूसरा अस्सू की प्रतिपदा से शुरू होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸਾਲ ਦੇ ਦੋ ਮੁੱਖ ਨਰਾਤੇ ਕਿਹੜੇ ਦੇਸੀ ਮਹੀਨਿਆਂ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ?",
+      "options": [
+        "ਚੇਤ ਅਤੇ ਅੱਸੂ",
+        "ਸਾਉਣ ਅਤੇ ਮਾਘ",
+        "ਜੇਠ ਅਤੇ ਮੱਘਰ",
+        "ਵਿਸਾਖ ਅਤੇ ਕੱਤਕ"
+      ],
+      "explanation": "ਇੱਕ ਵਾਰ ਨਰਾਤੇ ਚੇਤ ਦੀ ਏਕਮ ਤੋਂ ਅਤੇ ਦੂਜੀ ਵਾਰ ਅੱਸੂ ਦੀ ਏਕਮ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 174,
+    "ql": 164,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-133"
+    ],
+    "aliases": [
+      "GAP-133"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city celebrates the arrival of Baba Sheikh Farid with an annual festival?",
+      "options": [
+        "Jagraon",
+        "Bathinda",
+        "Patiala",
+        "Faridkot"
+      ],
+      "explanation": "The Faridkot celebrations include prayers at Gurdwara Tilla Baba Farid."
+    },
+    "hi": {
+      "stem": "बाबा शेख फरीद का आगमन पर्व पंजाब के किस शहर में मनाया जाता है?",
+      "options": [
+        "जगराओं",
+        "बठिंडा",
+        "पटियाला",
+        "फरीदकोट"
+      ],
+      "explanation": "फरीदकोट में इस अवसर पर गुरुद्वारा टिल्ला बाबा फरीद में पाठ और अरदास होती है।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਸ਼ੇਖ਼ ਫ਼ਰੀਦ ਦਾ ਆਗਮਨ ਪੁਰਬ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਜਗਰਾਉਂ",
+        "ਬਠਿੰਡਾ",
+        "ਪਟਿਆਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ ਆਗਮਨ ਪੁਰਬ ਦੇ ਸਮਾਗਮਾਂ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਟਿੱਲਾ ਬਾਬਾ ਫ਼ਰੀਦ ਵਿਖੇ ਪਾਠ ਅਤੇ ਅਰਦਾਸ ਹੁੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 176,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-135"
+    ],
+    "aliases": [
+      "GAP-135"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where in Gurdaspur district is the Shivratri fair at Mahakaleshwar Temple held?",
+      "options": [
+        "Dinanagar",
+        "Kalanaur",
+        "Batala",
+        "Qadian"
+      ],
+      "explanation": "The temple in Kalanaur hosts this annual Shivratri gathering."
+    },
+    "hi": {
+      "stem": "गुरदासपुर जिले में महाकालेश्वर मंदिर का शिवरात्रि मेला कहाँ लगता है?",
+      "options": [
+        "दीनानगर",
+        "कलानौर",
+        "बटाला",
+        "कादियाँ"
+      ],
+      "explanation": "कलानौर के महाकालेश्वर मंदिर में शिवरात्रि का वार्षिक मेला लगता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਦਰ ਦਾ ਸ਼ਿਵਰਾਤਰੀ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?",
+      "options": [
+        "ਦੀਨਾਨਗਰ",
+        "ਕਲਾਨੌਰ",
+        "ਬਟਾਲਾ",
+        "ਕਾਦੀਆਂ"
+      ],
+      "explanation": "ਕਲਾਨੌਰ ਦੇ ਮਹਾਕਾਲੇਸ਼ਵਰ ਮੰਦਰ ਵਿੱਚ ਸ਼ਿਵਰਾਤਰੀ ਮੌਕੇ ਸਾਲਾਨਾ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 180,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-139"
+    ],
+    "aliases": [
+      "GAP-139"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which city’s heritage fair uses a specially created village called Jaipalgarh?",
+      "options": [
+        "Ludhiana",
+        "Faridkot",
+        "Bathinda",
+        "Patiala"
+      ],
+      "explanation": "Bathinda’s heritage fair recreates traditional village life and folk arts at Jaipalgarh."
+    },
+    "hi": {
+      "stem": "जयपालगढ़ गाँव में लगने वाला विरासती मेला किस शहर से जुड़ा है?",
+      "options": [
+        "लुधियाना",
+        "फरीदकोट",
+        "बठिंडा",
+        "पटियाला"
+      ],
+      "explanation": "बठिंडा के विरासती मेले के लिए बनाए गए जयपालगढ़ गाँव में पुरानी लोककलाओं और रीति-रिवाजों की झलक मिलती है।"
+    },
+    "pa": {
+      "stem": "ਜੈਪਾਲਗੜ੍ਹ ਪਿੰਡ ਵਿੱਚ ਲੱਗਣ ਵਾਲਾ ਵਿਰਾਸਤੀ ਮੇਲਾ ਕਿਸ ਸ਼ਹਿਰ ਨਾਲ ਸਬੰਧਤ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਬਠਿੰਡਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਬਠਿੰਡੇ ਦੇ ਵਿਰਾਸਤੀ ਮੇਲੇ ਲਈ ਬਣਾਏ ਜੈਪਾਲਗੜ੍ਹ ਪਿੰਡ ਵਿੱਚ ਪੁਰਾਣੀਆਂ ਲੋਕ ਕਲਾਵਾਂ ਅਤੇ ਰਸਮਾਂ ਦੀ ਝਲਕ ਵਿਖਾਈ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 185,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-144"
+    ],
+    "aliases": [
+      "GAP-144"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which race featured at the 2026 Kila Raipur Rural Olympics?",
+      "options": [
+        "Bullock cart race",
+        "Boat race",
+        "Camel cart race",
+        "Horse carriage race"
+      ],
+      "explanation": "The 2026 programme included bullock cart races alongside hockey, kabaddi and athletics."
+    },
+    "hi": {
+      "stem": "किला रायपुर के ग्रामीण ओलंपिक में वर्ष 2026 में कौन-सी दौड़ हुई?",
+      "options": [
+        "बैलगाड़ियों की",
+        "नावों की",
+        "ऊँटगाड़ियों की",
+        "ताँगों की"
+      ],
+      "explanation": "वर्ष 2026 के खेल मेले में बैलगाड़ी दौड़ के साथ हॉकी, कबड्डी और एथलेटिक्स भी शामिल थे।"
+    },
+    "pa": {
+      "stem": "ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਦੀਆਂ ਪੇਂਡੂ ਓਲੰਪਿਕ ਖੇਡਾਂ ਵਿੱਚ ਸਾਲ 2026 ਦੌਰਾਨ ਕਿਹੜੀਆਂ ਦੌੜਾਂ ਕਰਵਾਈਆਂ ਗਈਆਂ?",
+      "options": [
+        "ਬਲਦ ਗੱਡੀਆਂ ਦੀਆਂ",
+        "ਕਿਸ਼ਤੀਆਂ ਦੀਆਂ",
+        "ਊਠ ਗੱਡੀਆਂ ਦੀਆਂ",
+        "ਟਾਂਗਿਆਂ ਦੀਆਂ"
+      ],
+      "explanation": "ਸਾਲ 2026 ਦੇ ਖੇਡ ਮੇਲੇ ਵਿੱਚ ਬਲਦ ਗੱਡੀਆਂ ਦੀਆਂ ਦੌੜਾਂ ਦੇ ਨਾਲ ਹਾਕੀ, ਕਬੱਡੀ ਅਤੇ ਅਥਲੈਟਿਕਸ ਦੇ ਮੁਕਾਬਲੇ ਵੀ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 187,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-146"
+    ],
+    "aliases": [
+      "GAP-146"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "When did Punjab Agricultural University begin organising Kisan Melas?",
+      "options": [
+        "1977",
+        "1967",
+        "1962",
+        "1972"
+      ],
+      "explanation": "The university started these fairs in Ludhiana in 1967 to demonstrate agricultural practices in the field."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय ने किसान मेलों की शुरुआत किस वर्ष की?",
+      "options": [
+        "1977",
+        "1967",
+        "1962",
+        "1972"
+      ],
+      "explanation": "लुधियाना में विश्वविद्यालय ने 1967 में किसान मेले शुरू किए। इनमें खेतों में नई तकनीकों का प्रदर्शन होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਨੇ ਕਿਸਾਨ ਮੇਲੇ ਲਾਉਣ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਹੜੇ ਸਾਲ ਕੀਤੀ?",
+      "options": [
+        "1977",
+        "1967",
+        "1962",
+        "1972"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਵਿਖੇ ਯੂਨੀਵਰਸਿਟੀ ਨੇ 1967 ਵਿੱਚ ਕਿਸਾਨ ਮੇਲਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ ਕੀਤੀ। ਇਨ੍ਹਾਂ ਵਿੱਚ ਖੇਤੀ ਦੇ ਨਵੇਂ ਤਰੀਕੇ ਖੇਤਾਂ ਵਿੱਚ ਵਿਖਾਏ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 188,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-147"
+    ],
+    "aliases": [
+      "GAP-147"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which months does Punjab Agricultural University usually hold its two main Kisan Melas in Ludhiana?",
+      "options": [
+        "April and October",
+        "June and December",
+        "January and July",
+        "March and September"
+      ],
+      "explanation": "The March and September fairs combine field demonstrations with agricultural exhibitions."
+    },
+    "hi": {
+      "stem": "लुधियाना में पंजाब कृषि विश्वविद्यालय के दो प्रमुख किसान मेले सामान्यतः किन महीनों में लगते हैं?",
+      "options": [
+        "अप्रैल और अक्टूबर",
+        "जून और दिसंबर",
+        "जनवरी और जुलाई",
+        "मार्च और सितंबर"
+      ],
+      "explanation": "लुधियाना में ये मेले आम तौर पर मार्च और सितंबर में लगते हैं। इनमें कृषि उपकरणों की प्रदर्शनी भी होती है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਵਿੱਚ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਦੋ ਮੁੱਖ ਕਿਸਾਨ ਮੇਲੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਲੱਗਦੇ ਹਨ?",
+      "options": [
+        "ਅਪਰੈਲ ਅਤੇ ਅਕਤੂਬਰ",
+        "ਜੂਨ ਅਤੇ ਦਸੰਬਰ",
+        "ਜਨਵਰੀ ਅਤੇ ਜੁਲਾਈ",
+        "ਮਾਰਚ ਅਤੇ ਸਤੰਬਰ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਦੇ ਕਿਸਾਨ ਮੇਲੇ ਆਮ ਤੌਰ ਉੱਤੇ ਮਾਰਚ ਅਤੇ ਸਤੰਬਰ ਵਿੱਚ ਲੱਗਦੇ ਹਨ। ਇੱਥੇ ਖੇਤੀ ਮਸ਼ੀਨਰੀ ਦੀ ਪ੍ਰਦਰਸ਼ਨੀ ਵੀ ਲਾਈ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 189,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-148"
+    ],
+    "aliases": [
+      "GAP-148"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What is the annual gathering on the death anniversary of the Sufi saint at Rauza Sharif in Sirhind called?",
+      "options": [
+        "Nagar Kirtan",
+        "Agman Purab",
+        "Urs",
+        "Jor Mela"
+      ],
+      "explanation": "An Urs marks the death anniversary of a Sufi saint at the shrine."
+    },
+    "hi": {
+      "stem": "सरहिंद के रोजा शरीफ में सूफी संत की बरसी पर लगने वाला वार्षिक मेला क्या कहलाता है?",
+      "options": [
+        "नगर कीर्तन",
+        "आगमन पर्व",
+        "उर्स",
+        "जोड़ मेला"
+      ],
+      "explanation": "सूफी संत की बरसी पर दरगाह में होने वाले सालाना आयोजन को उर्स कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੇ ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਵਿਖੇ ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਬਰਸੀ ਮੌਕੇ ਲੱਗਣ ਵਾਲੇ ਸਾਲਾਨਾ ਮੇਲੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਨਗਰ ਕੀਰਤਨ",
+        "ਆਗਮਨ ਪੁਰਬ",
+        "ਉਰਸ",
+        "ਜੋੜ ਮੇਲਾ"
+      ],
+      "explanation": "ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਬਰਸੀ ਮੌਕੇ ਦਰਗਾਹ ਉੱਤੇ ਹੋਣ ਵਾਲਾ ਸਾਲਾਨਾ ਇਕੱਠ ਉਰਸ ਅਖਵਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 191,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1111"
+    ],
+    "aliases": [
+      "GAP-1111"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which temple on the Bathinda–Mansa road hosts two annual fairs in honour of Mata Jawala Ji?",
+      "options": [
+        "Maisar Khana",
+        "Durgiana",
+        "Devi Talab",
+        "Shri Kali Devi"
+      ],
+      "explanation": "The Maisar Khana shrine lies on the road to Mansa. Devotees gather there twice a year."
+    },
+    "hi": {
+      "stem": "बठिंडा–मानसा मार्ग पर किस मंदिर में माता ज्वाला जी के सम्मान में साल में दो मेले लगते हैं?",
+      "options": [
+        "मैसर खाना",
+        "दुर्गियाना",
+        "देवी तालाब",
+        "श्री काली देवी"
+      ],
+      "explanation": "मैसर खाना मंदिर बठिंडा से मानसा जाने वाले रास्ते पर है। यहाँ साल में दो बार श्रद्धालु मेले में जुटते हैं।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ–ਮਾਨਸਾ ਸੜਕ ਉੱਤੇ ਕਿਹੜੇ ਮੰਦਰ ਵਿੱਚ ਮਾਤਾ ਜਵਾਲਾ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਸਾਲ ਵਿੱਚ ਦੋ ਮੇਲੇ ਲੱਗਦੇ ਹਨ?",
+      "options": [
+        "ਮਾਈਸਰਖਾਨਾ",
+        "ਦੁਰਗਿਆਣਾ",
+        "ਦੇਵੀ ਤਲਾਬ",
+        "ਸ੍ਰੀ ਕਾਲੀ ਦੇਵੀ"
+      ],
+      "explanation": "ਮਾਈਸਰਖਾਨਾ ਮੰਦਰ ਬਠਿੰਡਾ ਤੋਂ ਮਾਨਸਾ ਜਾਂਦੇ ਰਾਹ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਸਾਲ ਵਿੱਚ ਦੋ ਵਾਰ ਸ਼ਰਧਾਲੂ ਮੇਲੇ ਵਿੱਚ ਜੁੜਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 165,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-162-R06"
+    ],
+    "aliases": [
+      "QL-162-R06"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Hindu temple of Amritsar stands in a sarovar and resembles the Golden Temple?",
+      "options": [
+        "Ram Tirath Temple",
+        "Durgiana Temple",
+        "Kali Devi Temple",
+        "Devi Talab Temple"
+      ],
+      "explanation": "The Durgiana Temple, also called Lakshmi Narayan Temple, was rebuilt in the 1920s on a plan like that of Sri Harmandir Sahib."
+    },
+    "hi": {
+      "stem": "अमृतसर का कौन-सा हिंदू मंदिर सरोवर के बीच है और स्वर्ण मंदिर जैसा दिखता है?",
+      "options": [
+        "राम तीर्थ मंदिर",
+        "दुर्गियाना मंदिर",
+        "काली देवी मंदिर",
+        "देवी तालाब मंदिर"
+      ],
+      "explanation": "लक्ष्मी नारायण मंदिर भी कहलाने वाला दुर्गियाना मंदिर 1920 के दशक में श्री हरिमंदिर साहिब जैसी योजना पर फिर से बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਕਿਹੜਾ ਹਿੰਦੂ ਮੰਦਰ ਸਰੋਵਰ ਦੇ ਵਿਚਕਾਰ ਹੈ ਅਤੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਰਗਾ ਦਿਸਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਮ ਤੀਰਥ ਮੰਦਰ",
+        "ਦੁਰਗਿਆਣਾ ਮੰਦਰ",
+        "ਕਾਲੀ ਦੇਵੀ ਮੰਦਰ",
+        "ਦੇਵੀ ਤਲਾਬ ਮੰਦਰ"
+      ],
+      "explanation": "ਲਕਸ਼ਮੀ ਨਾਰਾਇਣ ਮੰਦਰ ਵੀ ਕਹੇ ਜਾਂਦੇ ਦੁਰਗਿਆਣਾ ਮੰਦਰ ਨੂੰ 1920 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਰਗੇ ਨਕਸ਼ੇ ਉੱਤੇ ਮੁੜ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 165,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-165-R01"
+    ],
+    "aliases": [
+      "QL-165-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Sri Harmandir Sahib is located in which city?",
+      "options": [
+        "Patiala",
+        "Ludhiana",
+        "Jalandhar",
+        "Amritsar"
+      ],
+      "explanation": "Sri Harmandir Sahib is located in Amritsar. It is one of the city's central religious and heritage landmarks."
+    },
+    "hi": {
+      "stem": "श्री हरमंदिर साहिब किस नगर में स्थित है?",
+      "options": [
+        "पटियाला",
+        "लुधियाना",
+        "जालंधर",
+        "अमृतसर"
+      ],
+      "explanation": "श्री हरमंदिर साहिब अमृतसर में स्थित है। यह नगर का प्रमुख धार्मिक और विरासत स्थल है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਸ਼ਹਿਰ ਦਾ ਮੁੱਖ ਧਾਰਮਿਕ ਅਤੇ ਵਿਰਾਸਤੀ ਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 165,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-165-R02"
+    ],
+    "aliases": [
+      "QL-165-R02"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which city is Jallianwala Bagh located?",
+      "options": [
+        "Amritsar",
+        "Anandpur Sahib",
+        "Fatehgarh Sahib",
+        "Muktsar"
+      ],
+      "explanation": "Jallianwala Bagh is a memorial site in Amritsar. It commemorates the events of 13 April 1919."
+    },
+    "hi": {
+      "stem": "जलियांवाला बाग कहाँ स्थित है?",
+      "options": [
+        "अमृतसर",
+        "आनंदपुर साहिब",
+        "फतेहगढ़ साहिब",
+        "मुक्तसर"
+      ],
+      "explanation": "जलियांवाला बाग अमृतसर में स्थित एक स्मारक स्थल है। यह 13 अप्रैल 1919 की घटनाओं की स्मृति को सुरक्षित रखता है।"
+    },
+    "pa": {
+      "stem": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਕਿੱਥੇ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਮੁਕਤਸਰ"
+      ],
+      "explanation": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸਥਿਤ ਇੱਕ ਯਾਦਗਾਰੀ ਸਥਾਨ ਹੈ। ਇਹ 13 ਅਪਰੈਲ 1919 ਦੀਆਂ ਘਟਨਾਵਾਂ ਦੀ ਯਾਦ ਸੰਭਾਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-165-R03"
+    ],
+    "aliases": [
+      "QL-165-R03"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Gobindgarh Fort is located in which Punjab city?",
+      "options": [
+        "Bathinda",
+        "Kapurthala",
+        "Amritsar",
+        "Patiala"
+      ],
+      "explanation": "Gobindgarh Fort stands in Amritsar. It became an important fortified site during the Sikh Empire period."
+    },
+    "hi": {
+      "stem": "गोबिंदगढ़ किला पंजाब के किस नगर में स्थित है?",
+      "options": [
+        "बठिंडा",
+        "कपूरथला",
+        "अमृतसर",
+        "पटियाला"
+      ],
+      "explanation": "गोबिंदगढ़ किला अमृतसर में स्थित है। सिख साम्राज्य के समय यह एक महत्वपूर्ण किलेबंद स्थल बना।"
+    },
+    "pa": {
+      "stem": "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਸਿੱਖ ਸਾਮਰਾਜ ਦੇ ਸਮੇਂ ਇਹ ਇੱਕ ਅਹਿਮ ਕਿਲਾਬੰਦ ਸਥਾਨ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-165-R04"
+    ],
+    "aliases": [
+      "QL-165-R04"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who strengthened Gobindgarh Fort on modern lines?",
+      "options": [
+        "Baba Ala Singh",
+        "Jassa Singh Ahluwalia",
+        "Maharaja Narinder Singh",
+        "Maharaja Ranjit Singh"
+      ],
+      "explanation": "Maharaja Ranjit Singh strengthened Gobindgarh Fort on modern lines. The fort formed part of the defence of Amritsar during his rule."
+    },
+    "hi": {
+      "stem": "गोबिंदगढ़ किले को आधुनिक ढंग से किसने मजबूत कराया?",
+      "options": [
+        "बाबा आला सिंह",
+        "जस्सा सिंह अहलूवालिया",
+        "महाराजा नरेंद्र सिंह",
+        "महाराजा रणजीत सिंह"
+      ],
+      "explanation": "महाराजा रणजीत सिंह ने गोबिंदगढ़ किले को आधुनिक ढंग से मजबूत कराया। उनके शासन में यह अमृतसर की रक्षा व्यवस्था का महत्वपूर्ण हिस्सा था।"
+    },
+    "pa": {
+      "stem": "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹੇ ਨੂੰ ਆਧੁਨਿਕ ਢੰਗ ਨਾਲ ਕਿਸ ਨੇ ਮਜ਼ਬੂਤ ਕਰਵਾਇਆ?",
+      "options": [
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਮਹਾਰਾਜਾ ਨਰਿੰਦਰ ਸਿੰਘ",
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹੇ ਨੂੰ ਆਧੁਨਿਕ ਢੰਗ ਨਾਲ ਮਜ਼ਬੂਤ ਕਰਵਾਇਆ। ਉਨ੍ਹਾਂ ਦੇ ਰਾਜ ਵਿੱਚ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਰੱਖਿਆ ਵਿਵਸਥਾ ਦਾ ਅਹਿਮ ਹਿੱਸਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-165-R05"
+    ],
+    "aliases": [
+      "QL-165-R05"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Ram Tirath near Amritsar is identified with which ancient literary tradition?",
+      "options": [
+        "Heer and Waris Shah",
+        "Ramayana and Valmiki",
+        "Sassi-Punnu and Hashim Shah",
+        "Mahabharata and Ved Vyasa"
+      ],
+      "explanation": "Ram Tirath lies west of Amritsar and is identified with the Valmiki and Ramayana tradition. It is an important religious and heritage site of the district."
+    },
+    "hi": {
+      "stem": "अमृतसर के निकट राम तीर्थ किस प्राचीन साहित्यिक परंपरा से जुड़ा है?",
+      "options": [
+        "हीर और वारिस शाह",
+        "रामायण और वाल्मीकि",
+        "सस्सी-पुन्नू और हाशिम शाह",
+        "महाभारत और वेद व्यास"
+      ],
+      "explanation": "राम तीर्थ अमृतसर के पश्चिम में स्थित है और वाल्मीकि तथा रामायण परंपरा से जुड़ा है। यह जिले का महत्वपूर्ण धार्मिक और विरासत स्थल है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਨੇੜੇ ਰਾਮ ਤੀਰਥ ਕਿਹੜੀ ਪੁਰਾਤਨ ਸਾਹਿਤਕ ਪਰੰਪਰਾ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+      "options": [
+        "ਹੀਰ ਅਤੇ ਵਾਰਿਸ ਸ਼ਾਹ",
+        "ਰਾਮਾਇਣ ਅਤੇ ਵਾਲਮੀਕਿ",
+        "ਸੱਸੀ-ਪੁੰਨੂੰ ਅਤੇ ਹਾਸ਼ਮ ਸ਼ਾਹ",
+        "ਮਹਾਭਾਰਤ ਅਤੇ ਵੇਦ ਵਿਆਸ"
+      ],
+      "explanation": "ਰਾਮ ਤੀਰਥ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਪੱਛਮ ਵੱਲ ਸਥਿਤ ਹੈ ਅਤੇ ਵਾਲਮੀਕਿ ਅਤੇ ਰਾਮਾਇਣ ਪਰੰਪਰਾ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਇਹ ਜ਼ਿਲ੍ਹੇ ਦਾ ਅਹਿਮ ਧਾਰਮਿਕ ਅਤੇ ਵਿਰਾਸਤੀ ਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 165,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-165-R06"
+    ],
+    "aliases": [
+      "QL-165-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which city is the Punjab State War Heroes' Memorial and Museum?",
+      "options": [
+        "Amritsar",
+        "Jalandhar",
+        "Pathankot",
+        "Ferozepur"
+      ],
+      "explanation": "The memorial on the Attari road opened in 2016 and has a tall steel sword at its centre."
+    },
+    "hi": {
+      "stem": "पंजाब राज्य युद्ध नायक स्मारक और संग्रहालय किस शहर में है?",
+      "options": [
+        "अमृतसर",
+        "जालंधर",
+        "पठानकोट",
+        "फिरोजपुर"
+      ],
+      "explanation": "अटारी मार्ग पर बना यह स्मारक 2016 में खुला और इसके केंद्र में इस्पात की ऊँची तलवार है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਨਾਇਕ ਯਾਦਗਾਰ ਅਤੇ ਅਜਾਇਬ ਘਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਅਟਾਰੀ ਸੜਕ ਉੱਤੇ ਬਣੀ ਇਹ ਯਾਦਗਾਰ 2016 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਅਤੇ ਇਸ ਦੇ ਵਿਚਕਾਰ ਸਟੀਲ ਦੀ ਉੱਚੀ ਤਲਵਾਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 165,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R04"
+    ],
+    "aliases": [
+      "QL-167-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Pul Kanjri, a heritage site near the Attari border, is linked with which ruler?",
+      "options": [
+        "Emperor Jahangir",
+        "Sher Shah Suri",
+        "Maharaja Ranjit Singh",
+        "Baba Ala Singh"
+      ],
+      "explanation": "Ranjit Singh had a small bridge, a tank and a baradari built here, where he rested on his way between Lahore and Amritsar."
+    },
+    "hi": {
+      "stem": "अटारी सीमा के निकट स्थित धरोहर स्थल पुल कंजरी किस शासक से जुड़ा है?",
+      "options": [
+        "सम्राट जहाँगीर",
+        "शेरशाह सूरी",
+        "महाराजा रणजीत सिंह",
+        "बाबा आला सिंह"
+      ],
+      "explanation": "रणजीत सिंह ने यहाँ छोटा पुल, सरोवर और बारादरी बनवाई, जहाँ वे लाहौर और अमृतसर के बीच यात्रा में ठहरते थे।"
+    },
+    "pa": {
+      "stem": "ਅਟਾਰੀ ਸਰਹੱਦ ਦੇ ਨੇੜੇ ਵਿਰਾਸਤੀ ਥਾਂ ਪੁਲ ਕੰਜਰੀ ਕਿਸ ਹਾਕਮ ਨਾਲ ਜੁੜੀ ਹੈ?",
+      "options": [
+        "ਬਾਦਸ਼ਾਹ ਜਹਾਂਗੀਰ",
+        "ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ",
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਇੱਥੇ ਛੋਟਾ ਪੁਲ, ਸਰੋਵਰ ਅਤੇ ਬਾਰਾਂਦਰੀ ਬਣਵਾਈ, ਜਿੱਥੇ ਉਹ ਲਾਹੌਰ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਵਿਚਕਾਰ ਸਫ਼ਰ ਸਮੇਂ ਰੁਕਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1299"
+    ],
+    "aliases": [
+      "GAP-1299"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was the original use of the building that became the Maharaja Ranjit Singh Museum in Amritsar in 1977?",
+      "options": [
+        "Royal treasury",
+        "Summer palace",
+        "Royal mint",
+        "Military armoury"
+      ],
+      "explanation": "Ranjit Singh spent summers at this palace in Ram Bagh. The museum displays arms, coins and manuscripts from his time."
+    },
+    "hi": {
+      "stem": "अमृतसर की जिस इमारत को 1977 में महाराजा रणजीत सिंह संग्रहालय बनाया गया, उसका मूल उपयोग क्या था?",
+      "options": [
+        "शाही खजाना",
+        "गर्मियों का महल",
+        "शाही टकसाल",
+        "शस्त्रागार"
+      ],
+      "explanation": "राम बाग का यह महल महाराजा का ग्रीष्म निवास था। संग्रहालय में उनके समय के हथियार, सिक्के और पांडुलिपियाँ रखी हैं।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਜਿਸ ਇਮਾਰਤ ਨੂੰ 1977 ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਅਜਾਇਬ ਘਰ ਬਣਾਇਆ ਗਿਆ, ਉਹ ਪਹਿਲਾਂ ਕਿਸ ਕੰਮ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਸੀ?",
+      "options": [
+        "ਸ਼ਾਹੀ ਖ਼ਜ਼ਾਨੇ ਵਜੋਂ",
+        "ਗਰਮੀਆਂ ਦੀ ਰਿਹਾਇਸ਼ ਵਜੋਂ",
+        "ਸ਼ਾਹੀ ਟਕਸਾਲ ਵਜੋਂ",
+        "ਹਥਿਆਰ ਰੱਖਣ ਲਈ"
+      ],
+      "explanation": "ਰਾਮ ਬਾਗ਼ ਦਾ ਇਹ ਮਹਿਲ ਮਹਾਰਾਜੇ ਦੀ ਗਰਮੀਆਂ ਦੀ ਰਿਹਾਇਸ਼ ਸੀ। ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਸਮੇਂ ਦੇ ਹਥਿਆਰ, ਸਿੱਕੇ ਅਤੇ ਹੱਥਲਿਖਤਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 166,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-166-R01"
+    ],
+    "aliases": [
+      "QL-166-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city grew around the Qila Mubarak founded by Baba Ala Singh?",
+      "options": [
+        "Anandpur Sahib",
+        "Amritsar",
+        "Jalandhar",
+        "Patiala"
+      ],
+      "explanation": "Qila Mubarak forms the historic core of Patiala. The growth of the city developed around this fortified complex."
+    },
+    "hi": {
+      "stem": "बाबा आला सिंह के बनवाए किला मुबारक के आसपास कौन सा शहर विकसित हुआ?",
+      "options": [
+        "आनंदपुर साहिब",
+        "अमृतसर",
+        "जालंधर",
+        "पटियाला"
+      ],
+      "explanation": "किला मुबारक पटियाला के ऐतिहासिक केंद्र का प्रमुख हिस्सा है। नगर का विकास इस किलेबंद परिसर के आसपास हुआ।"
+    },
+    "pa": {
+      "stem": "ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਵੱਲੋਂ ਬਣਵਾਏ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੁਆਲੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਵਸਿਆ?",
+      "options": [
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਪਟਿਆਲਾ ਦੇ ਇਤਿਹਾਸਕ ਕੇਂਦਰ ਦਾ ਮੁੱਖ ਹਿੱਸਾ ਹੈ। ਸ਼ਹਿਰ ਦਾ ਵਿਕਾਸ ਇਸ ਕਿਲਾਬੰਦ ਕੰਪਲੈਕਸ ਦੇ ਆਲੇ ਦੁਆਲੇ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-166-R02"
+    ],
+    "aliases": [
+      "QL-166-R02"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who laid the foundation of Qila Mubarak at Patiala in 1763?",
+      "options": [
+        "Maharaja Ranjit Singh",
+        "Baba Ala Singh",
+        "Jassa Singh Ramgarhia",
+        "Maharaja Narinder Singh"
+      ],
+      "explanation": "Baba Ala Singh laid the foundation of Qila Mubarak in 1763. The fort became the centre around which Patiala developed."
+    },
+    "hi": {
+      "stem": "पटियाला में किला मुबारक की नींव 1763 में किसने रखी?",
+      "options": [
+        "महाराजा रणजीत सिंह",
+        "बाबा आला सिंह",
+        "जस्सा सिंह रामगढ़िया",
+        "महाराजा नरेंद्र सिंह"
+      ],
+      "explanation": "बाबा आला सिंह ने 1763 में किला मुबारक की नींव रखी। बाद में यह पटियाला नगर के विकास का केंद्र बना।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ 1763 ਵਿੱਚ ਕਿਸ ਨੇ ਰੱਖੀ?",
+      "options": [
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਮਹਾਰਾਜਾ ਨਰਿੰਦਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ 1763 ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਪਟਿਆਲਾ ਸ਼ਹਿਰ ਦੇ ਵਿਕਾਸ ਦਾ ਕੇਂਦਰ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 166,
+    "difficulty": "Easy",
+    "sources": [
+      "QL-166-R03"
+    ],
+    "aliases": [
+      "QL-166-R03"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which city houses the Sheesh Mahal built by Maharaja Narinder Singh?",
+      "options": [
+        "Patiala",
+        "Amritsar",
+        "Hoshiarpur",
+        "Bathinda"
+      ],
+      "explanation": "Sheesh Mahal is a major heritage site of Patiala. It stands behind the Moti Bagh Palace complex."
+    },
+    "hi": {
+      "stem": "महाराजा नरिंदर सिंह का बनवाया शीश महल किस शहर में है?",
+      "options": [
+        "पटियाला",
+        "अमृतसर",
+        "होशियारपुर",
+        "बठिंडा"
+      ],
+      "explanation": "शीश महल पटियाला का प्रमुख विरासत स्थल है। यह मोती बाग पैलेस परिसर के पीछे स्थित है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਨਰਿੰਦਰ ਸਿੰਘ ਵੱਲੋਂ ਬਣਵਾਇਆ ਸ਼ੀਸ਼ ਮਹਿਲ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਸ਼ੀਸ਼ ਮਹਿਲ ਪਟਿਆਲਾ ਦਾ ਮੁੱਖ ਵਿਰਾਸਤੀ ਸਥਾਨ ਹੈ। ਇਹ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਕੰਪਲੈਕਸ ਦੇ ਪਿੱਛੇ ਸਥਿਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "QL-166-R04"
+    ],
+    "aliases": [
+      "QL-166-R04"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Sheesh Mahal at Patiala stands behind which palace?",
+      "options": [
+        "Jagatjit Palace",
+        "Qila Mubarak",
+        "Moti Bagh Palace",
+        "Gobindgarh Fort"
+      ],
+      "explanation": "Sheesh Mahal was built behind Moti Bagh Palace at Patiala. The site now houses museum and art collections."
+    },
+    "hi": {
+      "stem": "पटियाला का शीश महल किस महल के पीछे स्थित है?",
+      "options": [
+        "जगतजीत पैलेस",
+        "किला मुबारक",
+        "मोती बाग पैलेस",
+        "गोबिंदगढ़ किला"
+      ],
+      "explanation": "शीश महल पटियाला में मोती बाग पैलेस के पीछे बनाया गया था। आज यहाँ संग्रहालय और कला संग्रह भी हैं।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਦਾ ਸ਼ੀਸ਼ ਮਹਿਲ ਕਿਹੜੇ ਮਹਿਲ ਦੇ ਪਿੱਛੇ ਸਥਿਤ ਹੈ?",
+      "options": [
+        "ਜਗਤਜੀਤ ਪੈਲੇਸ",
+        "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ",
+        "ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ",
+        "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ"
+      ],
+      "explanation": "ਸ਼ੀਸ਼ ਮਹਿਲ ਪਟਿਆਲਾ ਵਿੱਚ ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਦੇ ਪਿੱਛੇ ਬਣਾਇਆ ਗਿਆ ਸੀ। ਅੱਜ ਇੱਥੇ ਅਜਾਇਬਘਰ ਅਤੇ ਕਲਾ ਸੰਗ੍ਰਹਿ ਵੀ ਹਨ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R02"
+    ],
+    "aliases": [
+      "QL-167-R02"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Maharaja built the Kali Devi Temple at Patiala?",
+      "options": [
+        "Karam Singh",
+        "Narinder Singh",
+        "Yadavindra Singh",
+        "Bhupinder Singh"
+      ],
+      "explanation": "Maharaja Bhupinder Singh had the temple built in 1936 and brought the idol of the goddess from Bengal."
+    },
+    "hi": {
+      "stem": "पटियाला का काली देवी मंदिर किस महाराजा ने बनवाया?",
+      "options": [
+        "करम सिंह",
+        "नरिंदर सिंह",
+        "यादविंदर सिंह",
+        "भूपिंदर सिंह"
+      ],
+      "explanation": "महाराजा भूपिंदर सिंह ने यह मंदिर 1936 में बनवाया और देवी की मूर्ति बंगाल से मँगवाई।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲੇ ਦਾ ਕਾਲੀ ਦੇਵੀ ਮੰਦਰ ਕਿਸ ਮਹਾਰਾਜੇ ਨੇ ਬਣਵਾਇਆ?",
+      "options": [
+        "ਕਰਮ ਸਿੰਘ",
+        "ਨਰਿੰਦਰ ਸਿੰਘ",
+        "ਯਾਦਵਿੰਦਰ ਸਿੰਘ",
+        "ਭੁਪਿੰਦਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ ਨੇ ਇਹ ਮੰਦਰ 1936 ਵਿੱਚ ਬਣਵਾਇਆ ਅਤੇ ਦੇਵੀ ਦੀ ਮੂਰਤੀ ਬੰਗਾਲ ਤੋਂ ਮੰਗਵਾਈ।"
+    }
+  },
+  {
+    "id": 186,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-145"
+    ],
+    "aliases": [
+      "GAP-145"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which general of Ranjit Singh turned the sarai at Phillaur into a fort?",
+      "options": [
+        "Hari Singh Nalwa",
+        "Diwan Mohkam Chand",
+        "Zorawar Singh",
+        "Akali Phula Singh"
+      ],
+      "explanation": "The fort was built after the Treaty of Amritsar of 1809 to guard the Sutlej frontier. It now houses the Punjab Police Academy."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के किस सेनापति ने फिल्लौर की सराय को किले में बदला?",
+      "options": [
+        "हरि सिंह नलवा",
+        "दीवान मोहकम चंद",
+        "जोरावर सिंह",
+        "अकाली फूला सिंह"
+      ],
+      "explanation": "1809 की अमृतसर संधि के बाद सतलुज सीमा की रक्षा के लिए यह किला बना। अब इसमें पंजाब पुलिस अकादमी है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਕਿਸ ਜਰਨੈਲ ਨੇ ਫਿਲੌਰ ਦੀ ਸਰਾਂ ਨੂੰ ਕਿਲ੍ਹੇ ਵਿੱਚ ਬਦਲਿਆ?",
+      "options": [
+        "ਹਰੀ ਸਿੰਘ ਨਲੂਆ",
+        "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ",
+        "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ"
+      ],
+      "explanation": "1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਤੋਂ ਬਾਅਦ ਸਤਲੁਜ ਸਰਹੱਦ ਦੀ ਰਾਖੀ ਲਈ ਇਹ ਕਿਲ੍ਹਾ ਬਣਿਆ। ਹੁਣ ਇਸ ਵਿੱਚ ਪੰਜਾਬ ਪੁਲਿਸ ਅਕਾਦਮੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 193,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1150"
+    ],
+    "aliases": [
+      "GAP-1150"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which stone covers the carved western gateway of Nurmahal Sarai in Jalandhar district?",
+      "options": [
+        "Grey slate",
+        "White marble",
+        "Red sandstone",
+        "Black granite"
+      ],
+      "explanation": "The three-storey gateway has a red sandstone facing carved with figures of people, animals and birds."
+    },
+    "hi": {
+      "stem": "जालंधर जिले की नूरमहल सराय के पश्चिमी दरवाजे की नक्काशी किस पत्थर पर की गई है?",
+      "options": [
+        "सलेटी स्लेट",
+        "सफेद संगमरमर",
+        "लाल बलुआ पत्थर",
+        "काला ग्रेनाइट"
+      ],
+      "explanation": "तीन मंजिला दरवाजे पर लाल बलुआ पत्थर की परत है। इस पर मनुष्यों, पशुओं और पक्षियों की आकृतियाँ उकेरी गई हैं।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਨੂਰਮਹਿਲ ਸਰਾਂ ਦੇ ਪੱਛਮੀ ਦਰਵਾਜ਼ੇ ਦੀ ਨੱਕਾਸ਼ੀ ਕਿਸ ਪੱਥਰ ਉੱਤੇ ਕੀਤੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਸਲੇਟੀ ਪੱਥਰ",
+        "ਚਿੱਟਾ ਸੰਗਮਰਮਰ",
+        "ਲਾਲ ਬਲੂਆ ਪੱਥਰ",
+        "ਕਾਲਾ ਗ੍ਰੇਨਾਈਟ"
+      ],
+      "explanation": "ਤਿੰਨ ਮੰਜ਼ਿਲਾ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਲਾਲ ਬਲੂਆ ਪੱਥਰ ਦੀ ਪਰਤ ਹੈ। ਇਸ ਉੱਤੇ ਮਨੁੱਖਾਂ, ਜਾਨਵਰਾਂ ਅਤੇ ਪੰਛੀਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਉੱਕਰੀਆਂ ਹੋਈਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 194,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1151"
+    ],
+    "aliases": [
+      "GAP-1151"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Kapurthala monument was completed in 1930 and decorated with paintings by students of Lahore’s Mayo School of Arts?",
+      "options": [
+        "Moorish Mosque",
+        "Jagatjit Palace",
+        "Jagatjit Club",
+        "Panch Mandir"
+      ],
+      "explanation": "Maharaja Jagatjit Singh commissioned the Moorish Mosque. Students of the Lahore art school contributed to its decoration."
+    },
+    "hi": {
+      "stem": "कपूरथला का कौन सा स्मारक 1930 में बनकर तैयार हुआ और लाहौर के मेयो स्कूल ऑफ आर्ट्स के विद्यार्थियों के चित्रों से सजाया गया?",
+      "options": [
+        "मूरिश मस्जिद",
+        "जगतजीत पैलेस",
+        "जगतजीत क्लब",
+        "पंच मंदिर"
+      ],
+      "explanation": "महाराजा जगतजीत सिंह ने मूरिश मस्जिद बनवाई थी। लाहौर के कला विद्यालय के विद्यार्थियों ने इसकी सजावट में योगदान दिया।"
+    },
+    "pa": {
+      "stem": "ਕਪੂਰਥਲੇ ਦੀ ਕਿਹੜੀ ਇਮਾਰਤ 1930 ਵਿੱਚ ਬਣ ਕੇ ਤਿਆਰ ਹੋਈ ਅਤੇ ਲਾਹੌਰ ਦੇ ਮੇਯੋ ਸਕੂਲ ਆਫ਼ ਆਰਟਸ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਚਿੱਤਰਾਂ ਨਾਲ ਸਜਾਈ ਗਈ?",
+      "options": [
+        "ਮੂਰਿਸ਼ ਮਸਜਿਦ",
+        "ਜਗਤਜੀਤ ਪੈਲੇਸ",
+        "ਜਗਤਜੀਤ ਕਲੱਬ",
+        "ਪੰਚ ਮੰਦਰ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਜਗਤਜੀਤ ਸਿੰਘ ਨੇ ਮੂਰਿਸ਼ ਮਸਜਿਦ ਬਣਵਾਈ ਸੀ। ਲਾਹੌਰ ਦੇ ਕਲਾ ਸਕੂਲ ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਇਸ ਦੀ ਸਜਾਵਟ ਵਿੱਚ ਹਿੱਸਾ ਪਾਇਆ।"
+    }
+  },
+  {
+    "id": 195,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-1152"
+    ],
+    "aliases": [
+      "GAP-1152"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which two painting traditions are reflected in the palace murals at Qila Mubarak in Patiala?",
+      "options": [
+        "Pattachitra and Kalamkari",
+        "Madhubani and Warli",
+        "Tanjore and Mysore",
+        "Kangra and Rajasthan"
+      ],
+      "explanation": "The paintings on the palace walls at Qila Mubarak show the influence of both Kangra and Rajasthani art."
+    },
+    "hi": {
+      "stem": "पटियाला के किला मुबारक के महलों में बने भित्ति चित्रों पर किन दो चित्रकला परंपराओं का प्रभाव है?",
+      "options": [
+        "पट्टचित्र और कलमकारी",
+        "मधुबनी और वारली",
+        "तंजावुर और मैसूर",
+        "कांगड़ा और राजस्थान"
+      ],
+      "explanation": "किला मुबारक के महलों की दीवारों पर बने चित्रों में कांगड़ा और राजस्थानी कला की झलक मिलती है।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲੇ ਦੇ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੇ ਮਹਿਲਾਂ ਦੀਆਂ ਕੰਧਾਂ ਉੱਤੇ ਬਣੇ ਚਿੱਤਰਾਂ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਚਿੱਤਰਕਲਾ ਸ਼ੈਲੀਆਂ ਦਾ ਅਸਰ ਹੈ?",
+      "options": [
+        "ਪਟਚਿੱਤਰ ਅਤੇ ਕਲਮਕਾਰੀ",
+        "ਮਧੂਬਨੀ ਅਤੇ ਵਾਰਲੀ",
+        "ਤੰਜਾਵੁਰ ਅਤੇ ਮੈਸੂਰ",
+        "ਕਾਂਗੜਾ ਅਤੇ ਰਾਜਸਥਾਨ"
+      ],
+      "explanation": "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੇ ਮਹਿਲਾਂ ਦੀਆਂ ਕੰਧਾਂ ਉੱਤੇ ਕਾਂਗੜਾ ਅਤੇ ਰਾਜਸਥਾਨੀ ਕਲਾ ਦੀ ਝਲਕ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 196,
+    "ql": 166,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1153"
+    ],
+    "aliases": [
+      "GAP-1153"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In a traditional Punjabi house, which part is called the deorhi?",
+      "options": [
+        "Grain store",
+        "Entrance passage",
+        "Roof parapet",
+        "Open courtyard"
+      ],
+      "explanation": "The deorhi is the entrance to the house. The open space within the house is the vehra."
+    },
+    "hi": {
+      "stem": "पंजाब के पारंपरिक घर में ड्योढ़ी किस हिस्से को कहते हैं?",
+      "options": [
+        "अनाज का भंडार",
+        "घर का प्रवेश मार्ग",
+        "छत की मुँडेर",
+        "खुला आँगन"
+      ],
+      "explanation": "ड्योढ़ी से घर में प्रवेश किया जाता है। घर के अंदर की खुली जगह को पंजाबी में वेहड़ा कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਵਾਇਤੀ ਘਰ ਵਿੱਚ ਡਿਉਢੀ ਕਿਸ ਹਿੱਸੇ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਅਨਾਜ ਦੀ ਕੋਠੀ",
+        "ਘਰ ਅੰਦਰ ਜਾਣ ਦਾ ਲਾਂਘਾ",
+        "ਛੱਤ ਦਾ ਬਨੇਰਾ",
+        "ਖੁੱਲ੍ਹਾ ਵਿਹੜਾ"
+      ],
+      "explanation": "ਡਿਉਢੀ ਰਾਹੀਂ ਘਰ ਅੰਦਰ ਵੜਦੇ ਹਨ। ਘਰ ਦੇ ਅੰਦਰਲੀ ਖੁੱਲ੍ਹੀ ਥਾਂ ਨੂੰ ਵਿਹੜਾ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 197,
+    "ql": 166,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-1154"
+    ],
+    "aliases": [
+      "GAP-1154"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which feature distinguishes a baoli from an ordinary well in Punjab?",
+      "options": [
+        "Steps leading down to the water",
+        "A raised rim around the opening",
+        "A pulley above the opening",
+        "A channel for watering fields"
+      ],
+      "explanation": "A baoli has a built stairway that allows people to descend to the water level."
+    },
+    "hi": {
+      "stem": "पंजाब में बावली की कौन सी विशेषता उसे साधारण कुएँ से अलग करती है?",
+      "options": [
+        "पानी तक उतरने वाली सीढ़ियाँ",
+        "मुँह के चारों ओर ऊँची जगत",
+        "मुँह पर लगी चरखी",
+        "खेतों तक पानी ले जाने वाली नाली"
+      ],
+      "explanation": "बावली में पानी के स्तर तक पहुँचने के लिए पक्की सीढ़ियाँ बनी होती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਬਾਉਲੀ ਦੀ ਕਿਹੜੀ ਖ਼ਾਸੀਅਤ ਇਸ ਨੂੰ ਆਮ ਖੂਹ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਪਾਣੀ ਤੱਕ ਉਤਰਨ ਲਈ ਪੌੜੀਆਂ",
+        "ਮੂੰਹ ਦੁਆਲੇ ਉੱਚੀ ਮੌਣ",
+        "ਮੂੰਹ ਉੱਤੇ ਲੱਗੀ ਚਰਖੜੀ",
+        "ਖੇਤਾਂ ਤੱਕ ਪਾਣੀ ਲਿਜਾਣ ਵਾਲੀ ਖਾਲ"
+      ],
+      "explanation": "ਬਾਉਲੀ ਵਿੱਚ ਪਾਣੀ ਦੇ ਤਲ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਪੱਕੀਆਂ ਪੌੜੀਆਂ ਬਣੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 198,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1289"
+    ],
+    "aliases": [
+      "GAP-1289"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "At Pothimala in Guru Harsahai, artists painted on freshly laid wet lime plaster. Which technique did they use?",
+      "options": [
+        "Relief carving",
+        "Stone inlay",
+        "Fresco",
+        "Mosaic"
+      ],
+      "explanation": "In fresco painting the pigment bonds with the lime plaster as it sets."
+    },
+    "hi": {
+      "stem": "गुरु हरसहाय की पोथीमाला में कलाकारों ने चूने के ताजा गीले पलस्तर पर रंग लगाए। यह कौन-सी तकनीक है?",
+      "options": [
+        "उभरी नक्काशी",
+        "पत्थर की जड़ाई",
+        "फ्रेस्को",
+        "मोजेक"
+      ],
+      "explanation": "फ्रेस्को में चूने का पलस्तर जमते समय रंग उसकी सतह में समा जाता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਹਰਸਹਾਏ ਦੀ ਪੋਥੀਮਾਲਾ ਵਿੱਚ ਕਲਾਕਾਰਾਂ ਨੇ ਚੂਨੇ ਦੇ ਤਾਜ਼ੇ ਗਿੱਲੇ ਪਲੱਸਤਰ ਉੱਤੇ ਰੰਗ ਲਾਏ। ਇਹ ਕਿਹੜੀ ਤਕਨੀਕ ਹੈ?",
+      "options": [
+        "ਉੱਭਰਵੀਂ ਨੱਕਾਸ਼ੀ",
+        "ਪੱਥਰ ਦੀ ਜੜਤ",
+        "ਫ਼ਰੈਸਕੋ",
+        "ਮੋਜ਼ੇਕ"
+      ],
+      "explanation": "ਫ਼ਰੈਸਕੋ ਵਿੱਚ ਚੂਨੇ ਦਾ ਪਲੱਸਤਰ ਜੰਮਣ ਵੇਲੇ ਰੰਗ ਉਸ ਦੀ ਸਤ੍ਹਾ ਵਿੱਚ ਰਚ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 199,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1290"
+    ],
+    "aliases": [
+      "GAP-1290"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which campus houses the Museum of Social History and Rural Life of Punjab with its collection of farm tools and spinning equipment?",
+      "options": [
+        "Guru Nanak Dev University, Amritsar",
+        "Punjabi University, Patiala",
+        "Panjab University, Chandigarh",
+        "Punjab Agricultural University, Ludhiana"
+      ],
+      "explanation": "The Ludhiana museum displays agricultural implements alongside objects used for spinning, weaving and cooking."
+    },
+    "hi": {
+      "stem": "पंजाब के सामाजिक इतिहास और ग्रामीण जीवन का संग्रहालय किस परिसर में है, जहाँ खेती और कताई के पुराने औजार रखे हैं?",
+      "options": [
+        "गुरु नानक देव विश्वविद्यालय, अमृतसर",
+        "पंजाबी विश्वविद्यालय, पटियाला",
+        "पंजाब विश्वविद्यालय, चंडीगढ़",
+        "पंजाब कृषि विश्वविद्यालय, लुधियाना"
+      ],
+      "explanation": "लुधियाना के इस संग्रहालय में खेती के औजारों के साथ कताई, बुनाई और रसोई का सामान भी रखा है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸਮਾਜਿਕ ਇਤਿਹਾਸ ਅਤੇ ਪੇਂਡੂ ਜੀਵਨ ਦਾ ਅਜਾਇਬ ਘਰ ਕਿਸ ਯੂਨੀਵਰਸਿਟੀ ਵਿੱਚ ਹੈ, ਜਿੱਥੇ ਖੇਤੀ ਅਤੇ ਕਤਾਈ ਦੇ ਪੁਰਾਣੇ ਸੰਦ ਰੱਖੇ ਹਨ?",
+      "options": [
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ, ਪਟਿਆਲਾ",
+        "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ, ਚੰਡੀਗੜ੍ਹ",
+        "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ, ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਲੁਧਿਆਣੇ ਦੇ ਇਸ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਖੇਤੀ ਦੇ ਸੰਦਾਂ ਨਾਲ ਕਤਾਈ, ਬੁਣਾਈ ਅਤੇ ਰਸੋਈ ਦਾ ਸਾਮਾਨ ਵੀ ਰੱਖਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 200,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1297"
+    ],
+    "aliases": [
+      "GAP-1297"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which building in Patiala houses the Medal Gallery?",
+      "options": [
+        "Qila Androon",
+        "Baradari Palace",
+        "Sheesh Mahal",
+        "Bahadurgarh Fort"
+      ],
+      "explanation": "The Medal Gallery is part of the museum complex at Sheesh Mahal, behind the main Moti Bagh Palace."
+    },
+    "hi": {
+      "stem": "पटियाला में पदकों की गैलरी किस इमारत में है?",
+      "options": [
+        "किला अंदरून",
+        "बारादरी पैलेस",
+        "शीश महल",
+        "बहादुरगढ़ किला"
+      ],
+      "explanation": "मोती बाग पैलेस के मुख्य भवन के पीछे शीश महल है। पदकों की गैलरी इसी के संग्रहालय का हिस्सा है।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਵਿੱਚ ਤਮਗਿਆਂ ਦੀ ਗੈਲਰੀ ਕਿਸ ਇਮਾਰਤ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਕਿਲ੍ਹਾ ਅੰਦਰੂਨ",
+        "ਬਾਰਾਂਦਰੀ ਪੈਲੇਸ",
+        "ਸ਼ੀਸ਼ ਮਹਿਲ",
+        "ਬਹਾਦਰਗੜ੍ਹ ਦਾ ਕਿਲ੍ਹਾ"
+      ],
+      "explanation": "ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ ਦੀ ਮੁੱਖ ਇਮਾਰਤ ਦੇ ਪਿੱਛੇ ਸ਼ੀਸ਼ ਮਹਿਲ ਹੈ। ਤਮਗਿਆਂ ਦੀ ਗੈਲਰੀ ਇਸੇ ਦੇ ਅਜਾਇਬ ਘਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-161-R06"
+    ],
+    "aliases": [
+      "QL-161-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which district is the Jang-e-Azadi Memorial at Kartarpur?",
+      "options": [
+        "Jalandhar",
+        "Gurdaspur",
+        "Kapurthala",
+        "Amritsar"
+      ],
+      "explanation": "This museum shows Punjab's role in the freedom struggle. It is on the Jalandhar–Amritsar highway."
+    },
+    "hi": {
+      "stem": "करतारपुर का जंग-ए-आजादी स्मारक किस जिले में है?",
+      "options": [
+        "जालंधर",
+        "गुरदासपुर",
+        "कपूरथला",
+        "अमृतसर"
+      ],
+      "explanation": "यह संग्रहालय स्वतंत्रता संग्राम में पंजाब की भूमिका दिखाता है। यह जालंधर–अमृतसर राजमार्ग पर है।"
+    },
+    "pa": {
+      "stem": "ਕਰਤਾਰਪੁਰ ਦੀ ਜੰਗ-ਏ-ਆਜ਼ਾਦੀ ਯਾਦਗਾਰ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਇਹ ਅਜਾਇਬ ਘਰ ਆਜ਼ਾਦੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਭੂਮਿਕਾ ਵਿਖਾਉਂਦਾ ਹੈ। ਇਹ ਜਲੰਧਰ–ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਾਹਰਾਹ ਉੱਤੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R01"
+    ],
+    "aliases": [
+      "QL-167-R01"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which city is the Devi Talab Mandir, a Shakti Peeth of Punjab?",
+      "options": [
+        "Amritsar",
+        "Patiala",
+        "Hoshiarpur",
+        "Jalandhar"
+      ],
+      "explanation": "The temple of Goddess Tripurmalini here is counted among the Shakti Peeths. The Harballabh music gathering is held in its grounds."
+    },
+    "hi": {
+      "stem": "पंजाब का शक्तिपीठ देवी तालाब मंदिर किस शहर में है?",
+      "options": [
+        "अमृतसर",
+        "पटियाला",
+        "होशियारपुर",
+        "जालंधर"
+      ],
+      "explanation": "यहाँ का त्रिपुरमालिनी देवी मंदिर शक्तिपीठों में गिना जाता है। हरबल्लभ संगीत सम्मेलन इसी परिसर में होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਸ਼ਕਤੀ ਪੀਠ ਦੇਵੀ ਤਲਾਬ ਮੰਦਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪਟਿਆਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਇੱਥੋਂ ਦਾ ਤ੍ਰਿਪੁਰਮਾਲਿਨੀ ਦੇਵੀ ਮੰਦਰ ਸ਼ਕਤੀ ਪੀਠਾਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ। ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਇਸੇ ਥਾਂ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R03"
+    ],
+    "aliases": [
+      "QL-167-R03"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which sequence is in the correct chronological order?",
+      "options": [
+        "Founding of the Khalsa → First Harballabh Sammelan → Foundation of Qila Mubarak in Patiala → Opening of Virasat-e-Khalsa",
+        "Founding of the Khalsa → Foundation of Qila Mubarak in Patiala → First Harballabh Sammelan → Opening of Virasat-e-Khalsa",
+        "Founding of the Khalsa → Foundation of Qila Mubarak in Patiala → Opening of Virasat-e-Khalsa → First Harballabh Sammelan",
+        "Foundation of Qila Mubarak in Patiala → Founding of the Khalsa → First Harballabh Sammelan → Opening of Virasat-e-Khalsa"
+      ],
+      "explanation": "The Khalsa was created in 1699, Qila Mubarak's foundation dates to 1763, and the first Harballabh Sammelan was held in 1875. Virasat-e-Khalsa opened to the public in 2011."
+    },
+    "hi": {
+      "stem": "कौन-सा क्रम कालानुक्रमिक रूप से सही है?",
+      "options": [
+        "खालसा पंथ की स्थापना → पहला हरबल्लभ सम्मेलन → पटियाला में किला मुबारक की नींव → विरासत-ए-खालसा का उद्घाटन",
+        "खालसा पंथ की स्थापना → पटियाला में किला मुबारक की नींव → पहला हरबल्लभ सम्मेलन → विरासत-ए-खालसा का उद्घाटन",
+        "खालसा पंथ की स्थापना → पटियाला में किला मुबारक की नींव → विरासत-ए-खालसा का उद्घाटन → पहला हरबल्लभ सम्मेलन",
+        "पटियाला में किला मुबारक की नींव → खालसा पंथ की स्थापना → पहला हरबल्लभ सम्मेलन → विरासत-ए-खालसा का उद्घाटन"
+      ],
+      "explanation": "खालसा की स्थापना 1699 में हुई, किला मुबारक की नींव 1763 में रखी गई और पहला हरबल्लभ सम्मेलन 1875 में हुआ। विरासत-ए-खालसा 2011 में आम जनता के लिए खुला।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਕ੍ਰਮ ਸਮੇਂ ਅਨੁਸਾਰ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ → ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਮੇਲਨ → ਪਟਿਆਲਾ ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ → ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ",
+        "ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ → ਪਟਿਆਲਾ ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ → ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਮੇਲਨ → ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ",
+        "ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ → ਪਟਿਆਲਾ ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ → ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ → ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਮੇਲਨ",
+        "ਪਟਿਆਲਾ ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ → ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ → ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਮੇਲਨ → ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ"
+      ],
+      "explanation": "ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ 1699 ਵਿੱਚ ਹੋਈ, ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ 1763 ਵਿੱਚ ਰੱਖੀ ਗਈ ਅਤੇ ਪਹਿਲਾ ਹਰਬੱਲਭ ਸੰਮੇਲਨ 1875 ਵਿੱਚ ਹੋਇਆ। ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ 2011 ਵਿੱਚ ਆਮ ਲੋਕਾਂ ਲਈ ਖੁੱਲ੍ਹਿਆ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R05"
+    ],
+    "aliases": [
+      "QL-167-R05"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Ghuman in Gurdaspur district is a pilgrimage centre linked with which saint?",
+      "options": [
+        "Baba Farid",
+        "Bhagat Ravidas",
+        "Bhagat Namdev",
+        "Bhagat Kabir"
+      ],
+      "explanation": "Bhagat Namdev of Maharashtra is believed to have spent many years at Ghuman. His shrine there is called Tapiana Sahib."
+    },
+    "hi": {
+      "stem": "गुरदासपुर जिले का घुमाण किस संत से जुड़ा तीर्थ स्थल है?",
+      "options": [
+        "बाबा फरीद",
+        "भगत रविदास",
+        "भगत नामदेव",
+        "भगत कबीर"
+      ],
+      "explanation": "माना जाता है कि महाराष्ट्र के भगत नामदेव ने घुमाण में कई वर्ष बिताए। वहाँ उनका स्थान तपियाणा साहिब कहलाता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਘੁਮਾਣ ਕਿਸ ਸੰਤ ਨਾਲ ਜੁੜਿਆ ਤੀਰਥ ਸਥਾਨ ਹੈ?",
+      "options": [
+        "ਬਾਬਾ ਫ਼ਰੀਦ",
+        "ਭਗਤ ਰਵਿਦਾਸ",
+        "ਭਗਤ ਨਾਮਦੇਵ",
+        "ਭਗਤ ਕਬੀਰ"
+      ],
+      "explanation": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਭਗਤ ਨਾਮਦੇਵ ਨੇ ਘੁਮਾਣ ਵਿੱਚ ਕਈ ਸਾਲ ਬਿਤਾਏ। ਉੱਥੇ ਉਨ੍ਹਾਂ ਦਾ ਅਸਥਾਨ ਤਪਿਆਣਾ ਸਾਹਿਬ ਕਹਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "QL-167-R06"
+    ],
+    "aliases": [
+      "QL-167-R06"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which district are the rock-cut Mukteshwar Mahadev temple caves?",
+      "options": [
+        "Pathankot",
+        "Hoshiarpur",
+        "Gurdaspur",
+        "Rupnagar"
+      ],
+      "explanation": "These Shiva cave temples stand on the bank of the Ravi near Shahpurkandi and are popularly linked with the Pandavas."
+    },
+    "hi": {
+      "stem": "चट्टान काटकर बनी मुक्तेश्वर महादेव मंदिर की गुफाएँ किस जिले में हैं?",
+      "options": [
+        "पठानकोट",
+        "होशियारपुर",
+        "गुरदासपुर",
+        "रूपनगर"
+      ],
+      "explanation": "शिव के ये गुफा मंदिर शाहपुरकंडी के निकट रावी के किनारे हैं और लोकमान्यता में पांडवों से जुड़े हैं।"
+    },
+    "pa": {
+      "stem": "ਚੱਟਾਨ ਕੱਟ ਕੇ ਬਣਾਈਆਂ ਮੁਕਤੇਸ਼ਵਰ ਮਹਾਦੇਵ ਮੰਦਰ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਸ਼ਿਵ ਜੀ ਦੇ ਇਹ ਗੁਫ਼ਾ ਮੰਦਰ ਸ਼ਾਹਪੁਰਕੰਡੀ ਦੇ ਨੇੜੇ ਰਾਵੀ ਦੇ ਕੰਢੇ ਹਨ ਅਤੇ ਲੋਕ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਪਾਂਡਵਾਂ ਨਾਲ ਜੁੜੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 167,
+    "difficulty": "Medium",
+    "sources": [
+      "MTF-019"
+    ],
+    "aliases": [
+      "MTF-019"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Match the celebrations with their venues. The Shaheedi Jor Mela here honours the younger Sahibzadas.\nList I\nA. Hola Mohalla\nB. Maghi Mela\nC. Shaheedi Jor Mela\nD. Baba Sodal Mela\n\nList II\n1. Fatehgarh Sahib\n2. Sri Muktsar Sahib\n3. Jalandhar\n4. Sri Anandpur Sahib",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "Hola Mohalla draws devotees to Anandpur Sahib. Maghi at Muktsar honours the Forty Mukte, while the Shaheedi Jor Mela at Fatehgarh Sahib commemorates the younger Sahibzadas. Baba Sodal Mela takes place in Jalandhar."
+    },
+    "hi": {
+      "stem": "मेलों का उनके स्थानों से मिलान कीजिए। यहाँ शहीदी जोड़ मेला छोटे साहिबज़ादों की याद में है।\nसूची-1\nA. होला मोहल्ला\nB. माघी मेला\nC. शहीदी जोड़ मेला\nD. बाबा सोढल मेला\n\nसूची-2\n1. फतेहगढ़ साहिब\n2. श्री मुक्तसर साहिब\n3. जालंधर\n4. श्री आनंदपुर साहिब",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "होला मोहल्ला आनंदपुर साहिब में होता है। मुक्तसर का माघी मेला चालीस मुक्तों और फतेहगढ़ साहिब का शहीदी जोड़ मेला छोटे साहिबजादों की याद में होता है। बाबा सोढल मेला जालंधर में लगता है।"
+    },
+    "pa": {
+      "stem": "ਮੇਲਿਆਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਸਥਾਨਾਂ ਨਾਲ ਮਿਲਾਓ। ਇੱਥੇ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।\nਸੂਚੀ-1\nA. ਹੋਲਾ ਮਹੱਲਾ\nB. ਮਾਘੀ ਮੇਲਾ\nC. ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ\nD. ਬਾਬਾ ਸੋਢਲ ਮੇਲਾ\n\nਸੂਚੀ-2\n1. ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ\n2. ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ\n3. ਜਲੰਧਰ\n4. ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-4, B-2, C-1, D-3",
+        "A-1, B-2, C-4, D-3",
+        "A-4, B-3, C-1, D-2"
+      ],
+      "explanation": "ਹੋਲਾ ਮਹੱਲਾ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿਖੇ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ। ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਮਾਘੀ ਦਾ ਮੇਲਾ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਵਿਖੇ ਲੱਗਦਾ ਹੈ। ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਸ਼ਹੀਦੀ ਜੋੜ ਮੇਲਾ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿਖੇ ਲੱਗਦਾ ਹੈ। ਬਾਬਾ ਸੋਢਲ ਦਾ ਮੇਲਾ ਜਲੰਧਰ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-020"
+    ],
+    "aliases": [
+      "MTF-020"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Match List I with List II and select the correct code.\n\nList I\nA. Takht Sri Kesgarh Sahib\nB. Jallianwala Bagh\nC. Qila Mubarak, Patiala\nD. Virasat-e-Khalsa\n\nList II\n1. Foundation laid in 1763 by Baba Ala Singh\n2. Khalsa founded in 1699\n3. Opened to the public in 2011\n4. Memorial site of 13 April 1919",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "explanation": "Keshgarh Sahib marks the founding of the Khalsa in 1699, while Baba Ala Singh laid the foundation of Qila Mubarak in 1763. Jallianwala Bagh commemorates the massacre of 13 April 1919. Virasat-e-Khalsa opened in 2011."
+    },
+    "hi": {
+      "stem": "सूची-1 को सूची-2 से मिलाइए और सही कूट चुनिए।\n\nसूची-1\nA. तख्त श्री केसगढ़ साहिब\nB. जलियांवाला बाग\nC. किला मुबारक, पटियाला\nD. विरासत-ए-खालसा\n\nसूची-2\n1. 1763 में बाबा आला सिंह ने नींव रखी\n2. 1699 में खालसा की स्थापना\n3. 2011 में आम जनता के लिए खुला\n4. 13 अप्रैल 1919 की स्मृति का स्थल",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "explanation": "केशगढ़ साहिब में 1699 में खालसा पंथ की स्थापना हुई और बाबा आला सिंह ने 1763 में किला मुबारक की नींव रखी। जलियांवाला बाग 13 अप्रैल 1919 के हत्याकांड की याद दिलाता है। विरासत-ए-खालसा 2011 में खुला।"
+    },
+    "pa": {
+      "stem": "ਸੂਚੀ-1 ਦੀਆਂ ਮੱਦਾਂ ਦਾ ਸੂਚੀ-2 ਦੀਆਂ ਮੱਦਾਂ ਨਾਲ ਮੇਲ ਕਰੋ ਅਤੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\n\nਸੂਚੀ-1\nA. ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ\nB. ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼\nC. ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ, ਪਟਿਆਲਾ\nD. ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ\n\nਸੂਚੀ-2\n1. 1763 ਵਿੱਚ ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ ਨੀਂਹ ਰੱਖੀ\n2. 1699 ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ\n3. 2011 ਵਿੱਚ ਆਮ ਲੋਕਾਂ ਲਈ ਖੁੱਲ੍ਹਿਆ\n4. 13 ਅਪਰੈਲ 1919 ਦੀ ਯਾਦ ਦਾ ਸਥਾਨ",
+      "options": [
+        "A-3, B-4, C-1, D-2",
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3"
+      ],
+      "explanation": "ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ ਵਿਖੇ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ ਹੋਈ ਅਤੇ ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ 1763 ਵਿੱਚ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ 13 ਅਪਰੈਲ 1919 ਦੇ ਸਾਕੇ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ। ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ 2011 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 167,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1300"
+    ],
+    "aliases": [
+      "GAP-1300"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which museum’s collection was divided in 1948, giving Chandigarh’s Government Museum its early collection of Gandharan sculptures and miniatures?",
+      "options": [
+        "Mathura Museum",
+        "Taxila Museum",
+        "Central Museum, Lahore",
+        "Indian Museum, Kolkata"
+      ],
+      "explanation": "The Lahore collection was divided after Partition. India received 40 per cent, mainly Gandharan sculptures and Mughal and Pahari miniatures."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ के सरकारी संग्रहालय में गांधार की मूर्तियों और लघुचित्रों का आरंभिक संग्रह 1948 में किस संग्रहालय के बँटवारे से मिला था?",
+      "options": [
+        "मथुरा संग्रहालय",
+        "तक्षशिला संग्रहालय",
+        "केंद्रीय संग्रहालय, लाहौर",
+        "भारतीय संग्रहालय, कोलकाता"
+      ],
+      "explanation": "लाहौर के संग्रह का 40 प्रतिशत हिस्सा भारत को मिला। इसमें मुख्य रूप से गांधार की मूर्तियाँ और मुगल व पहाड़ी लघुचित्र थे।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦੇ ਸਰਕਾਰੀ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਗੰਧਾਰ ਦੀਆਂ ਮੂਰਤੀਆਂ ਅਤੇ ਲਘੂ ਚਿੱਤਰਾਂ ਦਾ ਮੁੱਢਲਾ ਸੰਗ੍ਰਹਿ 1948 ਵਿੱਚ ਕਿਸ ਅਜਾਇਬ ਘਰ ਦੀ ਵੰਡ ਤੋਂ ਮਿਲਿਆ ਸੀ?",
+      "options": [
+        "ਮਥੁਰਾ ਅਜਾਇਬ ਘਰ",
+        "ਟੈਕਸਲਾ ਅਜਾਇਬ ਘਰ",
+        "ਕੇਂਦਰੀ ਅਜਾਇਬ ਘਰ, ਲਾਹੌਰ",
+        "ਭਾਰਤੀ ਅਜਾਇਬ ਘਰ, ਕੋਲਕਾਤਾ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੇ ਸੰਗ੍ਰਹਿ ਦਾ 40 ਫ਼ੀਸਦੀ ਹਿੱਸਾ ਭਾਰਤ ਨੂੰ ਮਿਲਿਆ। ਇਸ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਗੰਧਾਰ ਦੀਆਂ ਮੂਰਤੀਆਂ ਅਤੇ ਮੁਗ਼ਲ ਅਤੇ ਪਹਾੜੀ ਲਘੂ ਚਿੱਤਰ ਸਨ।"
+    }
+  },
+  {
+    "id": 401,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "SAF"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How do visitors cross the ravine on foot between the two parts of Virasat-e-Khalsa?",
+      "options": [
+        "Aerial ropeway",
+        "Covered footbridge",
+        "Ferry service",
+        "Underground passage"
+      ],
+      "explanation": "A covered bridge leads across the ravine to the museum on the eastern side."
+    },
+    "hi": {
+      "stem": "विरासत-ए-खालसा के दोनों हिस्सों के बीच की खाई को पैदल यात्री कैसे पार करते हैं?",
+      "options": [
+        "रोपवे",
+        "छत वाला पैदल पुल",
+        "नाव सेवा",
+        "भूमिगत रास्ता"
+      ],
+      "explanation": "छत वाला पुल खाई के पार पूर्वी छोर पर बने संग्रहालय तक जाता है।"
+    },
+    "pa": {
+      "stem": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦੇ ਦੋਵੇਂ ਹਿੱਸਿਆਂ ਵਿਚਲੀ ਖੱਡ ਨੂੰ ਪੈਦਲ ਯਾਤਰੀ ਕਿਵੇਂ ਪਾਰ ਕਰਦੇ ਹਨ?",
+      "options": [
+        "ਰੋਪਵੇਅ",
+        "ਛੱਤ ਵਾਲਾ ਪੈਦਲ ਪੁਲ",
+        "ਕਿਸ਼ਤੀ ਸੇਵਾ",
+        "ਜ਼ਮੀਨਦੋਜ਼ ਰਸਤਾ"
+      ],
+      "explanation": "ਛੱਤ ਵਾਲਾ ਪੁਲ ਖੱਡ ਦੇ ਪਾਰ ਪੂਰਬ ਵਾਲੇ ਪਾਸੇ ਬਣੇ ਅਜਾਇਬ ਘਰ ਤੱਕ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 402,
+    "ql": 161,
+    "difficulty": "Medium",
+    "sources": [
+      "SAF"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which metal gives the curved roofs of Virasat-e-Khalsa their reflective finish?",
+      "options": [
+        "Zinc",
+        "Brass",
+        "Copper",
+        "Stainless steel"
+      ],
+      "explanation": "The architects used stainless steel for the roofs and local sandstone in the buildings."
+    },
+    "hi": {
+      "stem": "विरासत-ए-खालसा की घुमावदार छतों पर किस धातु की चमक दिखाई देती है?",
+      "options": [
+        "जस्ता",
+        "पीतल",
+        "ताँबा",
+        "स्टेनलेस स्टील"
+      ],
+      "explanation": "वास्तुकारों ने छतों पर स्टेनलेस स्टील और इमारतों में स्थानीय बलुआ पत्थर इस्तेमाल किया।"
+    },
+    "pa": {
+      "stem": "ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦੀਆਂ ਮੁੜਵੀਆਂ ਛੱਤਾਂ ਉੱਤੇ ਕਿਹੜੀ ਧਾਤ ਦੀ ਚਮਕ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਜ਼ਿੰਕ",
+        "ਪਿੱਤਲ",
+        "ਤਾਂਬਾ",
+        "ਸਟੇਨਲੈੱਸ ਸਟੀਲ"
+      ],
+      "explanation": "ਇਮਾਰਤਾਂ ਵਿੱਚ ਸਥਾਨਕ ਰੇਤਲਾ ਪੱਥਰ ਅਤੇ ਛੱਤਾਂ ਉੱਤੇ ਸਟੇਨਲੈੱਸ ਸਟੀਲ ਵਰਤਿਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 403,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "MUK"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Muktsar shrine recalls how the Sikhs made bushes look like tents during battle?",
+      "options": [
+        "Tutti Gandhi Sahib",
+        "Rakabsar Sahib",
+        "Tibbi Sahib",
+        "Tambu Sahib"
+      ],
+      "explanation": "The name Tambu Sahib recalls the camouflage used near the south-eastern corner of the sarovar."
+    },
+    "hi": {
+      "stem": "मुक्तसर का कौन सा गुरुद्वारा उस युद्ध की याद दिलाता है जिसमें सिखों ने झाड़ियों को तंबुओं जैसा रूप दिया था?",
+      "options": [
+        "टूटी गंढी साहिब",
+        "रकाबसर साहिब",
+        "टिब्बी साहिब",
+        "तंबू साहिब"
+      ],
+      "explanation": "सरोवर के दक्षिण-पूर्वी कोने के पास अपनाई गई इसी युक्ति से तंबू साहिब का नाम पड़ा।"
+    },
+    "pa": {
+      "stem": "ਮੁਕਤਸਰ ਦਾ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਉਸ ਜੰਗ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਸਿੰਘਾਂ ਨੇ ਝਾੜੀਆਂ ਨੂੰ ਤੰਬੂਆਂ ਵਰਗਾ ਰੂਪ ਦਿੱਤਾ ਸੀ?",
+      "options": [
+        "ਟੁੱਟੀ ਗੰਢੀ ਸਾਹਿਬ",
+        "ਰਕਾਬਸਰ ਸਾਹਿਬ",
+        "ਟਿੱਬੀ ਸਾਹਿਬ",
+        "ਤੰਬੂ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਸਰੋਵਰ ਦੇ ਦੱਖਣ-ਪੂਰਬੀ ਕੋਨੇ ਕੋਲ ਵਰਤੀ ਇਸ ਜੁਗਤ ਕਰਕੇ ਹੀ ਤੰਬੂ ਸਾਹਿਬ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 404,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "MUK"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which village near Gidderbaha is Gurdwara Guptsar Sahib situated?",
+      "options": [
+        "Chhatteana",
+        "Sarai Naga",
+        "Khidrana",
+        "Longowal"
+      ],
+      "explanation": "Guptsar Sahib is at Chhatteana in Sri Muktsar Sahib district."
+    },
+    "hi": {
+      "stem": "गिद्दड़बाहा के पास किस गाँव में गुरुद्वारा गुप्तसर साहिब है?",
+      "options": [
+        "छत्तेआना",
+        "सराय नागा",
+        "खिदराणा",
+        "लौंगोवाल"
+      ],
+      "explanation": "गुप्तसर साहिब श्री मुक्तसर साहिब ज़िले के छत्तेआना गाँव में है।"
+    },
+    "pa": {
+      "stem": "ਗਿੱਦੜਬਾਹਾ ਨੇੜੇ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਗੁਪਤਸਰ ਸਾਹਿਬ ਹੈ?",
+      "options": [
+        "ਛੱਤੇਆਣਾ",
+        "ਸਰਾਏ ਨਾਗਾ",
+        "ਖਿਦਰਾਣਾ",
+        "ਲੌਂਗੋਵਾਲ"
+      ],
+      "explanation": "ਗੁਪਤਸਰ ਸਾਹਿਬ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪਿੰਡ ਛੱਤੇਆਣਾ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 405,
+    "ql": 162,
+    "difficulty": "Medium",
+    "sources": [
+      "MUK"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The pilgrimage site of Sarai Naga on the Muktsar–Kotkapura road marks the birthplace of which Guru?",
+      "options": [
+        "Guru Ram Das",
+        "Guru Angad Dev",
+        "Guru Hargobind",
+        "Guru Tegh Bahadur"
+      ],
+      "explanation": "Sarai Naga, also known as Matte di Sarai, was the birthplace of the second Sikh Guru."
+    },
+    "hi": {
+      "stem": "मुक्तसर–कोटकपूरा मार्ग पर सराय नागा किस गुरु की जन्मस्थली है?",
+      "options": [
+        "गुरु राम दास",
+        "गुरु अंगद देव",
+        "गुरु हरगोबिंद साहिब जी",
+        "गुरु तेग बहादुर"
+      ],
+      "explanation": "सराय नागा को मत्ते दी सराय भी कहते हैं। यहाँ दूसरे सिख गुरु का जन्म हुआ था।"
+    },
+    "pa": {
+      "stem": "ਮੁਕਤਸਰ–ਕੋਟਕਪੂਰਾ ਸੜਕ ਉੱਤੇ ਸਰਾਏ ਨਾਗਾ ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬ ਦਾ ਜਨਮ ਅਸਥਾਨ ਹੈ?",
+      "options": [
+        "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ",
+        "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ",
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"
+      ],
+      "explanation": "ਸਰਾਏ ਨਾਗਾ ਨੂੰ ਮੱਤੇ ਦੀ ਸਰਾਂ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਦੂਜੇ ਸਿੱਖ ਗੁਰੂ ਜੀ ਦਾ ਜਨਮ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 406,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "FGS"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where were Mata Gujri and the younger Sahibzadas confined at Sirhind?",
+      "options": [
+        "Thanda Burj",
+        "Gurudwara Bhora Sahib",
+        "Tambu Sahib",
+        "Jyoti Sarup Sahib"
+      ],
+      "explanation": "They were held in Wazir Khan’s Thanda Burj. Jyoti Sarup marks the cremation site."
+    },
+    "hi": {
+      "stem": "सरहिंद में माता गुजरी और छोटे साहिबज़ादों को कहाँ क़ैद रखा गया था?",
+      "options": [
+        "ठंडा बुर्ज",
+        "गुरुद्वारा भोरा साहिब",
+        "तंबू साहिब",
+        "ज्योति सरूप साहिब"
+      ],
+      "explanation": "उन्हें वज़ीर खान के ठंडे बुर्ज में रखा गया था। ज्योति सरूप अंतिम संस्कार का स्थान है।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਵਿੱਚ ਮਾਤਾ ਗੁਜਰੀ ਜੀ ਅਤੇ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਨੂੰ ਕਿੱਥੇ ਕੈਦ ਰੱਖਿਆ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਠੰਢਾ ਬੁਰਜ",
+        "ਗੁਰਦੁਆਰਾ ਭੋਰਾ ਸਾਹਿਬ",
+        "ਤੰਬੂ ਸਾਹਿਬ",
+        "ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੇ ਠੰਢੇ ਬੁਰਜ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਸੀ। ਜੋਤੀ ਸਰੂਪ ਸਸਕਾਰ ਵਾਲੀ ਥਾਂ ਹੈ।"
+    }
+  },
+  {
+    "id": 407,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "FGS"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "According to tradition, who paid in gold coins for the cremation ground at Jyoti Sarup Sahib?",
+      "options": [
+        "Bhai Nand Lal",
+        "Bhai Mani Singh",
+        "Todar Mal",
+        "Makhan Shah Lubana"
+      ],
+      "explanation": "Todar Mal secured the land for the cremation of Mata Gujri and the two younger Sahibzadas."
+    },
+    "hi": {
+      "stem": "परंपरा के अनुसार ज्योति सरूप साहिब में अंतिम संस्कार की भूमि सोने की मोहरें देकर किसने खरीदी?",
+      "options": [
+        "भाई नंद लाल",
+        "भाई मनी सिंह",
+        "टोडर मल",
+        "मक्खन शाह लुबाना"
+      ],
+      "explanation": "टोडर मल ने माता गुजरी और दोनों छोटे साहिबज़ादों के अंतिम संस्कार के लिए भूमि खरीदी।"
+    },
+    "pa": {
+      "stem": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ ਵਿਖੇ ਸਸਕਾਰ ਲਈ ਸੋਨੇ ਦੀਆਂ ਮੋਹਰਾਂ ਦੇ ਕੇ ਜ਼ਮੀਨ ਕਿਸ ਨੇ ਖ਼ਰੀਦੀ?",
+      "options": [
+        "ਭਾਈ ਨੰਦ ਲਾਲ",
+        "ਭਾਈ ਮਨੀ ਸਿੰਘ",
+        "ਟੋਡਰ ਮੱਲ",
+        "ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ"
+      ],
+      "explanation": "ਟੋਡਰ ਮੱਲ ਨੇ ਮਾਤਾ ਗੁਜਰੀ ਜੀ ਅਤੇ ਦੋਵੇਂ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੇ ਸਸਕਾਰ ਲਈ ਜ਼ਮੀਨ ਖ਼ਰੀਦੀ।"
+    }
+  },
+  {
+    "id": 408,
+    "ql": 163,
+    "difficulty": "Medium",
+    "sources": [
+      "FER"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On which date does Ferozepur commemorate the soldiers who died at Saragarhi?",
+      "options": [
+        "23 March",
+        "12 September",
+        "15 August",
+        "13 April"
+      ],
+      "explanation": "The annual service on 12 September honours the 21 Sikh soldiers who defended the post."
+    },
+    "hi": {
+      "stem": "फ़िरोज़पुर में सारागढ़ी के शहीद सैनिकों की याद में समारोह किस तारीख को होता है?",
+      "options": [
+        "23 मार्च",
+        "12 सितंबर",
+        "15 अगस्त",
+        "13 अप्रैल"
+      ],
+      "explanation": "12 सितंबर का वार्षिक समारोह चौकी की रक्षा करने वाले 21 सिख सैनिकों की याद में होता है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਸਾਰਾਗੜ੍ਹੀ ਦੇ ਸ਼ਹੀਦ ਸੈਨਿਕਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਸਮਾਗਮ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "23 ਮਾਰਚ",
+        "12 ਸਤੰਬਰ",
+        "15 ਅਗਸਤ",
+        "13 ਅਪ੍ਰੈਲ"
+      ],
+      "explanation": "12 ਸਤੰਬਰ ਦਾ ਸਾਲਾਨਾ ਸਮਾਗਮ ਚੌਕੀ ਦੀ ਰਾਖੀ ਕਰਨ ਵਾਲੇ 21 ਸਿੱਖ ਸੈਨਿਕਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 409,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "FAR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which month does Faridkot celebrate Baba Farid Agman Purab?",
+      "options": [
+        "September",
+        "November",
+        "January",
+        "March"
+      ],
+      "explanation": "The September celebration includes a heritage walk, poetry readings and traditional sports."
+    },
+    "hi": {
+      "stem": "फ़रीदकोट में बाबा फ़रीद आगमन पर्व किस महीने में मनाया जाता है?",
+      "options": [
+        "सितंबर",
+        "नवंबर",
+        "जनवरी",
+        "मार्च"
+      ],
+      "explanation": "सितंबर के इस उत्सव में विरासत यात्रा, कवि दरबार और पारंपरिक खेल होते हैं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ ਬਾਬਾ ਫ਼ਰੀਦ ਆਗਮਨ ਪੁਰਬ ਕਿਹੜੇ ਮਹੀਨੇ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਸਤੰਬਰ",
+        "ਨਵੰਬਰ",
+        "ਜਨਵਰੀ",
+        "ਮਾਰਚ"
+      ],
+      "explanation": "ਸਤੰਬਰ ਦੇ ਇਸ ਪੁਰਬ ਮੌਕੇ ਵਿਰਾਸਤੀ ਸੈਰ, ਕਵੀ ਦਰਬਾਰ ਅਤੇ ਰਵਾਇਤੀ ਖੇਡਾਂ ਹੁੰਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 410,
+    "ql": 164,
+    "difficulty": "Medium",
+    "sources": [
+      "FAR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "At which gurdwara does the Agman Purab Nagar Kirtan from Tilla Sahib in Faridkot conclude?",
+      "options": [
+        "Tilla Sahib",
+        "Jyoti Sarup Sahib",
+        "Mai Godri",
+        "Guptsar Sahib"
+      ],
+      "explanation": "The procession starts at Tilla Sahib and reaches Gurdwara Mai Godri."
+    },
+    "hi": {
+      "stem": "फ़रीदकोट में आगमन पर्व पर टिल्ला साहिब से निकला नगर कीर्तन किस गुरुद्वारे में समाप्त होता है?",
+      "options": [
+        "टिल्ला साहिब",
+        "ज्योति सरूप साहिब",
+        "माई गोदड़ी",
+        "गुप्तसर साहिब"
+      ],
+      "explanation": "नगर कीर्तन टिल्ला साहिब से चलकर गुरुद्वारा माई गोदड़ी पहुँचता है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰੀਦਕੋਟ ਵਿੱਚ ਆਗਮਨ ਪੁਰਬ ਮੌਕੇ ਟਿੱਲਾ ਸਾਹਿਬ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਨਗਰ ਕੀਰਤਨ ਕਿਹੜੇ ਗੁਰਦੁਆਰੇ ਵਿਖੇ ਸਮਾਪਤ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਟਿੱਲਾ ਸਾਹਿਬ",
+        "ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ",
+        "ਮਾਈ ਗੋਦੜੀ",
+        "ਗੁਪਤਸਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਨਗਰ ਕੀਰਤਨ ਟਿੱਲਾ ਸਾਹਿਬ ਤੋਂ ਚੱਲ ਕੇ ਗੁਰਦੁਆਰਾ ਮਾਈ ਗੋਦੜੀ ਪਹੁੰਚਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 411,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which garden surrounds the former summer palace of Maharaja Ranjit Singh in Amritsar?",
+      "options": [
+        "Jallianwala Bagh",
+        "Baradari Gardens",
+        "Shalimar Gardens, Lahore",
+        "Ram Bagh"
+      ],
+      "explanation": "The palace in Ram Bagh was converted into the Maharaja Ranjit Singh Museum."
+    },
+    "hi": {
+      "stem": "अमृतसर में महाराजा रणजीत सिंह का पुराना ग्रीष्म महल किस बाग में है?",
+      "options": [
+        "जलियाँवाला बाग",
+        "बारादरी बाग",
+        "शालीमार बाग, लाहौर",
+        "राम बाग"
+      ],
+      "explanation": "राम बाग के इस महल को महाराजा रणजीत सिंह संग्रहालय में बदला गया।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਗਰਮੀਆਂ ਦਾ ਪੁਰਾਣਾ ਮਹਿਲ ਕਿਹੜੇ ਬਾਗ਼ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜੱਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼",
+        "ਬਾਰਾਂਦਰੀ ਬਾਗ਼",
+        "ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼, ਲਾਹੌਰ",
+        "ਰਾਮ ਬਾਗ਼"
+      ],
+      "explanation": "ਰਾਮ ਬਾਗ਼ ਦੇ ਇਸ ਮਹਿਲ ਨੂੰ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਅਜਾਇਬ ਘਰ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 412,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which lunar occasion does the traditional November fair at Ram Tirath begin?",
+      "options": [
+        "Tenth day of the bright fortnight",
+        "Fifth day of the bright fortnight",
+        "Full moon",
+        "New moon"
+      ],
+      "explanation": "The fair near Amritsar begins on the full moon night and traditionally lasts four days."
+    },
+    "hi": {
+      "stem": "राम तीर्थ में नवंबर का पारंपरिक मेला किस तिथि को शुरू होता है?",
+      "options": [
+        "शुक्ल दशमी",
+        "शुक्ल पंचमी",
+        "पूर्णिमा",
+        "अमावस्या"
+      ],
+      "explanation": "अमृतसर के पास यह मेला पूर्णिमा की रात शुरू होकर परंपरागत रूप से चार दिन चलता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਮ ਤੀਰਥ ਵਿਖੇ ਨਵੰਬਰ ਦਾ ਰਵਾਇਤੀ ਮੇਲਾ ਕਿਹੜੀ ਤਿੱਥ ਨੂੰ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਚਾਨਣੇ ਪੱਖ ਦੀ ਦਸਮੀ",
+        "ਚਾਨਣੇ ਪੱਖ ਦੀ ਪੰਚਮੀ",
+        "ਪੂਰਨਮਾਸ਼ੀ",
+        "ਮੱਸਿਆ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਨੇੜੇ ਇਹ ਮੇਲਾ ਪੂਰਨਮਾਸ਼ੀ ਦੀ ਰਾਤ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਚਾਰ ਦਿਨ ਚੱਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 413,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which large sculpture stands at the centre of the Punjab State War Heroes’ Memorial on Attari Road?",
+      "options": [
+        "Steel sword",
+        "Brass spear",
+        "Stone shield",
+        "Bronze bow"
+      ],
+      "explanation": "A tall steel sword forms the focal point of the memorial in Amritsar."
+    },
+    "hi": {
+      "stem": "अटारी रोड पर पंजाब राज्य युद्ध नायक स्मारक के बीचोंबीच किस वस्तु की विशाल आकृति है?",
+      "options": [
+        "इस्पात की तलवार",
+        "पीतल का भाला",
+        "पत्थर की ढाल",
+        "कांसे का धनुष"
+      ],
+      "explanation": "अमृतसर के इस स्मारक के केंद्र में इस्पात की विशाल तलवार है।"
+    },
+    "pa": {
+      "stem": "ਅਟਾਰੀ ਰੋਡ ਉੱਤੇ ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਯੋਧਿਆਂ ਦੀ ਯਾਦਗਾਰ ਦੇ ਵਿਚਕਾਰ ਕਿਹੜੀ ਵੱਡੀ ਆਕ੍ਰਿਤੀ ਹੈ?",
+      "options": [
+        "ਫ਼ੌਲਾਦ ਦੀ ਤਲਵਾਰ",
+        "ਪਿੱਤਲ ਦਾ ਨੇਜ਼ਾ",
+        "ਪੱਥਰ ਦੀ ਢਾਲ",
+        "ਕਾਂਸੀ ਦਾ ਧਨੁਸ਼"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਇਸ ਯਾਦਗਾਰ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਫ਼ੌਲਾਦ ਦੀ ਵੱਡੀ ਤਲਵਾਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 414,
+    "ql": 165,
+    "difficulty": "Medium",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which border heritage site do a temple, a mosque and a gurdwara stand near a baoli?",
+      "options": [
+        "Ram Tirath",
+        "Ram Bagh",
+        "Gobindgarh Fort",
+        "Pul Kanjari"
+      ],
+      "explanation": "Pul Kanjari also has a baradari where Maharaja Ranjit Singh rested during his journeys."
+    },
+    "hi": {
+      "stem": "सीमा के पास किस विरासत स्थल में बावली के निकट मंदिर, मस्जिद और गुरुद्वारा हैं?",
+      "options": [
+        "राम तीर्थ",
+        "राम बाग",
+        "गोबिंदगढ़ किला",
+        "पुल कंजरी"
+      ],
+      "explanation": "पुल कंजरी में एक बारादरी भी है जहाँ महाराजा रणजीत सिंह यात्रा के दौरान विश्राम करते थे।"
+    },
+    "pa": {
+      "stem": "ਸਰਹੱਦ ਨੇੜੇ ਕਿਹੜੀ ਵਿਰਾਸਤੀ ਥਾਂ ਉੱਤੇ ਬਾਉਲੀ ਕੋਲ ਮੰਦਰ, ਮਸਜਿਦ ਅਤੇ ਗੁਰਦੁਆਰਾ ਹਨ?",
+      "options": [
+        "ਰਾਮ ਤੀਰਥ",
+        "ਰਾਮ ਬਾਗ਼",
+        "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ",
+        "ਪੁਲ ਕੰਜਰੀ"
+      ],
+      "explanation": "ਪੁਲ ਕੰਜਰੀ ਵਿੱਚ ਇੱਕ ਬਾਰਾਂਦਰੀ ਵੀ ਹੈ ਜਿੱਥੇ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਸਫ਼ਰ ਦੌਰਾਨ ਆਰਾਮ ਕਰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 415,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was the earliest form of Patiala’s Qila Mubarak before its masonry phase?",
+      "options": [
+        "Mint",
+        "Mud fort",
+        "Hunting lodge",
+        "Caravanserai"
+      ],
+      "explanation": "The first enclosure was a kachchi garhi. Baba Ala Singh later built a permanent fort."
+    },
+    "hi": {
+      "stem": "पक्के निर्माण से पहले पटियाला का किला मुबारक किस रूप में था?",
+      "options": [
+        "टकसाल",
+        "मिट्टी का किला",
+        "शिकारगाह",
+        "सराय"
+      ],
+      "explanation": "पहले यहाँ मिट्टी की कच्ची गढ़ी थी। बाद में बाबा आला सिंह ने पक्का किला बनवाया।"
+    },
+    "pa": {
+      "stem": "ਪੱਕੀ ਉਸਾਰੀ ਤੋਂ ਪਹਿਲਾਂ ਪਟਿਆਲੇ ਦਾ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਕਿਸ ਰੂਪ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਟਕਸਾਲ",
+        "ਕੱਚੀ ਗੜ੍ਹੀ",
+        "ਸ਼ਿਕਾਰਗਾਹ",
+        "ਸਰਾਂ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਇੱਥੇ ਮਿੱਟੀ ਦੀ ਕੱਚੀ ਗੜ੍ਹੀ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ ਪੱਕਾ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ।"
+    }
+  },
+  {
+    "id": 416,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which garden inspired the terraces and water channels of Old Moti Bagh Palace?",
+      "options": [
+        "Shalimar Gardens, Lahore",
+        "Ram Bagh",
+        "Jallianwala Bagh",
+        "Baradari Gardens"
+      ],
+      "explanation": "The designers followed the layout of Lahore’s Shalimar Gardens, with water flowing between terraces."
+    },
+    "hi": {
+      "stem": "पुराने मोती बाग महल के सीढ़ीनुमा बगीचे और जलमार्ग किस बाग से प्रेरित थे?",
+      "options": [
+        "शालीमार बाग, लाहौर",
+        "राम बाग",
+        "जलियाँवाला बाग",
+        "बारादरी बाग"
+      ],
+      "explanation": "डिज़ाइन में लाहौर के शालीमार बाग की तरह अलग-अलग स्तरों के बीच पानी बहता था।"
+    },
+    "pa": {
+      "stem": "ਪੁਰਾਣੇ ਮੋਤੀ ਬਾਗ਼ ਮਹਿਲ ਦੀਆਂ ਪੌੜੀਦਾਰ ਕਿਆਰੀਆਂ ਅਤੇ ਪਾਣੀ ਦੀਆਂ ਨਾਲੀਆਂ ਦਾ ਨਮੂਨਾ ਕਿਹੜੇ ਬਾਗ਼ ਤੋਂ ਲਿਆ ਗਿਆ?",
+      "options": [
+        "ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼, ਲਾਹੌਰ",
+        "ਰਾਮ ਬਾਗ਼",
+        "ਜੱਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼",
+        "ਬਾਰਾਂਦਰੀ ਬਾਗ਼"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੇ ਸ਼ਾਲੀਮਾਰ ਬਾਗ਼ ਵਾਂਗ ਇੱਥੇ ਵੱਖ-ਵੱਖ ਪੱਧਰਾਂ ਵਿਚਕਾਰ ਪਾਣੀ ਵਗਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 417,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which fort near Patiala was formerly called Saifabad?",
+      "options": [
+        "Phillaur",
+        "Nurmahal",
+        "Bahadurgarh",
+        "Jagraon"
+      ],
+      "explanation": "Maharaja Amar Singh renamed Saifabad as Bahadurgarh. The present structure dates to Karam Singh’s reign."
+    },
+    "hi": {
+      "stem": "पटियाला के पास कौन सा किला पहले सैफ़ाबाद कहलाता था?",
+      "options": [
+        "फिल्लौर",
+        "नूरमहल",
+        "बहादुरगढ़",
+        "जगराओं"
+      ],
+      "explanation": "महाराजा अमर सिंह ने सैफ़ाबाद का नाम बहादुरगढ़ रखा। वर्तमान किला करम सिंह के समय का है।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲੇ ਨੇੜੇ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਸੈਫ਼ਾਬਾਦ ਸੀ?",
+      "options": [
+        "ਫਿਲੌਰ",
+        "ਨੂਰਮਹਿਲ",
+        "ਬਹਾਦਰਗੜ੍ਹ",
+        "ਜਗਰਾਉਂ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਅਮਰ ਸਿੰਘ ਨੇ ਸੈਫ਼ਾਬਾਦ ਦਾ ਨਾਂ ਬਹਾਦਰਗੜ੍ਹ ਰੱਖਿਆ। ਮੌਜੂਦਾ ਕਿਲ੍ਹਾ ਕਰਮ ਸਿੰਘ ਦੇ ਸਮੇਂ ਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 418,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "KAP"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which palace served as the architectural model for Jagatjit Palace in Kapurthala?",
+      "options": [
+        "Qila Mubarak, Patiala",
+        "Palace of Versailles",
+        "Amer Fort",
+        "Red Fort, Delhi"
+      ],
+      "explanation": "The palace completed in 1908 drew on the design of Versailles in France."
+    },
+    "hi": {
+      "stem": "कपूरथला का जगतजीत महल किस इमारत के नमूने पर बनाया गया?",
+      "options": [
+        "किला मुबारक, पटियाला",
+        "वर्साय का महल",
+        "आमेर किला",
+        "लाल किला, दिल्ली"
+      ],
+      "explanation": "1908 में बनकर तैयार हुए इस महल की प्रेरणा फ्रांस के वर्साय महल से मिली।"
+    },
+    "pa": {
+      "stem": "ਕਪੂਰਥਲਾ ਦਾ ਜਗਤਜੀਤ ਮਹਿਲ ਕਿਹੜੀ ਇਮਾਰਤ ਦੇ ਨਮੂਨੇ ਉੱਤੇ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ, ਪਟਿਆਲਾ",
+        "ਵਰਸਾਈ ਦਾ ਮਹਿਲ",
+        "ਆਮੇਰ ਦਾ ਕਿਲ੍ਹਾ",
+        "ਲਾਲ ਕਿਲ੍ਹਾ, ਦਿੱਲੀ"
+      ],
+      "explanation": "1908 ਵਿੱਚ ਬਣ ਕੇ ਤਿਆਰ ਹੋਏ ਇਸ ਮਹਿਲ ਦਾ ਨਮੂਨਾ ਫਰਾਂਸ ਦੇ ਵਰਸਾਈ ਮਹਿਲ ਤੋਂ ਲਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 419,
+    "ql": 166,
+    "difficulty": "Medium",
+    "sources": [
+      "KAP"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city is home to the mosque that inspired Kapurthala’s Moorish Mosque?",
+      "options": [
+        "Cairo",
+        "Damascus",
+        "Istanbul",
+        "Marrakesh"
+      ],
+      "explanation": "The model was the Qutbia Mosque of Marrakesh in Morocco."
+    },
+    "hi": {
+      "stem": "कपूरथला की मूरिश मस्जिद की प्रेरणा बनी मस्जिद किस शहर में है?",
+      "options": [
+        "काहिरा",
+        "दमिश्क",
+        "इस्तांबुल",
+        "मराकेश"
+      ],
+      "explanation": "इसका नमूना मोरक्को के मराकेश शहर की कुतुबिया मस्जिद थी।"
+    },
+    "pa": {
+      "stem": "ਜਿਸ ਮਸਜਿਦ ਦੇ ਨਮੂਨੇ ਉੱਤੇ ਕਪੂਰਥਲਾ ਦੀ ਮੂਰਿਸ਼ ਮਸਜਿਦ ਬਣੀ, ਉਹ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਕਾਹਿਰਾ",
+        "ਦਮਿਸ਼ਕ",
+        "ਇਸਤਾਂਬੁਲ",
+        "ਮਰਾਕੇਸ਼"
+      ],
+      "explanation": "ਇਸ ਦਾ ਨਮੂਨਾ ਮੋਰੱਕੋ ਦੇ ਮਰਾਕੇਸ਼ ਸ਼ਹਿਰ ਦੀ ਕੁਤੁਬੀਆ ਮਸਜਿਦ ਸੀ।"
+    }
+  },
+  {
+    "id": 420,
+    "ql": 167,
+    "difficulty": "Medium",
+    "sources": [
+      "KAP"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year did construction of the Moorish Mosque at Kapurthala begin?",
+      "options": [
+        "1948",
+        "1908",
+        "1927",
+        "1930"
+      ],
+      "explanation": "Work began in 1927 and ended three years later in 1930."
+    },
+    "hi": {
+      "stem": "कपूरथला की मूरिश मस्जिद का निर्माण किस वर्ष शुरू हुआ?",
+      "options": [
+        "1948",
+        "1908",
+        "1927",
+        "1930"
+      ],
+      "explanation": "काम 1927 में शुरू हुआ और तीन साल बाद 1930 में पूरा हुआ।"
+    },
+    "pa": {
+      "stem": "ਕਪੂਰਥਲਾ ਦੀ ਮੂਰਿਸ਼ ਮਸਜਿਦ ਦੀ ਉਸਾਰੀ ਕਿਸ ਸਾਲ ਸ਼ੁਰੂ ਹੋਈ?",
+      "options": [
+        "1948",
+        "1908",
+        "1927",
+        "1930"
+      ],
+      "explanation": "ਕੰਮ 1927 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਤੇ ਤਿੰਨ ਸਾਲ ਬਾਅਦ 1930 ਵਿੱਚ ਮੁਕੰਮਲ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 421,
+    "ql": 167,
+    "difficulty": "Medium",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where in Patiala is Nadir Shah’s sword Shikar Gah displayed?",
+      "options": [
+        "Darbar Hall",
+        "Moti Bagh Palace",
+        "Bahadurgarh",
+        "Sheesh Mahal"
+      ],
+      "explanation": "The sword belongs to the arms collection of the Darbar Hall at Qila Mubarak."
+    },
+    "hi": {
+      "stem": "पटियाला में नादिर शाह की शिकारगाह तलवार कहाँ प्रदर्शित है?",
+      "options": [
+        "दरबार हॉल",
+        "मोती बाग पैलेस",
+        "बहादुरगढ़",
+        "शीश महल"
+      ],
+      "explanation": "यह तलवार किला मुबारक के दरबार हॉल के शस्त्र संग्रह में है।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਵਿੱਚ ਨਾਦਰ ਸ਼ਾਹ ਦੀ ਸ਼ਿਕਾਰਗਾਹ ਤਲਵਾਰ ਕਿੱਥੇ ਰੱਖੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਦਰਬਾਰ ਹਾਲ",
+        "ਮੋਤੀ ਬਾਗ਼ ਪੈਲੇਸ",
+        "ਬਹਾਦਰਗੜ੍ਹ",
+        "ਸ਼ੀਸ਼ ਮਹਿਲ"
+      ],
+      "explanation": "ਇਹ ਤਲਵਾਰ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੇ ਦਰਬਾਰ ਹਾਲ ਦੇ ਹਥਿਆਰਾਂ ਦੇ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 161,
+    "difficulty": "Hard",
+    "sources": [
+      "RUP"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Sikh shrine with its town.\nA. Takht Sri Keshgarh Sahib\nB. Takht Sri Damdama Sahib\nC. Kandh Sahib\nD. Dukh Nivaran Sahib at Lehal\n1. Patiala\n2. Talwandi Sabo\n3. Sri Anandpur Sahib\n4. Batala",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "Takht Sri Keshgarh Sahib — Sri Anandpur Sahib; Takht Sri Damdama Sahib — Talwandi Sabo; Kandh Sahib — Batala; Dukh Nivaran Sahib at Lehal — Patiala."
+    },
+    "hi": {
+      "stem": "प्रत्येक गुरुद्वारे का उसके नगर से मिलान कीजिए।\nA. तख्त श्री केसगढ़ साहिब\nB. तख्त श्री दमदमा साहिब\nC. कंध साहिब\nD. लेहल का दुख निवारण साहिब\n1. पटियाला\n2. तलवंडी साबो\n3. श्री आनंदपुर साहिब\n4. बटाला",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "तख्त श्री केसगढ़ साहिब — श्री आनंदपुर साहिब; तख्त श्री दमदमा साहिब — तलवंडी साबो; कंध साहिब — बटाला; लेहल का दुख निवारण साहिब — पटियाला."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਗੁਰਦੁਆਰੇ ਦਾ ਉਸ ਦੇ ਸ਼ਹਿਰ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ\nB. ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ\nC. ਕੰਧ ਸਾਹਿਬ\nD. ਲਹਿਲ ਦਾ ਦੂਖ ਨਿਵਾਰਨ ਸਾਹਿਬ\n1. ਪਟਿਆਲਾ\n2. ਤਲਵੰਡੀ ਸਾਬੋ\n3. ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ\n4. ਬਟਾਲਾ",
+      "options": [
+        "A–4, B–2, C–3, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1"
+      ],
+      "explanation": "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ — ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ; ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ — ਤਲਵੰਡੀ ਸਾਬੋ; ਕੰਧ ਸਾਹਿਬ — ਬਟਾਲਾ; ਲਹਿਲ ਦਾ ਦੂਖ ਨਿਵਾਰਨ ਸਾਹਿਬ — ਪਟਿਆਲਾ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 502,
+    "ql": 161,
+    "difficulty": "Hard",
+    "sources": [
+      "RUP",
+      "SAF"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Anandpur Sahib lies in Rupnagar district.\n2. Virasat-e-Khalsa opened before the tercentenary of the Khalsa.\n3. Hola Mohalla includes displays of martial skills.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Anandpur hosts the martial displays. The tercentenary fell in 1999 and the museum opened in 2011."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. आनंदपुर साहिब रूपनगर ज़िले में है।\n2. विरासत-ए-खालसा खालसा की तीसरी शताब्दी से पहले खुला।\n3. होला मोहल्ला में युद्ध कौशल का प्रदर्शन होता है।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "आनंदपुर में युद्ध कौशल दिखाया जाता है। तीसरी शताब्दी 1999 में थी और संग्रहालय 2011 में खुला।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਆਨੰਦਪੁਰ ਸਾਹਿਬ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।\n2. ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਖ਼ਾਲਸੇ ਦੀ ਤੀਜੀ ਸ਼ਤਾਬਦੀ ਤੋਂ ਪਹਿਲਾਂ ਖੁੱਲ੍ਹਿਆ।\n3. ਹੋਲੇ ਮਹੱਲੇ ਵਿੱਚ ਜੰਗੀ ਹੁਨਰ ਦੇ ਜੌਹਰ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਆਨੰਦਪੁਰ ਵਿੱਚ ਜੰਗੀ ਹੁਨਰ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ। ਤੀਜੀ ਸ਼ਤਾਬਦੀ 1999 ਵਿੱਚ ਸੀ ਤੇ ਅਜਾਇਬ ਘਰ 2011 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 503,
+    "ql": 162,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each fair venue with the figure honoured there.\nA. Chhapar\nB. Jarag\nC. Jagraon\nD. Jalandhar\n1. Gugga Pir\n2. Sheetala Mata\n3. Baba Sodal\n4. Pir Abdul Qadir",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Chhapar — Gugga Pir; Jarag — Sheetala Mata; Jagraon — Pir Abdul Qadir; Jalandhar — Baba Sodal."
+    },
+    "hi": {
+      "stem": "मेले के स्थान का मिलान उस हस्ती से कीजिए जिसकी याद में मेला लगता है।\nA. छपार\nB. जरग\nC. जगराओं\nD. जालंधर\n1. गुग्गा पीर\n2. शीतला माता\n3. बाबा सोढल\n4. पीर अब्दुल कादिर",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "छपार — गुग्गा पीर; जरग — शीतला माता; जगराओं — पीर अब्दुल कादिर; जालंधर — बाबा सोढल."
+    },
+    "pa": {
+      "stem": "ਮੇਲੇ ਵਾਲੀ ਥਾਂ ਦਾ ਉਸ ਹਸਤੀ ਨਾਲ ਮੇਲ ਕਰੋ ਜਿਸ ਦੀ ਯਾਦ ਵਿੱਚ ਮੇਲਾ ਲੱਗਦਾ ਹੈ।\nA. ਛਪਾਰ\nB. ਜਰਗ\nC. ਜਗਰਾਉਂ\nD. ਜਲੰਧਰ\n1. ਗੁੱਗਾ ਪੀਰ\n2. ਸ਼ੀਤਲਾ ਮਾਤਾ\n3. ਬਾਬਾ ਸੋਢਲ\n4. ਪੀਰ ਅਬਦੁਲ ਕਾਦਿਰ",
+      "options": [
+        "A–1, B–2, C–3, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਛਪਾਰ — ਗੁੱਗਾ ਪੀਰ; ਜਰਗ — ਸ਼ੀਤਲਾ ਮਾਤਾ; ਜਗਰਾਉਂ — ਪੀਰ ਅਬਦੁਲ ਕਾਦਿਰ; ਜਲੰਧਰ — ਬਾਬਾ ਸੋਢਲ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 162,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each celebration or fair venue with its traditional Punjabi month.\nA. Lohri\nB. Maghi\nC. Chhapar Fair\nD. Roshni Mela\n1. Phagun\n2. Bhadon\n3. Poh\n4. Magh",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Lohri — Poh; Maghi — Magh; Chhapar Fair — Bhadon; Roshni Mela — Phagun."
+    },
+    "hi": {
+      "stem": "हर त्योहार या मेले के स्थान का उसके पारंपरिक पंजाबी महीने से मिलान कीजिए।\nA. लोहड़ी\nB. माघी\nC. छपार का मेला\nD. रोशनी मेला\n1. फागुन\n2. भादों\n3. पोह\n4. माघ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "लोहड़ी — पोह; माघी — माघ; छपार का मेला — भादों; रोशनी मेला — फागुन."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਤਿਉਹਾਰ ਜਾਂ ਮੇਲੇ ਵਾਲੀ ਥਾਂ ਦਾ ਉਸ ਦੇ ਰਵਾਇਤੀ ਪੰਜਾਬੀ ਮਹੀਨੇ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਲੋਹੜੀ\nB. ਮਾਘੀ\nC. ਛਪਾਰ ਦਾ ਮੇਲਾ\nD. ਰੋਸ਼ਨੀ ਮੇਲਾ\n1. ਫੱਗਣ\n2. ਭਾਦੋਂ\n3. ਪੋਹ\n4. ਮਾਘ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–3, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਲੋਹੜੀ — ਪੋਹ; ਮਾਘੀ — ਮਾਘ; ਛਪਾਰ ਦਾ ਮੇਲਾ — ਭਾਦੋਂ; ਰੋਸ਼ਨੀ ਮੇਲਾ — ਫੱਗਣ."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 505,
+    "ql": 162,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Maghi marks the last day of Poh.\n2. The first day of a solar month is called Sangrand.\n3. The Maghi gathering at Muktsar commemorates the Forty Mukte.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Lohri closes Poh. The next day is the Sangrand of Magh, when Muktsar remembers the Forty Mukte."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. माघी पोह के अंतिम दिन होती है।\n2. सौर महीने का पहला दिन संक्रांति या संग्रांद कहलाता है।\n3. मुक्तसर का माघी मेला चालीस मुक्तों की याद में होता है।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "लोहड़ी पर पोह समाप्त होता है। अगले दिन माघ की संग्रांद पर मुक्तसर में चालीस मुक्तों को याद किया जाता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਮਾਘੀ ਪੋਹ ਦੇ ਅਖੀਰਲੇ ਦਿਨ ਹੁੰਦੀ ਹੈ।\n2. ਦੇਸੀ ਸੂਰਜੀ ਮਹੀਨੇ ਦਾ ਪਹਿਲਾ ਦਿਨ ਸੰਗਰਾਂਦ ਹੁੰਦਾ ਹੈ।\n3. ਮੁਕਤਸਰ ਦਾ ਮਾਘੀ ਮੇਲਾ ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਲੋਹੜੀ ਨਾਲ ਪੋਹ ਮੁੱਕਦਾ ਹੈ। ਅਗਲੇ ਦਿਨ ਮਾਘ ਦੀ ਸੰਗਰਾਂਦ ਨੂੰ ਮੁਕਤਸਰ ਵਿੱਚ ਚਾਲੀ ਮੁਕਤਿਆਂ ਨੂੰ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 163,
+    "difficulty": "Hard",
+    "sources": [
+      "FGS",
+      "FER"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each commemorative site or town with its district.\nA. Jyoti Sarup Sahib\nB. Hussainiwala\nC. Jaito\nD. Chamkaur Sahib\n1. Fatehgarh Sahib\n2. Ferozepur\n3. Rupnagar\n4. Faridkot",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Jyoti Sarup Sahib — Fatehgarh Sahib; Hussainiwala — Ferozepur; Jaito — Faridkot; Chamkaur Sahib — Rupnagar."
+    },
+    "hi": {
+      "stem": "प्रत्येक स्मृति स्थल या नगर का उसके ज़िले से मिलान कीजिए।\nA. ज्योति सरूप साहिब\nB. हुसैनीवाला\nC. जैतो\nD. श्री चमकौर साहिब\n1. फतेहगढ़ साहिब\n2. फ़िरोज़पुर\n3. रूपनगर\n4. फ़रीदकोट",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ज्योति सरूप साहिब — फतेहगढ़ साहिब; हुसैनीवाला — फ़िरोज़पुर; जैतो — फ़रीदकोट; श्री चमकौर साहिब — रूपनगर."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਯਾਦਗਾਰੀ ਸਥਾਨ ਜਾਂ ਸ਼ਹਿਰ ਦਾ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ\nB. ਹੁਸੈਨੀਵਾਲਾ\nC. ਜੈਤੋ\nD. ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ\n1. ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ\n2. ਫ਼ਿਰੋਜ਼ਪੁਰ\n3. ਰੂਪਨਗਰ\n4. ਫ਼ਰੀਦਕੋਟ",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ — ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ; ਹੁਸੈਨੀਵਾਲਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ; ਜੈਤੋ — ਫ਼ਰੀਦਕੋਟ; ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ — ਰੂਪਨਗਰ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 507,
+    "ql": 163,
+    "difficulty": "Hard",
+    "sources": [
+      "FGS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Bhora Sahib recalls the wall connected with the younger Sahibzadas.\n2. Jyoti Sarup Sahib marks the site of their cremation.\n3. Rauza Sharif at Sirhind commemorates Baba Farid.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "The first two sites recall the younger Sahibzadas. The shrine at Sirhind is that of Sheikh Ahmad Sirhindi."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भोरा साहिब छोटे साहिबज़ादों से जुड़ी दीवार की याद दिलाता है।\n2. ज्योति सरूप साहिब उनके अंतिम संस्कार का स्थान है।\n3. सरहिंद का रोज़ा शरीफ़ बाबा फ़रीद की याद में है।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "पहले दोनों स्थल छोटे साहिबज़ादों की याद में हैं। सरहिंद की दरगाह शेख अहमद सरहिंदी की है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭੋਰਾ ਸਾਹਿਬ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਨਾਲ ਸਬੰਧਤ ਕੰਧ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ।\n2. ਜੋਤੀ ਸਰੂਪ ਸਾਹਿਬ ਉਨ੍ਹਾਂ ਦੇ ਸਸਕਾਰ ਦਾ ਅਸਥਾਨ ਹੈ।\n3. ਸਰਹਿੰਦ ਦਾ ਰੌਜ਼ਾ ਸ਼ਰੀਫ਼ ਬਾਬਾ ਫ਼ਰੀਦ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੇ ਦੋਵੇਂ ਅਸਥਾਨ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹਨ। ਸਰਹਿੰਦ ਦੀ ਦਰਗਾਹ ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ ਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the festivals with their lunar dates.\nA. Rakhri\nB. Diwali\nC. Basant Panchami\nD. Dussehra\n1. Fifth day of the bright fortnight\n2. Full moon\n3. New moon\n4. Tenth day of the bright fortnight",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Rakhri — Full moon; Diwali — New moon; Basant Panchami — Fifth day of the bright fortnight; Dussehra — Tenth day of the bright fortnight."
+    },
+    "hi": {
+      "stem": "त्योहारों का उनकी चंद्र तिथियों से मिलान कीजिए।\nA. राखी\nB. दीवाली\nC. बसंत पंचमी\nD. दशहरा\n1. शुक्ल पंचमी\n2. पूर्णिमा\n3. अमावस्या\n4. शुक्ल दशमी",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "राखी — पूर्णिमा; दीवाली — अमावस्या; बसंत पंचमी — शुक्ल पंचमी; दशहरा — शुक्ल दशमी."
+    },
+    "pa": {
+      "stem": "ਤਿਉਹਾਰਾਂ ਦਾ ਚੰਦ ਦੀਆਂ ਤਿੱਥਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਰੱਖੜੀ\nB. ਦੀਵਾਲੀ\nC. ਬਸੰਤ ਪੰਚਮੀ\nD. ਦੁਸਹਿਰਾ\n1. ਚਾਨਣੇ ਪੱਖ ਦੀ ਪੰਚਮੀ\n2. ਪੂਰਨਮਾਸ਼ੀ\n3. ਮੱਸਿਆ\n4. ਚਾਨਣੇ ਪੱਖ ਦੀ ਦਸਮੀ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–3, D–4",
+        "A–4, B–3, C–1, D–2",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਰੱਖੜੀ — ਪੂਰਨਮਾਸ਼ੀ; ਦੀਵਾਲੀ — ਮੱਸਿਆ; ਬਸੰਤ ਪੰਚਮੀ — ਚਾਨਣੇ ਪੱਖ ਦੀ ਪੰਚਮੀ; ਦੁਸਹਿਰਾ — ਚਾਨਣੇ ਪੱਖ ਦੀ ਦਸਮੀ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 509,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each festival or fair with its Punjabi month.\nA. Teeyan\nB. Basant Panchami\nC. Diwali\nD. Baba Sodal\n1. Sawan\n2. Magh\n3. Kattak\n4. Bhadon",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Teeyan — Sawan; Basant Panchami — Magh; Diwali — Kattak; Baba Sodal — Bhadon."
+    },
+    "hi": {
+      "stem": "त्योहार या मेले का उसके पंजाबी महीने से मिलान कीजिए।\nA. तीयाँ\nB. बसंत पंचमी\nC. दीवाली\nD. बाबा सोढल\n1. सावन\n2. माघ\n3. कार्तिक\n4. भादों",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "तीयाँ — सावन; बसंत पंचमी — माघ; दीवाली — कार्तिक; बाबा सोढल — भादों."
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਤਿਉਹਾਰ ਜਾਂ ਮੇਲੇ ਦਾ ਉਸ ਦੇ ਪੰਜਾਬੀ ਮਹੀਨੇ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਤੀਆਂ\nB. ਬਸੰਤ ਪੰਚਮੀ\nC. ਦੀਵਾਲੀ\nD. ਬਾਬਾ ਸੋਢਲ\n1. ਸਾਉਣ\n2. ਮਾਘ\n3. ਕੱਤਕ\n4. ਭਾਦੋਂ",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–1, B–2, C–3, D–4",
+        "A–1, B–3, C–2, D–4",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਤੀਆਂ — ਸਾਉਣ; ਬਸੰਤ ਪੰਚਮੀ — ਮਾਘ; ਦੀਵਾਲੀ — ਕੱਤਕ; ਬਾਬਾ ਸੋਢਲ — ਭਾਦੋਂ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Saragarhi battle\n2. First Harivallabh festival\n3. Start of PAU Kisan Melas\n4. Opening of Virasat-e-Khalsa",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "First Harivallabh festival (1875) → Saragarhi battle (1897) → Start of PAU Kisan Melas (1967) → Opening of Virasat-e-Khalsa (2011)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. सारागढ़ी का युद्ध\n2. पहला हरिवल्लभ सम्मेलन\n3. पीएयू के किसान मेलों की शुरुआत\n4. विरासत-ए-खालसा का उद्घाटन",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "पहला हरिवल्लभ सम्मेलन (1875) → सारागढ़ी का युद्ध (1897) → पीएयू के किसान मेलों की शुरुआत (1967) → विरासत-ए-खालसा का उद्घाटन (2011)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ\n2. ਪਹਿਲਾ ਹਰਿਵੱਲਭ ਸੰਮੇਲਨ\n3. ਪੀਏਯੂ ਦੇ ਕਿਸਾਨ ਮੇਲਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ\n4. ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "ਪਹਿਲਾ ਹਰਿਵੱਲਭ ਸੰਮੇਲਨ (1875) → ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ (1897) → ਪੀਏਯੂ ਦੇ ਕਿਸਾਨ ਮੇਲਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ (1967) → ਵਿਰਾਸਤ-ਏ-ਖ਼ਾਲਸਾ ਦਾ ਉਦਘਾਟਨ (2011)."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 511,
+    "ql": 164,
+    "difficulty": "Hard",
+    "sources": [
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The Kila Raipur games take place in Jalandhar district.\n2. Harivallabh is a festival of classical music.\n3. PAU traditionally holds its two main Kisan Melas in June and December.",
+      "options": [
+        "1 and 2 only",
+        "2 only",
+        "1 only",
+        "3 only"
+      ],
+      "explanation": "Kila Raipur is in Ludhiana district. Jalandhar hosts Harivallabh. The usual Kisan Mela months are March and September."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. किला रायपुर खेल जालंधर ज़िले में होते हैं।\n2. हरिवल्लभ शास्त्रीय संगीत का उत्सव है।\n3. पीएयू के दो मुख्य किसान मेले परंपरागत रूप से जून और दिसंबर में लगते हैं।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2",
+        "केवल 1",
+        "केवल 3"
+      ],
+      "explanation": "किला रायपुर लुधियाना में है। हरिवल्लभ जालंधर में होता है। किसान मेले आम तौर पर मार्च और सितंबर में लगते हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਦੀਆਂ ਖੇਡਾਂ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ।\n2. ਹਰਿਵੱਲਭ ਸ਼ਾਸਤਰੀ ਸੰਗੀਤ ਦਾ ਉਤਸਵ ਹੈ।\n3. ਪੀਏਯੂ ਦੇ ਦੋ ਮੁੱਖ ਕਿਸਾਨ ਮੇਲੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਜੂਨ ਅਤੇ ਦਸੰਬਰ ਵਿੱਚ ਲੱਗਦੇ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2",
+        "ਕੇਵਲ 1",
+        "ਕੇਵਲ 3"
+      ],
+      "explanation": "ਕਿਲ੍ਹਾ ਰਾਏਪੁਰ ਲੁਧਿਆਣਾ ਵਿੱਚ ਹੈ। ਹਰਿਵੱਲਭ ਜਲੰਧਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਕਿਸਾਨ ਮੇਲੇ ਆਮ ਤੌਰ ’ਤੇ ਮਾਰਚ ਅਤੇ ਸਤੰਬਰ ਵਿੱਚ ਲੱਗਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 512,
+    "ql": 165,
+    "difficulty": "Hard",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Amritsar landmark with its historical or cultural clue.\nA. Ram Bagh\nB. Punjab State War Heroes’ Memorial\nC. Ram Tirath\nD. Jallianwala Bagh\n1. Ramayana and Valmiki\n2. Summer palace\n3. Steel sword\n4. 13 April",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "Ram Bagh — Summer palace; Punjab State War Heroes’ Memorial — Steel sword; Ram Tirath — Ramayana and Valmiki; Jallianwala Bagh — 13 April."
+    },
+    "hi": {
+      "stem": "अमृतसर के स्थलों का उनके ऐतिहासिक या सांस्कृतिक संकेतों से मिलान कीजिए।\nA. राम बाग\nB. पंजाब राज्य युद्ध नायक स्मारक\nC. राम तीर्थ\nD. जलियाँवाला बाग\n1. रामायण और वाल्मीकि\n2. गर्मियों का महल\n3. इस्पात की तलवार\n4. 13 अप्रैल",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "राम बाग — गर्मियों का महल; पंजाब राज्य युद्ध नायक स्मारक — इस्पात की तलवार; राम तीर्थ — रामायण और वाल्मीकि; जलियाँवाला बाग — 13 अप्रैल."
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੀਆਂ ਥਾਵਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਇਤਿਹਾਸਕ ਜਾਂ ਸੱਭਿਆਚਾਰਕ ਸੰਕੇਤਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਰਾਮ ਬਾਗ਼\nB. ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਯੋਧਿਆਂ ਦੀ ਯਾਦਗਾਰ\nC. ਰਾਮ ਤੀਰਥ\nD. ਜੱਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼\n1. ਰਾਮਾਇਣ ਅਤੇ ਵਾਲਮੀਕਿ\n2. ਗਰਮੀਆਂ ਦੀ ਰਿਹਾਇਸ਼ ਵਜੋਂ\n3. ਫ਼ੌਲਾਦ ਦੀ ਤਲਵਾਰ\n4. 13 ਅਪ੍ਰੈਲ",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ਰਾਮ ਬਾਗ਼ — ਗਰਮੀਆਂ ਦੀ ਰਿਹਾਇਸ਼ ਵਜੋਂ; ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਯੋਧਿਆਂ ਦੀ ਯਾਦਗਾਰ — ਫ਼ੌਲਾਦ ਦੀ ਤਲਵਾਰ; ਰਾਮ ਤੀਰਥ — ਰਾਮਾਇਣ ਅਤੇ ਵਾਲਮੀਕਿ; ਜੱਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ — 13 ਅਪ੍ਰੈਲ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 513,
+    "ql": 165,
+    "difficulty": "Hard",
+    "sources": [
+      "ASR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The Ram Tirath shrine lies east of Amritsar.\n2. The museum in Ram Bagh occupies a former royal mint.\n3. Pul Kanjari has paintings inside the dome beside the baoli.",
+      "options": [
+        "1 and 2 only",
+        "1 only",
+        "3 only",
+        "2 only"
+      ],
+      "explanation": "Ram Tirath lies west of the city. The palace was a summer residence. The dome at Pul Kanjari depicts religious and court scenes."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. राम तीर्थ अमृतसर के पूर्व में है।\n2. राम बाग का संग्रहालय पुरानी शाही टकसाल में है।\n3. पुल कंजरी में बावली के किनारे गुंबद के भीतर चित्र हैं।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1",
+        "केवल 3",
+        "केवल 2"
+      ],
+      "explanation": "राम तीर्थ शहर के पश्चिम में है। महल गर्मियों का निवास था। पुल कंजरी के गुंबद में धार्मिक और दरबारी दृश्य हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਰਾਮ ਤੀਰਥ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ।\n2. ਰਾਮ ਬਾਗ਼ ਦਾ ਅਜਾਇਬ ਘਰ ਪੁਰਾਣੀ ਸ਼ਾਹੀ ਟਕਸਾਲ ਵਿੱਚ ਹੈ।\n3. ਪੁਲ ਕੰਜਰੀ ਵਿੱਚ ਬਾਉਲੀ ਦੇ ਕੰਢੇ ਗੁੰਬਦ ਦੇ ਅੰਦਰ ਚਿੱਤਰ ਹਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1",
+        "ਕੇਵਲ 3",
+        "ਕੇਵਲ 2"
+      ],
+      "explanation": "ਰਾਮ ਤੀਰਥ ਸ਼ਹਿਰ ਦੇ ਪੱਛਮ ਵੱਲ ਹੈ। ਮਹਿਲ ਗਰਮੀਆਂ ਦੀ ਰਿਹਾਇਸ਼ ਸੀ। ਪੁਲ ਕੰਜਰੀ ਦੇ ਗੁੰਬਦ ਵਿੱਚ ਧਾਰਮਿਕ ਅਤੇ ਦਰਬਾਰੀ ਦ੍ਰਿਸ਼ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 514,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "PAT",
+      "KAP"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Patiala and Kapurthala buildings with their collections or institutions.\nA. Darbar Hall\nB. Sheesh Mahal\nC. Old Moti Bagh Palace\nD. Jagatjit Palace\n1. Medals\n2. Sainik School\n3. National Institute of Sports\n4. Arms and armour",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Darbar Hall — Arms and armour; Sheesh Mahal — Medals; Old Moti Bagh Palace — National Institute of Sports; Jagatjit Palace — Sainik School."
+    },
+    "hi": {
+      "stem": "पटियाला और कपूरथला की इमारतों का उनके संग्रह या संस्थान से मिलान कीजिए।\nA. दरबार हॉल\nB. शीश महल\nC. पुराना मोती बाग महल\nD. जगतजीत महल\n1. पदक\n2. सैनिक स्कूल\n3. राष्ट्रीय खेल संस्थान\n4. हथियार और कवच",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "दरबार हॉल — हथियार और कवच; शीश महल — पदक; पुराना मोती बाग महल — राष्ट्रीय खेल संस्थान; जगतजीत महल — सैनिक स्कूल."
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਅਤੇ ਕਪੂਰਥਲਾ ਦੀਆਂ ਇਮਾਰਤਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਸੰਗ੍ਰਹਿ ਜਾਂ ਸੰਸਥਾ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਦਰਬਾਰ ਹਾਲ\nB. ਸ਼ੀਸ਼ ਮਹਿਲ\nC. ਪੁਰਾਣਾ ਮੋਤੀ ਬਾਗ਼ ਮਹਿਲ\nD. ਜਗਤਜੀਤ ਮਹਿਲ\n1. ਤਗ਼ਮੇ\n2. ਸੈਨਿਕ ਸਕੂਲ\n3. ਰਾਸ਼ਟਰੀ ਖੇਡ ਸੰਸਥਾ\n4. ਹਥਿਆਰ ਤੇ ਕਵਚ",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–4, B–1, C–2, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਦਰਬਾਰ ਹਾਲ — ਹਥਿਆਰ ਤੇ ਕਵਚ; ਸ਼ੀਸ਼ ਮਹਿਲ — ਤਗ਼ਮੇ; ਪੁਰਾਣਾ ਮੋਤੀ ਬਾਗ਼ ਮਹਿਲ — ਰਾਸ਼ਟਰੀ ਖੇਡ ਸੰਸਥਾ; ਜਗਤਜੀਤ ਮਹਿਲ — ਸੈਨਿਕ ਸਕੂਲ."
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 515,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "PAT",
+      "KAP"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Foundation of Qila Mubarak at Patiala\n2. Conversion of the summer palace into a museum in Amritsar\n3. Completion of Jagatjit Palace\n4. Completion of the Moorish Mosque",
+      "options": [
+        "2 → 4 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 2 → 4",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "Foundation of Qila Mubarak at Patiala (1763) → Completion of Jagatjit Palace (1908) → Completion of the Moorish Mosque (1930) → Conversion of the summer palace into a museum in Amritsar (1977)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. पटियाला के किला मुबारक की नींव\n2. अमृतसर के ग्रीष्म महल को संग्रहालय बनाना\n3. जगतजीत महल का निर्माण पूरा होना\n4. मूरिश मस्जिद का निर्माण पूरा होना",
+      "options": [
+        "2 → 4 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 2 → 4",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "पटियाला के किला मुबारक की नींव (1763) → जगतजीत महल का निर्माण पूरा होना (1908) → मूरिश मस्जिद का निर्माण पूरा होना (1930) → अमृतसर के ग्रीष्म महल को संग्रहालय बनाना (1977)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਪਟਿਆਲਾ ਦੇ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ\n2. ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗਰਮੀਆਂ ਦੇ ਮਹਿਲ ਨੂੰ ਅਜਾਇਬ ਘਰ ਬਣਾਉਣਾ\n3. ਜਗਤਜੀਤ ਮਹਿਲ ਦੀ ਉਸਾਰੀ ਪੂਰੀ ਹੋਣੀ\n4. ਮੂਰਿਸ਼ ਮਸਜਿਦ ਦੀ ਉਸਾਰੀ ਪੂਰੀ ਹੋਣੀ",
+      "options": [
+        "2 → 4 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 2 → 4",
+        "1 → 3 → 4 → 2"
+      ],
+      "explanation": "ਪਟਿਆਲਾ ਦੇ ਕਿਲ੍ਹਾ ਮੁਬਾਰਕ ਦੀ ਨੀਂਹ (1763) → ਜਗਤਜੀਤ ਮਹਿਲ ਦੀ ਉਸਾਰੀ ਪੂਰੀ ਹੋਣੀ (1908) → ਮੂਰਿਸ਼ ਮਸਜਿਦ ਦੀ ਉਸਾਰੀ ਪੂਰੀ ਹੋਣੀ (1930) → ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗਰਮੀਆਂ ਦੇ ਮਹਿਲ ਨੂੰ ਅਜਾਇਬ ਘਰ ਬਣਾਉਣਾ (1977)."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 516,
+    "ql": 166,
+    "difficulty": "Hard",
+    "sources": [
+      "PAT"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Guru Tegh Bahadur stayed at Saifabad.\n2. Maharaja Karam Singh gave Saifabad the name Bahadurgarh.\n3. The present Bahadurgarh Fort dates to Karam Singh’s reign.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The ninth Guru visited Saifabad. Amar Singh changed its name, while the present fort dates to Karam Singh."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. गुरु तेग बहादुर सैफ़ाबाद में ठहरे थे।\n2. महाराजा करम सिंह ने सैफ़ाबाद को बहादुरगढ़ नाम दिया।\n3. मौजूदा बहादुरगढ़ किला करम सिंह के शासनकाल का है।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "नौवें गुरु सैफ़ाबाद आए थे। नाम अमर सिंह ने बदला और वर्तमान किला करम सिंह के समय का है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਸੈਫ਼ਾਬਾਦ ਵਿਖੇ ਠਹਿਰੇ ਸਨ।\n2. ਮਹਾਰਾਜਾ ਕਰਮ ਸਿੰਘ ਨੇ ਸੈਫ਼ਾਬਾਦ ਦਾ ਨਾਂ ਬਹਾਦਰਗੜ੍ਹ ਰੱਖਿਆ।\n3. ਮੌਜੂਦਾ ਬਹਾਦਰਗੜ੍ਹ ਕਿਲ੍ਹਾ ਕਰਮ ਸਿੰਘ ਦੇ ਰਾਜ ਵੇਲੇ ਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਨੌਵੇਂ ਗੁਰੂ ਜੀ ਸੈਫ਼ਾਬਾਦ ਆਏ ਸਨ। ਨਾਂ ਅਮਰ ਸਿੰਘ ਨੇ ਬਦਲਿਆ ਤੇ ਮੌਜੂਦਾ ਕਿਲ੍ਹਾ ਕਰਮ ਸਿੰਘ ਦੇ ਸਮੇਂ ਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 517,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "FGS",
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the gathering places with the events remembered there.\nA. Sri Muktsar Sahib\nB. Chamkaur Sahib\nC. Fatehgarh Sahib\nD. Baba Bakala\n1. Memorial to the Forty Mukte\n2. Martyrdom of the elder Sahibzadas\n3. Identification of the ninth Guru\n4. Martyrdom of the younger Sahibzadas",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "Sri Muktsar Sahib — Memorial to the Forty Mukte; Chamkaur Sahib — Martyrdom of the elder Sahibzadas; Fatehgarh Sahib — Martyrdom of the younger Sahibzadas; Baba Bakala — Identification of the ninth Guru."
+    },
+    "hi": {
+      "stem": "समागम स्थलों का वहाँ याद की जाने वाली घटनाओं से मिलान कीजिए।\nA. श्री मुक्तसर साहिब\nB. श्री चमकौर साहिब\nC. फतेहगढ़ साहिब\nD. बाबा बकाला\n1. चालीस मुक्तों की याद\n2. बड़े साहिबज़ादों की शहादत\n3. नौवें गुरु की पहचान\n4. छोटे साहिबज़ादों की शहादत",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "श्री मुक्तसर साहिब — चालीस मुक्तों की याद; श्री चमकौर साहिब — बड़े साहिबज़ादों की शहादत; फतेहगढ़ साहिब — छोटे साहिबज़ादों की शहादत; बाबा बकाला — नौवें गुरु की पहचान."
+    },
+    "pa": {
+      "stem": "ਸਮਾਗਮਾਂ ਦੀਆਂ ਥਾਵਾਂ ਦਾ ਉੱਥੇ ਯਾਦ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਘਟਨਾਵਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ\nB. ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ\nC. ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ\nD. ਬਾਬਾ ਬਕਾਲਾ\n1. ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੀ ਯਾਦ\n2. ਵੱਡੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹੀਦੀ\n3. ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਪਛਾਣ\n4. ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹੀਦੀ",
+      "options": [
+        "A–1, B–3, C–4, D–2",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–4, C–2, D–3",
+        "A–1, B–2, C–4, D–3"
+      ],
+      "explanation": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ — ਚਾਲੀ ਮੁਕਤਿਆਂ ਦੀ ਯਾਦ; ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ — ਵੱਡੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹੀਦੀ; ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ — ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੀ ਸ਼ਹੀਦੀ; ਬਾਬਾ ਬਕਾਲਾ — ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਪਛਾਣ."
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 518,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "ASR",
+      "PAT",
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each heritage site with its technique, material, painting styles or military administrator.\nA. Pothimala\nB. Nurmahal\nC. Sheesh Mahal\nD. Phillaur Fort\n1. Red sandstone\n2. Fresco\n3. Kangra and Rajasthan\n4. Diwan Mohkam Chand",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–1, C–3, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Pothimala — Fresco; Nurmahal — Red sandstone; Sheesh Mahal — Kangra and Rajasthan; Phillaur Fort — Diwan Mohkam Chand."
+    },
+    "hi": {
+      "stem": "विरासत स्थलों का संबंधित तकनीक, सामग्री, चित्र शैली या सेनापति से मिलान कीजिए।\nA. पोथीमाला\nB. नूरमहल\nC. शीश महल\nD. फिल्लौर किला\n1. लाल बलुआ पत्थर\n2. फ्रेस्को\n3. कांगड़ा और राजस्थान\n4. दीवान मोहकम चंद",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–1, C–3, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "पोथीमाला — फ्रेस्को; नूरमहल — लाल बलुआ पत्थर; शीश महल — कांगड़ा और राजस्थान; फिल्लौर किला — दीवान मोहकम चंद."
+    },
+    "pa": {
+      "stem": "ਵਿਰਾਸਤੀ ਥਾਵਾਂ ਦਾ ਸਬੰਧਤ ਤਕਨੀਕ, ਸਮੱਗਰੀ, ਚਿੱਤਰ ਸ਼ੈਲੀ ਜਾਂ ਜਰਨੈਲ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਪੋਥੀਮਾਲਾ\nB. ਨੂਰਮਹਿਲ\nC. ਸ਼ੀਸ਼ ਮਹਿਲ\nD. ਫਿਲੌਰ ਦਾ ਕਿਲ੍ਹਾ\n1. ਲਾਲ ਬਲੂਆ ਪੱਥਰ\n2. ਫ਼ਰੈਸਕੋ\n3. ਕਾਂਗੜਾ ਅਤੇ ਰਾਜਸਥਾਨ\n4. ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+      "options": [
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–1, C–3, D–4",
+        "A–3, B–1, C–2, D–4",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਪੋਥੀਮਾਲਾ — ਫ਼ਰੈਸਕੋ; ਨੂਰਮਹਿਲ — ਲਾਲ ਬਲੂਆ ਪੱਥਰ; ਸ਼ੀਸ਼ ਮਹਿਲ — ਕਾਂਗੜਾ ਅਤੇ ਰਾਜਸਥਾਨ; ਫਿਲੌਰ ਦਾ ਕਿਲ੍ਹਾ — ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ."
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 519,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "FER",
+      "ASR",
+      "FAIRS"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Conversion of the summer palace into a museum in Amritsar\n2. Opening of the Punjab State War Heroes’ Memorial\n3. Khalsa founded\n4. Saragarhi battle",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "2 → 4 → 1 → 3",
+        "3 → 4 → 1 → 2",
+        "3 → 2 → 1 → 4"
+      ],
+      "explanation": "Khalsa founded (1699) → Saragarhi battle (1897) → Conversion of the summer palace into a museum in Amritsar (1977) → Opening of the Punjab State War Heroes’ Memorial (2016)."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. अमृतसर के ग्रीष्म महल को संग्रहालय बनाना\n2. पंजाब राज्य युद्ध नायक स्मारक का उद्घाटन\n3. खालसा की स्थापना\n4. सारागढ़ी का युद्ध",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "2 → 4 → 1 → 3",
+        "3 → 4 → 1 → 2",
+        "3 → 2 → 1 → 4"
+      ],
+      "explanation": "खालसा की स्थापना (1699) → सारागढ़ी का युद्ध (1897) → अमृतसर के ग्रीष्म महल को संग्रहालय बनाना (1977) → पंजाब राज्य युद्ध नायक स्मारक का उद्घाटन (2016)."
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗਰਮੀਆਂ ਦੇ ਮਹਿਲ ਨੂੰ ਅਜਾਇਬ ਘਰ ਬਣਾਉਣਾ\n2. ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਯੋਧਿਆਂ ਦੀ ਯਾਦਗਾਰ ਦਾ ਉਦਘਾਟਨ\n3. ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ\n4. ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "2 → 4 → 1 → 3",
+        "3 → 4 → 1 → 2",
+        "3 → 2 → 1 → 4"
+      ],
+      "explanation": "ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ (1699) → ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਲੜਾਈ (1897) → ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗਰਮੀਆਂ ਦੇ ਮਹਿਲ ਨੂੰ ਅਜਾਇਬ ਘਰ ਬਣਾਉਣਾ (1977) → ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਯੋਧਿਆਂ ਦੀ ਯਾਦਗਾਰ ਦਾ ਉਦਘਾਟਨ (2016)."
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 520,
+    "ql": 167,
+    "difficulty": "Hard",
+    "sources": [
+      "FER",
+      "FAR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Hussainiwala’s martyrs’ memorial stands on the bank of the Sutlej.\n2. The Saragarhi commemoration at Ferozepur takes place in September.\n3. Faridkot’s Agman Purab includes a kavi darbar.",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Hussainiwala lies on the Sutlej. Ferozepur remembers Saragarhi on 12 September. Faridkot’s fair includes poetry and sports."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. हुसैनीवाला का शहीद स्मारक सतलुज के किनारे है।\n2. फ़िरोज़पुर में सारागढ़ी स्मृति समारोह सितंबर में होता है।\n3. फ़रीदकोट के आगमन पर्व में कवि दरबार होता है।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "हुसैनीवाला सतलुज पर है। फ़िरोज़पुर में 12 सितंबर को सारागढ़ी की याद में समारोह होता है। फ़रीदकोट के मेले में कविता और खेल दोनों हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਹੁਸੈਨੀਵਾਲਾ ਦੀ ਸ਼ਹੀਦੀ ਯਾਦਗਾਰ ਸਤਲੁਜ ਦੇ ਕੰਢੇ ਹੈ।\n2. ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਸਾਰਾਗੜ੍ਹੀ ਯਾਦਗਾਰੀ ਸਮਾਗਮ ਸਤੰਬਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।\n3. ਫ਼ਰੀਦਕੋਟ ਦੇ ਆਗਮਨ ਪੁਰਬ ਮੌਕੇ ਕਵੀ ਦਰਬਾਰ ਹੁੰਦਾ ਹੈ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਹੁਸੈਨੀਵਾਲਾ ਸਤਲੁਜ ਕੰਢੇ ਹੈ। ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ 12 ਸਤੰਬਰ ਨੂੰ ਸਾਰਾਗੜ੍ਹੀ ਦੀ ਯਾਦ ਵਿੱਚ ਸਮਾਗਮ ਹੁੰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟ ਦੇ ਮੇਲੇ ਵਿੱਚ ਕਵਿਤਾ ਤੇ ਖੇਡਾਂ ਦੋਵੇਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  }
+]
