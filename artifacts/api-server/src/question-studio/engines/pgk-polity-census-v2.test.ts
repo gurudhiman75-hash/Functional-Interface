@@ -6,7 +6,7 @@ import {
   PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as frozen,
 } from "./knowledge-v1-pgk001-adapter-v1";
 import {
-  pgkExtensionCandidates, pgkExtensionPayload, pgkLanguageLiteratureQl,
+  pgkExtensionCandidates, pgkExtensionPayload, pgkLanguageLiteratureQl, pgkCultureQl,
 } from "./knowledge-v1-pgk001-extensions-v1";
 import { PGK_001_BANKED_QUESTION_IDS_V1 as banked } from "../../knowledge-v1/punjab-gk/pgk-001-banked-questions-v1";
 
@@ -19,13 +19,14 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
   { label: "CP020", first: 133, sizes: [12, 11, 11, 10, 10, 11, 14], savedCount: 4, retiredCount: 42, overlaps: 0 },
   { label: "CP021", first: 140, sizes: [10, 14, 11, 13, 12, 15, 11], savedCount: 2, retiredCount: 53, overlaps: 5 },
   { label: "CP022", first: 147, sizes: [27, 15, 28, 24, 20, 29, 21], savedCount: 7, retiredCount: 122, overlaps: 0 },
+  { label: "CP023", first: 154, sizes: [42, 56, 27, 24, 28, 49, 53], savedCount: 20, retiredCount: 215, overlaps: 2 },
 ]) {
   const cp = "PGK-001-CP-" + label.slice(2);
   const request = { packageId: "PGK-001", canonicalProblemId: cp };
   const total = sizes.reduce((sum, count) => sum + count, 0);
   const active = (language: typeof languages[number]) => [
     ...pgkActiveCorpora[language].filter(q => q.cpId === cp),
-    ...pgkExtensionCandidates(language).filter(q => q.cpId === cp && pgkLanguageLiteratureQl(q.questionId))
+    ...pgkExtensionCandidates(language).filter(q => q.cpId === cp && (pgkLanguageLiteratureQl(q.questionId) || pgkCultureQl(q.questionId)))
       .map(q => pgkExtensionPayload(q.questionId, language)),
   ];
   const english = active("en");
@@ -94,7 +95,9 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
       const oldIds = [...frozen.en, ...pgkExtensionCandidates("en")]
         .filter(q => q.cpId === cp && !banked.has(base(q.questionId)));
       assert.equal(oldIds.length, retiredCount);
-      const revisions = english.filter(q => /Q[12]\d\d$/.test(q.questionId) || base(q.questionId).endsWith("QL-137-R05"));
+      const revisionPattern = label === "CP023" ? /Q[123]\d\d$/ : /Q[12]\d\d$/;
+      const retained = new Set(["PGK-001-QL-137-R05", "PGK-001-GAP-1090", "PGK-001-GAP-083"]);
+      const revisions = english.filter(q => revisionPattern.test(q.questionId) || retained.has(base(q.questionId)));
       const blocked = new Set<string>();
       for (const old of oldIds) {
         const history = new Set([base(old.questionId) + "-PA"]);
@@ -183,3 +186,14 @@ for (const { label, first, sizes, savedCount, retiredCount, overlaps } of [
     assert.equal(history.size, english.length);
   });
 }
+
+test("CP023 saved wedding and craft variants block their banked equivalents across languages", () => {
+  for (const [prior, saved] of [["GAP-045", "GAP-1090"], ["GAP-1287", "GAP-083"]]) {
+    for (const language of languages) {
+      const history = new Set(["PGK-001-" + prior + "-HI"]);
+      assert.ok(pgkConflictingIds(history, language).map(base).includes("PGK-001-" + saved));
+      assert.ok(pgkWriteConflictIds(new Set(["PGK-001-" + saved + "-PA"]), language)
+        .includes("PGK-001-" + prior + "-EN"));
+    }
+  }
+});
