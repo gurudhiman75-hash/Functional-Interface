@@ -586,7 +586,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           const isCP3 = cp.cpId === "PUN-001-CP003";
           const capacity = isCP3
             ? cp003Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!
-            : cp001Capacity[family.familyId]!;
+            : cp001Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!;
           const stride = isCP3 ? cp003RetryStride(capacity) : 1;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
@@ -645,7 +645,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
         }
         if (!found) throw Object.assign(new Error("No unused CP007 questions remain for this selection."), {statusCode:409});
-      } else if (finiteSelectors.has(selector)) {
+      } else if (finiteSelectors.has(selector) || (selection.familyId && ["PUN-001-CP004-F11","PUN-001-CP004-F12","PUN-001-CP005-F22"].includes(selector))) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));

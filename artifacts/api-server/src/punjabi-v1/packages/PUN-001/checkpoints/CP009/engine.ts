@@ -222,7 +222,7 @@ export function generateCP009F06(seed:number,difficulty:PunjabiDifficulty){
  const others=a.synonyms.filter(v=>v!==correct);
  const shown=others.slice(0,2);
  if(shown.length<2)throw new Error(`CP009 ${a.id}: insufficient strong synonyms for completion`);
- return assemble({seed,difficulty,familyId:"F06",subtype:"SYNONYM_SET_COMPLETION",stem:pickVariant([`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਦੀ ਲੜੀ “${shown[0]}, ${shown[1]}, ____” ਪੂਰੀ ਕਰੋ।`,`ਲੜੀ “${shown[0]}, ${shown[1]}, ____” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਵਿੱਚ ‘${a.headword}’ ਦਾ ਹੋਰ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਭਰੋ।`,`‘${a.headword}’ ਦੇ ਅਰਥ-ਸਮੂਹ “${shown[0]}, ${shown[1]}, ____” ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:correct,distractors:a.outsiders,explanation:synonymNote(a,correct),authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F06",subtype:"SYNONYM_SET_COMPLETION",stem:pickVariant([`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਦੀ ਲੜੀ “${shown[0]}, ${shown[1]}, ____” ਪੂਰੀ ਕਰੋ।`,`ਲੜੀ “${shown[0]}, ${shown[1]}, ____” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਵਿੱਚ ‘${a.headword}’ ਦਾ ਹੋਰ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਭਰੋ।`,`‘${a.headword}’ ਦੇ ਅਰਥ-ਸਮੂਹ “${shown[0]}, ${shown[1]}, ____” ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:correct,distractors:a.outsiders,explanation:`‘${shown[0]}’ ਤੇ ‘${shown[1]}’ ਵਾਂਗ ‘${correct}’ ਵੀ ‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦ ਹੈ।`,authorityIds:[a.id]});
 }
 
 const RELATION_COMBOS=["ਸਮਾਨਾਰਥਕ — ਸਮਾਨਾਰਥਕ","ਸਮਾਨਾਰਥਕ — ਵਿਰੋਧੀ","ਵਿਰੋਧੀ — ਸਮਾਨਾਰਥਕ","ਵਿਰੋਧੀ — ਵਿਰੋਧੀ"] as const;

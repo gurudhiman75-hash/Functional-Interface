@@ -90,7 +90,7 @@ export const CP017_FAMILIES = [
     return {
       stem: i % 2 ? `‘${t.termPa}’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?` : `‘${t.termPa}’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?`,
       correctAnswer: t.meaningPa, distractors: otherTerms(t).map((x) => x.meaningPa),
-      explanation: `${t.askPa} ‘${t.termPa}’ ਕਹਿੰਦੇ ਹਨ।`, authorityIds: [termId(t)],
+      explanation: `‘${t.termPa}’ ਤੋਂ ਭਾਵ ਹੈ ‘${t.meaningPa}’।`, authorityIds: [termId(t)],
     };
   }),
   family("F03", "LETTER_GROUP_PLACE", "Easy", SOUND_ROWS.length * TRIPLES.length, (i) => {
@@ -98,7 +98,7 @@ export const CP017_FAMILIES = [
     return {
       stem: `${list(letters)} ਕਿਹੋ ਜਿਹੀਆਂ ਧੁਨੀਆਂ ਹਨ?`,
       correctAnswer: row.placePa, distractors: SOUND_ROWS.filter((x) => x !== row).map((x) => x.placePa),
-      explanation: `ਇਹਨਾਂ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ${PLACE_NOTES[r]}, ਇਸ ਲਈ ਇਹ ${row.placePa} ਧੁਨੀਆਂ ਹਨ।`,
+      explanation: `${list(letters)} ਦਾ ਉਚਾਰਨ ਕਰਦਿਆਂ ${PLACE_NOTES[r]}, ਇਸ ਲਈ ਇਹ ${row.placePa} ਧੁਨੀਆਂ ਹਨ।`,
       authorityIds: [`CP017-ROW-${r + 1}`],
     };
   }),

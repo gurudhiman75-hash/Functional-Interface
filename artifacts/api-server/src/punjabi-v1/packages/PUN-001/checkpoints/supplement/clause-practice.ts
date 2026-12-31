@@ -213,7 +213,7 @@ export const practice=modes.map(([subtype,name,difficulty])=>{
  if(subtype==="MAIN"){
    const main=t.k===1?t.main:links[t.k]+" "+t.main;
    return row(line+"ਅਧੀਨ ਉਪਵਾਕ ਹਟਾਉਣ ਮਗਰੋਂ ਬਚਦਾ ਪੂਰਾ ਭਾਗ ਚੁਣੋ।",
-     [main,t.sub,t.body,t.k===1?t.main+" ਤਾਂ ਜੋ":t.main],"‘"+t.sub+"’ ਅਧੀਨ ਉਪਵਾਕ ਹੈ। ਇਸ ਨੂੰ ਹਟਾਉਣ ਨਾਲ ‘"+main+"’ ਬਚਦਾ ਹੈ। "+t.why);
+     [main,t.sub,t.body,t.k===1?t.main+" ਤਾਂ ਜੋ":t.main],"‘"+t.sub+"’ ਅਧੀਨ ਉਪਵਾਕ ਹੈ। ਇਸ ਨੂੰ ਹਟਾਉਣ ਨਾਲ ਬਾਕੀ ਹਿੱਸਾ ਇਹ ਰਹਿ ਜਾਂਦਾ ਹੈ।\n“"+main+"।”\n"+t.why);
  }
  if(subtype==="MATCH"){
    const list=rng.shuffle([t,u,v]),[a,b,c]=list.map(x=>x.role);

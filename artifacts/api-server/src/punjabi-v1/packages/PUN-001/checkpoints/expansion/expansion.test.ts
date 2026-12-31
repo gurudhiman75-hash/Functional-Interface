@@ -1,3 +1,4 @@
+import {separateInstruction} from "../presentation";
 import {punKey} from "../../../../../question-studio/pun-selection";
 import assert from "node:assert/strict";
 import test from "node:test";
@@ -8,13 +9,13 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,901);
+ assert.equal(extraCapacity,1029);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
   for(const [i,[id,stem,answer,a,b,c,note]] of set.rows.entries()){
    const q=f.generate(i+1,set.difficulty);
-   assert.equal(q.stem,stem);
+   assert.equal(q.stem,separateInstruction(stem));
    assert.equal(q.options[q.correctIndex],answer);
    assert.deepEqual([...q.options].sort(),[answer,a,b,c].sort());
    assert.equal(new Set(q.options).size,4);
@@ -50,9 +51,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,533);
- assert.equal(m.atomicAuthorityCount,13409);
- assert.equal(m.aggregateSemanticCapacity,7976108501354);
+ assert.equal(m.questionFamilyCount,537);
+ assert.equal(m.atomicAuthorityCount,13617);
+ assert.equal(m.aggregateSemanticCapacity,7976108501827);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
@@ -60,7 +61,7 @@ for(const set of practiceSets){
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
   // CP006–CP014 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+  if (["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
     req.count=Math.min(50,set.rows.length);
     if(set.rows.length<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
@@ -86,7 +87,7 @@ for(const set of practiceSets){
    assert.equal(q.humanReviewApproved,false);
    assert.equal(q.testEligible,false);
    assert.equal(q.publiclyPublishable,false);
-   const key=set.rows.find(row=>row[1]===q.stem)![2];
+   const key=set.rows.find(row=>separateInstruction(row[1])===q.stem)![2];
    assert.equal((q.options as string[])[Number(q.correctIndex)],key);
   }
  });
@@ -112,4 +113,42 @@ test("CP010 applied selectors exhaust every case, respect review gates and reset
   await assert.rejects(adapter.generate({...req,count:1,punExcludedKeys:history}),{statusCode:409});
   assert.deepEqual(first,await adapter.generate(req));
  }
+});
+
+import {formSets} from "./grammar-forms";
+
+test("direct inflection, gender, adjective categories and carrier exclusions",()=>{
+ const masculine="ਘਰ ਰੁੱਖ ਦਰਵਾਜ਼ਾ ਕਮਰਾ ਬਸਤਾ ਪੱਖਾ ਦੁੱਧ ਪਾਣੀ ਚੰਦ ਸੂਰਜ ਫੁੱਲ ਪੱਤਾ ਕਾਗਜ਼ ਰਾਹ ਪੁਲ ਖੂਹ".split(" ");
+ const categories=["ਮਿੱਠਾ ਨੀਲੀ ਉੱਚੀ ਸਾਫ਼ ਲੰਮਾ","ਸੱਤ ਦੋ ਤਿੰਨ ਪੰਜ ਚਾਰ","ਥੋੜ੍ਹਾ ਬਹੁਤਾ ਥੋੜ੍ਹੀ ਬਹੁਤੀ","ਇਹ ਉਹ","ਮੇਰਾ ਸਾਡਾ ਤੁਹਾਡਾ ਮੇਰੀ ਸਾਡੀ"].map(x=>x.split(" "));
+ const signs:Record<string,string[]>={
+  "ੳ":["ਔਂਕੜ","ਦੁਲੈਂਕੜ","ਹੋੜਾ"],"ੲ":["ਸਿਹਾਰੀ","ਬਿਹਾਰੀ","ਲਾਂ"],"ਅ":["ਕੰਨਾ","ਦੁਲਾਵਾਂ","ਕਨੌੜਾ"]
+ };
+ const seen=new Set<string>();
+ for(const set of formSets)for(const [,stem,answer,...rest] of set.rows){
+  const options=[answer,...rest.slice(0,3)];
+  let expected:string[];
+  if(set.familyId==="F11"){
+   const source=stem.split("‘")[1]!.split("’")[0]!;
+   const endings=source.startsWith("ਤਾ") ? ["ਇਆ","ਈ","ਏ","ਈਆਂ"] : ["ਾ","ੀ","ੇ","ੀਆਂ"];
+   const start=endings.findIndex(x=>source.endsWith(x));
+   assert(start>=0);
+   expected=options.filter(o=>o.endsWith(endings[3-start]!));
+  }else if(set.familyId==="F12"){
+   expected=options.filter(o=>masculine.includes(o)===stem.includes("ਪੁਲਿੰਗ"));
+   assert(options.every(o=>stem.includes(o)));
+  }else if(set.familyId==="F22"){
+   const types=stem.split("\n").slice(0,-1).map(line=>categories.findIndex(t=>t.includes(line.split(" ")[1]!)));
+   assert.equal(types.length,5);
+   assert(!types.includes(-1));
+   expected=[["ਦੋ","ਤਿੰਨ","ਚਾਰ","ਪੰਜ"][new Set(types).size-2]!];
+  }else{
+   const carrier=stem.split("‘")[1]!.split("’")[0]!;
+   expected=options.filter(o=>!signs[carrier]!.includes(o.split(" + ").at(-1)!));
+   const task=carrier+expected[0];
+   assert(!seen.has(task),task);
+   seen.add(task);
+  }
+  assert.deepEqual(expected,[answer],stem);
+ }
+ assert.equal(seen.size,12);
 });

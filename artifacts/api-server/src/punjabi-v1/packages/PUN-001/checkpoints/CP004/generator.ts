@@ -50,7 +50,7 @@ function assemble(input: {
   ])}`;
   return {
     id: `PUN-001-CP004-${input.familyId}-${fingerprint}`,
-    stem: norm(input.stem),
+    stem: norm(input.stem).replace(/^‘([^’]+)’ ਦਾ ਢੁਕਵਾਂ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਵਾਕ (“.+”) ਪੂਰਾ ਕਰੋ।$/u,"$2\n‘$1’ ਦਾ ਸਹੀ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।"),
     options,
     correctIndex: options.indexOf(correct),
     explanation: norm(input.explanation),
@@ -301,7 +301,7 @@ export function generateCP004F05(seed: number, difficulty: PunjabiDifficulty): P
     stem: directNumberStem(pair.plural, "ਇਕਵਚਨ", index + 2),
     correctAnswer: pair.singular,
     distractors: numberDistractors(pair, "singular"),
-    explanation: numberNote(pair),
+    explanation: pair.singular===pair.plural ? `‘ਇੱਕ ${pair.singular}’ ਅਤੇ ‘ਦੋ ${pair.plural}’ ਵਿੱਚ ਨਾਂਵ ਦਾ ਰੂਪ ਇੱਕੋ ਹੈ। ਗਿਣਤੀ ਤੋਂ ਵਚਨ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।` : `‘ਦੋ ${pair.plural}’ ਦੀ ਥਾਂ ਇੱਕ ਦੀ ਗੱਲ ਕਰਨੀ ਹੋਵੇ ਤਾਂ ‘ਇੱਕ ${pair.singular}’ ਕਹਾਂਗੇ।`,
     authorityIds: [pair.id],
   });
 }
@@ -372,7 +372,7 @@ export function generateCP004F08(seed: number, difficulty: PunjabiDifficulty): P
     stem,
     correctAnswer: context.correct,
     distractors: context.incorrect.filter((_, i) => i !== wrongIndex),
-    explanation: context.principlePa,
+    explanation: `${context.principlePa}\nਗ਼ਲਤ ਵਾਕ — ${wrong}\nਸਹੀ ਵਾਕ — ${context.correct}`,
     authorityIds: [context.id],
   });
 }

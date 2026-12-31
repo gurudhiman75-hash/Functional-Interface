@@ -85,13 +85,13 @@ export function generateCP012F02(seed:number,difficulty:PunjabiDifficulty){
 export function generateCP012F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F03");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F03",subtype:"MEANING_TO_PROVERB",stem:pickVariant([`‘${a.meaningPa}’ ਵਾਲੇ ਭਾਵ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਕਿਹੜਾ ਅਖਾਣ ਢੁਕਵਾਂ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਖਾਣ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`‘${a.meaningPa}’ ਦੇ ਭਾਵ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਅਖਾਣ ਚੁਣੋ।`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa+" "+a.situationPa,authorityIds:[a.id],optionSources:new Map(ps.map(x=>[x.proverbPa,[x.id]]))});
+ return assemble({seed,difficulty,familyId:"F03",subtype:"MEANING_TO_PROVERB",stem:pickVariant([`‘${a.meaningPa}’ ਵਾਲੇ ਭਾਵ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਕਿਹੜਾ ਅਖਾਣ ਢੁਕਵਾਂ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਖਾਣ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`‘${a.meaningPa}’ ਦੇ ਭਾਵ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਅਖਾਣ ਚੁਣੋ।`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:`${a.situationPa}\nਇਸ ਸਥਿਤੀ ਉੱਤੇ ‘${a.proverbPa}’ ਅਖਾਣ ਢੁਕਦਾ ਹੈ। ${a.explanationPa}`,authorityIds:[a.id],optionSources:new Map(ps.map(x=>[x.proverbPa,[x.id]]))});
 }
 
 export function generateCP012F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F04",subtype:"REVERSE_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਚੁਣੋ।`,`‘${a.secondPartPa}’ ਨਾਲ ਪੂਰਾ ਹੋਣ ਵਾਲੇ ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਪੂਰਾ ਕਰੋ।`],i),correctAnswer:a.firstPartPa,distractors:ps.map(x=>x.firstPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ। ${a.situationPa}`,authorityIds:[a.id],optionSources:new Map(ps.map(x=>[x.firstPartPa,[x.id]]))});
+ return assemble({seed,difficulty,familyId:"F04",subtype:"REVERSE_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਚੁਣੋ।`,`‘${a.secondPartPa}’ ਨਾਲ ਪੂਰਾ ਹੋਣ ਵਾਲੇ ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਪੂਰਾ ਕਰੋ।`],i),correctAnswer:a.firstPartPa,distractors:ps.map(x=>x.firstPartPa),explanation:`ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ‘${a.firstPartPa}’ ਹੈ।\n${a.explanationPa}`,authorityIds:[a.id],optionSources:new Map(ps.map(x=>[x.firstPartPa,[x.id]]))});
 }
 
 function situationStem(situation:string,i:number){

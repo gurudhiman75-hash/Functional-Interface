@@ -149,7 +149,7 @@ add("ਭਾਵ ਵਾਚ ਦੀ ਪਛਾਣ","Easy","VOICE_IMPERSONAL",(i)=>{
   const refs = [examples[i]!,examples[40+(i+1)%40]!,examples[80+(i+2)%40]!];
   const lines=[ability[i]![0],refs[0]!.passive,refs[1]!.active,refs[2]!.passive];
   return {stem:chooseLine(lines,"ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਅਕਰਮਕ ਕਿਰਿਆ ਦਾ ਭਾਵ ਵਾਚ ਵਾਲਾ ਰੂਪ ਹੈ?",120+i),
-    choices:lineOptions(120+i),sources:[abilityId(i),...refs.map((r)=>r.id)],explanation:whyAbility(i)};
+    choices:lineOptions(120+i),sources:[abilityId(i),...refs.map((r)=>r.id)],explanation:ability[i]![0]+"\n"+whyAbility(i).split(" ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ")[0]!};
 });
 add("ਭਾਵ ਵਾਚ ਦਾ ਅਰਥ","Medium","VOICE_ABILITY",(i)=>{
   const [sentence,meaning]=ability[i]!;
@@ -174,8 +174,8 @@ add("ਜਾਣਾ ਅਤੇ ਕਰਮਣੀ ਵਾਚ","Easy","VOICE_MOTION",(i)
   const lines=[omitted(i),motion[i]!,b.active,c.active];
   return {stem:chooseLine(lines,"ਕਿਹੜਾ ਵਾਕ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਹੈ ਪਰ ਕੰਮ ਕਰਨ ਵਾਲੇ ਦਾ ਨਾਂ ਨਹੀਂ ਦੱਸਦਾ?",160+i),
     choices:lineOptions(160+i),sources:[a.id,160+i,b.id,c.id],
-    explanation:"“"+omitted(i)+"” ਵਿੱਚ " + quote(a.tail) + " ਕਰਮਣੀ ਵਾਚ ਦਾ ਰੂਪ ਹੈ। “" + motion[i] +
-      "” ਵਿੱਚ ‘ਜਾਣਾ’ ਇੱਕ ਥਾਂ ਤੋਂ ਦੂਜੀ ਥਾਂ ਜਾਣ ਦਾ ਕੰਮ ਦੱਸਦਾ ਹੈ।"};
+    explanation:"“"+omitted(i)+"” ਇੱਥੇ " + quote(a.tail) + " ਕਰਮਣੀ ਵਾਚ ਦਾ ਰੂਪ ਹੈ।\n“" + motion[i] +
+      "” ਇੱਥੇ ‘ਜਾਣਾ’ ਇੱਕ ਥਾਂ ਤੋਂ ਦੂਜੀ ਥਾਂ ਜਾਣ ਦਾ ਕੰਮ ਦੱਸਦਾ ਹੈ।"};
 });
 add("ਚੱਲ ਰਹੀ ਕਿਰਿਆ","Medium","VOICE_PROGRESSIVE",(i)=>{
   const [agent,object,g,v,part,mode] = events[i+40]!;

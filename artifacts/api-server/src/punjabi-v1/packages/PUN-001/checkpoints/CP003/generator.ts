@@ -329,7 +329,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
     const correctAnswer = a.label + " — " + b.label;
     return assemble({...common, stem: "1. " + highlight(a) + "\n2. " + highlight(b) + "\nਦੋਹਾਂ ਵਾਕਾਂ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ ਵਿਚਲੇ ਸ਼ਬਦਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",
       correctAnswer, distractors: pairedChoices(a.label,b.label,left,right,seed).filter(v => v !== correctAnswer),
-      explanation: "ਪਹਿਲਾ ਵਾਕ — " + a.reason + "\nਦੂਜਾ ਵਾਕ — " + b.reason, authorityIds: [a.id,b.id]});
+      explanation: "1. "+highlight(a)+" "+a.reason+"\n2. "+highlight(b)+" "+b.reason, authorityIds: [a.id,b.id]});
   }};
 }
 

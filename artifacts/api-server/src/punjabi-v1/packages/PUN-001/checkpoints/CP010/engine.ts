@@ -60,19 +60,19 @@ export function generateCP010F01(seed:number,difficulty:PunjabiDifficulty){
 export function generateCP010F02(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F02");
  const i=ord(seed,CP010_AUTHORITIES.length),a=CP010_AUTHORITIES[i]!;
- return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_WORD_TO_PHRASE",stem:pickVariant([`‘${a.wordPa}’ ਦਾ ਸਹੀ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕੰਸ਼ ‘${a.wordPa}’ ਦਾ ਭਾਵ ਦੱਸਦਾ ਹੈ?`,`‘${a.wordPa}’ ਕਿਸ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`],i),correctAnswer:a.phrasePa,distractors:easyPhraseDistractors(a,seed),explanation:meaning(a),authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F02",subtype:"DIRECT_WORD_TO_PHRASE",stem:pickVariant([`‘${a.wordPa}’ ਦਾ ਸਹੀ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕੰਸ਼ ‘${a.wordPa}’ ਦਾ ਭਾਵ ਦੱਸਦਾ ਹੈ?`,`‘${a.wordPa}’ ਕਿਸ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`],i),correctAnswer:a.phrasePa,distractors:easyPhraseDistractors(a,seed),explanation:`${examples[a.id]}\nਇਸ ਮਿਸਾਲ ਵਿੱਚ ‘${a.wordPa}’ ਦਾ ਭਾਵ ਹੈ ‘${a.phrasePa}’।`,authorityIds:[a.id]});
 }
 
 export function generateCP010F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F03");
  const i=ord(seed,CP010_AUTHORITIES.length),a=CP010_AUTHORITIES[i]!,ps=peers(a);
- return assemble({seed,difficulty,familyId:"F03",subtype:"SAME_DOMAIN_PHRASE_PRECISION",stem:pickVariant([`‘${a.phrasePa}’ ਲਈ ਸਭ ਤੋਂ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.phrasePa}’ ਲਈ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`,`‘${a.phrasePa}’ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:a.wordPa,distractors:ps.map(x=>x.wordPa),explanation:meaning(a),authorityIds:[a.id,...ps.map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F03",subtype:"SAME_DOMAIN_PHRASE_PRECISION",stem:pickVariant([`‘${a.phrasePa}’ ਲਈ ਸਭ ਤੋਂ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।`,`‘${a.phrasePa}’ ਲਈ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`,`‘${a.phrasePa}’ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।`],i),correctAnswer:a.wordPa,distractors:ps.map(x=>x.wordPa),explanation:`‘${a.phrasePa}’ ਲਈ ‘${a.wordPa}’ ਵਰਤਦੇ ਹਾਂ।\nਫ਼ਰਕ ਵੇਖੋ। ‘${ps[0]!.wordPa}’ ਦਾ ਭਾਵ ਹੈ ‘${ps[0]!.phrasePa}’।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 
 export function generateCP010F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");
  const i=ord(seed,CP010_AUTHORITIES.length),a=CP010_AUTHORITIES[i]!,ps=peers(a);
- return assemble({seed,difficulty,familyId:"F04",subtype:"SAME_DOMAIN_DEFINITION_PRECISION",stem:pickVariant([`‘${a.wordPa}’ ਦੀ ਸਭ ਤੋਂ ਸਹੀ ਪਰਿਭਾਸ਼ਾ ਚੁਣੋ।`,`‘${a.wordPa}’ ਲਈ ਸਹੀ ਪਰਿਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?`,`‘${a.wordPa}’ ਦਾ ਠੀਕ ਭਾਵ ਦਰਸਾਉਣ ਵਾਲਾ ਵਾਕੰਸ਼ ਚੁਣੋ।`],i),correctAnswer:a.phrasePa,distractors:ps.map(x=>x.phrasePa),explanation:meaning(a),authorityIds:[a.id,...ps.map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F04",subtype:"SAME_DOMAIN_DEFINITION_PRECISION",stem:pickVariant([`‘${a.wordPa}’ ਦੀ ਸਭ ਤੋਂ ਸਹੀ ਪਰਿਭਾਸ਼ਾ ਚੁਣੋ।`,`‘${a.wordPa}’ ਲਈ ਸਹੀ ਪਰਿਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?`,`‘${a.wordPa}’ ਦਾ ਠੀਕ ਭਾਵ ਦਰਸਾਉਣ ਵਾਲਾ ਵਾਕੰਸ਼ ਚੁਣੋ।`],i),correctAnswer:a.phrasePa,distractors:ps.map(x=>x.phrasePa),explanation:`‘${a.wordPa}’ ਅਤੇ ‘${ps[0]!.wordPa}’ ਦੇ ਅਰਥਾਂ ਵਿੱਚ ਫ਼ਰਕ ਹੈ।\n‘${a.wordPa}’ — ${a.phrasePa}।\n‘${ps[0]!.wordPa}’ — ${ps[0]!.phrasePa}।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 
 export function generateCP010F05(seed:number,difficulty:PunjabiDifficulty){
@@ -143,7 +143,7 @@ const applied = formats.map(([familyId,subtype,level])=>({
    distractors:others.map(x=>x.word),explanation:note});
   if(familyId==="F11")return assemble({...base,authorityIds,
    stem:"ਕਿਹੜੀ ਮਿਸਾਲ ‘"+word+"’ ਦਾ ਭਾਵ ਸਭ ਤੋਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਮਝਾਉਂਦੀ ਹੈ?",
-   correctAnswer:scene,distractors:others.map(x=>x.scene),explanation:note});
+   correctAnswer:scene,distractors:others.map(x=>x.scene),explanation:"“"+scene+"”\n"+reason});
   const three=group.slice(0,3);
   if(familyId==="F12"){
    const [a,b,c]=three.map(x=>x.word) as [string,string,string];

@@ -26,7 +26,7 @@ const recognition=words.map(([,cue],i)=>item(
   `${sentence(i,2)} ${note(i^1)}`,wordId(i),wordId(i^1)));
 const gaps=words.map((row,i)=>item(
   `“${row[2]}”\n`+["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।","ਅਰਥ ਅਨੁਸਾਰ ਵਾਕ ਪੂਰਾ ਕਰੋ।","ਖ਼ਾਲੀ ਥਾਂ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਆਵੇਗਾ?"][i%3],
-  choices(i).map(word),contrast(i),wordId(i),wordId(i^1)));
+  choices(i).map(word),sentence(i,2)+"\n"+contrast(i),wordId(i),wordId(i^1)));
 const definitions=words.map(([,cue],i)=>{
   const j=(i+7)%words.length;
   return item(lines([cue,meaning(j)],"ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।"),
@@ -40,7 +40,7 @@ const groups=Array.from({length:words.length/2},(_,i)=>2*i);
 const pairedGaps=groups.map((start,k)=>{
   const i=start+(k%2),j=i^1;
   return item(lines([words[i]![3],words[j]![3]],"ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਢੁਕਵੇਂ ਸ਼ਬਦ ਚੁਣੋ।"),
-    pair(word(i),word(j),word(j),word(i)),contrast(i),wordId(i),wordId(j));
+    pair(word(i),word(j),word(j),word(i)),"1. "+sentence(i,3)+"\n2. "+sentence(j,3)+"\n"+contrast(i),wordId(i),wordId(j));
 });
 const senses=words.map(([w],i)=>item(
   `“${sentence(i,4)}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${w}’ ਦਾ ਕੀ ਅਰਥ ਹੈ?`,
@@ -72,7 +72,7 @@ const triples=groups.map((n,k)=>{
 const meanings=readings.flatMap(([w,s,t,a,b],i)=>[s,t].map((text,j)=>{
   const other=readings[(i+3)%readings.length]!;
   return item(`“${text}”\nਇੱਥੇ ‘${w}’ ਕਿਸ ਅਰਥ ਵਿੱਚ ਆਇਆ ਹੈ?`,
-    [j?b:a,j?a:b,other[3],other[4]],`ਇੱਥੇ ‘${w}’ ਦਾ ਭਾਵ ‘${j?b:a}’ ਹੈ। “${j?s:t}” ਵਿੱਚ ਇਸ ਦਾ ਭਾਵ ‘${j?a:b}’ ਹੈ।`,readingId(i));
+    [j?b:a,j?a:b,other[3],other[4]],`ਇੱਥੇ ‘${w}’ ਦਾ ਭਾਵ ‘${j?b:a}’ ਹੈ। ਦੂਜੀ ਮਿਸਾਲ ਵੇਖੋ।\n“${j?s:t}” ਇੱਥੇ ਇਸ ਦਾ ਭਾਵ ‘${j?a:b}’ ਹੈ।`,readingId(i));
 }));
 const comparisons=readings.flatMap((a,i)=>[1,4].map((step,k)=>{
   const j=(i+step)%readings.length,b=readings[j]!,x=(i+k)%2,y=(Math.floor(i/2)+k)%2;

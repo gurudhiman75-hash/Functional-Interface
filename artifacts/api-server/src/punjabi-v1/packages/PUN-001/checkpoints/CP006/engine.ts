@@ -44,9 +44,9 @@ function shiftPrompt(sentence:string,target:string,ongoing=false) {
  return `“${sentence}”\n${clue}${target} ਵਾਲਾ ਰੂਪ ਚੁਣੋ।`;
 }
 export function generateCP006F06(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F06");const r=ord(seed,CP006_TENSE_TRIPLETS.length*DIR.length),t=CP006_TENSE_TRIPLETS[Math.floor(r/DIR.length)]!,[from,to]=DIR[r%DIR.length]!;return assemble({seed,difficulty,familyId:"F06",subtype:"TENSE_TRANSFORMATION",identityStem:pickVariant([`“${t[from]}”\nਇਸ ਵਾਕ ਨੂੰ ${N[to]} ਵਿੱਚ ਬਦਲੋ।`,`“${t[from]}”\nਅਰਥ ਕਾਇਮ ਰੱਖਦਿਆਂ ਇਸ ਵਾਕ ਦਾ ${N[to]} ਵਾਲਾ ਰੂਪ ਚੁਣੋ।`,`“${t[from]}”\n${N[from]} ਦੇ ਇਸ ਵਾਕ ਦਾ ${N[to]} ਰੂਪ ਕਿਹੜਾ ਹੈ?`],r),
- stem:shiftPrompt(t[from],N[to]),correctAnswer:t[to],distractors:[t.present,t.past,t.future,t.pastNearMiss,t.futureNearMiss],explanation:to==="present"
- ? `‘${t.present}’ ਆਦਤ ਦੱਸਦਾ ਹੈ। ‘${t.pastNearMiss}’ ਇਸ ਵੇਲੇ ਚੱਲਦਾ ਕੰਮ ਦੱਸਦਾ ਹੈ।`
- : `‘${t[to]}’ ${N[to]} ਦਾ ਰੂਪ ਹੈ। ${t.explanationPa}`,authorityIds:[t.id]});}
+ stem:shiftPrompt(t[from],N[to]),correctAnswer:t[to],distractors:[t.present,t.past,t.future,t.pastNearMiss,t.futureNearMiss],explanation:`ਮੂਲ ਵਾਕ (${N[from]}) — ${t[from]}\n${N[to]} — ${t[to]}\n`+(to==="present"
+ ? `ਇੱਥੇ ਆਦਤ ਦੀ ਗੱਲ ਹੈ। ਇਸ ਵੇਲੇ ਚੱਲ ਰਹੇ ਕੰਮ ਲਈ ਵਾਕ ਇਉਂ ਹੋਵੇਗਾ।\n${t.pastNearMiss}`
+ : (to==="future"?"ਦੂਜੇ ਵਾਕ ਵਿੱਚ ਕੰਮ ਅਜੇ ਹੋਣਾ ਹੈ।":"ਦੂਜੇ ਵਾਕ ਵਿੱਚ ਬੀਤੇ ਸਮੇਂ ਦੀ ਗੱਲ ਕੀਤੀ ਗਈ ਹੈ।")),authorityIds:[t.id]});}
 
 const TT=["ਸਕਰਮਕ ਕਿਰਿਆ — ਵਰਤਮਾਨ ਕਾਲ","ਸਕਰਮਕ ਕਿਰਿਆ — ਭੂਤਕਾਲ","ਸਕਰਮਕ ਕਿਰਿਆ — ਭਵਿੱਖਤ ਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਵਰਤਮਾਨ ਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਭੂਤਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਭਵਿੱਖਤ ਕਾਲ"] as const;
 export function generateCP006F07(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Hard"],"F07");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!,correct=`${CP006_VERB_TYPE_LABELS[a.verbType]} — ${CP006_TENSE_LABELS[a.tense]}`;return assemble({seed,difficulty,familyId:"F07",subtype:"TYPE_TENSE_DUAL_DIAGNOSIS",stem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਕਿਰਿਆ ਦਾ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵੇਂ ਸਹੀ ਦੱਸਣ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਲਈ ਕਿਰਿਆ-ਭੇਦ ਅਤੇ ਕਾਲ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਕਿਰਿਆ ਨੂੰ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵਾਂ ਦੇ ਆਧਾਰ ’ਤੇ ਪਛਾਣੋ।`],i),correctAnswer:correct,distractors:TT,explanation:`${a.explanationPa} ${tenseNote(a)}`,authorityIds:[a.id]});}

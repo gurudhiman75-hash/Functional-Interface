@@ -165,7 +165,7 @@ export function generateCP014F05(seed:number,difficulty:PunjabiDifficulty){
    `ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ ਵਿੱਚ ‘${item.punjabiTerm}’ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?`
   ],i),
   correctAnswer:item.englishTerm,distractors:reverseEnglishDistractors(item,3),
-  explanation:item.explanationPa,authorityIds:[item.id,...peers.map(x=>x.id)]
+  explanation:`ਦਫ਼ਤਰੀ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ‘${item.punjabiTerm}’ ਲਈ ‘${item.englishTerm}’ ਵਰਤਦੇ ਹਨ।`,authorityIds:[item.id,...peers.map(x=>x.id)]
  });
 }
 
@@ -376,7 +376,7 @@ export function generateCP014F16(seed:number,difficulty:PunjabiDifficulty){
    `‘${a.punjabi}’ ਲਈ ਅੰਗਰੇਜ਼ੀ ਦਾ ਕਿਹੜਾ ਸ਼ਬਦ ਢੁਕਵਾਂ ਹੈ?`,
    `‘${a.punjabi}’ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?`
   ],i),
-  correctAnswer:a.english,distractors:wordPeers(i).map(x=>x.english),explanation:wordNote(a.english,a.punjabi,a.example),authorityIds:[a.id]
+  correctAnswer:a.english,distractors:wordPeers(i).map(x=>x.english),explanation:`‘${a.punjabi}’ ਲਈ ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ ‘${a.english}’ ਹੈ।`+(a.example?"\n"+a.example:""),authorityIds:[a.id]
  });
 }
 export function generateCP014F17(seed:number,difficulty:PunjabiDifficulty){

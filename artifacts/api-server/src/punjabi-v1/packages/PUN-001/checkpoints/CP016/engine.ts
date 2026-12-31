@@ -115,7 +115,7 @@ export const CP016_FAMILIES = [
     return {
       stem: `“${g.textPa}”\n${g.mark==="DANDI"?"ਬਿਆਨ ਪੂਰਾ ਕਰਨ ਲਈ ":""}ਵਾਕ ਵਿੱਚ ▢ ਦੀ ਥਾਂ ਕਿਹੜਾ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਆਵੇਗਾ?`,
       correctAnswer: label(g.mark), distractors: g.wrong.map(label),
-      explanation: g.whyPa, authorityIds: [g.id],
+      explanation: `${g.whyPa}\n${g.textPa.replace("▢",mark(g.mark).symbol)}`, authorityIds: [g.id],
     };
   }),
   family("F07", "APOSTROPHE_SHORT_FORM", "Medium", SHORT_FORMS.length * 2, (i) => {
@@ -128,7 +128,7 @@ export const CP016_FAMILIES = [
         : `“${sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਛੁੱਟ-ਮਰੋੜੀ ਵਾਲਾ ਸ਼ਬਦ ਕਿਸ ਪੂਰੇ ਸ਼ਬਦ ਦੀ ਥਾਂ ਆਇਆ ਹੈ?`,
       correctAnswer: toShort ? short : a.full,
       distractors: toShort ? [`${a.short}’`, `-${a.short}`, `${a.short}.`, `,${a.short}`] : meanings,
-      explanation: `‘${a.full}’ ਦਾ ਛੋਟਾ ਰੂਪ ${short} ਹੈ। ਛੱਡਿਆ ਗਿਆ ਹਿੱਸਾ ਸ਼ੁਰੂ ਵਿੱਚ ਸੀ, ਇਸ ਲਈ ਛੁੱਟ-ਮਰੋੜੀ ‘${a.short}’ ਤੋਂ ਪਹਿਲਾਂ ਲੱਗਦੀ ਹੈ।`,
+      explanation: toShort ? `‘${a.full}’ ਦਾ ਛੋਟਾ ਰੂਪ ${short} ਹੈ। ਛੱਡਿਆ ਗਿਆ ਹਿੱਸਾ ਸ਼ੁਰੂ ਵਿੱਚ ਸੀ, ਇਸ ਲਈ ਛੁੱਟ-ਮਰੋੜੀ ‘${a.short}’ ਤੋਂ ਪਹਿਲਾਂ ਲੱਗਦੀ ਹੈ।` : `${short} ਦੀ ਥਾਂ ‘${a.full}’ ਲਿਖ ਕੇ ਵਾਕ ਪੜ੍ਹੋ।\n“${a.textPa.replace("{}",a.full)}”`,
       authorityIds: [a.id],
     };
   }),

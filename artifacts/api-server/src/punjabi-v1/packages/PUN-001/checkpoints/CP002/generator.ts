@@ -207,7 +207,7 @@ export function generateCP002F02(seed: number, difficulty: PunjabiDifficulty): P
     stem: `“${sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਗ਼ਲਤ ਲਿਖੇ ਸ਼ਬਦ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
-    explanation: `“${target.contextPa}” ${spellingNote(target, wrong)}`,
+    explanation: `‘${wrong}’ ਦੀ ਥਾਂ ‘${target.correct}’ ਲਿਖੋ। ${spellingNote(target, wrong)}\n“${target.contextPa}”`,
     authorityIds: [target.id],
   });
 }
@@ -339,12 +339,12 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     const wrongA = a.incorrect[state - 1]!;
     sentenceA = sentenceA.replace(a.correct, wrongA);
     correctAnswer = "ਕੇਵਲ ਵਾਕ 2 ਸ਼ੁੱਧ ਹੈ।";
-    explanation = `${spellingNote(a, wrongA)} ਦੂਜਾ ਵਾਕ ਸ਼ੁੱਧ ਹੈ।`;
+    explanation = `ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘${wrongA}’ ਦੀ ਥਾਂ ‘${a.correct}’ ਲਿਖੋ। ${spellingNote(a, wrongA)}\nਦੂਜੇ ਵਾਕ ਵਿੱਚ ‘${b.correct}’ ਸਹੀ ਲਿਖਿਆ ਹੈ।`;
   } else if (state >= 4 && state <= 6) {
     const wrongB = b.incorrect[state - 4]!;
     sentenceB = sentenceB.replace(b.correct, wrongB);
     correctAnswer = "ਕੇਵਲ ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ।";
-    explanation = `ਪਹਿਲਾ ਵਾਕ ਸ਼ੁੱਧ ਹੈ। ${spellingNote(b, wrongB)}`;
+    explanation = `ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘${a.correct}’ ਸਹੀ ਲਿਖਿਆ ਹੈ।\nਦੂਜੇ ਵਾਕ ਵਿੱਚ ‘${wrongB}’ ਦੀ ਥਾਂ ‘${b.correct}’ ਲਿਖੋ। ${spellingNote(b, wrongB)}`;
   } else if (state >= 7) {
     const both = state - 7;
     const variantA = Math.floor(both / 3);

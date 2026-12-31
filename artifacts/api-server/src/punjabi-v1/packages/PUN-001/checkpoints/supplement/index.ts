@@ -1,3 +1,4 @@
+import {separateInstruction} from "../presentation";
 import { scenes27, marked27 } from "./phraseContexts";
 import { cp027, extra27, examples27 } from "./cp027";
 import { practice, contrast, newSources } from "./clause-practice";
@@ -56,7 +57,7 @@ export const supplements = topics.map(([topic,cp,first])=>{
         const correctIndex = positions[i]!;
         options.splice(correctIndex,0,choices[0]!);
         const fingerprint = semanticHash([cpId,familyId,stem,choices[0]!]);
-        return {id:cpId+"-"+familyId+"-"+fingerprint,stem,options,correctIndex,explanation,difficulty,
+        return {id:cpId+"-"+familyId+"-"+fingerprint,stem:separateInstruction(stem),options,correctIndex,explanation,difficulty,
           metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,language:"pa-Guru",
             seed,authorityIds:sources.map(n=>cpId+"-"+topic+"-A"+String(n+1).padStart(3,"0")),
             generatorRevision:cp===27 ? "1.2.0-phrases" : cp===26 ? "1.2.0-functions" : cp===25 ? (level<6?"1.0.0-parts":"1.2.0-clauses") : cp===24 ? (level<6?"1.2.0-speech":level<12?"1.2.0-dialogue":"1.3.0-expression") : cp===22 ? "2.1.0-voice" : cp===23 ? "2.0.0-meanings" : "2.0.0-sandhi",fingerprint,lifecycle:"REVIEW_ONLY"}};
