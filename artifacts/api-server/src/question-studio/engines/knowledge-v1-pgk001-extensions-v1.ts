@@ -128,6 +128,17 @@ export function pgkReformExtensionQl(id: string) {
   }
 }
 
+// Preserve the banked CP018 extension IDs in both checkpoint and QL draws.
+export function pgkPartitionExtensionQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-654": return "PGK-001-QL-120";
+    case "PGK-001-GAP-661": return "PGK-001-QL-123";
+    case "PGK-001-GAP-677": return "PGK-001-QL-125";
+    case "PGK-001-GAP-700": return "PGK-001-QL-125";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -167,7 +178,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const mislQl = pgkMislExtensionQl(questionId);
   const ranjitQl = pgkRanjitExtensionQl(questionId);
   const reformQl = pgkReformExtensionQl(questionId);
-  const mappedQl = reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const partitionQl = pgkPartitionExtensionQl(questionId);
+  const mappedQl = partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -181,7 +193,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
