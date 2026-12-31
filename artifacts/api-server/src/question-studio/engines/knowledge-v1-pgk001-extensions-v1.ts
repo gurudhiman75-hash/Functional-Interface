@@ -153,6 +153,33 @@ export function pgkLanguageLiteratureQl(id: string) {
   }
 }
 
+// Banked folk culture items keep their original IDs on replay.
+export function pgkCultureQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-153": return "PGK-001-QL-154";
+    case "PGK-001-GAP-162": return "PGK-001-QL-154";
+    case "PGK-001-GAP-075": return "PGK-001-QL-155";
+    case "PGK-001-GAP-076": return "PGK-001-QL-155";
+    case "PGK-001-GAP-077": return "PGK-001-QL-155";
+    case "PGK-001-GAP-078": return "PGK-001-QL-155";
+    case "PGK-001-GAP-083": return "PGK-001-QL-155";
+    case "PGK-001-GAP-086": return "PGK-001-QL-155";
+    case "PGK-001-GAP-096": return "PGK-001-QL-155";
+    case "PGK-001-GAP-101": return "PGK-001-QL-155";
+    case "PGK-001-GAP-1124": return "PGK-001-QL-155";
+    case "PGK-001-GAP-1155": return "PGK-001-QL-156";
+    case "PGK-001-GAP-1288": return "PGK-001-QL-158";
+    case "PGK-001-GAP-944": return "PGK-001-QL-159";
+    case "PGK-001-GAP-947": return "PGK-001-QL-159";
+    case "PGK-001-GAP-958": return "PGK-001-QL-159";
+    case "PGK-001-GAP-950": return "PGK-001-QL-160";
+    case "PGK-001-GAP-954": return "PGK-001-QL-160";
+    case "PGK-001-GAP-1090": return "PGK-001-QL-160";
+    case "PGK-001-GAP-1210": return "PGK-001-QL-160";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -194,7 +221,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const reformQl = pgkReformExtensionQl(questionId);
   const partitionQl = pgkPartitionExtensionQl(questionId);
   const literaryQl = pgkLanguageLiteratureQl(questionId);
-  const mappedQl = literaryQl ?? partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const cultureQl = pgkCultureQl(questionId);
+  const mappedQl = cultureQl ?? literaryQl ?? partitionQl ?? reformQl ?? ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -208,7 +236,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(literaryQl ? (literaryQl < "PGK-001-QL-147" ? "PGK-LANGUAGE-" : "PGK-LITERATURE-") : partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(cultureQl ? "PGK-CULTURE-" : literaryQl ? (literaryQl < "PGK-001-QL-147" ? "PGK-LANGUAGE-" : "PGK-LITERATURE-") : partitionQl ? "PGK-PARTITION-" : reformQl ? "PGK-REFORM-" : ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
