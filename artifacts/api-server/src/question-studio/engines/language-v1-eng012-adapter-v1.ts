@@ -1,3 +1,4 @@
+import { checkpointsThatDraw } from "./mix-checkpoints";
 import{ENG012_HUMAN_APPROVAL_V1}from"../../english-v1/chapters/word-swap/ENG-012/eng-012-human-approval-v1";
 import{ENG012_CP_IDS_V1}from"../../english-v1/chapters/word-swap/ENG-012/eng-012-authorities-v1";
 import{generateEng012Cp005SetV2,generateEng012QuestionV2}from"../../english-v1/chapters/word-swap/ENG-012/eng-012-v2";
@@ -30,7 +31,8 @@ export const languageV1Eng012QuestionStudioAdapterV1:QuestionStudioEngineAdapter
   if(!isEng012QuestionStudioRequestV1(r))throw new Error("language-v1 ENG-012 adapter requires ENG-012 package or CP selector");
   if(r.runtimeMode&&r.runtimeMode!=="review-only")throw new Error("ENG-012 only supports review-only runtime");
   const outputLanguage=language(r.language),total=count(r.count),baseSeed=text(r.seed)||"eng012-question-studio-v1",forced=explicitCp(r),questions:Record<string,unknown>[]=[];
-  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-012-CP005"){const composed=generateEng012Cp005SetV2(seed,profile(r));const sq=studioQuestion(composed.question,seed);questions.push({...sq,cpId:"ENG-012-CP005",patternId:"ENG-012-CP005",sourceCpId:composed.sourceCpId,composerProfile:composed.profile});}else{const cp=(forced??(["ENG-012-CP001","ENG-012-CP002","ENG-012-CP003","ENG-012-CP004"]as const)[i%4]!)as any;questions.push(studioQuestion(generateEng012QuestionV2({seed,cpId:cp,difficulty:difficulty(r)}),seed));}}
+  const mix = checkpointsThatDraw(["ENG-012-CP001","ENG-012-CP002","ENG-012-CP003","ENG-012-CP004"] as const, (cpId) => generateEng012QuestionV2({ seed: "probe", cpId, difficulty: difficulty(r) }));
+  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-012-CP005"){const composed=generateEng012Cp005SetV2(seed,profile(r));const sq=studioQuestion(composed.question,seed);questions.push({...sq,cpId:"ENG-012-CP005",patternId:"ENG-012-CP005",sourceCpId:composed.sourceCpId,composerProfile:composed.profile});}else{const cp=(forced??mix[i%mix.length]!)as any;questions.push(studioQuestion(generateEng012QuestionV2({seed,cpId:cp,difficulty:difficulty(r)}),seed));}}
   return{questions,generationContext:{...lifecycle,engineId:"language-v1",packageId:ENG012_QUESTION_STUDIO_PACKAGE_ID_V1,cpSelection:forced??"DETERMINISTIC_CP001_CP004",runtimeMode:"review-only",humanReviewApproved:ENG012_HUMAN_APPROVAL_V1.humanReviewApproved,reviewOnly:true,language:outputLanguage,seed:baseSeed,count:total}};
  }
 };

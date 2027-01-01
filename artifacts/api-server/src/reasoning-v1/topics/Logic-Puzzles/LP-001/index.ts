@@ -152,7 +152,14 @@ function pairs<T>(items: readonly T[]): Array<[T, T]> {
   return result;
 }
 
-function enumerateAssignments(people: readonly PersonId[]): Assignment[] {
+// Every clue check scans the full list of arrangements, so keep the last one instead of rebuilding it each time.
+let lastAssignments: { key: string; list: readonly Assignment[] } | undefined;
+function enumerateAssignments(people: readonly PersonId[]): readonly Assignment[] {
+  const key = people.join("|");
+  if (lastAssignments?.key !== key) lastAssignments = { key, list: buildAssignments(people) };
+  return lastAssignments.list;
+}
+function buildAssignments(people: readonly PersonId[]): Assignment[] {
   const result: Assignment[] = []; const current: Assignment = {}; const counts: Record<GroupId, number> = { Survey: 0, Outreach: 0, Data: 0 };
   function visit(index: number) {
     if (index === people.length) { result.push({ ...current }); return; }
@@ -193,7 +200,7 @@ function buildCandidateClues(people: readonly PersonId[], hidden: Assignment, pr
   return result;
 }
 
-function chooseBest(survivors: Assignment[], candidates: Clue[], chosen: Clue[], random: () => number, kind?: ClueKind): Clue | undefined {
+function chooseBest(survivors: readonly Assignment[], candidates: Clue[], chosen: Clue[], random: () => number, kind?: ClueKind): Clue | undefined {
   const unused = candidates.filter((candidate) => (!kind || candidate.kind === kind) && !chosen.some((clue) => clueKey(clue) === clueKey(candidate)));
   const ranked = unused.map((candidate) => ({ candidate, remaining: survivors.filter((state) => satisfies(state, candidate)).length }))
     .filter((entry) => entry.remaining > 0 && entry.remaining < survivors.length)

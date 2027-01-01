@@ -283,17 +283,33 @@ export function solveClusterRule(ruleId: AnaCp006RuleId, context: ClusterRuleCon
   return output;
 }
 
-export function matchingClusterRules(pairs: readonly ClusterPair[]): ClusterRuleMatch[] {
-  if (pairs.length === 0) return [];
-  const inputLength = pairs[0].left.length;
-  if (pairs.some((pair) => pair.left.length !== inputLength)) return [];
+// One draw checks the same pair against every rule many times, so keep the
+// rules each single pair satisfies. Further pairs only narrow that list.
+const singlePairMatches = new Map<string, readonly ClusterRuleMatch[]>();
+const SINGLE_PAIR_CACHE_LIMIT = 4000;
 
-  return ANA_CP006_RULES.flatMap((rule) => {
-    if (!rule.supportedLengths.includes(inputLength)) return [];
-    return rule.contextsForLength(inputLength)
-      .filter((context) => pairs.every((pair) => independentlyApplyClusterRule(rule.id, context, pair.left) === pair.right))
+function rulesForPair(pair: ClusterPair): readonly ClusterRuleMatch[] {
+  const key = `${pair.left}:${pair.right}`;
+  const known = singlePairMatches.get(key);
+  if (known) return known;
+  const length = pair.left.length;
+  const matches = ANA_CP006_RULES.flatMap((rule) => {
+    if (!rule.supportedLengths.includes(length)) return [];
+    return rule.contextsForLength(length)
+      .filter((context) => independentlyApplyClusterRule(rule.id, context, pair.left) === pair.right)
       .map((context) => ({ ruleId: rule.id, context, priority: rule.priority }));
   });
+  if (singlePairMatches.size >= SINGLE_PAIR_CACHE_LIMIT) singlePairMatches.clear();
+  singlePairMatches.set(key, matches);
+  return matches;
+}
+
+export function matchingClusterRules(pairs: readonly ClusterPair[]): ClusterRuleMatch[] {
+  if (pairs.length === 0) return [];
+  const [first, ...rest] = pairs;
+  if (rest.some((pair) => pair.left.length !== first!.left.length)) return [];
+  return rulesForPair(first!).filter((match) =>
+    rest.every((pair) => independentlyApplyClusterRule(match.ruleId, match.context, pair.left) === pair.right));
 }
 
 export function verifyClusterTransfer(

@@ -2,6 +2,10 @@ const A_CODE = "A".charCodeAt(0);
 const ALPHABET_SIZE = 26;
 
 export function normalizeLetter(letter: string): string {
+  if (letter.length === 1) {
+    const code = letter.charCodeAt(0);
+    if (code >= 65 && code <= 90) return letter;
+  }
   const normalized = letter.trim().toUpperCase();
   if (!/^[A-Z]$/.test(normalized)) {
     throw new Error(`Expected one English letter, received: ${letter}`);

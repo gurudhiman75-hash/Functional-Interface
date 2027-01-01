@@ -1,3 +1,4 @@
+import { generateListedReasoningBatch, isListedReasoningRequest, listedReasoningPackages } from "./reasoning-v1-listed-chapters-v1";
 import { matchesGames, generateGames, gamesPackage } from "../../reasoning-v1/topics/Games-and-Tournament/GAM-001/studio";
 import { matchesMatrix, generateMatrix, matrixPackage } from "../../reasoning-v1/topics/Matrix/MAT-001/studio";
 import {
@@ -593,12 +594,14 @@ export const reasoningV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       STC_001_QUESTION_STUDIO_PACKAGE,
       SYL_001_STANDARD_QUESTION_STUDIO_PACKAGE,
       VEN_001_QUESTION_STUDIO_PACKAGE,
+      ...listedReasoningPackages(),
     ].map(enrichQuestionStudioPackageCpTitles);
   },
 
   async generate(
     request: QuestionStudioGenerationRequest,
   ): Promise<QuestionStudioGenerationResult> {
+    if (isListedReasoningRequest(request)) return generateListedReasoningBatch(request);
     if (matchesGames(request)) return generateGames(request);
     if (matchesMatrix(request)) return generateMatrix(request);
     if (request.packageId === IOP_001_QUESTION_STUDIO_PACKAGE.packageId) {

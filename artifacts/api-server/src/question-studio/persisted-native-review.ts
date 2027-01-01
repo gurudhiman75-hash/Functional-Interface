@@ -109,7 +109,7 @@ export const languageNeutralId=(id:string)=>id
  * English one: same checkpoint and question-language IDs, same correct answer
  * position, same option count and the same numbers. Anything else is blocked. */
 export function prepareNativeSnapshotFromCompanions(
-  payload:Record<string,unknown>, languages:readonly ("hi"|"pa")[], companions:NativeCompanions,
+  payload:Record<string,unknown>, languages:readonly ("hi"|"pa")[], companions:NativeCompanions, quiet=false,
 ):PersistedNativeSnapshot|null {
   const packageId=string(payload.packageId);
   const pkg=listQuestionStudioPackages().find(p=>p.enabled&&p.packageId===packageId);
@@ -143,7 +143,7 @@ export function prepareNativeSnapshotFromCompanions(
       return {language,status:"verified",...aligned};
     }catch(error){lastError=error;}
     }
-    console.warn("[native-review] companion rejected",{packageId,language,candidates:candidates.length,reason:lastError instanceof Error?lastError.message:String(lastError)});
+    if(!quiet)console.warn("[native-review] companion rejected",{packageId,language,candidates:candidates.length,reason:lastError instanceof Error?lastError.message:String(lastError)});
     return {language,status:"blocked",reason:"The native generator did not pass canonical answer parity."};
   });
   return {schemaVersion:1,sourceHash:nativeSourceHash(source),identityHash:nativeIdentityHash(payload),variants,

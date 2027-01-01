@@ -43,7 +43,14 @@ function fill(template: string, values: Record<string, string>): string { return
 function pick<T extends readonly string[]>(items: T, random: () => number): string { return items[Math.floor(random() * items.length)]!; }
 function pairKey(first: string, second: string): string { return [first, second].sort().join(":"); }
 function clueKey(clue: GridClue): string { if (clue.kind === "PERSON_DUTY" || clue.kind === "NOT_PERSON_DUTY") return `${clue.kind}:${clue.person}:${clue.duty}`; if (clue.kind === "PERSON_PLACE" || clue.kind === "NOT_PERSON_PLACE") return `${clue.kind}:${clue.person}:${clue.place}`; return `${clue.kind}:${clue.duty}:${clue.place}`; }
-function enumerateAssignments(people: readonly GridPerson[]): GridAssignment[] { const assignments: GridAssignment[] = []; for (const dutyOrder of permutations(DUTIES)) for (const placeOrder of permutations(PLACES)) { const dutyByPerson = {} as Record<GridPerson, GridDuty>; const placeByPerson = {} as Record<GridPerson, GridPlace>; people.forEach((person, index) => { dutyByPerson[person] = dutyOrder[index]!; placeByPerson[person] = placeOrder[index]!; }); assignments.push({ dutyByPerson, placeByPerson }); } return assignments; }
+// Every clue check scans the full list of arrangements, so keep the last one instead of rebuilding it each time.
+let lastAssignments: { key: string; list: readonly GridAssignment[] } | undefined;
+function enumerateAssignments(people: readonly GridPerson[]): readonly GridAssignment[] {
+  const key = people.join("|");
+  if (lastAssignments?.key !== key) lastAssignments = { key, list: buildAssignments(people) };
+  return lastAssignments.list;
+}
+function buildAssignments(people: readonly GridPerson[]): GridAssignment[] { const assignments: GridAssignment[] = []; for (const dutyOrder of permutations(DUTIES)) for (const placeOrder of permutations(PLACES)) { const dutyByPerson = {} as Record<GridPerson, GridDuty>; const placeByPerson = {} as Record<GridPerson, GridPlace>; people.forEach((person, index) => { dutyByPerson[person] = dutyOrder[index]!; placeByPerson[person] = placeOrder[index]!; }); assignments.push({ dutyByPerson, placeByPerson }); } return assignments; }
 function satisfies(assignment: GridAssignment, clue: GridClue): boolean {
   if (clue.kind === "PERSON_DUTY") return assignment.dutyByPerson[clue.person] === clue.duty;
   if (clue.kind === "NOT_PERSON_DUTY") return assignment.dutyByPerson[clue.person] !== clue.duty;

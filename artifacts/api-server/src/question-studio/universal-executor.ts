@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import { mixtureDeck } from "./mixture-coverage";
 import { coverageDeck } from "./number-system-coverage";
 // Universal deterministic Question Studio execution. The caller is responsible
@@ -8,6 +9,8 @@ import {
   listQuestionStudioPackages,
 } from "./engine-registry";
 import { supportsExactNativeReplay } from "./persisted-native-review-format";
+import { prepareNativeSnapshotFromCompanions } from "./persisted-native-review";
+import { DistinctQuestions, TOP_UP_DRAW, notEnoughDistinctQuestions, pickDistinctQuestions, questionContentKey } from "./distinct-questions";
 import { generateProfiledQuantBatch } from "./quant-exam-profile";
 import type {
   QuestionStudioEngineId,
@@ -27,6 +30,8 @@ export type UniversalStudioComputeInput = {
   difficultyDistribution?: unknown;
   forwardLegacyExamProfile?: boolean;
   difficultyFilterSupported?: boolean;
+  /** Content keys of questions already saved for this chapter. */
+  avoidContentKeys?: string[];
 };
 
 export type UniversalStudioComputeResult = {
@@ -112,11 +117,15 @@ export function validateUniversalStudioComputeInput(input: UniversalStudioComput
   return pkg;
 }
 
+const SMALL_DRAWS = [10, 5, 3, 1];
+
 export async function executeUniversalStudioCompute(
   input: UniversalStudioComputeInput,
 ): Promise<UniversalStudioComputeResult> {
   const pkg = validateUniversalStudioComputeInput(input);
   const request = input.request;
+  const avoidContentKeys = Array.isArray(input.avoidContentKeys)
+    ? input.avoidContentKeys.filter((key) => typeof key === "string").slice(0, 2000) : [];
   const generatedQuestions: Array<Record<string, unknown>> = [];
   const generationContexts: Array<Record<string, unknown>> = [];
   let quantPlan: UniversalStudioComputeResult["quantPlan"] = null;
@@ -224,6 +233,7 @@ export async function executeUniversalStudioCompute(
       : undefined;
     const result = await generateProfiledQuantBatch({
       supportedDifficultiesByCp,
+      avoidContentKeys,
       request,
       count: input.count,
       selectedCpIds: input.selectedCpIds,
@@ -260,23 +270,58 @@ export async function executeUniversalStudioCompute(
         })).filter((x) => x.count > 0)
       : [{ cpId: undefined, count: input.count }];
 
+    const distinct = new DistinctQuestions(avoidContentKeys);
+    const freshSeed = randomUUID();
     for (const [index, item] of parts.entries()) {
       const cpSeed = request.seed && item.cpId
         ? `${request.seed}:cp:${item.cpId}:slot:${index + 1}`
         : request.seed;
       const partRequest = { ...request, count: item.count, seed: cpSeed, canonicalProblemId: item.cpId };
-      const result = await generateQuestionStudioQuestions(partRequest);
+      // Some chapters accept only small batches. Start with a size they take; the top-up below draws the rest.
+      const drawBatch = async (base: typeof partRequest) => {
+        for (const size of [base.count, ...SMALL_DRAWS.filter((value) => value < base.count)]) {
+          const sized = { ...base, count: size };
+          try { return { sized, batch: await generateQuestionStudioQuestions(sized) }; }
+          catch (error) { lastError = error; }
+        }
+        throw lastError;
+      };
+      let lastError: unknown;
+      const { sized: firstRequest, batch: result } = await drawBatch(partRequest);
+      const drawMore = (cpId: string | undefined, seed: string) => async (round: number, missing: number) => {
+        const { sized, batch } = await drawBatch({
+          ...partRequest, canonicalProblemId: cpId, count: Math.min(firstRequest.count, Math.max(TOP_UP_DRAW, missing)), seed: `${seed}:more:${round}`,
+        });
+        return tagBatch(sized as Record<string, unknown>, batch.questions as Array<Record<string, unknown>>);
+      };
       if (result.engineId !== pkg.engineId ||
-          !Array.isArray(result.questions) || result.questions.length !== item.count) {
+          !Array.isArray(result.questions) || result.questions.length !== firstRequest.count) {
         throw Object.assign(new Error("Question Studio returned an incomplete or mismatched batch"), {
           statusCode: 422, code: "UNIVERSAL_GENERATION_BATCH_MISMATCH",
         });
       }
       const context = { ...(result.generationContext ?? {}), engineId: result.engineId };
       generationContexts.push({ cpId: item.cpId, context });
-      const taggedQuestions = Array.isArray(result.questions)
-        ? tagBatch(partRequest as Record<string, unknown>, result.questions as Array<Record<string, unknown>>)
-        : result.questions;
+      const taggedQuestions = await pickDistinctQuestions<Record<string, unknown>>({
+        count: item.count,
+        first: tagBatch(firstRequest as Record<string, unknown>, result.questions as Array<Record<string, unknown>>),
+        distinct,
+        more: drawMore(item.cpId, cpSeed ?? freshSeed),
+      });
+      if (!item.cpId && !request.questionLanguageId && !request.patternId) {
+        // The chapter's own mix ran out: take what single checkpoints still have.
+        for (const cpId of pkg.cpIds) {
+          if (taggedQuestions.length >= item.count) break;
+          taggedQuestions.push(...await pickDistinctQuestions<Record<string, unknown>>({
+            count: item.count - taggedQuestions.length, first: [], distinct,
+            more: drawMore(cpId, `${cpSeed ?? freshSeed}:refill:${cpId}`),
+          }));
+        }
+      }
+      if (taggedQuestions.length < item.count) throw notEnoughDistinctQuestions({
+        scope: `${item.cpId ?? pkg.packageId}${request.difficulty && request.difficulty !== "Mixed" ? ` at ${request.difficulty}` : ""}`,
+        requested: item.count, available: taggedQuestions.length,
+      });
       for (const question of taggedQuestions) {
         generatedQuestions.push({
           ...question,
@@ -355,6 +400,8 @@ export async function executeUniversalStudioCompute(
         const candidates: Array<Record<string, unknown>> = [];
         const aligned = (await companionBatch(ref.key!, language))?.[ref.index!];
         if (aligned) candidates.push(aligned);
+        if (aligned && prepareNativeSnapshotFromCompanions(question, [language], { [language]: aligned }, true)
+          ?.variants[0]?.status === "verified") return candidates;
         const exact = await companionByQuestionLanguage(ref.key!, ref.index!, language, question);
         if (exact) candidates.push(exact);
         return candidates;
@@ -368,6 +415,7 @@ export async function executeUniversalStudioCompute(
     const { nativeCompanionRef: _ref, ...clean } = question;
     return {
       ...clean,
+      contentKey: questionContentKey(clean),
       ...(nativeSnapshots[index]?{nativeReviewSnapshot:nativeSnapshots[index]}:{}),
     };
   });

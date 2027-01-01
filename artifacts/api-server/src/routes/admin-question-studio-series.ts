@@ -19,6 +19,10 @@ import {
   type SerCp007PermanentQlId,
 } from "../reasoning-v1/topics/Series/SER-001/SER-PERMANENT-QL-REGISTRY";
 
+import { ser001InternalQuestionBankPayloadV1 } from "../question-studio/payloads-series";
+
+export { ser001InternalQuestionBankPayloadV1 };
+
 const router = Router();
 const LANGUAGES = new Set<string>(SER_001_QUESTION_STUDIO_LANGUAGES);
 const DIFFICULTIES = new Set<string>(SER_001_QUESTION_STUDIO_DIFFICULTIES);
@@ -42,93 +46,6 @@ function asCount(value: unknown, fallback = 5, max = 50) {
 function publicRunCode() {
   const date = new Date().toISOString().slice(0, 10).replaceAll("-", "");
   return `SER-${date}-${randomUUID().replaceAll("-", "").slice(0, 8).toUpperCase()}`;
-}
-
-function explanationText(question: SeriesPreviewQuestion) {
-  return [
-    ...question.explanation.steps,
-    question.explanation.conclusion ? `Conclusion: ${question.explanation.conclusion}` : "",
-  ].filter(Boolean).join("\n");
-}
-
-export function ser001InternalQuestionBankPayloadV1(question: SeriesPreviewQuestion) {
-  return {
-    text: question.stem,
-    stem: question.stem,
-    options: question.options,
-    correct: question.correctIndex,
-    correctIndex: question.correctIndex,
-    answer: question.answer,
-    canonicalAnswer: question.answer,
-    explanation: explanationText(question),
-    richExplanation: question.explanation,
-    renderer: question.renderer,
-    difficulty: question.difficultyBand,
-    difficultyLabel: question.difficultyBand,
-    patternId: question.qlId,
-    qlId: question.qlId,
-    packageId: SER_001_PACKAGE_ID,
-    canonicalProblemId: question.canonicalProblemId,
-    canonicalItemId: question.canonicalItemId,
-    questionLanguageId: question.questionLanguageId,
-    questionId: question.questionId,
-    topic: "Reasoning",
-    subtopic: "Series",
-    subject: "Reasoning Ability",
-    language: question.language,
-    locale: question.locale,
-    seed: question.parameters.seed,
-    runtimeMode: question.runtimeMode,
-    reviewStatus: question.reviewStatus,
-    questionBankStatus: ACTIVATION.questionBankStatus,
-    questionBankWritable: true as const,
-    questionBankAcceptanceMode: ACTIVATION.questionBankAcceptanceMode,
-    questionBankAcceptanceAuthority: ACTIVATION.authorityId,
-    testReleaseAuthority: ACTIVATION.authorityId,
-    testEligibility: ACTIVATION.testEligibility,
-    testEligible: true as const,
-    testBuilderEligible: true as const,
-    mockTestEligible: false as const,
-    publiclyPublishable: true as const,
-    publicReleaseAuthorized: false as const,
-    studentDeliveryAuthorized: false as const,
-    manualApprovalRequired: true as const,
-    manualQuestionPublicationRequired: true as const,
-    automaticStudentPublication: false as const,
-    integrationAuthority: ACTIVATION.authorityId,
-    sourceReviewAuthority: SER_001_QUESTION_STUDIO_REVIEW_PACKAGE.integrationAuthority,
-    traceability: question.traceability,
-    sourceValidation: question.validation,
-    generationContext: {
-      generationDomain: "reasoning-v1" as const,
-      packageId: SER_001_PACKAGE_ID,
-      canonicalProblemId: "SER-CP-007" as const,
-      permanentQlId: question.qlId,
-      language: question.language,
-      locale: question.locale,
-      runtimeMode: question.runtimeMode,
-      reviewStatus: question.reviewStatus,
-      integrationAuthority: ACTIVATION.authorityId,
-      sourceReviewAuthority: SER_001_QUESTION_STUDIO_REVIEW_PACKAGE.integrationAuthority,
-      questionBankStatus: ACTIVATION.questionBankStatus,
-      questionBankWritable: true as const,
-      questionBankAcceptanceMode: ACTIVATION.questionBankAcceptanceMode,
-      questionBankAcceptanceAuthority: ACTIVATION.authorityId,
-      testReleaseAuthority: ACTIVATION.authorityId,
-      testEligibility: ACTIVATION.testEligibility,
-      testEligible: true as const,
-      testBuilderEligible: true as const,
-      mockTestEligible: false as const,
-      publiclyPublishable: true as const,
-      publicReleaseAuthorized: false as const,
-      studentDeliveryAuthorized: false as const,
-      persistenceAllowed: true as const,
-      reviewOnly: false as const,
-      manualApprovalRequired: true as const,
-      manualQuestionPublicationRequired: true as const,
-      automaticStudentPublication: false as const,
-    },
-  } as const;
 }
 
 async function persistRun(

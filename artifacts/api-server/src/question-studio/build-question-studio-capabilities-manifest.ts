@@ -1,3 +1,4 @@
+import { packageAvailability } from "./availability";
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -68,6 +69,7 @@ function currentPackage(pkg: any) {
     enabled: Boolean(pkg.enabled),
     cpIds: Array.isArray(pkg.cpIds) ? pkg.cpIds.map(String) : [],
     canonicalProblems: Array.isArray(pkg.canonicalProblems) ? pkg.canonicalProblems : [],
+    availability: packageAvailability(String(pkg.packageId)),
     permanentQlCount: Number(pkg.permanentQlCount ?? 0),
     permanentQlIds: Array.isArray(pkg.permanentQlIds) ? pkg.permanentQlIds.map(String) : [],
     supportedLanguages: Array.isArray(pkg.supportedLanguages) ? pkg.supportedLanguages.map(String) : ["en"],
