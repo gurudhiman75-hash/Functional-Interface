@@ -12,7 +12,7 @@ function unavailable(error: unknown) {
     /^No (Easy|Medium|Hard) frozen TMW-001 QLs/,
     /^SAP-CP-\d+ (?:is not eligible for BANKING_|has no eligible Banking Speed Maths QLs)/,
     /^Unable to generate (Easy|Medium|Hard) SAP content/,
-    /^(No (?:frozen .*match|active .*QLs match|PRB-\d+ entries|PNC questions match)|GEO-001 has no .* QLs|DI-\d+ .*scoped to Banking|Only 0 PNC source candidates match)/i,
+    /^(No (?:frozen .*match|active .*QLs match|PRB-\d+ entries|PNC questions match|PNC practice question matches)|GEO-001 has no .* QLs|DI-\d+ .*scoped to Banking|Only 0 PNC source candidates match)/i,
   ].some(pattern => pattern.test(error.message));
 }
 
@@ -109,10 +109,12 @@ export async function prepareQuantChapterMix(
         reasons.set(id, cpId + " returned only " + rows.length + " questions");
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);
-        const finite = /^(?:Only|PNC could generate only|TSD audit has) (\d+) (?:PNC source candidates|unique questions)/.exec(message);
+        const finite = /^(?:Only|PNC could generate only|TSD audit has) (\d+) (?:PNC source candidates|unique questions|distinct PNC source candidates)/.exec(message);
         if (/^Unable to construct \d+ Mensuration questions/.test(message)) {
           // Narrow realism pools may only support the requested quota without oversampling.
           limits.set(id, Math.floor(requested / 2));
+        } else if (/has too few distinct questions for this batch/.test(message)) {
+          limits.set(id, requested - 1);
         } else if (finite && Number(finite[1]) < requested) limits.set(id, Number(finite[1]));
         else if (unavailable(error)) limits.set(id, 0);
         else throw error;

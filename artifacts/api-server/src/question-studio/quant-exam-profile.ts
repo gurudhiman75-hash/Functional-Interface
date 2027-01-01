@@ -1,4 +1,4 @@
-import { DistinctQuestions, notEnoughDistinctQuestions, pickDistinctQuestions } from "./distinct-questions";
+import { DistinctQuestions, TOP_UP_DRAW, notEnoughDistinctQuestions, pickDistinctQuestions } from "./distinct-questions";
 import { prepareQuantChapterMix } from "./quant-chapter-mix";
 import { randomUUID } from "node:crypto";
 
@@ -573,7 +573,7 @@ export async function generateProfiledQuantBatch(input: {
 
   const distinct = new DistinctQuestions(input.avoidContentKeys);
   const drawExtra = async (assignment: QuantGenerationAssignment, round: number, missing: number) => {
-    const result = await generate({ ...assignment, seed: `${assignment.seed}:more:${round}` }, Math.min(50, missing));
+    const result = await generate({ ...assignment, seed: `${assignment.seed}:more:${round}` }, Math.min(50, Math.max(TOP_UP_DRAW, missing)));
     const rows = asRecord(result).questions;
     return (Array.isArray(rows) ? rows as Array<Record<string, unknown>> : [])
       .filter((row) => !assignment.cpId || !text(row.canonicalProblemId) || text(row.canonicalProblemId) === assignment.cpId);

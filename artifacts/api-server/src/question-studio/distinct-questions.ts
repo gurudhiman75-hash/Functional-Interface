@@ -62,6 +62,8 @@ export class DistinctQuestions {
   }
 }
 
+/** Smallest extra draw: near the end of a pool most single draws are repeats. */
+export const TOP_UP_DRAW = 5;
 const MAX_TOP_UP_ROUNDS = 12;
 const MAX_IDLE_ROUNDS = 4;
 

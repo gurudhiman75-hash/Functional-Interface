@@ -10,7 +10,7 @@ import {
 } from "./engine-registry";
 import { supportsExactNativeReplay } from "./persisted-native-review-format";
 import { prepareNativeSnapshotFromCompanions } from "./persisted-native-review";
-import { DistinctQuestions, notEnoughDistinctQuestions, pickDistinctQuestions, questionContentKey } from "./distinct-questions";
+import { DistinctQuestions, TOP_UP_DRAW, notEnoughDistinctQuestions, pickDistinctQuestions, questionContentKey } from "./distinct-questions";
 import { generateProfiledQuantBatch } from "./quant-exam-profile";
 import type {
   QuestionStudioEngineId,
@@ -290,7 +290,7 @@ export async function executeUniversalStudioCompute(
       const { sized: firstRequest, batch: result } = await drawBatch(partRequest);
       const drawMore = (cpId: string | undefined, seed: string) => async (round: number, missing: number) => {
         const { sized, batch } = await drawBatch({
-          ...partRequest, canonicalProblemId: cpId, count: Math.min(firstRequest.count, missing), seed: `${seed}:more:${round}`,
+          ...partRequest, canonicalProblemId: cpId, count: Math.min(firstRequest.count, Math.max(TOP_UP_DRAW, missing)), seed: `${seed}:more:${round}`,
         });
         return tagBatch(sized as Record<string, unknown>, batch.questions as Array<Record<string, unknown>>);
       };
