@@ -24,6 +24,8 @@ const digest = (value: string) => createHash("sha256").update(value).digest("hex
 /** Two keys: same question with the same options, and same worked question with other wrong options. */
 export function questionContentKeys(question: Question): string[] {
   const stem = plain(question.stem ?? question.text);
+  // Without any wording there is nothing to compare, so it never counts as a repeat.
+  if (!stem) return [];
   const context = CONTEXT_FIELDS.map((field) => plain(question[field])).join("\u0001");
   const options = (Array.isArray(question.options) ? question.options : []).map(plain);
   const keys = [digest(`options\u0000${stem}\u0000${context}\u0000${[...options].sort().join("\u0001")}`)];
@@ -34,7 +36,7 @@ export function questionContentKeys(question: Question): string[] {
   return keys;
 }
 
-export const questionContentKey = (question: Question) => questionContentKeys(question)[0]!;
+export const questionContentKey = (question: Question) => questionContentKeys(question)[0];
 
 export class DistinctQuestions {
   private readonly used = new Set<string>();

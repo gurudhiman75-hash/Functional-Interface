@@ -155,8 +155,8 @@ async function testProfitLossBatch(count: number, options: {
         questionId: `${request.seed}:${index}`,
         canonicalProblemId: request.canonicalProblemId,
         text: (request.canonicalProblemId ?? pnlCoreCpIds[0]) === pnlCoreCpIds[0]
-          ? "salary income marks"
-          : "selling price",
+          ? `salary income marks ${request.seed} ${index}`
+          : `selling price ${request.seed} ${index}`,
       })) };
     },
   });

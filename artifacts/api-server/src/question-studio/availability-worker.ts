@@ -26,6 +26,7 @@ function checkAnswers(cpId: string, questions: Array<Record<string, unknown>>) {
   for (const question of questions) {
     const answer = JSON.stringify((question.options as unknown[] | undefined)?.[Number(question.correctIndex ?? question.correct)]);
     const key = questionContentKey(question);
+    if (!key) continue;
     const known = answers.get(key);
     if (known === undefined) answers.set(key, answer);
     else if (known !== answer && !conflicts.has(cpId)) {

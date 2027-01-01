@@ -852,23 +852,23 @@ router.post(
             );
           }
 
-          const returned = Array.isArray(result.questions) ? result.questions : [];
-          if (returned.length !== request.count) {
+          const questions = Array.isArray(result.questions) ? result.questions : [];
+          if (questions.length !== request.count) {
             throw new Error(
-              `Question Studio package ${packageId ?? selectedEngineId} returned ${returned.length} question(s) for ${request.cpId ?? "chapter mix"}; expected exactly ${request.count}.`,
+              `Question Studio package ${packageId ?? selectedEngineId} returned ${questions.length} question(s) for ${request.cpId ?? "chapter mix"}; expected exactly ${request.count}.`,
             );
           }
-          const questions = await pickDistinctQuestions({
+          const distinctBatch = await pickDistinctQuestions({
             count: request.count,
-            first: returned,
+            first: questions,
             distinct,
             more: async (round, missing) => (await generateQuestionStudioQuestions({
               ...partRequest, count: missing, seed: `${cpSeed ?? runId}:more:${round}`,
             })).questions,
           });
-          if (questions.length < request.count) throw notEnoughDistinctQuestions({
+          if (distinctBatch.length < request.count) throw notEnoughDistinctQuestions({
             scope: `${request.cpId ?? packageId ?? "this selection"}${difficulty && difficulty !== "Mixed" ? ` at ${difficulty}` : ""}`,
-            requested: request.count, available: questions.length,
+            requested: request.count, available: distinctBatch.length,
           });
           generationContexts.push({
             cpId: request.cpId,
@@ -878,7 +878,7 @@ router.post(
             },
           });
 
-          for (const question of questions) {
+          for (const question of distinctBatch) {
             pgkExcludedQuestionIds?.add(String(question.questionId));
             generatedQuestions.push({
               ...question,
