@@ -1,7 +1,7 @@
 // Build-time only: produce a complete, auth-protected UI discovery manifest
 // for the isolated Cloud Run QS admin staging pilot. The live API does not
-// import { packageAvailability } from "./availability";
-import the four content engines at request time.
+// import the four content engines at request time.
+import { packageAvailability } from "./availability";
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { listQuestionStudioEngines, listQuestionStudioPackages } from "./engine-registry";
