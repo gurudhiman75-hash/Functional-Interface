@@ -10,7 +10,7 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,2468);
+ assert.equal(extraCapacity,2752);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -52,7 +52,7 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,537);
+ assert.equal(m.questionFamilyCount,545);
  assert.equal(m.atomicAuthorityCount,16541);
  assert.equal(m.aggregateSemanticCapacity,7976108507273);
 });

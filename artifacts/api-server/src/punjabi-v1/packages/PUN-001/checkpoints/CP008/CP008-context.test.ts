@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { CP008_FAMILIES, affixRank, CP008_WORD_AUTHORITIES as words, CP008_DERIVATION_AUTHORITIES as roots } from "./index";
+import { affixCuts, wrongSplits } from "./word-cuts";
+import { lookalikes } from "./lookalikes";
 import { addedFamilies, extraLimits } from "../expansion";
 import { punKey, checkPunBatch } from "../../../../../question-studio/pun-selection";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter } from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
@@ -59,7 +61,7 @@ test("full registered cycle has one task per stem and sound printed claims",()=>
   if(f.familyId==="F08")assert.equal(pairs.size,n/4);
   assert(distribution.every(v=>v>0));
  }
- assert.equal(ids.size,128897);
+ assert.equal(ids.size,129313);
 });
 
 test("Studio rotates families, maintains review gates, and respects exclusions and reset",async()=>{
@@ -74,7 +76,10 @@ test("Studio rotates families, maintains review gates, and respects exclusions a
   const history=questions.map(key);
   checkPunBatch(history,(await adapter.generate({...input,punExcludedKeys:history})).questions);
  }
- for(const f of families){
+ // Question Studio adds review exercises to these four, so their own rows
+ // do not exhaust the selection.
+ const reviewed=new Set(["F11","F12","F15","F16"]);
+ for(const f of families.filter(x=>!reviewed.has(x.familyId))){
   const n="semanticCapacity" in f?Number(f.semanticCapacity):extraLimits.get(cp+"-"+f.familyId)!;
   const input={...request,canonicalProblemId:cp+"-"+f.familyId,count:Math.min(50,n)};
   const initial=await adapter.generate(input);
@@ -107,14 +112,18 @@ test("the expanded corpus covers each source, comparison and printed equation",(
    if(family.familyId==="F13"){
     const wrong=q.options.filter(o=>{
      const [parts,word]=o.split(" = ");
-     return parts!.replace(" + ","")!==word!.replace("-","");
+     // The wrong option spells the word but divides it at the wrong place.
+     assert.equal(parts!.replace(" + ",""),word!.replaceAll("-",""));
+     return !roots.some(d=>d.derived===word&&parts===(d.type==="PREFIX"?d.affix+" + "+d.root:d.root+" + "+d.affix));
     });
     assert.deepEqual(wrong,[answer]);
    }
    if(family.familyId==="F14"){
     const parts=q.stem.split("\n").slice(0,2).map(l=>l.slice(3).split(" — ")[0]!);
     const affixes=answer.split(" — ");
-    parts.forEach((base,j)=>assert(roots.some(d=>d.root===base&&d.affix===affixes[j]&&q.explanation.includes(d.derived))));
+    parts.forEach((base,j)=>assert(
+      roots.some(d=>d.root===base&&d.affix===affixes[j]&&q.explanation.includes(d.derived))
+      ||(forms.get(base)===affixes[j]&&q.explanation.includes(base)),q.stem));
    }
    if(family.familyId==="F15"){
     const [base,middle,end]=Array.from(q.stem.matchAll(/‘([^’]+)’/gu),m=>m[1]!);
@@ -126,5 +135,45 @@ test("the expanded corpus covers each source, comparison and printed equation",(
     assert.deepEqual(odd,[answer]);
    }
   }
+ }
+});
+
+test("options follow exam papers: wrong cuts of the same word, and look-alikes that lack the affix",()=>{
+ const nfc=(x:string)=>x.normalize("NFC");
+ const family=(id:string)=>CP008_FAMILIES.find(f=>f.familyId===id)!;
+ const bank=new Map(words.map(w=>[w.id,w]));
+ // The same three wrong options as the PSSSB jail warder paper.
+ assert.deepEqual(affixCuts("ਕੁਕਰਮ","ਕੁ","PREFIX").slice(0,3),["ਕ","ਕੁਕ","ਕੁਕਰ"]);
+ for(const id of ["F01","F02"]){
+  const f=family(id);
+  for(let i=1;i<=f.semanticCapacity;i++){
+   const q=f.generate(i,"Easy"),w=bank.get(q.metadata.authorityIds[1]!)!;
+   const cuts=affixCuts(w.derived,w.affix,w.type);
+   const shown=q.options.filter(o=>cuts.includes(o)).length;
+   assert(shown>=Math.min(3,cuts.length),q.stem+" "+q.options.join(" | "));
+  }
+ }
+ // No wrong split may itself be a recorded division of the word.
+ for(const d of roots)for(const [left,right] of wrongSplits(d)){
+  assert.equal(left+right,nfc(d.derived));
+  assert(!roots.some(r=>nfc(r.derived)===nfc(d.derived)&&(r.type==="PREFIX"?nfc(r.affix)===left&&nfc(r.root)===right:nfc(r.root)===left&&nfc(r.affix)===right)));
+ }
+ for(const [affix,list] of lookalikes)for(const word of list)
+  assert(!words.some(w=>nfc(w.affix)===affix&&nfc(w.derived)===word),affix+" is recorded in "+word);
+ for(const id of ["F18","F20"]){
+  const f=addedFamilies("CP008").find(x=>x.familyId===id)!;
+  for(let i=1;i<=extraLimits.get(cp+"-"+id)!;i++){
+   const q=f.generate(i,"Medium"),affix=q.stem.match(/‘([^’]+)’/u)![1]!;
+   const has=(x:string)=>words.some(w=>nfc(w.affix)===affix&&nfc(w.derived)===x);
+   const whole=q.options.filter(o=>o.split(", ").every(has));
+   if(id==="F18")assert.equal(whole.length===3&&!whole.includes(q.options[q.correctIndex]!),true,q.stem);
+   else assert.deepEqual(whole,[q.options[q.correctIndex]],q.stem);
+  }
+ }
+ const shared=addedFamilies("CP008").find(x=>x.familyId==="F19")!;
+ for(let i=1;i<=extraLimits.get(cp+"-F19")!;i++){
+  const q=shared.generate(i,"Medium"),group=q.stem.match(/“([^”]+)”/u)![1]!.split(", ");
+  const fits=q.options.filter(o=>group.every(root=>roots.some(d=>nfc(d.root)===root&&nfc(d.affix)===o)));
+  assert.deepEqual(fits,[q.options[q.correctIndex]],q.stem);
  }
 });
