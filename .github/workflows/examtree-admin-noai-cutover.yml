@@ -3,7 +3,6 @@ on:
   pull_request:
     branches: [New-main]
     paths:
-      - '.github/workflows/examtree-admin-noai-cutover.yml'
       - 'functions/api/*.js'
       - 'tests/cloudflare-pages-proxy.test.mjs'
       - 'artifacts/api-server/src/app.ts'
