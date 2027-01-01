@@ -1,7 +1,9 @@
+import { packageAvailability } from "../question-studio/availability";
 import type { TransactionSql } from "postgres";
 import { checkPunBatch, punKey } from "../question-studio/pun-selection";
 import { mixtureWindow } from "../question-studio/mixture-coverage";
 import { coverageWindow } from "../question-studio/number-system-coverage";
+import { DistinctQuestions, notEnoughDistinctQuestions, pickDistinctQuestions, questionContentKey } from "../question-studio/distinct-questions";
 import { randomUUID } from "node:crypto";
 import { Router } from "express";
 
@@ -37,6 +39,19 @@ async function punHistory(sql: typeof sqlClient | TransactionSql) {
     WHERE provider_item_id LIKE 'PUN-001-%'
   `;
   return rows.map(row => punKey(row.stem, row.options, row.provider_item_id, row.answer_index));
+}
+
+/** Questions already saved for a chapter, so a fresh run prefers ones you have not seen. */
+async function savedContentKeys(packageId: string | undefined) {
+  if (!packageId) return [];
+  const rows = await sqlClient`
+    SELECT v.payload->>'contentKey' AS key
+    FROM content.generation_item_versions v
+    WHERE v.version_number = 1 AND v.payload->>'packageId' = ${packageId}
+      AND v.payload->>'contentKey' IS NOT NULL
+    ORDER BY v.created_at DESC LIMIT 2000
+  `;
+  return rows.map(row => String(row.key));
 }
 
 const LANGUAGES = new Set(["en", "hi", "pa"]);
@@ -390,6 +405,7 @@ router.get(
               .map((cpId) => [cpId, cpLabels.get(cpId)] as const)
               .filter((entry): entry is readonly [string, string] => Boolean(entry[1])),
           ),
+          availability: packageAvailability(pkg.packageId),
           supportedLanguages: pkg.supportedLanguages,
           supportedDifficulties: pkg.mixedDifficultySupported
             ? ["Mixed", ...(pkg.supportedDifficulties ?? [])]
@@ -686,6 +702,9 @@ router.post(
 
     try {
       const punExcludedKeys = freshPun ? await punHistory(sqlClient) : packageId === "PUN-001" && questionLanguageId ? [] : undefined;
+      // Explicit seeds replay exactly. Punjab GK and Punjabi Grammar keep their own history rules.
+      const avoidContentKeys = explicitSeed || packageId === "PUN-001" || packageId === "PGK-001"
+        ? [] : await savedContentKeys(packageId);
       const generatedQuestions: Array<Record<string, unknown>> = [];
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;
@@ -740,6 +759,7 @@ router.post(
           request: punExcludedKeys ? { ...generationRequest, punExcludedKeys } : generationRequest,
           count,
           selectedCpIds,
+          avoidContentKeys,
           examProfileId: req.body?.examProfileId,
           difficultyPreset: req.body?.difficultyPreset,
           difficultyDistribution: req.body?.difficultyDistribution,
@@ -760,6 +780,7 @@ router.post(
           request: generationRequest,
           count,
           selectedCpIds,
+          avoidContentKeys,
           availableCpIds: runtimeMode === "DYNAMIC_CANDIDATE"
             ? selectedPackage?.dynamicCandidateCpIds ?? selectedPackage?.cpIds
             : packageId === "MAL-001" && !selectedCpIds.length ? selectedPackage?.cpIds.filter(id => id !== "MAL-CP-007") : selectedPackage?.cpIds,
@@ -808,20 +829,22 @@ router.post(
             }).filter((entry) => entry.count > 0)
           : [{ cpId: undefined, count }];
 
+        const distinct = new DistinctQuestions(avoidContentKeys);
         for (let index = 0; index < generationRequests.length; index += 1) {
           const request = generationRequests[index]!;
           const cpSeed = seed && request.cpId
             ? `${seed}:cp:${request.cpId}:slot:${index + 1}`
             : seed;
 
-          const result = await generateQuestionStudioQuestions({
+          const partRequest = {
             ...generationRequest,
             count: request.count,
             seed: cpSeed,
             pgkExcludedQuestionIds,
             punExcludedKeys,
             canonicalProblemId: request.cpId,
-          });
+          };
+          const result = await generateQuestionStudioQuestions(partRequest);
 
           if (result.engineId !== selectedEngineId) {
             throw new Error(
@@ -829,12 +852,24 @@ router.post(
             );
           }
 
-          const questions = Array.isArray(result.questions) ? result.questions : [];
-          if (questions.length !== request.count) {
+          const returned = Array.isArray(result.questions) ? result.questions : [];
+          if (returned.length !== request.count) {
             throw new Error(
-              `Question Studio package ${packageId ?? selectedEngineId} returned ${questions.length} question(s) for ${request.cpId ?? "chapter mix"}; expected exactly ${request.count}.`,
+              `Question Studio package ${packageId ?? selectedEngineId} returned ${returned.length} question(s) for ${request.cpId ?? "chapter mix"}; expected exactly ${request.count}.`,
             );
           }
+          const questions = await pickDistinctQuestions({
+            count: request.count,
+            first: returned,
+            distinct,
+            more: async (round, missing) => (await generateQuestionStudioQuestions({
+              ...partRequest, count: missing, seed: `${cpSeed ?? runId}:more:${round}`,
+            })).questions,
+          });
+          if (questions.length < request.count) throw notEnoughDistinctQuestions({
+            scope: `${request.cpId ?? packageId ?? "this selection"}${difficulty && difficulty !== "Mixed" ? ` at ${difficulty}` : ""}`,
+            requested: request.count, available: questions.length,
+          });
           generationContexts.push({
             cpId: request.cpId,
             context: {
@@ -982,6 +1017,7 @@ router.post(
           const { nativeReviewSnapshot: _untrustedNativeSnapshot, ...question } = generatedQuestions[index] as Record<string, unknown>;
           const payload = {
             ...question,
+            contentKey: questionContentKey(question),
             ...(nativeSnapshots[index] ? {nativeReviewSnapshot:nativeSnapshots[index]} : {}),
             ...packageLifecycle,
             generationContexts,

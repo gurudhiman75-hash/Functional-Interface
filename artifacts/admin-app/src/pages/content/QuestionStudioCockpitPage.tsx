@@ -1,5 +1,6 @@
 import { getPunjabiFamilies, previewPunjabiFamily, type PunjabiFamily } from '@/features/question-studio/api';
 import { QuestionStem } from '@/components/QuestionStem';
+import { availableLabel, batchLimit, cpAvailable } from '@/features/question-studio/availability';
 import { DownloadReviewBatch } from '@/features/question-studio/DownloadReviewBatch';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -147,23 +148,40 @@ function packageChapter(entry: GenerationPackage) {
 // Canonical QL ranges for chapters whose CP list does not already contain QL IDs.
 const reasoningRanges: Record<string, readonly [number,number]> = {
   'ALP-001': [1, 156],
+  'ANA-001': [1, 268],
   'ASM-001': [1, 1],
   'BLR-001': [1, 40],
   'CAE-001': [1, 9],
+  'CLS-001': [1, 13],
   'COA-001-REVIEW': [1, 9],
   'COD-001': [1, 203],
   'COD-002': [204, 210],
   'DIR-001': [1, 44],
   'DIR-002': [45, 47],
   'DM-001': [1, 60],
+  'DSF-001': [1, 2],
   'FLR-001': [1, 8],
   'GAM-001': [1, 18],
   'INE-001': [1, 10],
+  'LP-001': [1, 4],
+  'LP-002': [5, 8],
+  'LP-003': [9, 12],
+  'LP-004': [13, 16],
+  'LP-005': [17, 20],
+  'LP-006': [21, 24],
+  'LP-007': [25, 28],
+  'LP-008': [29, 32],
+  'LP-009': [33, 36],
+  'LP-010': [37, 40],
+  'LP-011': [41, 44],
+  'LP-006-PROJECTION': [45, 46],
+  'LP-CP04-COUNTERFACTUAL': [47, 47],
   'MAT-001': [1, 24],
   'MIS-001': [1, 73],
   'OPS-001': [1, 31],
   'RNK-001': [1, 42],
   'RNK-002': [43, 45],
+  'SEA-001': [1, 9],
   'SEA-002': [21, 42],
   'SEA-003': [43, 51],
   'SEA-004': [52, 60],
@@ -180,6 +198,7 @@ function reasoningTypes(entry: GenerationPackage | undefined, exam: string) {
   const prefix = entry.packageId.split('-')[0];
   return Array.from({length:last-first+1}, (_,i)=>first+i).filter(n=>{
     if (prefix==='COA' && n===7) return false;
+    if (prefix==='DSF' && n===2) return bankingWordFormation(exam);
     if (entry.packageId!=='WFM-001') return true;
     return bankingWordFormation(exam) ? [3,5,6].includes(n) : n<=4;
   }).map(n=>prefix+'-QL-'+String(n).padStart(3,'0'));
@@ -812,7 +831,7 @@ export function QuestionStudioCockpitPage() {
     if (punFamily && available && available > 0 && count > available) setCount(available);
   }, [punFamily, available, count]);
   useEffect(() => { setSelectedQl(''); }, [packageId, exam]);
-  const availableCpIds = useMemo(() => {
+  const listedCpIds = useMemo(() => {
     if (!activePackage || activePackage.numberSystemCoverage || activePackage.mixtureCoverage || activePackage.percentageCoverage || activePackage.ratioCoverage) return [];
     const ids = CHAPTER_ASYNC_ENABLED && stagingAsyncSelected
       ? productionChapterCpIds(activePackage) : packageCpIds(activePackage);
@@ -821,6 +840,21 @@ export function QuestionStudioCockpitPage() {
     return ids.filter(id => banking ? ['WFM-CP-002','WFM-CP-004','WFM-CP-005'].includes(id)
       : ['WFM-CP-001','WFM-CP-002','WFM-CP-003'].includes(id));
   }, [activePackage, stagingAsyncSelected, exam]);
+  // Checkpoints measured as empty for this difficulty are hidden; unmeasured ones always stay.
+  const bankingExam = bankingWordFormation(exam);
+  const availableCpIds = useMemo(() => {
+    if (!activePackage) return listedCpIds;
+    const filled = listedCpIds.filter(cpId => cpAvailable(activePackage, cpId, difficulty, bankingExam) !== 0);
+    return filled.length ? filled : listedCpIds;
+  }, [activePackage, listedCpIds, difficulty, bankingExam]);
+  const hiddenCpCount = listedCpIds.length - availableCpIds.length;
+  const choiceLimit = (entry: string) => activePackage && !punFamily && !exactQl
+    ? batchLimit(activePackage, [...selectedCpIds].filter(cpId => listedCpIds.includes(cpId)), listedCpIds, entry, bankingExam)
+    : undefined;
+  const questionLimit = choiceLimit(difficulty);
+  useEffect(() => {
+    if (questionLimit && count > questionLimit) setCount(questionLimit);
+  }, [questionLimit, count]);
   useEffect(() => {
     setSelectedCpIds(current => {
       const next = new Set([...current].filter(cp => availableCpIds.includes(cp)));
@@ -873,8 +907,12 @@ export function QuestionStudioCockpitPage() {
     if (!difficultyFilterSupported) return;
     if (!supportedDifficulties.includes(difficulty)) {
       setDifficulty(supportedDifficulties[0] ?? 'Medium');
+      return;
     }
-  }, [difficulty, difficultyFilterSupported, supportedDifficulties]);
+    if (questionLimit !== 0) return;
+    const filled = supportedDifficulties.find(entry => choiceLimit(entry) !== 0);
+    if (filled) setDifficulty(filled);
+  }, [difficulty, difficultyFilterSupported, supportedDifficulties, questionLimit]);
 
   // Only open the newest run once on initial load. Previously every time the
   // last run was collapsed this effect reopened it, making its button inert.
@@ -1981,6 +2019,11 @@ export function QuestionStudioCockpitPage() {
                               {cpDisplayLabel(activePackage, cpId)}
                             </span>
                           )}
+                          {cpAvailable(activePackage, cpId, difficulty, bankingExam) !== undefined && (
+                            <span className="mt-0.5 block text-[10px] text-muted-foreground">
+                              {availableLabel(cpAvailable(activePackage, cpId, difficulty, bankingExam))}
+                            </span>
+                          )}
                         </span>
                       </label>
                     );
@@ -1989,6 +2032,11 @@ export function QuestionStudioCockpitPage() {
               ) : (
                 <div className="p-6 text-center text-xs text-muted-foreground">
                   No CP matches “{cpSearch.trim()}”.
+                </div>
+              )}
+              {hiddenCpCount > 0 && (
+                <div className="border-t px-4 py-2 text-[11px] text-muted-foreground">
+                  {hiddenCpCount} checkpoint{hiddenCpCount === 1 ? ' has' : 's have'} no {difficultyFilterSupported && difficulty !== 'Mixed' ? `${difficulty} ` : ''}questions for this exam and {hiddenCpCount === 1 ? 'is' : 'are'} hidden.
                 </div>
               )}
               {selectedCpIds.size > count && (
@@ -2002,7 +2050,7 @@ export function QuestionStudioCockpitPage() {
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             <Field label="Exam profile"><Select value={exam} onValueChange={setExam}><SelectTrigger><SelectValue /></SelectTrigger><SelectContent>{EXAMS.map((entry) => <SelectItem key={entry.code} value={entry.code}>{entry.name}</SelectItem>)}</SelectContent></Select></Field>
             {difficultyFilterSupported ? (
-              <Field label="Difficulty"><Select value={difficulty} onValueChange={setDifficulty}><SelectTrigger><SelectValue /></SelectTrigger><SelectContent>{supportedDifficulties.map((entry) => <SelectItem key={entry} value={entry}>{entry}</SelectItem>)}</SelectContent></Select></Field>
+              <Field label="Difficulty"><Select value={difficulty} onValueChange={setDifficulty}><SelectTrigger><SelectValue /></SelectTrigger><SelectContent>{supportedDifficulties.map((entry) => { const limit = choiceLimit(entry); return <SelectItem key={entry} value={entry} disabled={limit === 0}>{entry}{limit === undefined ? '' : ` · ${availableLabel(limit)}`}</SelectItem>; })}</SelectContent></Select></Field>
             ) : (
               <div className="rounded-lg border bg-muted/20 px-3 py-2">
                 <p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">Difficulty</p>
@@ -2010,8 +2058,15 @@ export function QuestionStudioCockpitPage() {
               </div>
             )}
             <Field label="Languages"><div className="flex min-h-10 flex-wrap items-center gap-3 rounded-md border px-3 py-2">{supportedLanguages.map((entry) => <label key={entry} className="flex items-center gap-2 text-xs"><Checkbox checked={languages.includes(entry)} disabled={generating || bulkBusy || stagingAsyncSubmitting || (languages.length === 1 && languages.includes(entry))} onCheckedChange={(checked) => setLanguages((current) => checked === true ? [...current, entry] : current.filter((value) => value !== entry))} />{LANGUAGE_LABELS[entry] ?? entry}</label>)}</div></Field>
-            <Field label={useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages) ? 'Canonical question groups' : 'Questions per language'}><Input type="number" min={1} max={punFamily ? Math.max(1, available ?? 1) : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? SYNC_BULK_LIMIT : ASYNC_ENABLED && stagingAsyncSelected ? (CHAPTER_ASYNC_ENABLED ? PRODUCTION_CHAPTER_BATCH_LIMIT : capabilities.maxBatchSize) : SYNC_BULK_LIMIT} value={count} onChange={(event) => setCount(Number(event.target.value) || 1)} /></Field>
+            <Field label={useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages) ? 'Canonical question groups' : 'Questions per language'}><Input type="number" min={1} max={punFamily ? Math.max(1, available ?? 1) : Math.min(questionLimit || Infinity, BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? SYNC_BULK_LIMIT : ASYNC_ENABLED && stagingAsyncSelected ? (CHAPTER_ASYNC_ENABLED ? PRODUCTION_CHAPTER_BATCH_LIMIT : capabilities.maxBatchSize) : SYNC_BULK_LIMIT)} value={count} onChange={(event) => setCount(Number(event.target.value) || 1)} /></Field>
           </div>
+          {questionLimit !== undefined && (
+            <p role="status" className="text-xs text-muted-foreground">
+              {questionLimit === 0
+                ? 'This choice has no questions. Pick another difficulty, checkpoint or exam.'
+                : `This choice has ${questionLimit} different question${questionLimit === 1 ? '' : 's'}, so a batch stops there. Nothing is repeated inside a batch.`}
+            </p>
+          )}
           {useNativeGroupedReview(activePackage?.supportedLanguages ?? [], languages)
             ? <p className="rounded-lg border border-primary/20 bg-primary/[0.03] px-3 py-2 text-xs">
                 <strong>{count} canonical question groups</strong> with one English-source review item each.
@@ -2199,7 +2254,7 @@ export function QuestionStudioCockpitPage() {
                   <span>{CHAPTER_ASYNC_ENABLED ? `Queue a production chapter review batch (1–${PRODUCTION_CHAPTER_BATCH_LIMIT} questions; subject to server approval; no automatic publication).` : 'Use isolated staging async queue (automatic staging dispatch when Cloud Scheduler and Cloud Tasks are running; normal Generate is unchanged).'}</span>
                 </label>
               )}
-              <Button onClick={() => void handleGenerate()} disabled={punBlocked || loading || generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy || !activePackage || !canRun} className="min-w-44">{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1.5 h-4 w-4" />}{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? 'Working…' : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? 'Create bulk review job' : stagingAsyncSelected && ASYNC_ENABLED ? (CHAPTER_ASYNC_ENABLED ? 'Queue chapter review batch' : 'Queue staging batch') : 'Generate review batch'}</Button>
+              <Button onClick={() => void handleGenerate()} disabled={punBlocked || questionLimit === 0 || loading || generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy || !activePackage || !canRun} className="min-w-44">{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1.5 h-4 w-4" />}{generating || stagingAsyncSubmitting || bulkAsyncSubmitting || bulkBusy ? 'Working…' : BULK_ASYNC_ENABLED && stagingAsyncSelected && bulkAsyncSelected ? 'Create bulk review job' : stagingAsyncSelected && ASYNC_ENABLED ? (CHAPTER_ASYNC_ENABLED ? 'Queue chapter review batch' : 'Queue staging batch') : 'Generate review batch'}</Button>
             </div>
           </div>
           {activePackage && !fullCoverage && <div className="rounded-lg border bg-muted/20 px-3 py-2 text-xs text-muted-foreground"><span className="font-semibold text-foreground">{packageSubject(activePackage)} · {packageMainTopic(activePackage)} · {generationChapter(activePackage)}</span> · {activePackage.packageId} · {punFamily ? punFamily.id : selectedCpIds.size > 0 ? `${selectedCpIds.size} selected CP(s)` : `${availableCpIds.length} CP(s), chapter mix`} · {difficultyFilterSupported ? `Difficulty: ${difficulty}` : 'Difficulty: engine managed'} · {activePackage.lifecycleStage ? `Lifecycle: ${activePackage.lifecycleStage.replace(/_/g, ' ')}` : 'Lifecycle: legacy'} · {activePackage.engineId ?? capabilities.defaultGenerationSystem ?? capabilities.generationSystem}</div>}

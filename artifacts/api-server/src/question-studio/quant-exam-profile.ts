@@ -1,3 +1,4 @@
+import { DistinctQuestions, notEnoughDistinctQuestions, pickDistinctQuestions } from "./distinct-questions";
 import { prepareQuantChapterMix } from "./quant-chapter-mix";
 import { randomUUID } from "node:crypto";
 
@@ -489,6 +490,8 @@ export async function generateProfiledQuantBatch(input: {
   forwardLegacyExamProfile?: boolean;
   difficultyFilterSupported?: boolean;
   supportedDifficultiesByCp?: Readonly<Record<string, readonly QuantProfileDifficulty[]>>;
+  /** Questions already saved for this chapter; used again only when nothing fresh is left. */
+  avoidContentKeys?: readonly string[];
   generateCandidateBatch: (
     request: QuestionStudioGenerationRequest,
   ) => Promise<unknown>;
@@ -568,6 +571,14 @@ export async function generateProfiledQuantBatch(input: {
       canonicalProblemId: assignment.cpId ?? input.request.canonicalProblemId,
     });
 
+  const distinct = new DistinctQuestions(input.avoidContentKeys);
+  const drawExtra = async (assignment: QuantGenerationAssignment, round: number, missing: number) => {
+    const result = await generate({ ...assignment, seed: `${assignment.seed}:more:${round}` }, Math.min(50, missing));
+    const rows = asRecord(result).questions;
+    return (Array.isArray(rows) ? rows as Array<Record<string, unknown>> : [])
+      .filter((row) => !assignment.cpId || !text(row.canonicalProblemId) || text(row.canonicalProblemId) === assignment.cpId);
+  };
+
   const prepared = automaticMix ? await prepareQuantChapterMix(
     plan, shuffleQuantProfileItems(mixIds, plan.seed + ":chapter-mix"), generate, sourceBands,
   ) : undefined;
@@ -604,7 +615,34 @@ export async function generateProfiledQuantBatch(input: {
       );
     }
 
-    const selected = candidates.slice(0, assignment.count);
+    const selected = await pickDistinctQuestions({
+      count: assignment.count,
+      first: candidates,
+      distinct,
+      more: async (round, missing) => drawExtra(assignment, round, missing),
+    });
+    if (selected.length < assignment.count && automaticMix) {
+      // A small checkpoint ran out: another checkpoint of the same chapter takes the free slots.
+      for (const cpId of shuffleQuantProfileItems(mixIds, `${assignment.seed}:refill`)) {
+        if (selected.length === assignment.count) break;
+        if (cpId === assignment.cpId || (sourceBands && !sourceBands[cpId]?.includes(assignment.difficulty))) continue;
+        const refill = { ...assignment, cpId, seed: `${assignment.seed}:refill:${cpId}` };
+        selected.push(...await pickDistinctQuestions({
+          count: assignment.count - selected.length,
+          first: [],
+          distinct,
+          more: async (round, missing) => drawExtra(refill, round, missing),
+        }));
+      }
+    }
+    if (selected.length < assignment.count) {
+      const atDifficulty = input.difficultyFilterSupported === false ? "" : ` at ${assignment.difficulty}`;
+      throw notEnoughDistinctQuestions({
+        scope: `${automaticMix ? packageId ?? "this chapter" : assignment.cpId ?? packageId ?? "this selection"}${atDifficulty}`,
+        requested: assignment.count,
+        available: selected.length,
+      });
+    }
     for (const question of selected) {
       const body = quantQuestionText(question);
       const appliedRules = {
@@ -633,7 +671,7 @@ export async function generateProfiledQuantBatch(input: {
         canonicalProblemId:
           text(question.canonicalProblemId)
           || assignment.cpId,
-        selectedCpId: assignment.cpId,
+        selectedCpId: text(question.canonicalProblemId) && automaticMix ? text(question.canonicalProblemId) : assignment.cpId,
         engineId: "quant-v4",
         ...(input.difficultyFilterSupported === false
           ? {}

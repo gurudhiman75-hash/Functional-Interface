@@ -118,6 +118,8 @@ export interface GenerationPackage {
   enabled: boolean;
   cpIds: string[];
   cpLabels?: Record<string, string>;
+  /** Measured count of different questions per checkpoint and difficulty. */
+  availability?: { counts: Record<string, Record<string, number>>; banking?: Record<string, Record<string, number>> };
   supportedLanguages: string[];
   supportedDifficulties?: string[];
   difficultyFilterSupported?: boolean;

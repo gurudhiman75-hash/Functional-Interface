@@ -108,7 +108,14 @@ function materializeProfile(template: Lp006ProfileTemplate, random: () => number
   };
 }
 
-function enumerateAssignments(people: readonly SynthPerson[]): SynthAssignment[] {
+// Every clue check scans the full list of arrangements, so keep the last one instead of rebuilding it each time.
+let lastAssignments: { key: string; list: readonly SynthAssignment[] } | undefined;
+function enumerateAssignments(people: readonly SynthPerson[]): readonly SynthAssignment[] {
+  const key = people.join("|");
+  if (lastAssignments?.key !== key) lastAssignments = { key, list: buildAssignments(people) };
+  return lastAssignments.list;
+}
+function buildAssignments(people: readonly SynthPerson[]): SynthAssignment[] {
   const result: SynthAssignment[] = [];
   for (const dayOrder of permutations(DAYS)) for (const subjectOrder of permutations(SUBJECTS)) for (const cityOrder of permutations(CITIES)) {
     const dayByPerson = {} as Record<SynthPerson, SynthDay>; const subjectByPerson = {} as Record<SynthPerson, SynthSubject>; const cityByPerson = {} as Record<SynthPerson, SynthCity>;
