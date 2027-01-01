@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [New-main]
     paths:
-      - 'functions/api/[[path]].js'
+      - 'functions/api/*.js'
       - 'tests/cloudflare-pages-proxy.test.mjs'
       - 'artifacts/api-server/src/app.ts'
       - 'artifacts/api-server/src/lib/ai-providers/index.ts'
