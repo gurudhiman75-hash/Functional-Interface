@@ -1,3 +1,4 @@
+import { checkpointsThatDraw } from "./mix-checkpoints";
 import{ENG010_HUMAN_APPROVAL_V1}from"../../english-v1/chapters/para-jumbles/ENG-010/eng-010-human-approval-v1";
 import{ENG010_CP_IDS_V1}from"../../english-v1/chapters/para-jumbles/ENG-010/eng-010-authorities-v1";
 import{generateEng010Cp005SetV1,generateEng010QuestionV1}from"../../english-v1/chapters/para-jumbles/ENG-010/eng-010-v1";
@@ -63,13 +64,14 @@ export const languageV1Eng010QuestionStudioAdapterV1:QuestionStudioEngineAdapter
   if(!isEng010QuestionStudioRequestV1(r))throw new Error("language-v1 ENG-010 adapter requires ENG-010 package or CP selector");
   if(r.runtimeMode&&r.runtimeMode!=="review-only")throw new Error("ENG-010 only supports review-only runtime");
   const outputLanguage=language(r.language),total=count(r.count),baseSeed=text(r.seed)||"eng010-question-studio-v1",forced=explicitCp(r),questions:Record<string,unknown>[]=[];
+  const mix = checkpointsThatDraw(["ENG-010-CP001","ENG-010-CP002","ENG-010-CP003","ENG-010-CP004"] as const, (cpId) => generateEng010QuestionV1({ seed: "probe", cpId, difficulty: difficulty(r) }));
   for(let i=0;i<total;i++){
    const seed=`${baseSeed}:${i}`;
    if(forced==="ENG-010-CP005"){
     const composed=generateEng010Cp005SetV1(seed,profile(r));
     questions.push(studioQuestion(composed.question,"ENG-010-CP005",seed,{sourceCpId:composed.cpId,composerProfile:composed.profile}));
    }else{
-    const cp=(forced??(["ENG-010-CP001","ENG-010-CP002","ENG-010-CP003","ENG-010-CP004"] as const)[hash(`${seed}:cp`)%4]!) as any;
+    const cp=(forced??mix[hash(`${seed}:cp`)%mix.length]!) as any;
     const q=generateEng010QuestionV1({seed,cpId:cp,difficulty:difficulty(r)});
     questions.push(studioQuestion(q,cp,seed));
    }

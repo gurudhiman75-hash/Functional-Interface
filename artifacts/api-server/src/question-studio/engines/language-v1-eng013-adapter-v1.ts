@@ -1,3 +1,4 @@
+import { checkpointsThatDraw } from "./mix-checkpoints";
 import{ENG013_HUMAN_APPROVAL_V1}from"../../english-v1/chapters/word-usage/ENG-013/eng-013-human-approval-v1";
 import{ENG013_CP_IDS_V1}from"../../english-v1/chapters/word-usage/ENG-013/eng-013-authorities-v1";
 import{generateEng013Cp005SetV4,generateEng013QuestionV4}from"../../english-v1/chapters/word-usage/ENG-013/eng-013-v4";
@@ -25,7 +26,8 @@ export const languageV1Eng013QuestionStudioAdapterV1:QuestionStudioEngineAdapter
   if(!isEng013QuestionStudioRequestV1(r))throw new Error("language-v1 ENG-013 adapter requires ENG-013 package or CP selector");
   if(r.runtimeMode&&r.runtimeMode!=="review-only")throw new Error("ENG-013 only supports review-only runtime");
   const outputLanguage=language(r.language),total=count(r.count),baseSeed=text(r.seed)||"eng013-question-studio-v1",forced=explicitCp(r),questions:Record<string,unknown>[]=[];
-  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-013-CP005"){const x=generateEng013Cp005SetV4(seed,profile(r));const sq=studioQuestion(x.question,seed);questions.push({...sq,cpId:"ENG-013-CP005",patternId:"ENG-013-CP005",sourceCpId:x.sourceCpId,composerProfile:x.profile});}else{const cp=(forced??(["ENG-013-CP001","ENG-013-CP002","ENG-013-CP003","ENG-013-CP004"]as const)[i%4]!)as any;questions.push(studioQuestion(generateEng013QuestionV4({seed,cpId:cp,difficulty:difficulty(r)}),seed));}}
+  const mix = checkpointsThatDraw(["ENG-013-CP001","ENG-013-CP002","ENG-013-CP003","ENG-013-CP004"] as const, (cpId) => generateEng013QuestionV4({ seed: "probe", cpId, difficulty: difficulty(r) }));
+  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-013-CP005"){const x=generateEng013Cp005SetV4(seed,profile(r));const sq=studioQuestion(x.question,seed);questions.push({...sq,cpId:"ENG-013-CP005",patternId:"ENG-013-CP005",sourceCpId:x.sourceCpId,composerProfile:x.profile});}else{const cp=(forced??mix[i%mix.length]!)as any;questions.push(studioQuestion(generateEng013QuestionV4({seed,cpId:cp,difficulty:difficulty(r)}),seed));}}
   return{questions,generationContext:{...lifecycle,engineId:"language-v1",packageId:ENG013_QUESTION_STUDIO_PACKAGE_ID_V1,cpSelection:forced??"DETERMINISTIC_CP001_CP004",runtimeMode:"review-only",humanReviewApproved:ENG013_HUMAN_APPROVAL_V1.humanReviewApproved,reviewOnly:true,language:outputLanguage,seed:baseSeed,count:total}};
  }
 };

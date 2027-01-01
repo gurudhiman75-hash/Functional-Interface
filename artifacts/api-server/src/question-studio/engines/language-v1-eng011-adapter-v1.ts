@@ -1,3 +1,4 @@
+import { checkpointsThatDraw } from "./mix-checkpoints";
 import{ENG011_HUMAN_APPROVAL_V1}from"../../english-v1/chapters/sentence-rearrangement/ENG-011/eng-011-human-approval-v1";
 import{ENG011_CP_IDS_V1}from"../../english-v1/chapters/sentence-rearrangement/ENG-011/eng-011-authorities-v1";
 import{generateEng011Cp005SetV1,generateEng011QuestionV1}from"../../english-v1/chapters/sentence-rearrangement/ENG-011/eng-011-v1";
@@ -30,7 +31,8 @@ export const languageV1Eng011QuestionStudioAdapterV1:QuestionStudioEngineAdapter
   if(!isEng011QuestionStudioRequestV1(r))throw new Error("language-v1 ENG-011 adapter requires ENG-011 package or CP selector");
   if(r.runtimeMode&&r.runtimeMode!=="review-only")throw new Error("ENG-011 only supports review-only runtime");
   const outputLanguage=language(r.language),total=count(r.count),baseSeed=text(r.seed)||"eng011-question-studio-v1",forced=explicitCp(r),questions:Record<string,unknown>[]=[];
-  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-011-CP005"){const composed=generateEng011Cp005SetV1(seed,profile(r));questions.push(studioQuestion(composed.question,"ENG-011-CP005",seed,{sourceCpId:composed.sourceCpId,composerProfile:composed.profile}));}else{const cp=(forced??(["ENG-011-CP001","ENG-011-CP002","ENG-011-CP003","ENG-011-CP004"]as const)[hash(`${seed}:cp`)%4]!)as any;const q=generateEng011QuestionV1({seed,cpId:cp,difficulty:difficulty(r)});questions.push(studioQuestion(q,cp,seed));}}
+  const mix = checkpointsThatDraw(["ENG-011-CP001","ENG-011-CP002","ENG-011-CP003","ENG-011-CP004"] as const, (cpId) => generateEng011QuestionV1({ seed: "probe", cpId, difficulty: difficulty(r) }));
+  for(let i=0;i<total;i++){const seed=`${baseSeed}:${i}`;if(forced==="ENG-011-CP005"){const composed=generateEng011Cp005SetV1(seed,profile(r));questions.push(studioQuestion(composed.question,"ENG-011-CP005",seed,{sourceCpId:composed.sourceCpId,composerProfile:composed.profile}));}else{const cp=(forced??mix[hash(`${seed}:cp`)%mix.length]!)as any;const q=generateEng011QuestionV1({seed,cpId:cp,difficulty:difficulty(r)});questions.push(studioQuestion(q,cp,seed));}}
   return{questions,generationContext:{...lifecycle,engineId:"language-v1",packageId:ENG011_QUESTION_STUDIO_PACKAGE_ID_V1,cpSelection:forced??"DETERMINISTIC_ACROSS_CP001..CP004",runtimeMode:"review-only",humanReviewApproved:ENG011_HUMAN_APPROVAL_V1.humanReviewApproved,reviewOnly:true,language:outputLanguage,seed:baseSeed,count:total}};
  }
 };

@@ -539,6 +539,7 @@ function selectDistractors(
     "UNIFORM_SHIFT_BACKWARD",
   ];
   let fallbackSalt = salt + 101;
+  let misses = 0;
   while (selected.length < 3) {
     const role = fallbackRoles.find((entry) => !seenRoles.has(entry)) ?? "SINGLE_POSITION_MUTATION";
     const value =
@@ -548,7 +549,18 @@ function selectDistractors(
           ? shiftLetters(question.correctAnswer, -1 - (fallbackSalt % 2))
           : mutateOnePosition(question.correctAnswer, fallbackSalt);
     fallbackSalt += 1;
-    if (seenValues.has(value)) continue;
+    if (seenValues.has(value)) {
+      misses += 1;
+      // A uniform shift has only two values; when both are taken, use the next kind of wrong option.
+      if (role !== "SINGLE_POSITION_MUTATION" && misses >= 2) {
+        seenRoles.add(role);
+        misses = 0;
+      } else if (misses > 1000) {
+        throw new Error(`No further wrong option exists for ${question.temporaryTemplateId}, seed ${question.seed}.`);
+      }
+      continue;
+    }
+    misses = 0;
     seenValues.add(value);
     seenRoles.add(role);
     selected.push(option(role, value));

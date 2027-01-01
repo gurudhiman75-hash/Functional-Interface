@@ -173,8 +173,20 @@ function buildHardClues(people: readonly SynthPerson[], hidden: SynthAssignment,
   ];
 }
 
+// The same clue is tested again in many clue combinations; remember which arrangements it allows.
+const clueMasks = new WeakMap<readonly SynthAssignment[], Map<string, Uint8Array>>();
+function clueMask(all: readonly SynthAssignment[], clue: SynthClue): Uint8Array {
+  let masks = clueMasks.get(all);
+  if (!masks) clueMasks.set(all, masks = new Map());
+  const key = JSON.stringify({ ...clue, text: undefined });
+  let mask = masks.get(key);
+  if (!mask) masks.set(key, mask = Uint8Array.from(all, (assignment) => satisfies(assignment, clue) ? 1 : 0));
+  return mask;
+}
 export function solveLp006(input: { people: readonly SynthPerson[]; clues: readonly SynthClue[] }): SynthAssignment[] {
-  return enumerateAssignments(input.people).filter((assignment) => input.clues.every((clue) => satisfies(assignment, clue)));
+  const all = enumerateAssignments(input.people);
+  const masks = input.clues.map((clue) => clueMask(all, clue));
+  return all.filter((_, index) => masks.every((mask) => mask[index] === 1));
 }
 
 function essential(people: readonly SynthPerson[], clues: readonly SynthClue[]): boolean { return clues.every((_, removed) => solveLp006({ people, clues: clues.filter((__, index) => index !== removed) }).length > 1); }

@@ -117,6 +117,8 @@ export function validateUniversalStudioComputeInput(input: UniversalStudioComput
   return pkg;
 }
 
+const SMALL_DRAWS = [10, 5, 3, 1];
+
 export async function executeUniversalStudioCompute(
   input: UniversalStudioComputeInput,
 ): Promise<UniversalStudioComputeResult> {
@@ -275,9 +277,25 @@ export async function executeUniversalStudioCompute(
         ? `${request.seed}:cp:${item.cpId}:slot:${index + 1}`
         : request.seed;
       const partRequest = { ...request, count: item.count, seed: cpSeed, canonicalProblemId: item.cpId };
-      const result = await generateQuestionStudioQuestions(partRequest);
+      // Some chapters accept only small batches. Start with a size they take; the top-up below draws the rest.
+      const drawBatch = async (base: typeof partRequest) => {
+        for (const size of [base.count, ...SMALL_DRAWS.filter((value) => value < base.count)]) {
+          const sized = { ...base, count: size };
+          try { return { sized, batch: await generateQuestionStudioQuestions(sized) }; }
+          catch (error) { lastError = error; }
+        }
+        throw lastError;
+      };
+      let lastError: unknown;
+      const { sized: firstRequest, batch: result } = await drawBatch(partRequest);
+      const drawMore = (cpId: string | undefined, seed: string) => async (round: number, missing: number) => {
+        const { sized, batch } = await drawBatch({
+          ...partRequest, canonicalProblemId: cpId, count: Math.min(firstRequest.count, missing), seed: `${seed}:more:${round}`,
+        });
+        return tagBatch(sized as Record<string, unknown>, batch.questions as Array<Record<string, unknown>>);
+      };
       if (result.engineId !== pkg.engineId ||
-          !Array.isArray(result.questions) || result.questions.length !== item.count) {
+          !Array.isArray(result.questions) || result.questions.length !== firstRequest.count) {
         throw Object.assign(new Error("Question Studio returned an incomplete or mismatched batch"), {
           statusCode: 422, code: "UNIVERSAL_GENERATION_BATCH_MISMATCH",
         });
@@ -286,14 +304,20 @@ export async function executeUniversalStudioCompute(
       generationContexts.push({ cpId: item.cpId, context });
       const taggedQuestions = await pickDistinctQuestions<Record<string, unknown>>({
         count: item.count,
-        first: tagBatch(partRequest as Record<string, unknown>, result.questions as Array<Record<string, unknown>>),
+        first: tagBatch(firstRequest as Record<string, unknown>, result.questions as Array<Record<string, unknown>>),
         distinct,
-        more: async (round, missing) => {
-          const extraRequest = { ...partRequest, count: missing, seed: `${cpSeed ?? freshSeed}:more:${round}` };
-          const extra = await generateQuestionStudioQuestions(extraRequest);
-          return tagBatch(extraRequest as Record<string, unknown>, extra.questions as Array<Record<string, unknown>>);
-        },
+        more: drawMore(item.cpId, cpSeed ?? freshSeed),
       });
+      if (!item.cpId && !request.questionLanguageId && !request.patternId) {
+        // The chapter's own mix ran out: take what single checkpoints still have.
+        for (const cpId of pkg.cpIds) {
+          if (taggedQuestions.length >= item.count) break;
+          taggedQuestions.push(...await pickDistinctQuestions<Record<string, unknown>>({
+            count: item.count - taggedQuestions.length, first: [], distinct,
+            more: drawMore(cpId, `${cpSeed ?? freshSeed}:refill:${cpId}`),
+          }));
+        }
+      }
       if (taggedQuestions.length < item.count) throw notEnoughDistinctQuestions({
         scope: `${item.cpId ?? pkg.packageId}${request.difficulty && request.difficulty !== "Mixed" ? ` at ${request.difficulty}` : ""}`,
         requested: item.count, available: taggedQuestions.length,

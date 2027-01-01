@@ -37,11 +37,12 @@ function checkAnswers(cpId: string, questions: Array<Record<string, unknown>>) {
 
 async function countDistinct(pkg: Package, cpId: string, difficulty: string | undefined, exam: string) {
   const startedAt = Date.now();
+  let timedOut = false;
   const draw = async (count: number, seed: string) => {
-    if (Date.now() - startedAt > BUDGET_MS) throw new Error("time budget used");
+    if (Date.now() - startedAt > BUDGET_MS) { timedOut = true; throw new Error("time budget used"); }
     const result = await generateQuestionStudioQuestions({
       engineId: pkg.engineId, packageId: pkg.packageId, canonicalProblemId: cpId,
-      language: "en", difficulty, exam, count, seed,
+      language: pkg.supportedLanguages.includes("en") ? "en" : pkg.supportedLanguages[0], difficulty, exam, count, seed,
     } as Parameters<typeof generateQuestionStudioQuestions>[0]);
     const questions = result.questions as Array<Record<string, unknown>>;
     checkAnswers(cpId, questions);
@@ -51,16 +52,17 @@ async function countDistinct(pkg: Package, cpId: string, difficulty: string | un
   // Some engines refuse a batch bigger than their pool, so step down to a size they accept.
   let step = 0;
   let first: Array<Record<string, unknown>> = [];
-  for (const size of [25, 10, 5, 3, 2, 1]) {
-    try { first = await draw(size, seed); step = size; break; } catch { /* smaller batch next */ }
+  for (const [size, suffix] of [[25, ""], [10, ""], [5, ""], [3, ""], [2, ""], [1, ""], [1, ":b"], [1, ":c"]] as const) {
+    try { first = await draw(size, seed + suffix); step = size; break; } catch { /* smaller batch next */ }
   }
-  if (!first.length) return 0;
+  if (!first.length) return timedOut ? null : 0;
   const distinct = new DistinctQuestions();
   const picked = await pickDistinctQuestions({
     count: AVAILABILITY_CAP, first, distinct,
     more: (round, missing) => draw(Math.min(step, missing), `${seed}:${round}`),
   });
-  return picked.length;
+  // A slow chapter may have more than was counted in time, so no number is better than a low one.
+  return timedOut && picked.length < AVAILABILITY_CAP ? null : picked.length;
 }
 
 const wanted = packageList ? new Set(packageList.split(",")) : undefined;

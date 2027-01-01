@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 /**
  * Reasoning chapters that had working generators but no card in the main
  * Generate & review list: Analogy, Classification, Logic Puzzles, basic Seating,
@@ -141,20 +142,23 @@ function puzzleSource(source: Row): Source {
       const count = request.count ?? 5;
       const wanted = selectedQl(request, qlIds);
       const rows: Row[] = [];
-      const seen = new Set<string>();
-      for (let round = 0; round < 8 && rows.length < count; round += 1) {
+      const baseSeed = text(request.seed) || String(Date.now());
+      let idle = 0;
+      for (let round = 0; round < 30 && idle < 4 && rows.length < count; round += 1) {
+        const before = rows.length;
         const batch = await generateLogicPuzzleQuestionStudioBatch({
-          packageId, language: request.language, seed: `${text(request.seed) || Date.now()}:set:${round}`,
+          packageId, language: request.language, seed: `${baseSeed}:set:${round}`,
           count: Math.min(12, Math.max(1, Math.ceil((count - rows.length) / (wanted ? 1 : qlIds.length)))),
           difficulty: request.difficulty === "Mixed" ? undefined : request.difficulty,
         } as never) as { questions: Row[] };
-        for (const row of batch.questions) {
+        for (const [position, row] of batch.questions.entries()) {
           const qlId = selectedQl({ questionLanguageId: text(row.questionLanguageId), patternId: text(row.patternId) }, qlIds);
-          const id = text(row.questionId);
-          if (rows.length === count || !qlId || (wanted && qlId !== wanted) || seen.has(id)) continue;
-          seen.add(id);
-          rows.push({ ...row, qlId, permanentQlId: qlId, canonicalProblemId: cpIds[0], cpId: cpIds[0], subject: "Reasoning Ability", topic: "Logic Puzzles", subtopic: "Logic Puzzles" });
+          // Puzzle IDs restart at 001 for every seed, so add the seed to keep each one unique.
+          const questionId = `${text(row.questionId)}-${createHash("sha256").update(`${baseSeed}:${round}:${position}`).digest("hex").slice(0, 10)}`;
+          if (rows.length === count || !qlId || (wanted && qlId !== wanted)) continue;
+          rows.push({ ...row, questionId, qlId, permanentQlId: qlId, canonicalProblemId: cpIds[0], cpId: cpIds[0], subject: "Reasoning Ability", topic: "Logic Puzzles", subtopic: "Logic Puzzles" });
         }
+        idle = rows.length === before ? idle + 1 : 0;
       }
       if (rows.length < count) throw notEnough(packageId, rows.length, count);
       return reviewOnly(packageId, rows);

@@ -35,8 +35,9 @@ const fresh = {};
 for (const row of readFileSync(rows, "utf8").trim().split("\n").map((line) => JSON.parse(line))) {
   if (row.finished) { if (fresh[row.finished]) data.packages[row.finished] = fresh[row.finished]; continue; }
   const entry = fresh[row.packageId] ??= { counts: {} };
-  (entry.counts[row.cpId] ??= {})[row.difficulty] = row.count;
-  if (row.banking !== row.count) ((entry.banking ??= {})[row.cpId] ??= {})[row.difficulty] = row.banking;
+  // null means the count did not finish in time: leave it out, so nothing is limited by it.
+  if (row.count !== null) (entry.counts[row.cpId] ??= {})[row.difficulty] = row.count;
+  if (row.banking !== null && row.count !== null && row.banking !== row.count) ((entry.banking ??= {})[row.cpId] ??= {})[row.difficulty] = row.banking;
 }
 data.measuredOn = new Date().toISOString().slice(0, 10);
 data.packages = Object.fromEntries(Object.entries(data.packages).sort(([a], [b]) => a.localeCompare(b)));
