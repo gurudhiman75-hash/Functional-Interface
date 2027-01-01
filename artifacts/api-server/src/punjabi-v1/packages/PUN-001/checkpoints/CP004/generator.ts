@@ -9,6 +9,7 @@ import {
   CP004_NUMBER_PAIRS,
   CP004_TRANSFORM_SAFE_GENDER_PAIRS,
 } from "./CP004-authorities";
+import { wrongFeminineFor, wrongFeminines, wrongMasculines, wrongPlurals, wrongSingulars } from "./wrong-forms";
 
 function norm(value: string): string { return value.normalize("NFC").trim(); }
 function ordinal(seed: number, capacity: number): number {
@@ -66,7 +67,7 @@ function assemble(input: {
       language: "pa-Guru",
       seed: input.seed,
       authorityIds: input.authorityIds,
-      generatorRevision: "2.0.0-retrofit-exhaustive",
+      generatorRevision: "2.1.0-same-word-forms",
       fingerprint,
       lifecycle: "REVIEW_ONLY",
     },
@@ -91,16 +92,6 @@ function sameDomainGenderPairs(pair: (typeof CP004_GENDER_PAIRS)[number]) {
   return CP004_GENDER_PAIRS.filter((x) => x.domain === pair.domain && distinctTerms(x.masculine,pair.masculine));
 }
 
-/** Direct gender distractors are attested words from the same semantic domain. */
-function genderDistractors(
-  pair: (typeof CP004_GENDER_PAIRS)[number],
-  target: "masculine" | "feminine",
-): string[] {
-  const sameDomain = sameDomainGenderPairs(pair);
-  if (sameDomain.length < 3) throw new Error(`CP004 ${pair.id}: insufficient same-domain gender distractors`);
-  return unique(sameDomain.map((x) => x[target]));
-}
-
 function sameRuleNumberPairs(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
   const sameRule = CP004_NUMBER_PAIRS.filter((x) => x.id !== pair.id && x.rule === pair.rule);
   if (sameRule.length >= 3) return sameRule;
@@ -110,24 +101,6 @@ function sameRuleNumberPairs(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
     );
   }
   return sameRule;
-}
-
-/** Direct number distractors are canonical forms following the same rule group. */
-function numberDistractors(
-  pair: (typeof CP004_NUMBER_PAIRS)[number],
-  target: "singular" | "plural",
-): string[] {
-  const peers = sameRuleNumberPairs(pair).filter((x) => x.directSafe);
-  const fallback = peers.length >= 3
-    ? peers
-    : CP004_DIRECT_NUMBER_PAIRS.filter((x) =>
-        x.id !== pair.id && (x.rule === pair.rule || (
-          (pair.rule === "IRREGULAR" || pair.rule === "VOWEL_TO_VAAN") &&
-          (x.rule === "IRREGULAR" || x.rule === "VOWEL_TO_VAAN")
-        )),
-      );
-  if (fallback.length < 3) throw new Error(`CP004 ${pair.id}: insufficient rule-neighbour number distractors`);
-  return unique(fallback.map((x) => x[target]));
 }
 
 const genderCases = CP004_GENDER_PAIRS.flatMap((pair) =>
@@ -186,6 +159,11 @@ const pluralPractice: Record<string, [string, string, string, string]> = {
   "ਗਾਂ": ["ਦੋ ___ ਘਾਹ ਚਰ ਰਹੀਆਂ ਹਨ।", "ਗਾਂ", "ਗਾਵਾਂ ਨੂੰ", "ਗਾਵਾਂ ਨੇ"],
   "ਥਾਂ": ["ਹਾਲ ਵਿੱਚ ਦੋ ___ ਖ਼ਾਲੀ ਹਨ।", "ਥਾਂ", "ਥਾਵਾਂ ਨੂੰ", "ਥਾਵਾਂ ਦੀ"],
 };
+/** In a sentence the singular and the oblique form compete with wrong endings. */
+function pluralDistractors(pair: (typeof CP004_NUMBER_PAIRS)[number]): string[] {
+  const forms = (pluralPractice[pair.singular]?.slice(1) ?? []).filter((x) => !x.includes(" "));
+  return unique([...forms, ...wrongPlurals(pair)]).slice(0,3);
+}
 function genderNote(pair: (typeof CP004_GENDER_PAIRS)[number], forward = true) {
   const {masculine:m,feminine:f} = pair;
   const answer = forward ? `‘${m}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${f}’ ਹੈ।` : `‘${f}’ ਦਾ ਪੁਲਿੰਗ ‘${m}’ ਹੈ।`;
@@ -221,7 +199,7 @@ export function generateCP004F01(seed: number, difficulty: PunjabiDifficulty): P
     seed, difficulty, familyId: "F01", subtype: "GENDER_CHANGE",
     stem: directGenderStem(pair[toFeminine ? "masculine" : "feminine"], toFeminine ? "ਇਸਤਰੀ ਲਿੰਗ" : "ਪੁਲਿੰਗ", rank),
     correctAnswer: toFeminine ? pair.feminine : pair.masculine,
-    distractors: genderDistractors(pair, toFeminine ? "feminine" : "masculine"),
+    distractors: toFeminine ? wrongFeminines(pair) : wrongMasculines(pair),
     explanation: genderNote(pair,toFeminine),
     authorityIds: [pair.id],
   });
@@ -232,11 +210,8 @@ export function generateCP004F02(seed: number, difficulty: PunjabiDifficulty): P
   const index = ordinal(seed, CP004_GENDER_PAIRS.length);
   const pair = CP004_GENDER_PAIRS[index]!;
   const peers = sameDomainGenderPairs(pair);
-  const distractors = peers.map((other,i) => {
-    const mismatch = peers.slice(i+1).concat(peers.slice(0,i))
-      .find(x=>distinctTerms(other.masculine,x.masculine))!;
-    return `${other.masculine} — ${mismatch.feminine}`;
-  });
+  const distractors = createRng(`CP004:F02:peers:${index}`).shuffle(peers.filter(x=>x.transformSafe)).slice(0,3)
+    .map((other,i) => `${other.masculine} — ${wrongFeminines(other)[(index+i)%3]!}`);
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਹੀ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਸਹੀ ਹੈ?",
@@ -260,9 +235,11 @@ export function generateCP004F03(seed: number, difficulty: PunjabiDifficulty): P
   const current = cases[caseIndex]!;
   const masculinePair = current.pair;
   const wrongFeminine = current.wrongFeminine;
-  const distractors = CP004_GENDER_PAIRS
-    .filter((x) => x.domain === masculinePair.domain)
-    .map((x) => `${x.masculine} — ${x.feminine}`);
+  const wrong = wrongFeminineFor(masculinePair)[caseIndex%3]!;
+  const show = (x: (typeof CP004_GENDER_PAIRS)[number]) => `${x.masculine} — ${x.feminine}`;
+  // Three correct pairs; the case's own peer keeps every case distinct.
+  const distractors = [wrongFeminine, ...createRng(`CP004:F03:pairs:${caseIndex}`).shuffle(CP004_GENDER_PAIRS
+    .filter((x) => x.domain === masculinePair.domain && x.id !== masculinePair.id && x.id !== wrongFeminine.id)).slice(0,2)].map(show);
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਗ਼ਲਤ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਗ਼ਲਤ ਹੈ?",
@@ -272,9 +249,9 @@ export function generateCP004F03(seed: number, difficulty: PunjabiDifficulty): P
   return assemble({
     seed, difficulty, familyId: "F03", subtype: "MISMATCHED_GENDER_PAIR",
     stem,
-    correctAnswer: `${masculinePair.masculine} — ${wrongFeminine.feminine}`,
+    correctAnswer: `${masculinePair.masculine} — ${wrong}`,
     distractors,
-    explanation: `‘${masculinePair.masculine}’ ਇਸਤਰੀ ਲਿੰਗ ਵਿੱਚ ‘${masculinePair.feminine}’ ਬਣਦਾ ਹੈ। ‘${wrongFeminine.feminine}’ ਦਾ ਪੁਲਿੰਗ ‘${wrongFeminine.masculine}’ ਹੈ।`,
+    explanation: `‘${masculinePair.masculine}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${masculinePair.feminine}’ ਹੈ, ‘${wrong}’ ਨਹੀਂ।`,
     authorityIds: [masculinePair.id, wrongFeminine.id],
   });
 }
@@ -287,7 +264,7 @@ export function generateCP004F04(seed: number, difficulty: PunjabiDifficulty): P
     seed, difficulty, familyId: "F04", subtype: "SINGULAR_TO_PLURAL",
     stem: pluralPractice[pair.singular] ? `‘${pair.singular}’ ਦਾ ਢੁਕਵਾਂ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਵਾਕ “${pluralPractice[pair.singular]![0]}” ਪੂਰਾ ਕਰੋ।` : directNumberStem(pair.singular, "ਬਹੁਵਚਨ", index),
     correctAnswer: pair.plural,
-    distractors: pluralPractice[pair.singular]?.slice(1) ?? numberDistractors(pair, "plural"),
+    distractors: pluralDistractors(pair),
     explanation: numberNote(pair),
     authorityIds: [pair.id],
   });
@@ -301,7 +278,7 @@ export function generateCP004F05(seed: number, difficulty: PunjabiDifficulty): P
     seed, difficulty, familyId: "F05", subtype: "PLURAL_TO_SINGULAR",
     stem: directNumberStem(pair.plural, "ਇਕਵਚਨ", index + 2),
     correctAnswer: pair.singular,
-    distractors: numberDistractors(pair, "singular"),
+    distractors: wrongSingulars(pair),
     explanation: pair.singular===pair.plural ? `‘ਇੱਕ ${pair.singular}’ ਅਤੇ ‘ਦੋ ${pair.plural}’ ਵਿੱਚ ਨਾਂਵ ਦਾ ਰੂਪ ਇੱਕੋ ਹੈ। ਗਿਣਤੀ ਤੋਂ ਵਚਨ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।` : `‘ਦੋ ${pair.plural}’ ਦੀ ਥਾਂ ਇੱਕ ਦੀ ਗੱਲ ਕਰਨੀ ਹੋਵੇ ਤਾਂ ‘ਇੱਕ ${pair.singular}’ ਕਹਾਂਗੇ।`,
     authorityIds: [pair.id],
   });
@@ -312,7 +289,7 @@ export function generateCP004F06(seed: number, difficulty: PunjabiDifficulty): P
   const index = ordinal(seed, CP004_NUMBER_PAIRS.length);
   const pair = CP004_NUMBER_PAIRS[index]!;
   const peers = sameRuleNumberPairs(pair);
-  const distractors = peers.map((other,i) => `${other.singular} — ${peers[(i+1)%peers.length]!.plural}`);
+  const distractors = createRng(`CP004:F06:peers:${index}`).shuffle([...peers]).slice(0,3).map((other,i) => `${other.singular} — ${wrongPlurals(other)[(index+i)%3]!}`);
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਹੀ ਇਕਵਚਨ-ਬਹੁਵਚਨ ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਇਕਵਚਨ-ਬਹੁਵਚਨ ਜੋੜਾ ਸਹੀ ਹੈ?",

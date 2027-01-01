@@ -1,4 +1,5 @@
 import type {PracticeSet, PracticeRow} from "../expansion/practice";
+import {wrongAdjectives} from "./adjective-options";
 
 // Each line is an editorial unit. The first field identifies the answer.
 function lines(data:string) {
@@ -148,8 +149,8 @@ const pairs=lines(`
 ਫ਼ੌਜ|ਫ਼ੌਜੀ|ਅਫ਼ਸਰ ਨੇ ਪਰੇਡ ਦੀ ਅਗਵਾਈ ਕੀਤੀ
 ਸਿਹਤ|ਸਿਹਤਮੰਦ|ਭੋਜਨ ਸਰੀਰ ਲਈ ਜ਼ਰੂਰੀ ਹੈ
 `);
-pairs.forEach(([noun,adj,s],i)=>{
-  form(`‘${noun}’ ਨਾਲ ਸੰਬੰਧਿਤ ਵਿਸ਼ੇਸ਼ਣ ਕਿਹੜਾ ਹੈ?`,[0,3,7,11].map(d=>pairs[(i+d)%(i<20?20:pairs.length)]![1]!),`‘${noun}’ ਨਾਂਵ ਹੈ। ‘${adj} ${s!.split(" ")[0]}’ ਵਿੱਚ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
+pairs.forEach(([noun,adj,s])=>{
+  form(`‘${noun}’ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,[adj!,...wrongAdjectives(noun!)],`‘${noun}’ ਨਾਂਵ ਹੈ। ‘${adj} ${s!.split(" ")[0]}’ ਵਿੱਚ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
   const words=[...new Set(s!.split(" "))];
   head(`“${adj} ${s}।” ‘${adj}’ ਕਿਸ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ?`,words.slice(0,4),`‘${adj} ${words[0]}’ ਵਿੱਚ ‘${words[0]}’ ਵਿਸ਼ੇਸ਼ ਹੈ ਤੇ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
 });
