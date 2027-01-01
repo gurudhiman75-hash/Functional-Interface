@@ -217,7 +217,7 @@ export const practice=modes.map(([subtype,name,difficulty])=>{
  }
  if(subtype==="MATCH"){
    const list=rng.shuffle([t,u,v]),[a,b,c]=list.map(x=>x.role);
-   const wrong=rng.shuffle([[a,c,b],[b,a,c],[c,b,a],[b,c,a],[c,a,b]]).slice(0,3);
+   const wrong=[[a,c,b],[b,a,c],[c,b,a]];
    return row(numbered(list.map(x=>x.line))+"\nਅਧੀਨ ਉਪਵਾਕਾਂ ਦੇ ਸੰਬੰਧ ਵਾਕਾਂ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",
     [[a,b,c],...wrong].map(x=>x.join(" / ")),list.map((x,j)=>(j+1)+". "+x.why).join("\n"),[t,u,v]);
  }

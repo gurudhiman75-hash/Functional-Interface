@@ -1,4 +1,5 @@
 import { createRng } from "../../../../core/deterministic-rng";
+import { relevance } from "../../../../core/related";
 import { data } from "./cp021-data";
 import type { PunjabiDifficulty } from "../../../../core/types";
 
@@ -47,6 +48,25 @@ const skills = [
   ["ਕਥਨਾਂ ਦੀ ਜਾਂਚ", "Hard", "CLAIMS"],
 ] as const satisfies readonly (readonly [string, PunjabiDifficulty, string])[];
 
+// Prefer the same constituent, vowel transformation or semantic group.
+const themes = [
+ "ਮਾਂ-ਪਿਉ ਭੈਣ-ਭਰਾ ਸੱਸ-ਸਹੁਰਾ ਦਾਦਾ-ਦਾਦੀ ਨਾਨਾ-ਨਾਨੀ ਚਾਚਾ-ਚਾਚੀ ਮਾਮਾ-ਮਾਮੀ ਧੀ-ਪੁੱਤ ਪਤੀ-ਪਤਨੀ ਤਾਇਆ-ਤਾਈ ਭੂਆ-ਫੁੱਫੜ ਮਾਸੀ-ਮਾਸੜ ਪੋਤਾ-ਪੋਤੀ ਦੋਹਤਾ-ਦੋਹਤੀ",
+ "ਅੱਗੇ-ਪਿੱਛੇ ਅੰਦਰ-ਬਾਹਰ ਉੱਪਰ-ਹੇਠਾਂ ਸੱਜੇ-ਖੱਬੇ ਨੇੜੇ-ਦੂਰ ਉੱਚਾ-ਨੀਵਾਂ ਚੜ੍ਹਾਈ-ਉਤਰਾਈ",
+ "ਖਾਣਾ-ਪੀਣਾ ਰੋਟੀ-ਕੱਪੜਾ ਚਾਹ-ਪਾਣੀ ਫਲ-ਸਬਜ਼ੀਆਂ ਦੁੱਧ-ਦਹੀਂ ਮਿਰਚ-ਮਸਾਲਾ ਲੂਣ-ਮਿਰਚ ਅੰਨ-ਜਲ",
+ "ਪੁਸਤਕ-ਸੂਚੀ ਸ਼ਬਦਕੋਸ਼ ਸ਼ਬਦ-ਜੋੜ ਪਾਠ-ਪੁਸਤਕ ਪਾਠਕ੍ਰਮ ਪ੍ਰਸ਼ਨ-ਪੱਤਰ ਉੱਤਰ-ਪੱਤਰੀ ਸਮਾਂ-ਸਾਰਣੀ",
+ "ਖੇਤ-ਖਲਿਹਾਣ ਗਲੀ-ਮੁਹੱਲਾ ਪਿੰਡ-ਸ਼ਹਿਰ ਬਾਗ਼-ਬਗੀਚੇ ਨਦੀ-ਨਾਲੇ ਰੁੱਖ-ਬੂਟੇ",
+ "ਗੁਰੂ-ਚੇਲਾ ਅਧਿਆਪਕ-ਵਿਦਿਆਰਥੀ ਮਾਲਕ-ਨੌਕਰ ਰਾਜਾ-ਰਾਣੀ",
+ "ਸੱਚ-ਝੂਠ ਭਲਾ-ਬੁਰਾ ਜਿੱਤ-ਹਾਰ ਜਨਮ-ਮਰਨ ਲਾਭ-ਹਾਨੀ ਸੁੱਖ-ਦੁੱਖ",
+].map(line=>new Set(line.split(" ")));
+function near(i:number,seed:number,exclude:number[]=[]){
+ const theme=themes.find(t=>t.has(word(i)));
+ const score=relevance(word(i),cue(i));
+ const pool=indices.filter(j=>j!==i && kind(j)===kind(i) && !exclude.includes(j));
+ return createRng("compound:"+seed+":"+i).shuffle(pool).map(j=>({
+   j, weight:score(word(j))+(theme?.has(word(j))?3:0)+
+     (kind(i)==="sandhi" && data[i]![3]===data[j]![3]?0.5:0),
+ })).sort((a,b)=>b.weight-a.weight).slice(0,3).map(x=>x.j);
+}
 function build(skill: number, i: number, n: number) {
   const group = i >= 120 ? indices.slice(120) : groups.find((g) => g.includes(i))!;
   const pos = group.indexOf(i);
@@ -56,13 +76,13 @@ function build(skill: number, i: number, n: number) {
     ({ stem, choices, sources, explanation });
   const w = word(i), c = cue(i);
   if (skill === 0) {
-    const peers = [at(1), at(3), at(7)];
+    const peers = near(i,skill);
     const choices = sandhi ? [w, ...data[i]![4].split(" ")] : [w, ...peers.map(word)];
     return row(sandhi ? quote(c) + " ਦੀ ਸੰਸਕ੍ਰਿਤ ਸਵਰ ਸੰਧੀ ਨਾਲ ਕਿਹੜਾ ਰੂਪ ਬਣਦਾ ਹੈ?" :
       quote(c) + " ਲਈ ਸਮਾਸੀ ਸ਼ਬਦ ਚੁਣੋ।", choices, sandhi ? [i] : [i,...peers], explain(i));
   }
   if (skill === 1) {
-    const peers = [at(2), at(5), at(11)];
+    const peers = near(i,skill);
     const contrast = sandhi
       ? quote(c) + " ਤੋਂ " + quote(w) + " ਬਣਦਾ ਹੈ। ਧੁਨੀ ਬਦਲਾਅ — " + ruleText(i) + "। " + quote(word(peers[0]!)) +
         " ਦਾ ਵਿਛੇਦ " + quote(cue(peers[0]!)) + " ਹੈ।"
@@ -70,21 +90,22 @@ function build(skill: number, i: number, n: number) {
     return row(data[i]![2], [w, ...peers.map(word)], [i,...peers], contrast);
   }
   if (skill === 2) {
-    const j = at(9), x = at(4), y = at(13);
+    const j = at(9), x = near(i,skill,[j])[0]!, y = near(j,skill,[i,x])[0]!;
     return row("1. " + c + "\n2. " + cue(j) + "\nਦੋਵਾਂ ਲਈ ਸਹੀ ਰੂਪ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",
       [pair(w,word(j)),pair(word(x),word(j)),pair(w,word(y)),pair(word(x),word(y))],
       [i,j,x,y], "1. " + explain(i) + "\n2. " + explain(j));
   }
   if (skill === 3) {
-    const peers = [at(1), at(6), at(12)];
+    const peers = near(i,skill);
     return row(quote(w) + (sandhi ? " ਦਾ ਸਹੀ ਸੰਧੀ-ਵਿਛੇਦ ਚੁਣੋ।" : " ਦਾ ਢੁੱਕਵਾਂ ਵਿਸਥਾਰ ਕਿਹੜਾ ਹੈ?"),
       [c,...peers.map(cue)], [i,...peers], sandhi ? quote(w)+" ਦਾ ਵਿਛੇਦ "+quote(c)+" ਹੈ। "+ruleText(i)+"।" : quote(w)+" ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਲਿਖੀਏ ਤਾਂ ਭਾਵ ਹੈ "+quote(c)+"।");
   }
   if (skill === 4 && sandhi) {
     const correct = ruleText(i);
+    const distance=(rule:string)=>rule.split(" ").filter((part,n)=>part!==correct.split(" ")[n]).length;
     const others = [...new Set(group.map(ruleText))].filter((x) => x !== correct);
     return row(quote(w) + " ਬਣਦਿਆਂ ਕਿਹੜੀਆਂ ਸਵਰ ਧੁਨੀਆਂ ਮਿਲੀਆਂ ਤੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਕਿਹੜੀ ਧੁਨੀ ਆਈ?",
-      [correct,...createRng("sandhi"+i).pickDistinct(others,3)], [i], quote(w)+" ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ — "+c+"। ਧੁਨੀਆਂ ਦਾ ਬਦਲਾਅ ਇਸ ਤਰ੍ਹਾਂ ਹੁੰਦਾ ਹੈ।\n"+correct);
+      [correct,...createRng("sandhi"+i).shuffle(others).sort((a,b)=>distance(a)-distance(b)).slice(0,3)], [i], quote(w)+" ਦੇ ਦੋ ਹਿੱਸੇ ਹਨ — "+c+"। ਧੁਨੀਆਂ ਦਾ ਬਦਲਾਅ ਇਸ ਤਰ੍ਹਾਂ ਹੁੰਦਾ ਹੈ।\n"+correct);
   }
   if (skill === 4) {
     const ids = [i,at(3),at(8),at(15)];

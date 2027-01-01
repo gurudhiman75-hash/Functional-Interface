@@ -22,7 +22,11 @@ export const cp025=modes.map(([subtype,name,difficulty])=>({
    const item=(task:string,choices:string[],explanation:string)=>({stem:line+task,choices,explanation,sources:[i]});
    const subject="ਗੱਲ ‘"+h+"’ ਬਾਰੇ ਹੈ। ‘"+m+"’ ਵੀ ਉਦੇਸ਼ ਦਾ ਹਿੱਸਾ ਹੈ। ਇਸ ਲਈ ਪੂਰਾ ਉਦੇਸ਼ ‘"+s+"’ ਹੈ।";
    const predicate="‘"+s+"’ ਬਾਰੇ ਜੋ ਕੁਝ ਕਿਹਾ ਗਿਆ ਹੈ, ਉਹ ਸਾਰਾ ਵਿਧੇਯ ਹੈ। ਇਸ ਵਿੱਚ ‘"+x+"’ ਅਤੇ ‘"+v+"’ ਦੋਵੇਂ ਆਉਂਦੇ ਹਨ।";
-   const alternatives=(key:string,pool:string[])=>[key,...rng.shuffle([...new Set(pool)].filter(t=>t!==key)).slice(0,3)];
+   const alternatives=(key:string,pool:string[])=>{
+     const overlap=(span:string)=>span.split(" ").filter(w=>key.split(" ").includes(w)).length;
+     return [key,...rng.shuffle([...new Set(pool)].filter(t=>t!==key))
+     .sort((a,b)=>overlap(b)-overlap(a)).slice(0,3)];
+   };
    const tokens=(m+" "+x+" "+v).split(" ");
    const lexical=tokens.filter(t=>!["ਨੇ","ਦੇ","ਦਾ","ਦੀ","ਦੀਆਂ","ਹੈ","ਹਨ","ਸੀ","ਸਨ","ਨੂੰ","ਵਿੱਚ","ਉੱਤੇ","ਤੋਂ","ਵੀ","ਨਾਲ","ਤੇ","ਲਈ"].includes(t));
    const wordsForHead=[...new Set([...rng.shuffle(lexical),...tokens])].filter(t=>t!==h);
@@ -33,7 +37,7 @@ export const cp025=modes.map(([subtype,name,difficulty])=>({
      const words=parts[i]!.join(" ").split(" ");
      const cuts=words.slice(1).map((_,k)=>k+1).filter(k=>k!==s.split(" ").length);
      const split=(k:number)=>words.slice(0,k).join(" ")+" / "+words.slice(k).join(" ");
-     return item("ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ ਵਿਚਕਾਰ ਵੰਡ ਦਾ ਨਿਸ਼ਾਨ ਕਿੱਥੇ ਠੀਕ ਲੱਗਿਆ ਹੈ?",[s+" / "+p,...createRng("divide"+i).shuffle(cuts).slice(0,3).map(split)],
+     return item("ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ ਵਿਚਕਾਰ ਵੰਡ ਦਾ ਨਿਸ਼ਾਨ ਕਿੱਥੇ ਠੀਕ ਲੱਗਿਆ ਹੈ?",[s+" / "+p,...createRng("divide"+i).shuffle(cuts).sort((a,b)=>Math.abs(a-s.split(" ").length)-Math.abs(b-s.split(" ").length)).slice(0,3).map(split)],
        "‘"+m+"’ ਨੂੰ ‘"+h+"’ ਨਾਲ ਰੱਖੋ। ‘"+x+"’ ਵਿਧੇਯ ਦਾ ਹਿੱਸਾ ਹੈ। ਇਸ ਲਈ ਵੰਡ ‘"+h+"’ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਹੋਵੇਗੀ।");
    }
    if(subtype==="CHECK"){
