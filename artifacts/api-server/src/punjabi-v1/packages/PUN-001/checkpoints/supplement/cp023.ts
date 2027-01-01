@@ -4,6 +4,31 @@ import {createRng} from "../../../../core/deterministic-rng";
 const data=senses.map(([word,a,b,x,y,nearA,nearB])=>({
   word,a,b,x,y,nearA,nearB,left:x.replace("___",word),right:y.replace("___",word),
 }));
+// Index each spelling and its meanings once, rather than re-tokenising
+// the corpus for every family. Prefer nearby spellings and shared clues.
+const features=data.map(v=>({
+  pairs:new Set(Array.from(v.word,(_,i)=>v.word.slice(i,i+2)).filter(s=>s.length===2)),
+  hints:new Set([v.nearA,v.nearB,v.a,v.b].join(" ").split(" ").filter(w=>w.length>2)),
+}));
+const ranked=data.map((v,i)=>{
+  const f=features[i]!;
+  const weight=(j:number)=>{
+    const other=features[j]!;
+    let score=0;
+    for(const part of other.pairs)if(f.pairs.has(part))score+=2;
+    for(const token of other.hints)if(f.hints.has(token))score+=3;
+    const w=data[j]!.word;
+    if(w.at(-1)===v.word.at(-1))score++;
+    if(w[0]===v.word[0])score++;
+    return score-Math.abs(v.word.length-w.length)*0.25;
+  };
+  return createRng("senses:"+i).shuffle(data.map((t,j)=>({t,score:weight(j)})))
+    .sort((a,b)=>b.score-a.score).map(x=>x.t);
+});
+function alternatives(i:number,context="",exclude=""){
+ const v=data[i]!, visible=new Set((v.x+" "+v.y+" "+context).split(/[\s।?,!]+/u));
+ return ranked[i]!.filter(t=>t.word!==v.word && t.word!==exclude && !visible.has(t.word)).slice(0,3);
+}
 const q=(s:string)=>"‘"+s+"’";
 const line=(s:string)=>"“"+s+"”";
 const pair=(x:string,y:string)=>x+" / "+y;
@@ -140,12 +165,20 @@ export const cp023=names.map((name,k)=>({name,difficulty:levels[k]!,subtype:"MUL
   const {word,a,b,x,y,left,right}=v;
   const cue=(t:typeof v)=>q(t.a)+" ਅਤੇ "+q(t.b);
   const two=(m:string,n:string)=>"1. "+m+"\n2. "+n+"\n";
-  const others=createRng("senses:"+i+":"+k).pickDistinct(data.filter(t=>t.word!==word&&t.word!==u.word),3);
-  const words=[word,...others.map(t=>t.word)];
+  const others=alternatives(i,"",u.word);
+  // One plausible word from each context where the authored contrasts
+  // are single words. Neither contrast supplies both senses.
+  const visible=new Set((x+" "+y+" "+a+" "+b).normalize().split(/[\s।?,!]+/u));
+  const hints=[v.nearA,v.nearB].filter(t=>/^[\p{L}\p{M}]+$/u.test(t)&&!visible.has(t.normalize()));
+  const words=[word];
+  for(const candidate of [...hints,...others.map(t=>t.word)]){
+    if(words.length===4)break;
+    if(!words.some(w=>w.normalize()===candidate.normalize()))words.push(candidate);
+  }
   if(k===0)return item(cue(v)+" ਦੋਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",words);
   if(k===1)return item(two(line(x),line(y))+"ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।",words,
     "1. "+line(left)+" — "+q(a)+"।\n2. "+line(right)+" — "+q(b)+"।\nਦੋਵਾਂ ਥਾਵਾਂ ਉੱਤੇ "+q(word)+" ਆਵੇਗਾ।");
-  if(k===2)return item(two(cue(v),cue(u))+"ਦੋਵਾਂ ਲੜੀਆਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",four(word,u.word,others[0]!.word,others[1]!.word),why(i)+"\n"+why(j),[i,j]);
+  if(k===2)return item(two(cue(v),cue(u))+"ਦੋਵਾਂ ਲੜੀਆਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।",four(word,u.word,others[0]!.word,alternatives(j,"",word).find(t=>t.word!==others[0]!.word)!.word),why(i)+"\n"+why(j),[i,j]);
   if(k===3||k===4){
     const first=k===3;
     return item(line(first?left:right)+"\nਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(word)+" ਦਾ ਕੀ ਅਰਥ ਹੈ?",[first?a:b,first?b:a,v.nearA,v.nearB],why(i,!first).split("\n")[0]!+"\n"+q(first?b:a)+" ਵਾਲਾ ਅਰਥ ਇਸ ਦੂਜੇ ਵਾਕ ਵਿੱਚ ਹੈ। "+line(first?right:left));
@@ -165,7 +198,7 @@ export const cp023=names.map((name,k)=>({name,difficulty:levels[k]!,subtype:"MUL
     return item(lines.join("\n")+"\nਕਿਹੜਾ ਅਰਥ ਦਿੱਤੇ ਪ੍ਰਸੰਗ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ?",[labels[pos]!,...labels.filter((_,n)=>pos!==n)],labels[pos]+" ਅਰਥ ਗ਼ਲਤ ਹੈ। "+why(data.indexOf(t),(i+pos)%2!==0),[i,j,(i+31)%data.length,(i+47)%data.length]);
   }
   if(k===7)return item(two(line(left),line(u.right))+q(word)+" ਅਤੇ "+q(u.word)+" ਦੇ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਸਹੀ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(a,u.b,b,u.a),"1. "+line(left)+" ਇੱਥੇ "+q(word)+" ਤੋਂ ਭਾਵ "+q(a)+" ਹੈ।\n2. "+line(u.right)+" ਇੱਥੇ "+q(u.word)+" ਦਾ ਅਰਥ "+q(u.b)+" ਹੈ।",[i,j]);
-  if(k===9)return item(line(x)+"\nਉਹ ਸ਼ਬਦ ਚੁਣੋ ਜਿਸ ਦਾ ਇੱਕ ਹੋਰ "+(word==="ਅਰਥ"?"ਭਾਵ":"ਅਰਥ")+" "+q(b)+" ਵੀ ਹੈ।",words,line(left)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q(a)+" ਹੈ।\nਦੂਜਾ ਅਰਥ "+q(b)+" ਇਸ ਮਿਸਾਲ ਤੋਂ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ। "+line(right));
+  if(k===9)return item(line(x)+"\nਉਹ ਸ਼ਬਦ ਚੁਣੋ ਜਿਸ ਦਾ ਇੱਕ ਹੋਰ "+(word==="ਅਰਥ"?"ਭਾਵ":"ਅਰਥ")+" "+q(b)+" ਵੀ ਹੈ।",[word,...others.map(t=>t.word)],line(left)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q(a)+" ਹੈ।\nਦੂਜਾ ਅਰਥ "+q(b)+" ਇਸ ਮਿਸਾਲ ਤੋਂ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ। "+line(right));
   if(k===10)return item(two(line(y)+" (ਸੰਕੇਤ — "+b+")",line(u.left))+"ਪਹਿਲੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ਬਦ ਅਤੇ ਦੂਜੇ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(word,u.a,others[0]!.word,u.b),"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q(b)+" ਹੈ।\nਦੂਜੇ ਵਾਕ ਵਿੱਚ "+q(u.word)+" ਦਾ ਭਾਵ "+q(u.a)+" ਹੈ।",[i,j]);
   if(k===11){
     const group=[v,u,get(i+61)];
@@ -182,11 +215,11 @@ for(const [k,name] of ["ਤੀਜਾ ਅਰਥ","ਤਿੰਨ ਪ੍ਰਸੰਗ
   const difficulty:PunjabiDifficulty=k===0?"Easy":k===1?"Medium":"Hard";
   cp023.push({name,difficulty,subtype:"MEANING_TRIPLE_"+k,rows:third.map(([i,context,c],n)=>{
     const {word,a,b,left,right}=get(i);
-    const extra=get(i+43);
+
     const explanation=line(context)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q(c)+" ਹੈ।\nਇਸੇ ਸ਼ਬਦ ਦੇ ਦੋ ਹੋਰ ਅਰਥ ਹਨ — "+q(a)+" ਤੇ "+q(b)+"।";
     const sources=[i];
     if(k===0)return {stem:line(context)+"\nਇੱਥੇ "+q(word)+" ਦਾ ਕਿਹੜਾ ਅਰਥ ਢੁੱਕਦਾ ਹੈ?",choices:[c,a,b,get(i).nearA],explanation,sources};
-    if(k===1)return {stem:[get(i).x,get(i).y,context.split(" ").map(token=>token===word?"___":token).join(" ")].map((l,j)=>(j+1)+". "+line(l)).join("\n")+"\nਤਿੰਨਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਢੁੱਕਦਾ ਹੈ?",choices:[word,extra.word,get(i+73).word,get(i+94).word],explanation:[left,right,context].map((text,j)=>(j+1)+". "+line(text)+" — "+q([a,b,c][j]!)).join("\n"),sources};
+    if(k===1)return {stem:[get(i).x,get(i).y,context.split(" ").map(token=>token===word?"___":token).join(" ")].map((l,j)=>(j+1)+". "+line(l)).join("\n")+"\nਤਿੰਨਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਢੁੱਕਦਾ ਹੈ?",choices:[word,...alternatives(i,context).map(t=>t.word)],explanation:[left,right,context].map((text,j)=>(j+1)+". "+line(text)+" — "+q([a,b,c][j]!)).join("\n"),sources};
     const order=createRng("triple"+n).shuffle([0,1,2]);
     const lines=order.map((j,z)=>(z+1)+". "+line([left,right,context][j]!));
     const orderedWhy=order.map((j,h)=>(h+1)+". "+line([left,right,context][j]!)+" ਇੱਥੇ "+q(word)+" ਦਾ ਭਾਵ "+q([a,b,c][j]!)+" ਹੈ।").join("\n");

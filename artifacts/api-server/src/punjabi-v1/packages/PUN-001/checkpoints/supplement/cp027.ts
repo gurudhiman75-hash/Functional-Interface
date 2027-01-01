@@ -100,7 +100,7 @@ export const cp027=modes.map(([subtype,name,difficulty])=>({
      const a=s.split(" ").length,b=a+o.split(" ").length;
      const split=(l:number,r:number)=>[words.slice(0,l),words.slice(l,r),words.slice(r)].map(w=>w.join(" ")).join(" / ");
      return item("ਕਰਤਾ, ਕਰਮ ਅਤੇ ਕਿਰਿਆ ਵਾਕੰਸ਼ ਦੀ ਸਹੀ ਵੰਡ ਚੁਣੋ।",
-       [split(a,b),split(a-1,b),split(a,b-1),split(a+1,b)],"‘"+s+"’ ਕਰਤਾ ਹੈ ਤੇ ‘"+o+"’ ਕਰਮ ਹੈ। ਇਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ‘"+v+"’ ਪੂਰਾ ਕਿਰਿਆ ਵਾਕੰਸ਼ ਹੈ।");
+       [split(a,b),split(a-1,b),split(a,b-1),split(a-1,b-1)],"‘"+s+"’ ਕਰਤਾ ਹੈ ਤੇ ‘"+o+"’ ਕਰਮ ਹੈ। ਇਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ‘"+v+"’ ਪੂਰਾ ਕਿਰਿਆ ਵਾਕੰਸ਼ ਹੈ।");
    }
    if(subtype==="CLAIMS"){
      const k=claims[i]!%4;

@@ -140,14 +140,18 @@ export const cp026=modes.map(([subtype,name,difficulty])=>({
    if(subtype==="BOUNDARY"){
      const words=sub.split(" ");
      return {stem:line+"\nਇਸ ਵਾਕ ਦਾ ਪੂਰਾ ਅਧੀਨ ਉਪਵਾਕ ਚੁਣੋ।",
-       choices:[sub,main,words.slice(1).join(" "),words.slice(0,-1).join(" ")],
+       // Include a span crossing the clause boundary so length cannot reveal the answer.
+       choices:[sub,k===2?sub+", ਤਾਂ":main.split(" ").at(-1)!+(k===3?", ":" ")+sub,
+         words.slice(1).join(" "),words.slice(0,-1).join(" ")],
        explanation:"ਮੁੱਖ ਗੱਲ ‘"+main+"’ ਹੈ। ਅਧੀਨ ਉਪਵਾਕ ‘"+words[0]+"’ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। "+reason,sources:[i]};
    }
    const j=(i+17+i%3*16)%clauses.length;
    const other=clauses[j]!;
    const pair=(a:string,b:string)=>a+" / "+b;
    const alt=(n:number)=>createRng("clause-"+i+"-"+n).shuffle(labels.filter(l=>l!==labels[n]))[0]!;
-   const second=labels[other.k]!,a=alt(k),b=alt(other.k);
+   const second=labels[other.k]!;
+   // When functions differ, contrast the two labels actually being tested.
+   const a=k===other.k?alt(k):second,b=k===other.k?a:key;
    return {stem:"1. "+line+"\n2. “"+other.text+"।”\nਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕ ਦੇ ਅਧੀਨ ਉਪਵਾਕ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਕਿਸਮਾਂ ਦੇ ਹਨ?",
      choices:[pair(key,second),pair(a,second),pair(key,b),pair(a,b)],
      explanation:"ਪਹਿਲਾ ਵਾਕ — "+reason+"\nਦੂਜਾ ਵਾਕ — "+other.reason,sources:[i,j]};

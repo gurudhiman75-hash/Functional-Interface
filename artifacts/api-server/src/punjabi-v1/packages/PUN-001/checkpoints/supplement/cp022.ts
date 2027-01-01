@@ -48,7 +48,8 @@ const examples = events.map(([agent,object,gender,v,complement,mode],index) => {
   const otherTense = (t+1)%3;
   const alternative = t===0 ? forms[gender^2] : t===1 ? forms[6 + (forms[5]===v ? 1 : 0)] : forms[4 + (forms[7]===v ? 1 : 0)] + " ਹੈ";
   return {id:eventId(index),active,passive,tail,gap,agreement,focus,note,object,agent,finite,
-    gapChoices:[tail,ending(gender^1),ending(gender^2),ending(gender,otherTense)],
+    // Hold tense fixed so all four choices test agreement.
+    gapChoices:[tail,ending(gender^1),ending(gender^2),ending(gender^3)],
     toPassive:[passive, sentence(true,ending(gender^1)),sentence(true,ending(gender,otherTense)),
       sentence(true,tail,mode!=="negative")],
     toActive:[active,sentence(false,alternative),sentence(false,finite,mode!=="negative"),

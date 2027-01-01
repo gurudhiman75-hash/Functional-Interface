@@ -73,7 +73,7 @@ export const cp024=modes.map(([id,name,level])=>{
     }
     if(id==="DAY"){
       const target=kind===0?"ਕੰਮ ਕਿਸ ਦਿਨ ਹੋਇਆ?":kind===1?"ਸਵਾਲ ਕਿਸ ਦਿਨ ਦੇ ਕੰਮ ਬਾਰੇ ਹੈ?":kind===2?"ਬੇਨਤੀ ਅਨੁਸਾਰ ਕੰਮ ਕਿਹੜੇ ਦਿਨ ਕਰਨਾ ਹੈ?":"ਰੋਕ ਅਨੁਸਾਰ ਕਿਹੜੇ ਦਿਨ ਇਹ ਕੰਮ ਨਹੀਂ ਕਰਨਾ?";
-      return item(context+quote+"\n"+target,[when(offset),when(otherOffset),when(-2),when(2)],timing+" "+reason);
+      return item(context+quote+"\n"+target,[when(offset),when(otherOffset),when(past?1:-1),when(past?-2:2)],timing+" "+reason);
     }
     // Cross two contrasts at a time so no detail singles out the key by
     // appearing in three choices. Keep one-error variants for diagnosis.
