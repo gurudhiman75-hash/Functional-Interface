@@ -83,6 +83,8 @@ function RevisionPdf({ pack, language }: { pack: CurrentAffairsPrint; language: 
   const recap = monthly ? monthlyRecap(groups.map(([, group]) => group.items)) : entries.filter(({ story }) => publishedTakeaway(story)).slice(0, 12);
   return <Document author="ExamTree" title={`${copy[pack.kind]} · ${dateLabel(pack.period, language, monthly)}`} language={language}>
     <Page size="A4" style={s.page}>
+      {/* A dynamic Text footer is repeatedly measured during wrapping and can overflow on long editions. */}
+      <Text fixed style={s.footer}>ExamTree</Text>
       <View style={s.mast} wrap={false}>
         <View style={s.mastTop}><View style={s.brand}><Logo /><Text style={s.strong}>ExamTree</Text></View><T value={text[pack.kind]} style={s.strong} /></View>
         <T value={copy[pack.kind]} headline style={s.title} />
@@ -163,7 +165,6 @@ function RevisionPdf({ pack, language }: { pack: CurrentAffairsPrint; language: 
           <Text style={s.storyText}><Text style={s.strong}>{textRuns(`${PDF_OPTIONS[q.answer]}. ${q.options[q.answer]}`)}</Text>{q.explanation ? textRuns(` · ${q.explanation}`) : null}</Text>
         </View>)}
       </View>}
-      <Text fixed style={s.footer} render={({ pageNumber, totalPages }) => `ExamTree  ·  ${pageNumber} / ${totalPages}`} />
     </Page>
   </Document>;
 }

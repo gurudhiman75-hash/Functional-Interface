@@ -7,12 +7,17 @@ const lang = {
   pa: { suffix: "-PA", save: "PDF ਡਾਊਨਲੋਡ ਕਰੋ", find: "ਅੰਕ ਲੱਭੋ", daily: "ਰੋਜ਼ਾਨਾ ਨਮੂਨਾ ਖ਼ਬਰ", older: "ਪੁਰਾਣੇ ਅੰਕ ਦੀ ਨਮੂਨਾ ਖ਼ਬਰ", dailyQ: "ਚੁਣੇ ਗਏ ਦਿਨ ਦਾ ਸਵਾਲ?", monthlyQ: "ਚੁਣੇ ਗਏ ਮਹੀਨੇ ਦਾ ਸਵਾਲ?", answer: "ਉੱਤਰ", revision: "ਕੀ ਯਾਦ ਰੱਖਣਾ ਹੈ", recap: "ਪ੍ਰਕਾਸ਼ਿਤ ਦੁਹਰਾਈ ਨੋਟ।", key: "ਸਹੀ ਉੱਤਰ", explanation: "ਪ੍ਰਕਾਸ਼ਿਤ ਉੱਤਰ ਦੀ ਵਿਆਖਿਆ।" },
 } as const;
 
-async function mockContent(page: Page, language: keyof typeof lang, includeQuiz = true) {
+async function mockContent(page: Page, language: keyof typeof lang, includeQuiz = true, extraStories = 0) {
   const labels = lang[language];
   const resource = { id: "fixture", publicCode: `CA-QUICK-20261216${labels.suffix}`, category: "current_affairs", languageCode: language, format: "article" };
   const quizResource = { ...resource, id: "quiz-fixture", publicCode: resource.publicCode + "-QUIZ" };
   const quiz = (question: string) => `**1.** ${question}\n\n- (A) 100\n- (B) ${labels.key}\n- (C) 300\n- (D) 400\n\n**${labels.answer}:** (B) ${labels.explanation}`;
   const story = (headline: string, picture = false) => `## ${headline}\n\n₹500 crore sample.\n\n${picture ? "![Routine photo](https://example.com/photo.jpg)\n\n" : ""}- Additional published context.\n\n> **${labels.revision}:** ${labels.recap}\n\n**Study tags:** [Economy](topic:economy_banking)`;
+  const longEdition = Array.from({ length: extraStories }, (_, i) => {
+    const paragraph = "ਇਹ ਲੰਮੇ ਅੰਕ ਦੀ ਜਾਂਚ ਲਈ ਛਪਿਆ ਵੇਰਵਾ ਹੈ। ਇਸ ਵਿੱਚ ਪਿਛੋਕੜ ਅਤੇ ਪ੍ਰੀਖਿਆ ਲਈ ਜ਼ਰੂਰੀ ਜਾਣਕਾਰੀ ਸ਼ਾਮਲ ਹੈ।";
+    const facts = Array.from({ length: 6 }, (_, j) => `- ${i + 1}.${j + 1} ${paragraph} ${paragraph}`).join("\n");
+    return story(`${labels.daily} ${i + 1}`) + "\n\n" + facts;
+  }).join("\n\n---\n\n");
   await page.addInitScript(() => { window.print = () => { document.body.dataset.calledPrint = "true"; }; });
   await page.route("https://example.com/photo.jpg", (route) => route.abort());
   await page.route(/\/api\/learning-resources(?:[/?]|$)/, (route) => {
@@ -26,7 +31,7 @@ async function mockContent(page: Page, language: keyof typeof lang, includeQuiz 
     }
     if (url.pathname.endsWith("/quiz-fixture")) return route.fulfill({ json: { resource: { ...quizResource, bodyMarkdown: quiz(labels.dailyQ) } } });
     if (url.pathname.endsWith("/fixture")) return route.fulfill({ json: { resource: { ...resource,
-      bodyMarkdown: story(labels.daily, true) + "\n\n[Source: Example](https://example.com)\n\n---\n\n## Second daily headline\n\nSecond published fixture.",
+      bodyMarkdown: story(labels.daily, true) + "\n\n[Source: Example](https://example.com)\n\n---\n\n## Second daily headline\n\nSecond published fixture." + (longEdition ? "\n\n---\n\n" + longEdition : ""),
     } } });
     return route.fulfill({ json: { resources: includeQuiz ? [resource, quizResource] : [resource] } });
   });
@@ -42,6 +47,7 @@ async function savePdf(page: Page, click: () => Promise<void>, filename: string,
   expect(bytes.includes(Buffer.from("/Subtype /Image"))).toBe(false);
   await expect(page.locator("body")).not.toHaveAttribute("data-called-print", "true");
   if (process.env.CA_PDF_SAMPLE_DIR) await download.saveAs(`${process.env.CA_PDF_SAMPLE_DIR}/${sample}`);
+  return bytes;
 }
 
 for (const locale of ["en", "hi", "pa"] as const) {
@@ -73,4 +79,13 @@ test("can download a day without a published quiz", async ({ page }) => {
   await mockContent(page, "en", false);
   await page.goto("/daily-reader.html?date=2026-12-16");
   await savePdf(page, () => page.getByRole("button", { name: "Daily PDF", exact: true }).click(), "ExamTree-Current-Affairs-daily-2026-12-16-en.pdf", "ExamTree-no-quiz-sample.pdf");
+});
+
+test("downloads a long Punjabi edition across many PDF pages", async ({ page }) => {
+  await mockContent(page, "pa", false, 32);
+  await page.goto("/daily-reader.html?lang=pa&date=2026-12-16");
+  await expect(page.getByText(`${lang.pa.daily} 32`, { exact: true }).first()).toBeVisible();
+  const bytes = await savePdf(page, () => page.getByRole("button", { name: "Daily PDF", exact: true }).click(),
+    "ExamTree-Current-Affairs-daily-2026-12-16-pa.pdf", "ExamTree-long-punjabi-sample.pdf");
+  expect(bytes.toString("latin1").match(/\/Type \/Page\b/g)?.length ?? 0).toBeGreaterThanOrEqual(10);
 });
