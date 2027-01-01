@@ -1,3 +1,4 @@
+import { related, relevance } from "../../../../core/related";
 import { nounRows, pronounRows, agreementRows, objectRows } from "./CP003-contexts";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
@@ -50,7 +51,7 @@ function assemble(input: { seed: number; difficulty: PunjabiDifficulty; familyId
   const correct = norm(input.correctAnswer);
   const distractors = [...new Set(input.distractors.map(norm))].filter((x) => x && x !== correct);
   if (distractors.length < 3) throw new Error(`CP003 ${input.familyId}: fewer than three distinct distractors`);
-  const selected = rng.pickDistinct(distractors, 3);
+  const selected = related(correct, input.stem, rng.shuffle(distractors));
   // Balance consecutive source ranks without fixing a target to a letter across cycles.
   const block = Math.floor((input.seed - 1) / 4);
   const positions = createRng(`CP003:positions:${input.familyId}:${block}`).shuffle([0, 1, 2, 3]);
@@ -186,7 +187,13 @@ export function generateCP003F03(seed: number, difficulty: PunjabiDifficulty): P
 export function generateCP003F04(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP003 F04 supports Medium only");
   const t = CP003_NOUN_AUTHORITIES[ordinal(seed, 225)]!;
-  const others = NOUN_CATEGORIES.filter((x) => x !== t.category).map((c, i) => nounsByCategory.get(c)![ordinal(seed + i * 11, 45)]!.word);
+  const score = relevance(t.word, "");
+  const rng = createRng("CP003:membership:" + seed);
+  const others = NOUN_CATEGORIES.filter(c => c !== t.category).map(c => {
+    const candidates = rng.shuffle(nounsByCategory.get(c)!).map(x => x.word);
+    return candidates.map(word => ({word, weight:score(word)}))
+      .sort((a,b) => b.weight-a.weight)[0]!.word;
+  });
   return assemble({ seed, difficulty, familyId: "F04", subtype: "NOUN_CATEGORY_MEMBERSHIP", stem: `ਹੇਠਾਂ ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ${t.categoryNamePa} ਹੈ?`, correctAnswer: t.word, distractors: others, explanation: nounNote(t), authorityIds: [t.id] });
 }
 export function generateCP003F05(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {

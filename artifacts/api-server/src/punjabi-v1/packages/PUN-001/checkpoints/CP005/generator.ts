@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty, PunjabiGeneratedQuestion, PunjabiQuestionFamilyDefinition } from "../../../../core/types";
@@ -11,7 +12,10 @@ function mark(sentence: string, target: string): string { return sentence.replac
 
 type Modifier = (typeof CP005_ADJECTIVES)[number] | (typeof CP005_ADVERBS)[number];
 function sentenceChoices(row: Modifier) {
-  return unique(row.sentence.replace(row.target," ").replace(/[।?,!]/gu," ").split(/\s+/u));
+  const sentence = " " + row.sentence.replace(/[।?,!]/gu," ") + " ";
+  const target = " " + row.target + " ";
+  if (!sentence.includes(target)) throw Error("Modifier must be a complete span of the sentence");
+  return unique(sentence.replace(target," ").split(/\s+/u));
 }
 
 function assemble(input: { seed:number; difficulty:PunjabiDifficulty; familyId:string; subtype:string; stem:string; correctAnswer:string; distractors:readonly string[]; explanation:string; authorityIds:readonly string[] }): PunjabiGeneratedQuestion {
@@ -19,7 +23,7 @@ function assemble(input: { seed:number; difficulty:PunjabiDifficulty; familyId:s
   const correct = norm(input.correctAnswer);
   const distractors = unique(input.distractors).filter((x) => x !== correct);
   if (distractors.length < 3) throw new Error(`CP005 ${input.familyId}: fewer than three distractors`);
-  const selected = rng.pickDistinct(distractors, 3);
+  const selected = related(correct, input.stem, rng.shuffle(distractors));
   const options = rng.shuffle([correct, ...selected]);
   const semanticParts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
   const fingerprint = `CP005-${semanticHash(semanticParts)}${semanticHash(["SECONDARY",...semanticParts].reverse())}`;

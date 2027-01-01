@@ -1,3 +1,4 @@
+import {theorySets} from "./theory";
 import {links} from "./applications";
 import {extend} from "./contexts";
 import {separateInstruction} from "../presentation";
@@ -30,7 +31,7 @@ const spelling:PracticeSet={
   }),
 };
 
-export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets,...verbSets,...relationSets,...affixSets,...formSets].map(extend);
+export const practiceSets:readonly PracticeSet[]=[spelling,...theorySets,...authoredSets,...modifierSets,...verbSets,...relationSets,...affixSets,...formSets].map(extend);
 export const extraCapacity=practiceSets.reduce((n,s)=>n+s.rows.length,0);
 export const practiceSourceStatus="REVIEW_PENDING" as const;
 

@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { situations } from "./situations";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
@@ -72,7 +73,7 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  const correct=norm(input.correctAnswer);
  const ds=uniq(input.distractors).filter(x=>x!==correct);
  if(ds.length<3)throw new Error(`CP011 ${input.familyId}: fewer than three distractors`);
- const selected=rng.pickDistinct(ds,3);
+ const selected=related(correct, input.stem, rng.shuffle(ds));
  const options=rng.shuffle([correct,...selected]);
  const semanticParts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
  const fingerprint=`CP011-${semanticHash(semanticParts)}${semanticHash(["SECONDARY",...semanticParts].reverse())}`;

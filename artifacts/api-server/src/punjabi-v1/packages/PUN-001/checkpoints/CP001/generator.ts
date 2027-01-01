@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { practiceWords } from "./practice-words";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
@@ -73,7 +74,7 @@ function assemble(input: {
   const correct = norm(input.correctAnswer);
   const distractors = [...new Set(input.distractors.map(norm))].filter((x) => x && x !== correct);
   if (distractors.length < 3) throw new Error(`CP001 ${input.familyId}: fewer than three distinct distractors`);
-  const selected = rng.pickDistinct(distractors, 3);
+  const selected = related(correct, input.stem, rng.shuffle(distractors));
   // Balance each complete group of four seeds without a fixed answer cycle.
   const block = Math.floor((input.seed - 1) / 4);
   const slots = createRng(input.familyId + ":slots:" + block).shuffle([0,1,2,3]);

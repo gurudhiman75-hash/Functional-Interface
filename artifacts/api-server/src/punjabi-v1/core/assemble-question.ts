@@ -1,3 +1,4 @@
+import { related } from "./related";
 import { createRng } from "./deterministic-rng";
 import { semanticHash } from "./semantic-hash";
 import type { PunjabiDifficulty, PunjabiGeneratedQuestion } from "./types";
@@ -36,7 +37,7 @@ export function assembleQuestion(cp: string, revision: string, draft: QuestionDr
   const correct = norm(draft.correctAnswer);
   const pool = [...new Set(draft.distractors.map(norm))].filter((x) => x && x !== correct);
   if (pool.length < 3) throw new Error(`${cp} ${draft.familyId}: fewer than three distractors`);
-  const selected = rng.pickDistinct(pool, 3);
+  const selected = related(correct, draft.stem, rng.shuffle(pool));
   const options = rng.shuffle([correct, ...selected]);
   const stem = norm(draft.stem);
   const parts = [draft.familyId, draft.subtype, draft.difficulty, stem, correct,

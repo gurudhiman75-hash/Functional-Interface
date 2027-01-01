@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty,PunjabiGeneratedQuestion } from "../../../../core/types";
@@ -23,7 +24,7 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  const correct=norm(input.correctAnswer);
  const ds=uniq(input.distractors).filter(x=>x!==correct);
  if(ds.length<3)throw new Error(`CP014 ${input.familyId}: fewer than three unique distractors`);
- const selected=rng.pickDistinct(ds,3);
+ const selected=related(correct, input.stem, rng.shuffle(ds));
  const options=rng.shuffle([correct,...selected]);
  const fingerprint=`CP014-${semanticHash([input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")])}`;
  return {
