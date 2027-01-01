@@ -39,7 +39,7 @@ function build(i:number):PracticeRow[] {
  add("“"+sentence+"”\nਇਸ ਵਾਕ ਵਿੱਚ "+topic+" ਵਜੋਂ ਵਰਤੇ ਗਏ ਸ਼ਬਦਾਂ ਦੀ ਗਿਣਤੀ ਕਿੰਨੀ ਹੈ?",numbers(found.split(",").length),explain);
  add("“"+sentence+"”\nਇਸ ਵਾਕ ਵਿੱਚ "+clue+" ਕਿਹੜਾ ਹੈ?",[key,a,c,d],"‘"+key+"’ "+clue+" ਹੈ।");
  const truth=i%2===0, second=i<2;
- add("੧. "+pair(1,truth?u:v)+" "+topic+"।\n੨. "+pair(2,second?v:w)+" "+topic+"।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+ add("1. "+pair(1,truth?u:v)+" "+topic+"।\n2. "+pair(2,second?v:w)+" "+topic+"।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
    (():[string,string,string,string]=>{
      const answers=["ਕੋਈ ਵੀ ਨਹੀਂ","ਕੇਵਲ ਪਹਿਲਾ","ਕੇਵਲ ਦੂਜਾ","ਦੋਵੇਂ"];
      const [right]=answers.splice(Number(truth)+2*Number(second),1);
