@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { spellingContexts } from "../expansion/spelling";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
@@ -66,7 +67,7 @@ function assemble(input: {
   const correct = norm(input.correctAnswer);
   const distractors = [...new Set(input.distractors.map(norm))].filter((x) => x && x !== correct);
   if (distractors.length < 3) throw new Error(`CP002 ${input.familyId}: fewer than three valid distractors`);
-  const selectedDistractors = rng.pickDistinct(distractors, 3);
+  const selectedDistractors = related(correct, input.stem, rng.shuffle(distractors));
   const cycle = Math.floor((input.seed-1)/4);
   const slot = createRng(`CP002:${input.familyId}:${cycle}`).shuffle([0,1,2,3])[ordinal(input.seed,4)]!;
   const options = rng.shuffle(selectedDistractors);

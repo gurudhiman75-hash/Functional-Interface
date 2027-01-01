@@ -1,3 +1,4 @@
+import { related, relevance } from "../../../../core/related";
 import {cases} from "./application";
 import {examples} from "./examples";
 import { createRng } from "../../../../core/deterministic-rng";
@@ -17,7 +18,6 @@ function distinct(a:CP010Authority,b:CP010Authority){
  return a.id!==b.id && !overlaps.some(pair=>pair.includes(a.wordPa)&&pair.includes(b.wordPa));
 }
 function peers(a:CP010Authority){return cp010ItemsInDomain(a.domain).filter(x=>distinct(x,a));}
-function crossDomain(a:CP010Authority){return CP010_AUTHORITIES.filter(x=>x.domain!==a.domain&&distinct(x,a));}
 
 const ORDERED_DOMAIN_PAIRS:{first:CP010Authority;second:CP010Authority}[]=[];
 for(const domain of CP010_DOMAINS){
@@ -36,7 +36,7 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  const correct=norm(input.correctAnswer);
  const ds=uniq(input.distractors).filter(x=>x!==correct);
  if(ds.length<3)throw new Error(`CP010 ${input.familyId}: fewer than three distractors`);
- const selected=rng.pickDistinct(ds,3);
+ const selected=related(correct, input.stem, rng.shuffle(ds));
  const options=rng.shuffle([correct,...selected]);
  const parts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
  const extra=["F05","F06","F07"].includes(input.familyId)?semanticHash(["SECONDARY",...parts].reverse()):"";
@@ -44,8 +44,14 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  return {id:`PUN-001-CP010-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP010",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.0.0-retrofit-exhaustive",fingerprint,lifecycle:"REVIEW_ONLY"}};
 }
 
-function easyWordDistractors(a:CP010Authority,seed:number){return createRng(`CP010:EW:${seed}`).pickDistinct(crossDomain(a),3).map(x=>x.wordPa);}
-function easyPhraseDistractors(a:CP010Authority,seed:number){return createRng(`CP010:EP:${seed}`).pickDistinct(crossDomain(a),3).map(x=>x.phrasePa);}
+function closePeers(a:CP010Authority,seed:number){
+ const score=relevance(a.wordPa+" "+a.phrasePa,a.phrasePa);
+ return createRng("CP010:peer:"+seed).shuffle(peers(a))
+   .map(x=>({x,weight:score(x.wordPa+" "+x.phrasePa)}))
+   .sort((u,v)=>v.weight-u.weight).slice(0,3).map(v=>v.x);
+}
+function easyWordDistractors(a:CP010Authority,seed:number){return closePeers(a,seed).map(x=>x.wordPa);}
+function easyPhraseDistractors(a:CP010Authority,seed:number){return closePeers(a,seed).map(x=>x.phrasePa);}
 function mapping(a:CP010Authority,b:CP010Authority=a){return `${a.phrasePa} — ${b.wordPa}`;}
 
 function meaning(a:CP010Authority){
@@ -79,7 +85,7 @@ export function generateCP010F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F05");
  const i=ord(seed,ORDERED_DOMAIN_PAIRS.length),{first:target,second:wrong}=ORDERED_DOMAIN_PAIRS[i]!;
  const otherPeers=peers(target).filter(x=>x.id!==wrong.id);
- const valid=createRng(`CP010:contrast:${i}`).pickDistinct(otherPeers.length>=3?otherPeers:[...otherPeers,crossDomain(target)[0]!],3);
+ const valid=createRng(`CP010:contrast:${i}`).pickDistinct(otherPeers.length>=3?otherPeers:[...otherPeers,wrong],3);
  return assemble({seed,difficulty,familyId:"F05",subtype:"INCORRECT_MAPPING",stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕੰਸ਼–ਸ਼ਬਦ ਮੇਲ ਗ਼ਲਤ ਹੈ?", "ਕਿਹੜੇ ਵਾਕੰਸ਼ ਨਾਲ ਗ਼ਲਤ ਸ਼ਬਦ ਲਿਖਿਆ ਹੈ?", "ਵਾਕੰਸ਼ ਦਾ ਭਾਵ ਵੇਖ ਕੇ ਗ਼ਲਤ ਜੋੜਾ ਚੁਣੋ।"],i),correctAnswer:mapping(target,wrong),distractors:valid.map(x=>mapping(x)),explanation:`‘${target.phrasePa}’ ਲਈ ‘${target.wordPa}’ ਵਰਤਦੇ ਹਾਂ। ‘${wrong.wordPa}’ ਦਾ ਅਰਥ ਹੈ ‘${wrong.phrasePa}’।`,authorityIds:[target.id,wrong.id,...valid.map(x=>x.id)]});
 }
 

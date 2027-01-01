@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty, PunjabiGeneratedQuestion, PunjabiQuestionFamilyDefinition } from "../../../../core/types";
@@ -10,7 +11,7 @@ function uniq(v:readonly string[]){return [...new Set(v.map(norm).filter(Boolean
 function pickVariant(v:readonly string[],s:number){return v[ord(s+1,v.length)]!;}
 function requireDiff(actual:PunjabiDifficulty,allowed:readonly PunjabiDifficulty[],id:string){if(!allowed.includes(actual))throw new Error(`CP006 ${id} does not support ${actual}`);}
 function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:string;subtype:string;identityStem?:string;stem:string;correctAnswer:string;distractors:readonly string[];explanation:string;authorityIds:readonly string[]}):PunjabiGeneratedQuestion{
- const rng=createRng(`CP006:${input.familyId}:${input.seed}`);const correct=norm(input.correctAnswer);const ds=uniq(input.distractors).filter(x=>x!==correct);if(ds.length<3)throw new Error(`CP006 ${input.familyId}: fewer than three distractors`);const selected=rng.pickDistinct(ds,3);const options=rng.shuffle([correct,...selected]);// Keep previously saved IDs for edits that only clarify wording or inflection.
+ const rng=createRng(`CP006:${input.familyId}:${input.seed}`);const correct=norm(input.correctAnswer);const ds=uniq(input.distractors).filter(x=>x!==correct);if(ds.length<3)throw new Error(`CP006 ${input.familyId}: fewer than three distractors`);const selected=related(correct, input.stem, rng.shuffle(ds));const options=rng.shuffle([correct,...selected]);// Keep previously saved IDs for edits that only clarify wording or inflection.
  const identityChoices=selected.map(v=>input.authorityIds[0]==="VERB-R097" && v==="ਡਾਕੀਏ" ? "ਡਾਕੀਆ" : v);
  const semanticParts=[input.familyId,input.subtype,input.difficulty,norm(input.identityStem ?? input.stem),correct,identityChoices.sort().join("|"),[...input.authorityIds].sort().join(",")];const fingerprint=`CP006-${semanticHash(semanticParts)}${semanticHash(["SECONDARY",...semanticParts].reverse())}`;return{id:`PUN-001-CP006-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP006",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.1.0-verb-review",fingerprint,lifecycle:"REVIEW_ONLY"}};
 }

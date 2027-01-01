@@ -653,7 +653,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
         }
         if (!found) throw Object.assign(new Error("No unused CP007 questions remain for this selection."), {statusCode:409});
-      } else if (finiteSelectors.has(selector) || (selection.familyId && (selector==="PUN-001-CP005-F22" || selector==="PUN-001-CP004-F11" || selector==="PUN-001-CP004-F12" || (cp.cpId==="PUN-001-CP005" && !!limit && !!used)))) {
+      } else if (finiteSelectors.has(selector) || (selection.familyId && (selector==="PUN-001-CP005-F91" || selector==="PUN-001-CP005-F92" || selector==="PUN-001-CP005-F22" || selector==="PUN-001-CP004-F11" || selector==="PUN-001-CP004-F12" || (cp.cpId==="PUN-001-CP005" && !!limit && !!used)))) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));

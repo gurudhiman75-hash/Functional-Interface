@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import { carriedReferences, rootReferences } from "./replay";
 import { senses } from "./meaning";
 import { createRng } from "../../../../core/deterministic-rng";
@@ -18,7 +19,7 @@ function affixById(id:string){const a=CP008_AFFIX_AUTHORITIES.find(x=>x.id===id)
 function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:string;subtype:string;stem:string;correctAnswer:string;distractors:readonly string[];explanation:string;authorityIds:readonly string[]}):PunjabiGeneratedQuestion{
  const rng=createRng(`CP008-RETROFIT:${input.familyId}:${input.seed}`);const correct=norm(input.correctAnswer);const ds=uniq(input.distractors).filter(x=>x!==correct);
  if(ds.length<3)throw new Error(`CP008 ${input.familyId}: fewer than three distractors`);
- const selected=rng.pickDistinct(ds,3),options=rng.shuffle([correct,...selected]);
+ const selected=related(correct, input.stem, rng.shuffle(ds)),options=rng.shuffle([correct,...selected]);
  // Only the historical identity uses the former distractor labels.
  const identityOptions=["F01","F02","F07"].includes(input.familyId)
   ? selected.map(x=>x.split(" — ").map(part=>part==="ਪੜ"?"ਹਰ":part==="ਆਵਟ"?"ਵਟ":part).join(" — "))

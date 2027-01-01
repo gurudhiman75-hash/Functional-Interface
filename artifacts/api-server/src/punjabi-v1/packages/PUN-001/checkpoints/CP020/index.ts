@@ -1,3 +1,4 @@
+import { related } from "../../../../core/related";
 import type { PunjabiQuestionFamilyDefinition } from "../../../../core/types";
 import { semanticHash } from "../../../../core/semantic-hash";
 import { createRng } from "../../../../core/deterministic-rng";
@@ -27,7 +28,7 @@ export const CP020_FAMILIES = exercises.map(({ rows, name, difficulty }, index) 
       const i = (seed - 1) % rows.length;
       const { stem, choices, explanation, sources } = rows[i]!;
       const correctIndex = positions[i]!;
-      const options = createRng(cpId + familyId + i).shuffle(choices.slice(1));
+      const options = createRng(cpId + familyId + i).shuffle(related(choices[0]!, stem, choices.slice(1)));
       options.splice(correctIndex, 0, choices[0]!);
       const fingerprint = semanticHash([cpId, familyId, stem, choices[0]!]);
       return {
