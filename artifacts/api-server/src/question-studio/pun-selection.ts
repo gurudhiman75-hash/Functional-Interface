@@ -19,7 +19,8 @@ export function punKey(stem: unknown, options: unknown, providerId?: unknown, co
     let task: string | string[] = prompt;
     if (cp3 === "F01") task = prompt.match(/‘([^’]+)’ ਕਿਸ ਕਿਸਮ/u)?.[1] ?? prompt;
     if (["F04", "F06", "F09"].includes(cp3)) task = answer || prompt;
-    if (cp3 === "F05" && Array.isArray(options)) task = options.map(clean).sort();
+    // These prompts repeat; the offered choices are the question.
+    if (["F05", "F25", "F27"].includes(cp3) && Array.isArray(options)) task = options.map(clean).sort();
     if (cp3 === "F10") {
       const sentences = String(stem).split("\n").filter(line => /^[12]\. /.test(line));
       if (sentences.length === 2) task = sentences.map(line => clean(line.slice(3))).sort();

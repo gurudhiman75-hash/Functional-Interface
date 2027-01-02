@@ -5,7 +5,7 @@ import { punKey, checkPunBatch } from "../../../../../question-studio/pun-select
 
 const limits: Record<string, number> = getCP003BreadthReport().capacities;
 const families = [...CP003_FAMILIES, ...addedFamilies("CP003")];
-assert.equal(families.length, 31);
+assert.equal(families.length, 32);
 let count = 0;
 for (const family of families) {
   const id = family.familyId;

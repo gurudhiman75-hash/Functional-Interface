@@ -74,6 +74,6 @@ Checkpoint approval is inherited from owner-approved chapter integration PR #200
 
 Taxonomy was cross-checked against Punjabi University / Punjabipedia grammar material. The forward-port deliberately corrects donor taxonomy where donor categories or examples cross grammatical class boundaries.
 
-## Exam task types (F21–F29)
+## Exam task types (F21–F30)
 
-`practice-sets.ts` adds 441 review-only questions: forming abstract nouns (F21), collective nouns (F22), finding a noun or pronoun type in a sentence (F23, F24), noun/type matches (F25), replacing a noun (F26), type outliers (F27), pronoun versus pronominal adjective (F28) and form correction (F29). F04, F05, F06 and F09 rotate their wording. Selection history matches them by answer or options, so new wording does not reopen a used question. The sentences are original and need a Punjabi reader's review.
+`practice-sets.ts` adds 490 review-only questions: forming abstract nouns (F21), collective nouns (F22), finding a noun or pronoun type in a sentence (F23, F24), noun/type matches (F25), replacing a noun (F26), type outliers (F27), pronoun versus pronominal adjective (F28), form correction (F29) and short theory questions (F30). F04, F05, F06 and F09 rotate their wording. Selection history matches them by answer or options, so new wording does not reopen a used question. The sentences are original and need a Punjabi reader's review.
