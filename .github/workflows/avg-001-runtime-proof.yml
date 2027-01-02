@@ -97,20 +97,18 @@ jobs:
           test -s artifacts/api-server/src/quant-v4/topics/Arithmetic/subtopics/Average/AVG-001/avg-001-human-review-en.csv
 
       - name: Upload diagnostics
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         continue-on-error: true
         uses: actions/upload-artifact@v4
-        if: github.event_name != 'pull_request'
         with:
           name: avg-001-freeze-diagnostics
           path: avg-freeze-diagnostics.log
           if-no-files-found: warn
           retention-days: 7
       - name: Upload approved English review CSVs
-        if: success()
+        if: ${{ success() && github.event_name != 'pull_request' }}
         continue-on-error: true
         uses: actions/upload-artifact@v4
-        if: github.event_name != 'pull_request'
         with:
           name: avg-001-approved-english-review
           path: |

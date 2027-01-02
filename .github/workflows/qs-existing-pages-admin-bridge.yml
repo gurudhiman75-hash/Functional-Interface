@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [New-main]
     paths:
-      - 'functions/api/[[path]].js'
+      - 'functions/api/*.js'
       - 'tests/qs-existing-pages-admin-bridge.test.mjs'
       - 'scripts/build-cloudflare-pages.sh'
   workflow_dispatch:
