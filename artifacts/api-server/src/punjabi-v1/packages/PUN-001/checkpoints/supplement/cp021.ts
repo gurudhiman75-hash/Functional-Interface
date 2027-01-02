@@ -1,6 +1,7 @@
 import { createRng } from "../../../../core/deterministic-rng";
 import { relevance } from "../../../../core/related";
 import { data } from "./cp021-data";
+import { wrongSandhiSplits } from "./sandhi-splits";
 import type { PunjabiDifficulty } from "../../../../core/types";
 
 const kind = (i: number) => {
@@ -98,7 +99,7 @@ function build(skill: number, i: number, n: number) {
   if (skill === 3) {
     const peers = near(i,skill);
     return row(quote(w) + (sandhi ? " ਦਾ ਸਹੀ ਸੰਧੀ-ਵਿਛੇਦ ਚੁਣੋ।" : " ਦਾ ਢੁੱਕਵਾਂ ਵਿਸਥਾਰ ਕਿਹੜਾ ਹੈ?"),
-      [c,...peers.map(cue)], [i,...peers], sandhi ? quote(w)+" ਦਾ ਵਿਛੇਦ "+quote(c)+" ਹੈ। "+ruleText(i)+"।" : quote(w)+" ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਲਿਖੀਏ ਤਾਂ ਭਾਵ ਹੈ "+quote(c)+"।");
+      [c,...(sandhi ? wrongSandhiSplits(w) : peers.map(cue))], sandhi ? [i] : [i,...peers], sandhi ? quote(w)+" ਦਾ ਵਿਛੇਦ "+quote(c)+" ਹੈ। "+ruleText(i)+"।" : quote(w)+" ਨੂੰ ਖੋਲ੍ਹ ਕੇ ਲਿਖੀਏ ਤਾਂ ਭਾਵ ਹੈ "+quote(c)+"।");
   }
   if (skill === 4 && sandhi) {
     const correct = ruleText(i);
@@ -123,10 +124,12 @@ function build(skill: number, i: number, n: number) {
   const j = at(17);
   const verdictIndex = createRng("claims-" + Math.floor(n/4)).shuffle([0,1,2,3])[n%4]!;
   const x = verdictIndex < 2 ? i : at(1), y = verdictIndex%2 === 0 ? j : at(18);
-  const claim = (a: number,b: number) => quote(word(a)) + (sandhi ? " ਦਾ ਸੰਧੀ-ਵਿਛੇਦ " : " ਦਾ ਅਰਥ ") + quote(cue(b)) + " ਹੈ।";
+  // A false sandhi claim splits the same word wrongly.
+  const shown = (a: number,b: number) => a !== b && sandhi ? wrongSandhiSplits(word(a))[n%3]! : cue(b);
+  const claim = (a: number,b: number) => quote(word(a)) + (sandhi ? " ਦਾ ਸੰਧੀ-ਵਿਛੇਦ " : " ਦਾ ਅਰਥ ") + quote(shown(a,b)) + " ਹੈ।";
   const verdict = verdicts[verdictIndex]!;
   return row("1. " + claim(i,x) + "\n2. " + claim(j,y) + "\nਕਿਹੜਾ ਨਿਰਣਾ ਸਹੀ ਹੈ?",
-    [verdict,...verdicts.filter((s)=>s!==verdict)], [...new Set([i,j,x,y])],
+    [verdict,...verdicts.filter((s)=>s!==verdict)], [...new Set(sandhi ? [i,j] : [i,j,x,y])],
     "1. " + explain(i) + "\n2. " + explain(j) + "\nਨਿਰਣਾ — " + verdict + "।");
 }
 
