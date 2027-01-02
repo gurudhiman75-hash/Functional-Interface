@@ -6,6 +6,7 @@ import {formSets} from "./grammar-forms";
 import {affixSets} from "../CP008/application";
 import {verbSets} from "../CP006/application";
 import {nounPronounSets} from "../CP003/practice-sets";
+import {wordMeaningSets} from "../CP009/practice-sets";
 import {modifierSets} from "../CP005/application";
 import {createRng} from "../../../../core/deterministic-rng";
 import {semanticHash} from "../../../../core/semantic-hash";
@@ -32,7 +33,7 @@ const spelling:PracticeSet={
   }),
 };
 
-export const practiceSets:readonly PracticeSet[]=[spelling,...theorySets,...authoredSets,...nounPronounSets,...modifierSets,...verbSets,...relationSets,...affixSets,...formSets].map(extend);
+export const practiceSets:readonly PracticeSet[]=[spelling,...theorySets,...authoredSets,...nounPronounSets,...modifierSets,...verbSets,...relationSets,...affixSets,...formSets,...wordMeaningSets].map(extend);
 export const extraCapacity=practiceSets.reduce((n,s)=>n+s.rows.length,0);
 export const practiceSourceStatus="REVIEW_PENDING" as const;
 

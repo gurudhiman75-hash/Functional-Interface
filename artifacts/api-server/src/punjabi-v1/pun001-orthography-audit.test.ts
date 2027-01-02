@@ -125,7 +125,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,555,"All 555 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,557,"All 557 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")

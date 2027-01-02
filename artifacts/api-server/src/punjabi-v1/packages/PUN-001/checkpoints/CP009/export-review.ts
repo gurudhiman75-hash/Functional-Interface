@@ -10,15 +10,15 @@ const reviewFamilies = [...CP009_FAMILIES,...addedFamilies("CP009").map(f=>({
  ...f,semanticCapacity:extraLimits.get(`PUN-001-CP009-${f.familyId}`)!
 }))];
 const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
- Easy:[["F01",14],["F02",13],["F03",13]],
+ Easy:[["F01",8],["F02",8],["F03",8],["F14",8],["F15",8]],
  Medium:[["F04",8],["F05",6],["F06",6],["F09",4],["F10",8],["F11",8]],
  Hard:[["F07",10],["F08",10],["F12",10],["F13",10]],
 };
-const strides:Record<string,number>={F01:29,F02:17,F03:31,F04:1,F05:37,F06:41,F07:997,F08:1999,F09:3,F10:5,F11:5,F12:13,F13:17};
+const strides:Record<string,number>={F01:29,F02:17,F03:31,F04:1,F05:37,F06:41,F07:997,F08:1999,F09:3,F10:5,F11:5,F12:13,F13:17,F14:7,F15:7};
 const out:string[]=[
  "# PUN-001 CP009 Retrofit Review — ਸਮਾਨਾਰਥਕ ਅਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ","",
  "Status: HUMAN REVIEW PENDING","",
- "324 core records cover 98 synonym groups, 110 antonym pairs, 60 cloze contexts and 56 applied relationships. F09 contributes eight shared items.","",
+ "324 core records cover 98 synonym groups, 110 antonym pairs, 60 cloze contexts and 56 applied relationships. F09 contributes eight shared items. F14 and F15 add 55 common antonyms and 55 common synonyms.","",
  "The 378 synonym links include 86 groups eligible for set exercises. See CP009-evidence.tsv for the review status.","",
  "Easy tests direct synonym, direct antonym and relation recognition. Medium samples contextual precision plus deep synonym discrimination. Hard adds matching and error correction to paired decisions. The appendices include all 60 cloze contexts and 56 new relationships.",""
 ];

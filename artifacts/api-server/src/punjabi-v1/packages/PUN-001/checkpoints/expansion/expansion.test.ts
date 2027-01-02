@@ -15,7 +15,7 @@ const task=(set:{cp:string;familyId:string},stem:string,options:readonly string[
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,3242);
+ assert.equal(extraCapacity,3352);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -57,9 +57,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,555);
- assert.equal(m.atomicAuthorityCount,17315);
- assert.equal(m.aggregateSemanticCapacity,7976108508047);
+ assert.equal(m.questionFamilyCount,557);
+ assert.equal(m.atomicAuthorityCount,17425);
+ assert.equal(m.aggregateSemanticCapacity,7976108508157);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
