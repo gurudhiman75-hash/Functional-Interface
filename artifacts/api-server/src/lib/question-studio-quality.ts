@@ -120,3 +120,12 @@ export function analyzeGeneratedQuestionPayload(value: unknown): QuestionStudioQ
     issues,
   };
 }
+
+export const PUN_001_ITEM_REVISION_POLICY = "EDITORIAL_REVISION" as const;
+
+// Older runs stored the generator-only policy. Upgrade just the new version,
+// leaving the source question and its version history intact.
+export function revisionBase(payload: Record<string, unknown>): Record<string, unknown> {
+  if (payload.packageId !== "PUN-001") return payload;
+  return { ...payload, readOnly: false, revisionPolicy: PUN_001_ITEM_REVISION_POLICY };
+}

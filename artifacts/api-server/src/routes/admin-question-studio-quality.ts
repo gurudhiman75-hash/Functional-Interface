@@ -3,7 +3,7 @@ import { Router, type NextFunction, type Request, type Response } from "express"
 
 import { requireAdminPermission } from "../lib/admin-rbac";
 import { sqlClient } from "../lib/db";
-import { analyzeGeneratedQuestionPayload } from "../lib/question-studio-quality";
+import { analyzeGeneratedQuestionPayload, revisionBase } from "../lib/question-studio-quality";
 import { authenticate } from "../middlewares/auth";
 
 const router = Router();
@@ -225,12 +225,12 @@ router.patch(
           };
         }
 
-        const previousPayload = asPayloadRecord(current.payload);
+        const previousPayload = revisionBase(asPayloadRecord(current.payload));
         if (asString(previousPayload.revisionPolicy) === "SOURCE_GENERATOR_ONLY") {
           return { kind: "source_controlled" as const };
         }
 
-        const nextPayload = {
+        const nextPayload: Record<string, unknown> = {
           ...previousPayload,
           text: stem,
           stem,

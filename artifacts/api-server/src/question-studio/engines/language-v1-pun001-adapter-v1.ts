@@ -1,3 +1,4 @@
+import { PUN_001_ITEM_REVISION_POLICY } from "../../lib/question-studio-quality";
 import {withReviewExercises,reviewLimits,reviewCapacity} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion/review";
 import { originBatch, compoundBatch, voiceBatch, meaningBatch, speechBatch, partsBatch, clauseBatch, phraseBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
@@ -38,7 +39,7 @@ export const PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1 = "PUN-001" as const;
 export const PUN_001_QUESTION_STUDIO_RUNTIME_MODE_V1 = "review-only" as const;
 export const PUN_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1 =
   "PUN-001-OWNER-APPROVED-CHAPTER-INTEGRATION-2026-09-20" as const;
-export const PUN_001_REVISION_POLICY_V1 = "SOURCE_GENERATOR_ONLY" as const;
+export const PUN_001_REVISION_POLICY_V1 = PUN_001_ITEM_REVISION_POLICY;
 
 type PunjabiFamily = Readonly<{
   familyId: string;
@@ -751,7 +752,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         questionStudioDiscoverable: true,
         questionStudioGenerationEnabled: true,
         runtimeRegistered: true,
-        readOnly: true,
+        readOnly: false,
         revisionPolicy: PUN_001_REVISION_POLICY_V1,
         permanentQlAllocation: "NOT_ALLOCATED",
         questionBankWritable: lifecycle.questionBankWritable,
