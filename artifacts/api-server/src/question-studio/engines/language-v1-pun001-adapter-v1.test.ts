@@ -1,3 +1,4 @@
+import { revisionBase } from "../../lib/question-studio-quality";
 import { punKey } from "../pun-selection";
 import assert from "node:assert/strict";
 
@@ -81,6 +82,19 @@ const idiomRequest = {
 };
 const idiomMixed = await languageV1QuestionStudioAdapter.generate(idiomRequest);
 assert.equal(idiomMixed.questions.length, 27);
+assert.equal(metadata.revisionPolicy, "EDITORIAL_REVISION");
+const generated = idiomMixed.questions[0]!;
+assert.equal(generated.readOnly, false);
+assert.equal(generated.revisionPolicy, "EDITORIAL_REVISION");
+assert.equal(idiomMixed.generationContext?.revisionPolicy, "EDITORIAL_REVISION");
+const legacy = { ...generated, readOnly: true, revisionPolicy: "SOURCE_GENERATOR_ONLY" };
+assert.deepEqual(revisionBase(legacy), generated);
+assert.equal(legacy.readOnly, true);
+assert.equal(legacy.revisionPolicy, "SOURCE_GENERATOR_ONLY");
+for (const packageId of ["COM-003", "ENG-001", undefined]) {
+  const protectedItem = { ...legacy, packageId };
+  assert.equal(revisionBase(protectedItem).revisionPolicy, "SOURCE_GENERATOR_ONLY");
+}
 assert.equal(new Set(idiomMixed.questions.map(q => q.familyId)).size, 9);
 for (const [id, difficulty, capacity] of [
   ["F01", "Easy", 204], ["F02", "Easy", 204], ["F03", "Medium", 204],
