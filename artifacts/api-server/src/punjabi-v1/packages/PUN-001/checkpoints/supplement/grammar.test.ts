@@ -408,7 +408,7 @@ for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
     const targets = questions.map(q => (q.authorityIds as string[])[0]);
     assert.equal(new Set(targets).size,50,difficulty+" "+i);
   }
-  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?784:difficulty==="Hard"?296:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?3340:difficulty==="Easy"?940:1200) :
+  const capacity = cpId.endsWith("024") && (difficulty==="Mixed"||difficulty==="Medium") ? (difficulty==="Mixed"?1378:466) : cpId.endsWith("026") ? (difficulty==="Mixed"?784:difficulty==="Hard"?296:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?3340:difficulty==="Easy"?940:1200) :
     cpId.endsWith("023") ? (difficulty==="Mixed"?3388:difficulty==="Hard"?1164:1112) :
     difficulty === "Mixed" ? levelSize*3 : levelSize;
   const history: string[] = [];

@@ -15,7 +15,7 @@ const task=(set:{cp:string;familyId:string},stem:string,options:readonly string[
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,3783);
+ assert.equal(extraCapacity,3889);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -57,9 +57,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,571);
- assert.equal(m.atomicAuthorityCount,17856);
- assert.equal(m.aggregateSemanticCapacity,7976108508588);
+ assert.equal(m.questionFamilyCount,578);
+ assert.equal(m.atomicAuthorityCount,17962);
+ assert.equal(m.aggregateSemanticCapacity,7976108508694);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
@@ -72,7 +72,7 @@ for(const set of practiceSets){
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,size*2),seed:"expansion"};
   // CP006–CP014 and CP003 reject over-capacity requests instead of recycling tasks.
-  if (extras.length || ["CP001-F41","CP001-F42","CP004-F13","CP019-F16","CP020-F31","CP020-F32","CP020-F33","CP022-F52","CP004-F11","CP004-F12","CP005-F22","CP005-F91","CP005-F92"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || set.cp==="CP003") {
+  if (extras.length || ["CP001-F41","CP001-F42","CP004-F13","CP004-F14","CP004-F15","CP024-F16","CP019-F16","CP020-F31","CP020-F32","CP020-F33","CP022-F52","CP004-F11","CP004-F12","CP005-F22","CP005-F91","CP005-F92"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || set.cp==="CP003") {
     req.count=Math.min(50,size);
     if(size<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});

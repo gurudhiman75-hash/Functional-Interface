@@ -16,7 +16,7 @@ const practiceAnswers = [
 ];
 const all = new Set<string>();
 const families = [...CP012_FAMILIES, ...addedFamilies("CP012")];
-assert.equal(families.length, 9);
+assert.equal(families.length, 10);
 for (const family of families) {
   const selector = `PUN-001-CP012-${family.familyId}` as const;
   const size = "semanticCapacity" in family ? family.semanticCapacity : extraLimits.get(selector);
@@ -57,7 +57,7 @@ await assert.rejects(router.generate({ ...proverbRequest, count: 1, punExcludedK
 });
 const proverbMixed = await router.generate(proverbRequest);
 assert.equal(proverbMixed.questions.length, 27);
-assert.equal(new Set(proverbMixed.questions.map(q => q.familyId)).size, 9);
+assert.equal(new Set(proverbMixed.questions.map(q => q.familyId)).size, 10);
 for (const [id, difficulty, capacity] of [
   ["F01", "Easy", 156], ["F02", "Easy", 156], ["F03", "Easy", 156],
   ["F04", "Medium", 156], ["F05", "Medium", 156], ["F06", "Medium", 156],

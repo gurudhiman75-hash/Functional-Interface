@@ -1,6 +1,6 @@
 import { packageAvailability } from "../question-studio/availability";
 import type { TransactionSql } from "postgres";
-import { checkPunBatch, punKey } from "../question-studio/pun-selection";
+import { checkPunBatch, punDirectKey } from "../question-studio/pun-selection";
 import { mixtureWindow } from "../question-studio/mixture-coverage";
 import { coverageWindow } from "../question-studio/number-system-coverage";
 import { DistinctQuestions, notEnoughDistinctQuestions, pickDistinctQuestions, questionContentKey } from "../question-studio/distinct-questions";
@@ -38,7 +38,7 @@ async function punHistory(sql: typeof sqlClient | TransactionSql) {
     FROM content.generation_item_versions
     WHERE provider_item_id LIKE 'PUN-001-%'
   `;
-  return rows.map(row => punKey(row.stem, row.options, row.provider_item_id, row.answer_index));
+  return rows.map(row => punDirectKey(row.stem, row.options, row.provider_item_id, row.answer_index));
 }
 
 /** Questions already saved for a chapter, so a fresh run prefers ones you have not seen. */
@@ -518,7 +518,7 @@ router.post("/punjabi/availability", authenticate, requireAdminPermission("conte
       const seed = asString(req.body?.seed);
       res.set("Cache-Control", "no-store");
       res.json(await previewPunFamilyV1({
-        packageId: "PUN-001", language: "pa", questionLanguageId, difficulty, seed,
+        packageId: "PUN-001", language: "pa", questionLanguageId, difficulty, seed, punExamStyle: true,
         punExcludedKeys: seed ? [] : await punHistory(sqlClient),
       }));
     } catch (error) { next(error); }
@@ -680,6 +680,8 @@ router.post(
 
     const generationRequest: QuestionStudioGenerationRequest = {
       engineId: selectedEngineId,
+      // Short wording, and recruitment-paper question types unless one type is picked by name.
+      ...(packageId === "PUN-001" ? { punExamStyle: true } : {}),
       exam,
       subject,
       difficulty,

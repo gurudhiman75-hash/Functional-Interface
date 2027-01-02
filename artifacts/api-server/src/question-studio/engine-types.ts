@@ -61,6 +61,8 @@ export type QuestionStudioGenerationRequest = {
   punExcludedKeys?: readonly string[];
   /** Return a shorter batch on exhaustion, including zero when fully used. */
   punAllowPartial?: boolean;
+  /** Short wording, and only question types that read like a recruitment paper unless one type is picked. */
+  punExamStyle?: boolean;
   runtimeMode?: string;
   canonicalProblemId?: string;
   questionLanguageId?: string;
