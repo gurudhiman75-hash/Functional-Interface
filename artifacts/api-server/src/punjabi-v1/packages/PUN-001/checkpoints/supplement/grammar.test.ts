@@ -7,6 +7,8 @@ import { checkSpeech } from "./speech-check";
 import { advanced } from "./advanced-check";
 import assert from "node:assert/strict";
 import { supplements, cpTitles, capacities } from "./index";
+import { practiceSets } from "../expansion";
+import { separateInstruction } from "../presentation";
 import { senses,third } from "./examples";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter, PUN_001_PACKAGE_V1 as pkg } from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 import { punKey } from "../../../../../question-studio/pun-selection";
@@ -149,7 +151,8 @@ const clauseSets=new Set<string>(), clauseNotes=new Set<string>(), clauseSources
 const expressionPairs=new Set<string>();
 for(const cp of supplements){
   const n=Number(cp.cpId.slice(-3));
-  const cpStems=new Set<string>();
+  // Sets registered outside this folder have their own checks in expansion.test.ts.
+  const cpStems=new Set<string>(practiceSets.filter(s=>cp.cpId.endsWith(s.cp)).flatMap(s=>s.rows.map(r=>separateInstruction(r[1]))));
   for(const f of cp.families){
     const difficulty=f.targetDifficulties[0]!;
     const count=capacities.get(cp.cpId+"-"+f.familyId)!;
@@ -405,7 +408,7 @@ for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
     const targets = questions.map(q => (q.authorityIds as string[])[0]);
     assert.equal(new Set(targets).size,50,difficulty+" "+i);
   }
-  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?784:difficulty==="Hard"?296:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?3312:difficulty==="Easy"?912:1200) :
+  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?784:difficulty==="Hard"?296:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?3340:difficulty==="Easy"?940:1200) :
     cpId.endsWith("023") ? (difficulty==="Mixed"?3388:difficulty==="Hard"?1164:1112) :
     difficulty === "Mixed" ? levelSize*3 : levelSize;
   const history: string[] = [];

@@ -13,7 +13,7 @@ const practiceAnswers = [
 ];
 const all = new Set<string>();
 const families = [...CP013_FAMILIES, ...addedFamilies("CP013")];
-assert.equal(families.length, 12);
+assert.equal(families.length, 13);
 for (const family of families) {
   const selector = `PUN-001-CP013-${family.familyId}` as const;
   const size = "semanticCapacity" in family ? family.semanticCapacity : extraLimits.get(selector);
@@ -40,7 +40,7 @@ for (const family of families) {
     statusCode: 409, message: /No unused CP013/,
   });
 }
-assert.equal(all.size, 241842);
+assert.equal(all.size, 241869);
 console.log("CP013 composite history passed for", all.size, "distinct questions");
 
 // Compare the real language router with the package adapter, including history.
@@ -54,12 +54,13 @@ await assert.rejects(router.generate({ ...syntaxRequest, count: 1, punExcludedKe
 });
 const syntaxMixed = await router.generate(syntaxRequest);
 assert.equal(syntaxMixed.questions.length, 36);
-assert.equal(new Set(syntaxMixed.questions.map(q => q.familyId)).size, 12);
+assert.equal(new Set(syntaxMixed.questions.map(q => q.familyId)).size, 13);
 for (const [id, difficulty, capacity] of [
   ["F01", "Medium", 200], ["F02", "Easy", 200], ["F03", "Easy", 200],
   ["F04", "Medium", 200], ["F05", "Easy", 250], ["F06", "Medium", 250],
   ["F07", "Hard", 200], ["F08", "Hard", 39800], ["F09", "Easy", 250],
   ["F10", "Easy", 242], ["F11", "Hard", 200000], ["F12", "Medium", 50],
+  ["F13", "Easy", 27],
 ] as const) {
   const request = { ...syntaxRequest, canonicalProblemId: "PUN-001-CP013-" + id,
     difficulty, count: Math.min(50, capacity) };

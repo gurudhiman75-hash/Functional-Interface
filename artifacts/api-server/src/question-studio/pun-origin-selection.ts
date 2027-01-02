@@ -1,13 +1,21 @@
 import { CP020_FAMILIES } from "../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { supplements, capacities } from "../punjabi-v1/packages/PUN-001/checkpoints/supplement";
+import { addedFamilies, extraLimits } from "../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type { PunjabiDifficulty } from "../punjabi-v1/core/types";
 import { punKey } from "./pun-selection";
 
+// Practice sets registered for these checkpoints outside their own modules.
+function extraFamilies(cpId: string) {
+  return addedFamilies(cpId.slice(-5)).map((f) => ({
+    ...f, semanticCapacity: extraLimits.get(`PUN-001-${cpId.slice(-5)}-${f.familyId}`)!,
+  }));
+}
+const origins = [...CP020_FAMILIES, ...extraFamilies("PUN-001-CP020")];
 function familiesFor(cpId: string) {
   const cp = supplements.find((set) => set.cpId === cpId)!;
-  return cp.families.map((f) => ({
+  return [...cp.families.map((f) => ({
     ...f, semanticCapacity: capacities.get(cpId + "-" + f.familyId)!,
-  }));
+  })), ...extraFamilies(cpId)];
 }
 const compounds = familiesFor("PUN-001-CP021");
 const voices = familiesFor("PUN-001-CP022");
@@ -37,7 +45,7 @@ function entries(f: Family) {
   return rows;
 }
 export function originBatch(history?: Set<string>) {
-  return vocabularyBatch(CP020_FAMILIES, "PUN-001-CP020", history);
+  return vocabularyBatch(origins, "PUN-001-CP020", history);
 }
 export function compoundBatch(history?: Set<string>) {
   return vocabularyBatch(compounds, "PUN-001-CP021", history);
