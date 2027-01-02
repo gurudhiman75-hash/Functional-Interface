@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { directStem } from "./pun-direct-style";
 
 // Generic matching prompts can have different sets of pairs. Ignore option order.
 export function punKey(stem: unknown, options: unknown, providerId?: unknown, correctIndex?: unknown): string {
@@ -51,11 +52,14 @@ export function punKey(stem: unknown, options: unknown, providerId?: unknown, co
   return createHash("sha256").update(JSON.stringify(parts)).digest("base64url");
 }
 
+/** Key for website runs. The long and the shortened wording of one question share it. */
+export const punDirectKey: typeof punKey = (stem, ...rest) => punKey(directStem(String(stem)), ...rest);
+
 export function checkPunBatch(history: readonly string[], questions: Record<string, unknown>[]) {
   const seen = new Set(history);
   for (const q of questions) {
-    const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
-    if (seen.has(key)) {
+    const key = punDirectKey(q.stem, q.options, q.questionId, q.correctIndex);
+    if (seen.has(key) || seen.has(punKey(q.stem, q.options, q.questionId, q.correctIndex))) {
       throw Object.assign(new Error("Punjabi Grammar question already used. Generate again or change the selection."), { statusCode: 409 });
     }
     seen.add(key);

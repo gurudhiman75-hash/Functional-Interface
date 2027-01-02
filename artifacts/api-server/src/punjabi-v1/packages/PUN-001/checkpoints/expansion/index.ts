@@ -8,6 +8,7 @@ import {verbSets} from "../CP006/application";
 import {nounPronounSets} from "../CP003/practice-sets";
 import "./direct-sets";
 import "./direct-sets-more";
+import "./paper-sets";
 import {directSets} from "./direct-helpers";
 import {wordMeaningSets} from "../CP009/practice-sets";
 import {modifierSets} from "../CP005/application";

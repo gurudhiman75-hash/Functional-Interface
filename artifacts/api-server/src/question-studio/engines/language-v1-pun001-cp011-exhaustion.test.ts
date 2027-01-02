@@ -8,7 +8,7 @@ import { languageV1QuestionStudioAdapter as router } from "./language-v1-adapter
 // A repeated semantic key or an inaccessible last rank breaks the advertised capacity.
 const all = new Set<string>();
 const families = [...CP011_FAMILIES, ...addedFamilies("CP011")];
-assert.equal(families.length, 9);
+assert.equal(families.length, 10);
 for (const family of families) {
   const selector = `PUN-001-CP011-${family.familyId}` as const;
   const size = "semanticCapacity" in family ? family.semanticCapacity : extraLimits.get(selector);

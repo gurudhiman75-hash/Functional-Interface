@@ -3,7 +3,8 @@ import {withReviewExercises,reviewLimits,reviewCapacity} from "../../punjabi-v1/
 import { originBatch, compoundBatch, voiceBatch, meaningBatch, speechBatch, partsBatch, clauseBatch, phraseBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
-import { punKey } from "../pun-selection";
+import { punDirectKey, punKey } from "../pun-selection";
+import { directStem, EXAM_STYLE } from "../pun-direct-style";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
   PunjabiDifficulty,
@@ -115,7 +116,7 @@ const finiteSelectors = new Set<string>([
   "PUN-001-CP019-F16",
 ]);
 // Small sets that run out instead of repeating when they are picked by name.
-const selectedOnceOnly = new Set(["CP001-F42", "CP004-F11", "CP004-F12", "CP004-F13", "CP005-F22", "CP005-F91", "CP005-F92"].map(id=>"PUN-001-"+id));
+const selectedOnceOnly = new Set(["CP001-F42", "CP004-F11", "CP004-F12", "CP004-F13", "CP004-F14", "CP004-F15", "CP005-F22", "CP005-F91", "CP005-F92"].map(id=>"PUN-001-"+id));
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities, ...reviewLimits]);
 const verbLimits = new Map<string, number>(Object.entries(verbs.capacities));
 for (const family of addedFamilies("CP006")) {
@@ -262,6 +263,23 @@ function chooseDifficulty(
   return requested === "Mixed" ? at(difficulties, seed - 1) : requested;
 }
 
+const examStyleDefinitions = cpDefinitions.map(cp => ({
+  ...cp, families: cp.families.filter(f => EXAM_STYLE.has(cp.cpId + "-" + f.familyId)),
+}));
+// Some chapters have no exam-style question at every level. A whole-subject run skips them.
+function examStyleCp(
+  definitions: readonly CpDefinition[], cpId: string | undefined,
+  difficulty: PunjabiDifficulty | "Mixed", ordinal: number,
+) {
+  const suits = (cp: CpDefinition) => difficulty === "Mixed" || cp.families.some(f => f.targetDifficulties.includes(difficulty));
+  if (!cpId) return at(definitions.filter(suits), ordinal);
+  const cp = definitions.find(candidate => candidate.cpId === cpId) ?? findCp(cpId);
+  if (!suits(cp)) throw Object.assign(new Error(
+    `${cpId.slice(-5)} has no exam-style ${difficulty} questions. Choose another difficulty or pick a question type by name.`),
+    { statusCode: 409 });
+  return cp;
+}
+
 function chooseFamily(
   cp: CpDefinition,
   difficulty: PunjabiDifficulty,
@@ -394,19 +412,23 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys || request.punAllowPartial ? new Set(request.punExcludedKeys) : undefined;
+    const examStyle = request.punExamStyle === true;
+    const keyOf = examStyle ? punDirectKey : punKey;
+    const wording = (stem: string) => examStyle ? directStem(stem) : stem;
+    const definitions = examStyle ? examStyleDefinitions : cpDefinitions;
     const verbHistory = used ?? new Set<string>();
     const verbContexts = new Set<string>();
     // The same finite rank can be probed repeatedly as history fills up.
     // Keep the cache request-local and store only ranks that were visited.
     const verbDraws = new Map<string, {question: PunjabiGeneratedQuestion; key: string} | null>();
-    const selectOrigin = originBatch(used);
-    const selectCompound = compoundBatch(used);
-    const selectVoice = voiceBatch(used);
-    const selectMeaning = meaningBatch(used);
-    const selectSpeech = speechBatch(used);
-    const selectParts = partsBatch(used);
-    const selectPhrase = phraseBatch(used);
-    const selectClause = clauseBatch(used);
+    const selectOrigin = originBatch(used, examStyle);
+    const selectCompound = compoundBatch(used, examStyle);
+    const selectVoice = voiceBatch(used, examStyle);
+    const selectMeaning = meaningBatch(used, examStyle);
+    const selectSpeech = speechBatch(used, examStyle);
+    const selectParts = partsBatch(used, examStyle);
+    const selectPhrase = phraseBatch(used, examStyle);
+    const selectClause = clauseBatch(used, examStyle);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     // One cursor per family. Walk finite ranks at most once per request.
@@ -422,9 +444,9 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       && !used?.size && /^PUN-001-CP(004|005|018|019|021|022)$/.test(selection.cpId);
     try {
     for (let index = 0; index < count; index += 1) {
-      const cp = selection.cpId
-        ? findCp(selection.cpId)
-        : at(cpDefinitions, cpOffset + index);
+      const cp = examStyle && !selection.familyId
+        ? examStyleCp(definitions, selection.cpId, requestedDifficulty, cpOffset + index)
+        : selection.cpId ? findCp(selection.cpId) : at(cpDefinitions, cpOffset + index);
       const preliminarySeed = stableSeed(
         `${baseSeed}:${index}:${cp.cpId}:${selection.familyId ?? "AUTO"}`,
       );
@@ -438,7 +460,9 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         throw new Error(`${cp.cpId} has no family ${selection.familyId}`);
       }
 
-      let difficulty = chooseDifficulty(
+      const anyLevel = examStyle && !selection.familyId && requestedDifficulty === "Mixed";
+      const levels = difficulties.filter(level => cp.families.some(f => f.targetDifficulties.includes(level)));
+      let difficulty = examStyle && !explicitFamily && requestedDifficulty === "Mixed" ? at(levels, index) : chooseDifficulty(
         requestedDifficulty,
         explicitFamily,
         requestedDifficulty === "Mixed" && !explicitFamily ? index + 1 : preliminarySeed,
@@ -475,8 +499,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
             const rank=poolReport!==affixes ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
             rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);
-            const key=punKey(draw.stem,draw.options,draw.id,draw.correctIndex);
-            if(batchKeys.has(key)||used?.has(key)||used?.has(punKey(draw.stem,draw.options)))continue;
+            const key=keyOf(draw.stem,draw.options,draw.id,draw.correctIndex);
+            if(batchKeys.has(key)||used?.has(key)||used?.has(keyOf(draw.stem,draw.options)))continue;
             batchKeys.add(key);
             familyCounts.set(id,(familyCounts.get(id)??0)+1);
             family=candidate;
@@ -512,8 +536,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
             let cached = verbDraws.get(slot);
             if (cached === undefined) {
               const draw = candidate.generate(rank, level);
-              const key = punKey(draw.stem, draw.options, draw.id, draw.correctIndex);
-              cached = verbHistory.has(key) || used?.has(punKey(draw.stem, draw.options))
+              const key = keyOf(draw.stem, draw.options, draw.id, draw.correctIndex);
+              cached = verbHistory.has(key) || used?.has(keyOf(draw.stem, draw.options))
                 ? null : {question: draw, key};
               verbDraws.set(slot, cached);
             }
@@ -529,7 +553,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           difficulty = level;
           generationSeed = best.metadata.seed;
           question = best;
-          verbHistory.add(punKey(best.stem, best.options, best.id, best.correctIndex));
+          verbHistory.add(keyOf(best.stem, best.options, best.id, best.correctIndex));
           best.metadata.authorityIds.forEach(id => verbContexts.add(id));
           familyCounts.set(candidate.familyId, (familyCounts.get(candidate.familyId) ?? 0) + 1);
           found = true;
@@ -557,7 +581,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           for(let step=0;step<attempts;step++){
             const seed=1+(start-1+step)%size;
             const q=candidate.generate(seed,level);
-            const key=punKey(q.stem,q.options,q.id,q.correctIndex);
+            const key=keyOf(q.stem,q.options,q.id,q.correctIndex);
             if(batchKeys.has(key)||used?.has(key))continue;
             batchKeys.add(key);
             used?.add(key);
@@ -607,7 +631,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
             question = family.generate(generationSeed, difficulty);
             const stem = question.stem.normalize("NFC").trim();
             if (!isCP3 && batchKeys.has(stem)) continue;
-            const key = punKey(stem, question.options, question.id, question.correctIndex);
+            const key = keyOf(stem, question.options, question.id, question.correctIndex);
             if (used?.has(key) || (isCP3 && batchKeys.has(key))) continue;
             familyCounts.set(family.familyId, (familyCounts.get(family.familyId) ?? 0) + 1);
             batchKeys.add(isCP3 ? key : stem);
@@ -644,8 +668,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
             cursor.rank = (cursor.rank + 1) % size;
             cursor.remaining--;
             const draw = candidate.generate(rank, level);
-            const key = punKey(draw.stem, draw.options, draw.id, draw.correctIndex);
-            if (relationHistory.has(key) || used?.has(punKey(draw.stem, draw.options))) continue;
+            const key = keyOf(draw.stem, draw.options, draw.id, draw.correctIndex);
+            if (relationHistory.has(key) || used?.has(keyOf(draw.stem, draw.options))) continue;
             relationHistory.add(key);
             familyCounts.set(id, (familyCounts.get(id) ?? 0) + 1);
             family = candidate;
@@ -662,16 +686,19 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));
+        // A mixed website run moves on to another level when one is used up.
+        if (anyLevel) eligible.push(...cp.families.filter(f => !eligible.includes(f)));
         const offset = eligible.indexOf(family);
         const start = generationSeed;
         let found = false;
         for(let k=0; k<eligible.length && !found; k++){
           family = at(eligible,offset+k);
+          if (anyLevel) difficulty = family.targetDifficulties[0]!;
           const length = batchLimits.get(cp.cpId+"-"+family.familyId)!;
           for (let step=0; step<length; step++) {
             generationSeed = start+step;
             question = family.generate(generationSeed,difficulty);
-            const key = punKey(question.stem,question.options);
+            const key = keyOf(question.stem,question.options);
             if (used?.has(key) || batchKeys.has(key)) continue;
             batchKeys.add(key);
             used?.add(key);
@@ -685,12 +712,13 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       } else if (used) {
         // Stay in the selected checkpoint and difficulty. Rotate eligible families
         // when a small family runs out, without widening an explicit selector.
-        let key = punKey(question.stem, question.options);
+        let key = keyOf(question.stem, question.options);
         for (let retry = 1; used.has(key) && retry <= 256; retry++) {
+          if (anyLevel && retry > 64) difficulty = at(levels, index + retry);
           family = chooseFamily(cp, difficulty, selection.familyId, preliminarySeed + retry);
           generationSeed = stableSeed(`${baseSeed}:${index}:${cp.cpId}:${family.familyId}:${difficulty}:retry:${retry}`);
           question = family.generate(generationSeed, difficulty);
-          key = punKey(question.stem, question.options);
+          key = keyOf(question.stem, question.options);
         }
         if (used.has(key)) throw Object.assign(
           new Error(`Could not find enough unused Punjabi Grammar questions for ${cp.cpId} (${difficulty}). Try a smaller batch or another selection.`),
@@ -736,8 +764,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         language,
         locale: "pa-IN",
         script: "Guru",
-        stem: question.stem,
-        text: question.stem,
+        stem: wording(question.stem),
+        text: wording(question.stem),
         options: [...question.options],
         correctIndex: question.correctIndex,
         correct: question.correctIndex,
