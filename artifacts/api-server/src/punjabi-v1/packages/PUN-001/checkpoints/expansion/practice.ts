@@ -5,7 +5,7 @@ export interface PracticeSet {
   familyId:string;
   subtype:string;
   name:string;
-  difficulty:"Easy"|"Medium";
+  difficulty:"Easy"|"Medium"|"Hard";
   rows:readonly PracticeRow[];
 }
 export const authoredSets:readonly PracticeSet[] = [

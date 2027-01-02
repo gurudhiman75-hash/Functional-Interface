@@ -32,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_027_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 16825);
-assert.equal(metadata.questionFamilyCount, 545);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108507557);
+assert.equal(metadata.atomicAuthorityCount, 17266);
+assert.equal(metadata.questionFamilyCount, 554);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108507998);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -202,8 +202,8 @@ for (const question of chapter.questions) {
 // Punjabi-native stem regression: context labels must form readable, complete questions.
 // These checks use the same public adapter as Question Studio, not private generators.
 for (const [selector, expected, forbidden] of [
-  ["PUN-001-CP003-F04", "ਹੇਠਾਂ ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ", "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ"],
-  ["PUN-001-CP003-F06", "ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
+  ["PUN-001-CP003-F04", "ਵਾਚਕ ਨਾਂਵ", "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ"],
+  ["PUN-001-CP003-F06", "ਵਾਚਕ ਪੜਨਾਂਵ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
   ["PUN-001-CP004-F07", "ਦੇ ਅਨੁਸਾਰ", "ਦਾ ਸਹੀ ਮਿਲਾਪ"],
 ] as const) {
   const result = await languageV1Pun001QuestionStudioAdapterV1.generate({

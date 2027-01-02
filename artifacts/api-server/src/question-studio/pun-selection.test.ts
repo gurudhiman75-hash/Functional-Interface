@@ -159,7 +159,7 @@ test("Punjabi QL preview and partial batches respect existing history", async ()
 test("all Punjabi QLs support two fresh five-question batches at their advertised levels", async () => {
   const { punFamilyCatalogV1 } = await import("./engines/language-v1-pun001-adapter-v1");
   const catalog = punFamilyCatalogV1();
-  assert.equal(new Set(catalog.map(row => row.id)).size, 545);
+  assert.equal(new Set(catalog.map(row => row.id)).size, 554);
   for (const {id, difficulties} of catalog) {
     assert(difficulties.length > 0, id);
     for (const difficulty of difficulties) {

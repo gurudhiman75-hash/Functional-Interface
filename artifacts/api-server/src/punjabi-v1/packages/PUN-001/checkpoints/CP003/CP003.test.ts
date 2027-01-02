@@ -125,12 +125,12 @@ const breadth = getCP003BreadthReport();
 assert.equal(breadth.nounAuthorityCount, 225);
 assert.equal(breadth.pronounContextAuthorityCount, 60);
 assert.equal(breadth.pronounInflectionAuthorityCount, 40);
-assert.equal(breadth.totalAtomicAuthorities, 507);
+assert.equal(breadth.totalAtomicAuthorities, 579);
 assert.equal(breadth.nounCategoryCount, 5);
 assert.equal(breadth.pronounCategoryCount, 6);
 assert.equal(breadth.familyCount, 19);
-assert.equal(breadth.capacities.F03, 4);
-assert.equal(breadth.totalSemanticCapacity, 13_712_918);
+assert.equal(breadth.capacities.F03, 12);
+assert.equal(breadth.totalSemanticCapacity, 13_712_998);
 
 console.log(`CP003 exhaustive semantic gates passed: ${globalFingerprints.size} generated proof questions`);
 console.log(JSON.stringify(breadth, null, 2));

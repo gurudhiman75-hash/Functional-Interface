@@ -5,11 +5,11 @@ import { punKey, checkPunBatch } from "../../../../../question-studio/pun-select
 
 const limits: Record<string, number> = getCP003BreadthReport().capacities;
 const families = [...CP003_FAMILIES, ...addedFamilies("CP003")];
-assert.equal(families.length, 20);
+assert.equal(families.length, 31);
 let count = 0;
 for (const family of families) {
   const id = family.familyId;
-  const size = limits[id] ?? extraLimits.get("PUN-001-CP003-F13")!;
+  const size = limits[id] ?? extraLimits.get("PUN-001-CP003-" + id)!;
   const stride = cp003RetryStride(size);
   let a = size, b = stride;
   while (b) [a,b] = [b,a % b];
@@ -49,3 +49,7 @@ for (const family of families) {
   }
 }
 console.log(count, "CP003 task identities and seed cycles passed");
+
+// Naming a word's type must stay a minority of the exercise types.
+const naming = new Set(["F01","F02","F10","F11","F12","F14","F15","F18","F19","F20"]);
+assert(families.filter(f => naming.has(f.familyId)).length * 2 < families.length);
