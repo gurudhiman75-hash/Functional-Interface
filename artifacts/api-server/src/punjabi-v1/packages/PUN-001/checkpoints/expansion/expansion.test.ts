@@ -8,9 +8,14 @@ import {CP002_ACTIVE_AUTHORITIES} from "../CP002/CP002-authority-pool";
 import {spellingContexts} from "./spelling";
 import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as pkg} from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 
+// CP003 F25 and F27 share short prompts, as papers do. Their choices tell them apart.
+const shared=(set:{cp:string;familyId:string})=>set.cp==="CP003"&&["F25","F27"].includes(set.familyId);
+const task=(set:{cp:string;familyId:string},stem:string,options:readonly string[])=>
+ shared(set)?[stem,...[...options].sort()].join("|"):stem;
+
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,2752);
+ assert.equal(extraCapacity,3242);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -28,7 +33,7 @@ test("practice IDs, prompts, options and positions are consistent",()=>{
    }
    assert.equal(q.metadata.authorityIds[0],id);
    assert.equal(q.metadata.lifecycle,"REVIEW_ONLY");
-   ids.add(q.id);sources.add(id);stems.add(stem);
+   ids.add(q.id);sources.add(id);stems.add(task(set,stem,[answer,a,b,c]));
    counts[q.correctIndex]=counts[q.correctIndex]!+1;
    assert.deepEqual(q,f.generate(i+1,set.difficulty));
   }
@@ -52,22 +57,22 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,545);
- assert.equal(m.atomicAuthorityCount,16541);
- assert.equal(m.aggregateSemanticCapacity,7976108507273);
+ assert.equal(m.questionFamilyCount,555);
+ assert.equal(m.atomicAuthorityCount,17315);
+ assert.equal(m.aggregateSemanticCapacity,7976108508047);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const extras=reviewExercises[selector]??[];
-  const keys=new Map(set.rows.map(row=>[separateInstruction(row[1]),row[2]] as const));
+  const keys=new Map(set.rows.map(row=>[task(set,separateInstruction(row[1]),row.slice(2,6)),row[2]] as const));
   for(const [stem,key] of extras)keys.set(stem,key);
   const size=set.rows.length+extras.length;
   assert.equal(keys.size,size);
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,size*2),seed:"expansion"};
-  // CP006–CP014 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (extras.length || ["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+  // CP006–CP014 and CP003 reject over-capacity requests instead of recycling tasks.
+  if (extras.length || ["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || set.cp==="CP003") {
     req.count=Math.min(50,size);
     if(size<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
@@ -87,13 +92,13 @@ for(const set of practiceSets){
   assert.deepEqual(batch,await adapter.generate(req));
   assert.equal(batch.questions.length,req.count);
   const width=Math.min(req.count,size);
-  for(let n=0;n<req.count;n+=width)assert.equal(new Set(batch.questions.slice(n,n+width).map(q=>q.stem)).size,width);
+  for(let n=0;n<req.count;n+=width)assert.equal(new Set(batch.questions.slice(n,n+width).map(q=>task(set,String(q.stem),q.options as string[]))).size,width);
   for(const q of batch.questions){
    assert.equal(q.patternId,selector);
    assert.equal(q.humanReviewApproved,false);
    assert.equal(q.testEligible,false);
    assert.equal(q.publiclyPublishable,false);
-   const key=keys.get(String(q.stem));
+   const key=keys.get(task(set,String(q.stem),q.options as string[]));
    assert.equal((q.options as string[])[Number(q.correctIndex)],key);
   }
  });

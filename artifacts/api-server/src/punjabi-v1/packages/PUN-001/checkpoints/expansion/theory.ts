@@ -28,7 +28,7 @@ function build(i:number):PracticeRow[] {
  function add(stem:string,choices:[string,string,string,string],why:string){
    rows.push(["PSEB6-"+i+"-"+rows.length,stem,...choices,why]);
  }
- add("ਪੰਜਾਬ ਸਕੂਲ ਸਿੱਖਿਆ ਬੋਰਡ ਦੀ ਛੇਵੀਂ ਜਮਾਤ ਦੀ ਵਿਆਕਰਨ ਅਨੁਸਾਰ "+topic+" ਦੀਆਂ ਕਿੰਨੀਆਂ ਕਿਸਮਾਂ ਹਨ?",numbers(n),note);
+ add(topic+" ਦੀਆਂ ਕਿੰਨੀਆਂ ਕਿਸਮਾਂ ਹਨ?",numbers(n),"ਪੰਜਾਬ ਸਕੂਲ ਸਿੱਖਿਆ ਬੋਰਡ ਦੀ ਵਿਆਕਰਨ ਅਨੁਸਾਰ "+note);
  add(definition+" "+topic+" ਕਿਹੜਾ ਹੈ?",[t,u,v,w],"‘"+x+"’ ਵਿੱਚ ਇਹ ਭਾਵ ਪ੍ਰਗਟ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਸਹੀ ਭੇਦ "+t+" ਹੈ।");
  add("ਕਿਹੜਾ ਭੇਦ "+topic+" ਦੀਆਂ ਕਿਸਮਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ?",[alien,u,t,v],note);
  add(topic+" ਦੇ ਸਾਰੇ ਭੇਦਾਂ ਵਾਲਾ ਸਹੀ ਸਮੂਹ ਚੁਣੋ।",[group(-1),group(0),group(2),group(3)],note);
