@@ -1,26 +1,8 @@
 // One-line grammar questions in the form exams print them, for
 // ਵਿਸ਼ੇਸ਼ਣ, ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ, ਕਿਰਿਆ, ਕਾਰਕ, ਸੰਬੰਧਕ, ਯੋਜਕ and ਵਿਸਮਿਕ.
 // Type names and counts follow the PSEB school grammar used elsewhere in PUN-001.
-import type {PracticeRow,PracticeSet} from "./practice";
 
-const lines=(s:string)=>s.normalize("NFC").trim().split("\n").map(l=>l.split("|"));
-const sets:PracticeSet[]=[];
-function family(cp:string,familyId:string,subtype:string,name:string){
-  const rows:PracticeRow[]=[];
-  sets.push({cp,familyId,subtype,name,difficulty:"Easy",rows});
-  return (stem:string,answer:string,wrong:string[],note:string)=>{
-    if(wrong.length!==3||new Set([answer,...wrong]).size!==4)throw Error(`${cp}-${familyId}: ${stem}`);
-    rows.push([`${cp}-${familyId}-${rows.length+1}`,stem.normalize("NFC"),answer,wrong[0]!,wrong[1]!,wrong[2]!,note.normalize("NFC")]);
-  };
-}
-// The four words are printed in the question. The answer takes each place in turn.
-function among(add:ReturnType<typeof family>,kind:string,source:string,which="ਕਿਹੜਾ"){
-  lines(source).forEach(([answer,rest,note],i)=>{
-    const wrong=rest!.split(","),shown=[...wrong];
-    shown.splice(i%4,0,answer!);
-    add(`‘${shown.join(", ")}’ ਵਿੱਚੋਂ ${kind} ${which} ਹੈ?`,answer!,wrong,note!);
-  });
-}
+import {among,directFamily as family,lines} from "./direct-helpers";
 
 // CP005-F23: the kind of adjective in a two-word phrase.
 const phrase=family("CP005","F23","ADJECTIVE_PHRASE_TYPE","ਵਾਕੰਸ਼ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ਦੀ ਕਿਸਮ");
@@ -187,5 +169,3 @@ among(relation,"ਵਿਸਮਿਕ",`
 ਸ਼ਾਬਾਸ਼|ਜਾਂ,ਲਈ,ਬੱਚਾ|‘ਸ਼ਾਬਾਸ਼!’ ਹੌਸਲਾ ਵਧਾਉਣ ਲਈ ਕਹਿੰਦੇ ਹਾਂ।
 ਕਾਸ਼|ਕਿਉਂਕਿ,ਤੋਂ,ਇੱਛਾ|‘ਕਾਸ਼!’ ਇੱਛਾ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ। ‘ਇੱਛਾ’ ਆਪ ਨਾਂਵ ਹੈ।
 `);
-
-export const directSets:readonly PracticeSet[]=sets;

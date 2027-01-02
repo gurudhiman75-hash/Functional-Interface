@@ -61,7 +61,7 @@ test("full registered cycle has one task per stem and sound printed claims",()=>
   if(f.familyId==="F08")assert.equal(pairs.size,n/4);
   assert(distribution.every(v=>v>0));
  }
- assert.equal(ids.size,129313);
+ assert.equal(ids.size,129337);
 });
 
 test("Studio rotates families, maintains review gates, and respects exclusions and reset",async()=>{

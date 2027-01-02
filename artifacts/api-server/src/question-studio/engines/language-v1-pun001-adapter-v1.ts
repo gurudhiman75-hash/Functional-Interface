@@ -79,7 +79,8 @@ const baseDefinitions: readonly CpDefinition[] = [
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
   ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5)),
     ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)].map(f=>withReviewExercises(cp.cpId,f)),
-})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId))).sort((a,b)=>a.cpId.localeCompare(b.cpId));
+})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId))
+  .map(set=>({...set,families:[...set.families,...addedFamilies(set.cpId.slice(-5))]}))).sort((a,b)=>a.cpId.localeCompare(b.cpId));
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
@@ -111,7 +112,10 @@ const FIXED_AUTHORITIES = syntax.totalAtomicAuthorities - 223 + phrases.totalAto
 const FIXED_CAPACITY = syntax.totalSemanticCapacity - 33696 + phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410965 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
+  "PUN-001-CP019-F16",
 ]);
+// Small sets that run out instead of repeating when they are picked by name.
+const selectedOnceOnly = new Set(["CP001-F42", "CP004-F11", "CP004-F12", "CP004-F13", "CP005-F22", "CP005-F91", "CP005-F92"].map(id=>"PUN-001-"+id));
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities, ...reviewLimits]);
 const verbLimits = new Map<string, number>(Object.entries(verbs.capacities));
 for (const family of addedFamilies("CP006")) {
@@ -654,7 +658,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
         }
         if (!found) throw Object.assign(new Error("No unused CP007 questions remain for this selection."), {statusCode:409});
-      } else if (finiteSelectors.has(selector) || (selection.familyId && (selector==="PUN-001-CP005-F91" || selector==="PUN-001-CP005-F92" || selector==="PUN-001-CP005-F22" || selector==="PUN-001-CP004-F11" || selector==="PUN-001-CP004-F12" || (cp.cpId==="PUN-001-CP005" && !!limit && !!used)))) {
+      } else if (finiteSelectors.has(selector) || (selection.familyId && (selectedOnceOnly.has(selector) || (cp.cpId==="PUN-001-CP005" && !!limit && !!used)))) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));

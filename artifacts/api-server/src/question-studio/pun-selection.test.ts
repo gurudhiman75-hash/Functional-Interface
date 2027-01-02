@@ -116,15 +116,15 @@ test("CP020 covers the full mixed pool even after a difficulty runs out",async()
   const input={...request,canonicalProblemId:"PUN-001-CP020",difficulty:"Mixed",seed:"origins"};
   const history:string[]=[];
   const stems=new Set<string>();
-  while(history.length<4208){
-    const count=Math.min(50,4208-history.length);
+  while(history.length<4298){
+    const count=Math.min(50,4298-history.length);
     const {questions}=await adapter.generate({...input,count,punExcludedKeys:[...history]});
     assert.equal(questions.length,count);
     checkPunBatch(history,questions);
     history.push(...questions.map(key));
     for(const q of questions) stems.add(String(q.stem));
   }
-  assert.equal(stems.size,4208);
+  assert.equal(stems.size,4298);
   await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:history}),/No unused/);
 });
 
@@ -159,7 +159,7 @@ test("Punjabi QL preview and partial batches respect existing history", async ()
 test("all Punjabi QLs support two fresh five-question batches at their advertised levels", async () => {
   const { punFamilyCatalogV1 } = await import("./engines/language-v1-pun001-adapter-v1");
   const catalog = punFamilyCatalogV1();
-  assert.equal(new Set(catalog.map(row => row.id)).size, 562);
+  assert.equal(new Set(catalog.map(row => row.id)).size, 571);
   for (const {id, difficulties} of catalog) {
     assert(difficulties.length > 0, id);
     for (const difficulty of difficulties) {
