@@ -1,3 +1,4 @@
+import { examMistakes } from "./CP002-exam-mistakes";
 import { examWords } from "./CP002-exam";
 import { reviewWord } from "./editorial";
 import { practice } from "./CP002-practice";
@@ -43,7 +44,8 @@ export const CP002_ACTIVE_AUTHORITIES: readonly ActiveSpellingAuthority[] =
   RAW_CP002_ACTIVE_AUTHORITIES
     .map((authority) => hardenCP002Authority(authority))
     .map((authority) => hardenCP002LoanwordAuthority(authority))
-    .map(reviewWord);
+    .map(reviewWord)
+    .map(examMistakes);
 
 export const CP002_CONTEXT_AUTHORITIES: readonly ActiveSpellingAuthority[] =
   CP002_ACTIVE_AUTHORITIES.filter((authority): authority is ActiveSpellingAuthority & { contextPa: string } =>
