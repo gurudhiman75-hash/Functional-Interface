@@ -1,4 +1,5 @@
 import {CP008_DERIVATION_AUTHORITIES as data} from "../CP008/CP008-authorities";
+import {falseSplits} from "../CP008/word-cuts";
 import {createRng} from "../../../../core/deterministic-rng";
 import type {PracticeRow} from "./practice";
 
@@ -163,13 +164,15 @@ group("F09",types,([x,y])=>{
 });
 group("F13",errors,(items,i)=>{
  const a=items[0]!;
- const b=data.find(r=>r.type===a.type && !items.some(t=>t.affix===r.affix) &&
-  r.affix!==a.root && r.affix.length===a.affix.length) ?? data.find(r=>r.type===a.type && !items.some(t=>t.affix===r.affix))!;
  const visible=createRng("error"+i).shuffle(items).map(t=>t.derived);
- const equation=(r:Entry,part:string)=>split(r,part)+" = "+r.derived;
- // The replacement is a recorded affix outside this set but cannot produce the stated word.
- return [`“${visible.join(", ")}”\nਕਿਹੜੇ ਨਿਖੇੜ ਵਿੱਚ ਮੂਲ ਸ਼ਬਦ ਨਾਲ ਗ਼ਲਤ ${type(a)} ਜੋੜਿਆ ਗਿਆ ਹੈ?`,
-  items.map((r,j)=>equation(r,j?r.affix:b.affix)),proof(a)+` ‘${b.affix}’ ਤਾਂ ‘${b.derived}’ ਵਿੱਚ ਵਰਤਿਆ ਗਿਆ ਹੈ।`];
+ const equation=(r:Entry)=>split(r)+" = "+r.derived;
+ // The wrong equation spells the word correctly but divides it at the wrong place.
+ const cuts=falseSplits(a).slice(0,2);
+ const other=data.find(r=>r.type===a.type&&!items.some(t=>t.affix===r.affix))!;
+ const wrong=cuts.length?cuts[i%cuts.length]!.join(" + "):split(a,other.affix);
+ return [`“${visible.join(", ")}”\nਕਿਹੜਾ ਸ਼ਬਦ-ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?`,
+  [wrong+" = "+a.derived,...items.slice(1).map(equation)],
+  proof(a)+` ‘${a.root}’ ਮੂਲ ਸ਼ਬਦ ਹੈ ਅਤੇ ‘${a.affix}’ ${type(a)}।`];
 });
 group("F17",odd,(items,i)=>{
  const a=items[0]!,out=items[3]!;
@@ -211,7 +214,7 @@ for(const kind of ["PREFIX","SUFFIX"]){
   const prompt=`1. ${a.word} — ${a.meaning}\n2. ${b.word} — ${b.meaning}\nਦਿੱਤੇ ਅਰਥਾਂ ਵਾਲੇ ਸ਼ਬਦਾਂ ਦੇ ${kind==="PREFIX"?"ਅਗੇਤਰ":"ਪਿਛੇਤਰ"} ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`;
   references.set(id,[a.ref,b.ref]);
   matching.push([id,prompt.normalize(),pair(a.part,b.part),pair(a.part,y.part),pair(x.part,b.part),pair(x.part,y.part),
-   `ਪਹਿਲੇ ਅਰਥ ਲਈ ‘${a.word}’ ਅਤੇ ਦੂਜੇ ਲਈ ‘${b.word}’ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ‘${a.part}’ ਅਤੇ ‘${b.part}’ ਵਧੇਤਰ ਹਨ।`.normalize()]);
+   `ਪਹਿਲੇ ਅਰਥ ਲਈ ‘${a.word}’ ਅਤੇ ਦੂਜੇ ਲਈ ‘${b.word}’ ਹੈ। ਇਹਨਾਂ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ‘${a.part}’ ਅਤੇ ‘${b.part}’ ਵਧੇਤਰ ਹਨ।`.normalize()]);
  }
 }
 formations.set("CP008-F14",matching);

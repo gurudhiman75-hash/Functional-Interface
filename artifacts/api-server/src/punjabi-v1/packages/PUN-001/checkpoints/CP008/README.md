@@ -48,6 +48,24 @@ These words may remain valid lexical formations elsewhere, but they are not simp
 - F07 dual prefix + suffix diagnosis — Hard
 - F08 two-statement root/affix verification — Hard
 
+## Exam-pattern options (January 2027)
+PSSSB and Punjab Police papers set affix questions by cutting the same word at the
+wrong place (‘ਕੁਕਰਮ’: ਕੁਕਰ / ਕੁ / ਕੁਕ / ਕ) and by using look-alike words
+(‘ਹਮ’: ਹਮੇਸ਼ਾ). The engine now does the same.
+
+- F01, F02, F03, F06, F07, F08, F13: wrong options and false claims are wrong cuts of
+  the printed word (`word-cuts.ts`). Hyphenated words keep rival affixes.
+- F04: wrong meanings are built on the same root (`meaning-traps.ts`).
+- F05: wrong options start or end like the affix but lack it (`lookalikes.ts`).
+- F18 word without the affix, F19 one affix for three roots, F20 correct word pair,
+  F21 prefix / suffix / both / neither (`exam-sets.ts`).
+
+Cuts that some grammar books accept as suffixes (ਵਟ for ਆਵਟ, ਊ for ਆਲੂ) and words with a
+disputed derivation (ਪੜਨਾਂਵ, ਸਰਕਾਰ) are never used as wrong answers.
+
+Pattern references: PSSSB Jail Warder paper (pb.jobsoftoday.in, January 2026) and PSSSB
+Clerk Punjabi qualifying paper, 6 August 2023 (dailyjobalert.in).
+
 ## Approval
 Owner approval basis: PR #2009 chapter integration on 2026-09-20. Runtime remains REVIEW_ONLY.
 
