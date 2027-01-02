@@ -15,7 +15,7 @@ const task=(set:{cp:string;familyId:string},stem:string,options:readonly string[
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,3352);
+ assert.equal(extraCapacity,3533);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -57,9 +57,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,557);
- assert.equal(m.atomicAuthorityCount,17425);
- assert.equal(m.aggregateSemanticCapacity,7976108508157);
+ assert.equal(m.questionFamilyCount,562);
+ assert.equal(m.atomicAuthorityCount,17606);
+ assert.equal(m.aggregateSemanticCapacity,7976108508338);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
@@ -72,7 +72,7 @@ for(const set of practiceSets){
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,size*2),seed:"expansion"};
   // CP006–CP014 and CP003 reject over-capacity requests instead of recycling tasks.
-  if (extras.length || ["CP001-F41","CP004-F11","CP004-F12","CP005-F22"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || set.cp==="CP003") {
+  if (extras.length || ["CP001-F41","CP004-F11","CP004-F12","CP005-F22","CP005-F91","CP005-F92"].includes(set.cp+"-"+set.familyId) || set.cp==="CP014" || set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || set.cp==="CP003") {
     req.count=Math.min(50,size);
     if(size<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
@@ -92,7 +92,7 @@ for(const set of practiceSets){
   assert.deepEqual(batch,await adapter.generate(req));
   assert.equal(batch.questions.length,req.count);
   const width=Math.min(req.count,size);
-  for(let n=0;n<req.count;n+=width)assert.equal(new Set(batch.questions.slice(n,n+width).map(q=>task(set,String(q.stem),q.options as string[]))).size,width);
+  for(let n=0;n<req.count;n+=width)assert.equal(new Set(batch.questions.slice(n,n+width).map(q=>task(set,String(q.stem),q.options as string[]))).size,Math.min(width,req.count-n));
   for(const q of batch.questions){
    assert.equal(q.patternId,selector);
    assert.equal(q.humanReviewApproved,false);
