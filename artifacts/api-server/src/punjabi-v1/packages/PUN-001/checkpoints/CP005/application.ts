@@ -149,10 +149,13 @@ const pairs=lines(`
 ਫ਼ੌਜ|ਫ਼ੌਜੀ|ਅਫ਼ਸਰ ਨੇ ਪਰੇਡ ਦੀ ਅਗਵਾਈ ਕੀਤੀ
 ਸਿਹਤ|ਸਿਹਤਮੰਦ|ਭੋਜਨ ਸਰੀਰ ਲਈ ਜ਼ਰੂਰੀ ਹੈ
 `);
+const small=new Set("ਨੇ ਨੂੰ ਦਾ ਦੇ ਦੀ ਵਿੱਚ ਉੱਤੇ ਨਾਲ ਤੋਂ ਲਈ ਕੋਲ ਤੱਕ ਹੈ ਹਨ ਸੀ ਰਹੀ ਰਹੇ ਰਿਹਾ ਗਿਆ ਗਈ ਗਏ ਪਏ ਕੇ".normalize("NFC").split(" "));
 pairs.forEach(([noun,adj,s])=>{
   form(`‘${noun}’ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,[adj!,...wrongAdjectives(noun!)],`‘${noun}’ ਨਾਂਵ ਹੈ। ‘${adj} ${s!.split(" ")[0]}’ ਵਿੱਚ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
-  const words=[...new Set(s!.split(" "))];
-  head(`“${adj} ${s}।” ‘${adj}’ ਕਿਸ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ?`,words.slice(0,4),`‘${adj} ${words[0]}’ ਵਿੱਚ ‘${words[0]}’ ਵਿਸ਼ੇਸ਼ ਹੈ ਤੇ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
+  // Offer content words first. ਨੇ, ਦਾ or ਹੈ could never be the described word.
+  const all=[...new Set(s!.split(" "))];
+  const words=[...all.filter(w=>!small.has(w)),adj!,...all.filter(w=>small.has(w))];
+  head(`“${adj} ${s}।” ‘${adj}’ ਕਿਸ ਸ਼ਬਦ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ?`,words.slice(0,4),`‘${adj} ${words[0]}’ ਵਿੱਚ ‘${words[0]}’ ਵਿਸ਼ੇਸ਼ ਹੈ ਤੇ ‘${adj}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ।`);
 });
 const compound=family(14,"COMPOUND_ADVERB","ਸੰਯੁਕਤ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ");
 const category=family(15,"ADVERB_CLOZE","ਅਰਥ ਅਨੁਸਾਰ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ");

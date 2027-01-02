@@ -44,9 +44,9 @@ test("PSEB classifications and finite theory batches",async()=>{
   const patternId="PUN-001-"+set.cp+"-"+set.familyId;
   const request={patternId,packageId:"PUN-001",count:50,punAllowPartial:true,seed:"theory"};
   const {questions}=await adapter.generate(request);
-  assert.equal(new Set(questions.map(q=>q.stem)).size,8);
-  assert.equal(questions.length,8);
-  for(const row of set.rows)if(row[1].startsWith("ਪੰਜਾਬ ਸਕੂਲ"))counts.push(row[2]);
+  assert.equal(new Set(questions.map(q=>q.stem)).size,12);
+  assert.equal(questions.length,12);
+  for(const row of set.rows)if(row[1].includes("ਦੀਆਂ ਕਿੰਨੀਆਂ ਕਿਸਮਾਂ ਹਨ"))counts.push(row[2]);
  }
  assert.deepEqual(counts,["5","6","5","8"]);
 });
